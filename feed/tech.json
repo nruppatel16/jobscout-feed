@@ -1,182 +1,70 @@
 {
-"updated": "2026-11-28T15:39:33+00:00",
+"updated": "2026-11-28T15:49:34+00:00",
 "jobs": [
 {
-"title": "Engineer - Machine Learning SW Verification",
-"company": "Qualcomm",
-"location": "Markham, ON, CA",
+"title": "SECURITY TECHNICIAN WANTED",
+"company": "Alliance Security Systems",
+"location": "Kitchener-Waterloo, ON, CA",
 "posted": "2026-11-28",
-"link": "https://ca.indeed.com/viewjob?jk=ed49eb9f8c6b2ce8",
+"link": "https://ca.indeed.com/viewjob?jk=aaf2f6654b54462a",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://app.eightfold.ai/careers/job/446722197728?domain=qualcomm.com"
+"apply": "http://ca.indeed.com/job/security-technician-wanted-aaf2f6654b54462a"
 },
 {
-"title": "Work From Home Technician Dispatcher - Home Repair Industry - $12/hr",
-"company": "Kaminskiy Care and Repair",
+"title": "Appliance service technician",
+"company": "Liberty Food Equipment division of Franesse DP Ltd.",
+"location": "Saint-Laurent, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50825005",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Machine Learning Engineer",
+"company": "Third Sun Productions",
 "location": "Remote · United States",
 "posted": "2026-11-28",
-"link": "https://www.indeed.com/viewjob?jk=be4c1662248829a1",
+"link": "https://www.indeed.com/viewjob?jk=2c4632f051649dbe",
 "source": "Indeed",
 "country": "US",
-"years": 2,
-"apply": "http://www.indeed.com/job/work-home-technician-dispatcher-home-repair-industry-12hr-be4c1662248829a1"
+"years": null,
+"apply": "http://www.indeed.com/job/machine-learning-engineer-2c4632f051649dbe"
 },
 {
-"title": "Technical Support Specialist (3-Month Contract)",
-"company": "Saje Natural Wellness",
-"location": "Vancouver, BC, CA (remote)",
+"title": "Software Engineer",
+"company": "EBRIX DIGI PROPERTY",
+"location": "Remote · United States",
 "posted": "2026-11-28",
-"link": "https://ca.indeed.com/viewjob?jk=81d941632749210c",
+"link": "https://www.indeed.com/viewjob?jk=584c6369f872beff",
 "source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "https://sajenaturalwellnessoffice.recruiterbox.com/jobs/fk0zatb?fjb_hash=ezLpq610"
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/software-engineer-584c6369f872beff"
 },
 {
-"title": "Office and Project Administrator",
-"company": "Applied Electronics",
-"location": "Ottawa, ON, CA",
-"posted": "2026-11-28",
-"link": "https://ca.indeed.com/viewjob?jk=ac472243c23d3433",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/office-and-project-administrator-ac472243c23d3433"
-},
-{
-"title": "Data Governance Analyst",
-"company": "Ledcor",
-"location": "Calgary, AB, CA",
-"posted": "2026-11-28",
-"link": "https://ca.indeed.com/viewjob?jk=1e2c8b42ae77ab70",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://jobs.ledcor.com/jobs/18523513-data-governance-analyst"
-},
-{
-"title": "Data Governance Analyst",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
-"posted": "2026-11-28",
-"link": "https://ca.indeed.com/viewjob?jk=6c1953d67b1b433e",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://jobs.ledcor.com/jobs/18523514-data-governance-analyst"
-},
-{
-"title": "Business Administrator Assistant",
+"title": "Desktop Support Engineer, Family Justice Center",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-11-28",
-"link": "https://www.indeed.com/viewjob?jk=f3fdfe2117eb712c",
+"link": "https://www.indeed.com/viewjob?jk=81953227ac267770",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/business-administrator-assistant-f3fdfe2117eb712c"
+"years": 3,
+"apply": "https://cityjobs.nyc.gov/job/desktop-support-engineer-family-justice-center-in-brooklyn-jid-49676"
 },
 {
-"title": "Resource Administrator",
-"company": "CBI Home Health",
-"location": "Mississauga, ON, CA",
-"posted": "2026-11-28",
-"link": "https://ca.indeed.com/viewjob?jk=8614dfd4fb14cb82",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "https://recruiting.ultipro.ca/CBI5100CBIH/JobBoard/2283e39b-0f5a-4099-9ae1-d73296c1c782/OpportunityDetail?opportunityId=8c96a386-793a-42f9-8a72-c17134777b8f&postingId=bf8ead68-63fa-4365-a4bd-b2c5b8bbbca6"
-},
-{
-"title": "Security Systems Technician (Access Control & Video)",
-"company": "Superior Communication Services",
+"title": "Payment Solutions Consultant",
+"company": "VSynergize Outsourcing Pvt Ltd",
 "location": "Remote · United States",
 "posted": "2026-11-28",
-"link": "https://www.indeed.com/viewjob?jk=520cd89e63a80ed8",
+"link": "https://www.indeed.com/viewjob?jk=d3266e8614c03e85",
 "source": "Indeed",
 "country": "US",
-"years": 2,
-"apply": "https://apply.workable.com/j/A25CC9036E"
-},
-{
-"title": "Web Developer Intern",
-"company": "CREM Canada",
-"location": "Hamilton, ON, CA",
-"posted": "2026-11-28",
-"link": "https://ca.indeed.com/viewjob?jk=07307aede658b2f2",
-"source": "Indeed",
-"country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/web-developer-intern-07307aede658b2f2"
-},
-{
-"title": "Data Analyst",
-"company": "",
-"location": "Montréal, QC, CA (remote)",
-"posted": "2026-11-28",
-"link": "https://ca.indeed.com/viewjob?jk=486e43095a3979fe",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/data-analyst-486e43095a3979fe"
-},
-{
-"title": "Onboarding Specialist",
-"company": "AG&P Canada Inc",
-"location": "Calgary, AB, CA",
-"posted": "2026-11-28",
-"link": "https://ca.indeed.com/viewjob?jk=873015cce0918b71",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3ba09f1f-5c20-4f7a-847b-34e1cbef166d&ccId=19000101_000001&jobId=576277&source=IN&lang=en_CA"
-},
-{
-"title": "Polymer Scientist",
-"company": "Shell",
-"location": "Remote · United States",
-"posted": "2026-11-28",
-"link": "https://www.indeed.com/viewjob?jk=0bd3de6e61dff810",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Pennsylvania---Monaca-Chemical-Plant/Polymer-Scientist_R212560"
-},
-{
-"title": "Business Integration and Application Analyst - Application Peripherals Testing Assessment (APTA)",
-"company": "Island Health",
-"location": "Victoria, BC, CA",
-"posted": "2026-11-28",
-"link": "https://ca.indeed.com/viewjob?jk=d0c7bdc1875e418a",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://islandhealth.hua.hrsmart.com/pm_module/cgi-bin/click.cgi?job_id=238885&site_id=148"
-},
-{
-"title": "Clinical Applications Analyst",
-"company": "Royal Victoria Regional Health Centre",
-"location": "Barrie, ON, CA",
-"posted": "2026-11-28",
-"link": "https://ca.indeed.com/viewjob?jk=1435dbb035e64e1f",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://rvh.hua.hrsmart.com/pm_module/cgi-bin/click.cgi?job_id=24694&site_id=148"
-},
-{
-"title": "Service Worker I - Tech Aide",
-"company": "Alberta Health Services",
-"location": "Edmonton, AB, CA",
-"posted": "2026-11-28",
-"link": "https://ca.indeed.com/viewjob?jk=330776442d2ed9c9",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://careers.albertahealthservices.ca/jobs/service-worker-i-tech-aide-606003",
-"part_time": true
+"apply": "http://www.indeed.com/job/payment-solutions-consultant-d3266e8614c03e85"
 },
 {
 "title": "Systems Administrator",
@@ -191,58 +79,181 @@
 "part_time": true
 },
 {
-"title": "Payment Solutions Consultant",
-"company": "VSynergize Outsourcing Pvt Ltd",
-"location": "Remote · United States",
+"title": "Service Worker I - Tech Aide",
+"company": "Alberta Health Services",
+"location": "Edmonton, AB, CA",
 "posted": "2026-11-28",
-"link": "https://www.indeed.com/viewjob?jk=d3266e8614c03e85",
+"link": "https://ca.indeed.com/viewjob?jk=330776442d2ed9c9",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/payment-solutions-consultant-d3266e8614c03e85"
+"apply": "https://careers.albertahealthservices.ca/jobs/service-worker-i-tech-aide-606003",
+"part_time": true
 },
 {
-"title": "Desktop Support Engineer, Family Justice Center",
-"company": "",
+"title": "Clinical Applications Analyst",
+"company": "Royal Victoria Regional Health Centre",
+"location": "Barrie, ON, CA",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=1435dbb035e64e1f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://rvh.hua.hrsmart.com/pm_module/cgi-bin/click.cgi?job_id=24694&site_id=148"
+},
+{
+"title": "Business Integration and Application Analyst - Application Peripherals Testing Assessment (APTA)",
+"company": "Island Health",
+"location": "Victoria, BC, CA",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=d0c7bdc1875e418a",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://islandhealth.hua.hrsmart.com/pm_module/cgi-bin/click.cgi?job_id=238885&site_id=148"
+},
+{
+"title": "Polymer Scientist",
+"company": "Shell",
 "location": "Remote · United States",
 "posted": "2026-11-28",
-"link": "https://www.indeed.com/viewjob?jk=81953227ac267770",
+"link": "https://www.indeed.com/viewjob?jk=0bd3de6e61dff810",
 "source": "Indeed",
 "country": "US",
 "years": 3,
-"apply": "https://cityjobs.nyc.gov/job/desktop-support-engineer-family-justice-center-in-brooklyn-jid-49676"
+"apply": "https://shell.wd3.myworkdayjobs.com/en-US/ShellCareers/job/Pennsylvania---Monaca-Chemical-Plant/Polymer-Scientist_R212560"
 },
 {
-"title": "Software Engineer",
-"company": "EBRIX DIGI PROPERTY",
-"location": "Remote · United States",
+"title": "Onboarding Specialist",
+"company": "AG&P Canada Inc",
+"location": "Calgary, AB, CA",
 "posted": "2026-11-28",
-"link": "https://www.indeed.com/viewjob?jk=584c6369f872beff",
+"link": "https://ca.indeed.com/viewjob?jk=873015cce0918b71",
 "source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/software-engineer-584c6369f872beff"
-},
-{
-"title": "Machine Learning Engineer",
-"company": "Third Sun Productions",
-"location": "Remote · United States",
-"posted": "2026-11-28",
-"link": "https://www.indeed.com/viewjob?jk=2c4632f051649dbe",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/machine-learning-engineer-2c4632f051649dbe"
-},
-{
-"title": "Appliance service technician",
-"company": "Liberty Food Equipment division of Franesse DP Ltd.",
-"location": "Saint-Laurent, Quebec, Canada",
-"posted": "2026-11-28",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50825005",
-"source": "Job Bank",
 "country": "CA",
-"years": 3
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3ba09f1f-5c20-4f7a-847b-34e1cbef166d&ccId=19000101_000001&jobId=576277&source=IN&lang=en_CA"
+},
+{
+"title": "Data Analyst",
+"company": "",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=486e43095a3979fe",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/data-analyst-486e43095a3979fe"
+},
+{
+"title": "Web Developer Intern",
+"company": "CREM Canada",
+"location": "Hamilton, ON, CA",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=07307aede658b2f2",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/web-developer-intern-07307aede658b2f2"
+},
+{
+"title": "Security Systems Technician (Access Control & Video)",
+"company": "Superior Communication Services",
+"location": "Remote · United States",
+"posted": "2026-11-28",
+"link": "https://www.indeed.com/viewjob?jk=520cd89e63a80ed8",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://apply.workable.com/j/A25CC9036E"
+},
+{
+"title": "Resource Administrator",
+"company": "CBI Home Health",
+"location": "Mississauga, ON, CA",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=8614dfd4fb14cb82",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://recruiting.ultipro.ca/CBI5100CBIH/JobBoard/2283e39b-0f5a-4099-9ae1-d73296c1c782/OpportunityDetail?opportunityId=8c96a386-793a-42f9-8a72-c17134777b8f&postingId=bf8ead68-63fa-4365-a4bd-b2c5b8bbbca6"
+},
+{
+"title": "Business Administrator Assistant",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-11-28",
+"link": "https://www.indeed.com/viewjob?jk=f3fdfe2117eb712c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/business-administrator-assistant-f3fdfe2117eb712c"
+},
+{
+"title": "Data Governance Analyst",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=6c1953d67b1b433e",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://jobs.ledcor.com/jobs/18523514-data-governance-analyst"
+},
+{
+"title": "Data Governance Analyst",
+"company": "Ledcor",
+"location": "Calgary, AB, CA",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=1e2c8b42ae77ab70",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://jobs.ledcor.com/jobs/18523513-data-governance-analyst"
+},
+{
+"title": "Office and Project Administrator",
+"company": "Applied Electronics",
+"location": "Ottawa, ON, CA",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=ac472243c23d3433",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/office-and-project-administrator-ac472243c23d3433"
+},
+{
+"title": "Technical Support Specialist (3-Month Contract)",
+"company": "Saje Natural Wellness",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=81d941632749210c",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://sajenaturalwellnessoffice.recruiterbox.com/jobs/fk0zatb?fjb_hash=ezLpq610"
+},
+{
+"title": "Work From Home Technician Dispatcher - Home Repair Industry - $12/hr",
+"company": "Kaminskiy Care and Repair",
+"location": "Remote · United States",
+"posted": "2026-11-28",
+"link": "https://www.indeed.com/viewjob?jk=be4c1662248829a1",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/work-home-technician-dispatcher-home-repair-industry-12hr-be4c1662248829a1"
+},
+{
+"title": "Engineer - Machine Learning SW Verification",
+"company": "Qualcomm",
+"location": "Markham, ON, CA",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=ed49eb9f8c6b2ce8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://app.eightfold.ai/careers/job/446722197728?domain=qualcomm.com"
 },
 {
 "title": "POS- Business Sales Consultant",
@@ -3525,7 +3536,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://career4.successfactors.com/career?career%5fns=job%5flisting&company=hudbay&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=6685&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=znxr9zicc0Us3ND6%2fGEJQR%2bNu6T6ywLGs8QAI3JrgUk%3d"
+"apply": "https://career4.successfactors.com/career?career%5fns=job%5flisting&company=hudbay&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=6685&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=mhAOw6a9NKJmw2JaKO%2f5XIjps1ChC3WlSffHETjVy7k%3d"
 },
 {
 "title": "Fiber Optic Splicer/Technician",
@@ -5510,7 +5521,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619531&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18523063-systems-engineer-mbse%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3De34ef9b7-eaa0-11f1-9b1b-dd33ffce80bb%26rx_job%3D2619531%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261128T080402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619531"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619531&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18523063-systems-engineer-mbse%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3De34ef9b7-eaa0-11f1-9b1b-dd33ffce80bb%26rx_job%3D2619531%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261128T140404Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619531"
 },
 {
 "title": "Azure Cloud Infrastructure Engineer",
@@ -6966,6 +6977,196 @@
 "location": "Ottawa, Ontario, Canada",
 "posted": "2026-11-27",
 "link": "https://www.linkedin.com/jobs/view/4469358453",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Developer",
+"company": "Tata Consultancy Services",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495097862",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Administrator | SFMC + Data Cloud | Natural Health | Hybrid in Toronto | $60-75k + Benefits",
+"company": "White Bay",
+"location": "North York, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4494072701",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller(ère) - CRM, Services financiers",
+"company": "Deloitte",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4469401331",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Infrastructure Operations Engineer",
+"company": "NexGen Cloud",
+"location": "Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4460999615",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Canadian Financial and Regulatory Reporting AVP",
+"company": "Citi",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4486912659",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste de données sénior",
+"company": "Michelin",
+"location": "Magog, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4486507842",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist",
+"company": "CEVA SANTE ANIMALE",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4477331170",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Model Training and Deployment Developer - New Grad Opportunity",
+"company": "Flexspring",
+"location": "Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495092956",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Mobile Software Engineer I (iOS)",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4488076298",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineering Co-Op (Waterdown, CAN)",
+"company": "L3Harris Technologies",
+"location": "Waterdown, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4470923708",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Test Engineer",
+"company": "ORBCOMM",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4488139880",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development Engineer II, Campaign Management",
+"company": "Amazon",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4479719810",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Student Systems Administrator",
+"company": "Magna International",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4471146686",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Writer",
+"company": "Komatsu",
+"location": "Lively, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4462850651",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer - Python/Golang - Kubernetes",
+"company": "Canonical",
+"location": "",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4434719499",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste fonctionnel SAP S/4HANA Logistique (EWM et TM)",
+"company": "BRP",
+"location": "",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4462417495",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller fonctionnel ERP - Gestion de projets et services terrain",
+"company": "KENOVA - Recrutement Humain",
+"location": "",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495809942",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Business Analyst (HCM)",
+"company": "REDPATH MINING",
+"location": "North Bay, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4412192668",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist, Risk Modeling & Analytics",
+"company": "Financeit",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495836151",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -15993,6 +16194,16 @@
 "location": "",
 "posted": "2026-11-26",
 "link": "https://www.linkedin.com/jobs/view/4495042822",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Engineer - Product Security",
+"company": "Spotify",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-26",
+"link": "https://www.linkedin.com/jobs/view/4487564594",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
