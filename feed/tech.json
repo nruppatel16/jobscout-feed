@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T16:09:34+00:00",
+"updated": "2026-11-28T16:19:33+00:00",
 "jobs": [
 {
 "title": "Engineer - Machine Learning SW Verification",
@@ -254,6 +254,50 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/security-technician-wanted-aaf2f6654b54462a"
+},
+{
+"title": "Game Tester",
+"company": "Caregiver",
+"location": "Remote · United States",
+"posted": "2026-11-28",
+"link": "https://www.indeed.com/viewjob?jk=b3f9d24dc0479de6",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/game-tester-b3f9d24dc0479de6"
+},
+{
+"title": "Data & Methods Analyst",
+"company": "US Military Treatment Facilities under DHA",
+"location": "Remote · United States",
+"posted": "2026-11-28",
+"link": "https://www.indeed.com/viewjob?jk=57dad35373c0fe7d",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/894366300"
+},
+{
+"title": "PERSONNEL SECURITY SPECIALIST",
+"company": "US Military Treatment Facilities under DHA",
+"location": "Remote · United States",
+"posted": "2026-11-28",
+"link": "https://www.indeed.com/viewjob?jk=3775d17669df99d0",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/894345200"
+},
+{
+"title": "Market Data Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-11-28",
+"link": "https://www.indeed.com/viewjob?jk=7120f1cc97367d6d",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/market-data-engineer-7120f1cc97367d6d"
 },
 {
 "title": "POS- Business Sales Consultant",
@@ -5145,7 +5189,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000192442&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000192442%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De8720f93-eaa0-11f1-a79c-edc3a3b3ca05%26rx_job%3DR-0000192442%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261128T140408Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000192442&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000192442%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De8720f93-eaa0-11f1-a79c-edc3a3b3ca05%26rx_job%3DR-0000192442%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261128T160407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "french": true
 },
 {
@@ -7167,6 +7211,181 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-11-27",
 "link": "https://www.linkedin.com/jobs/view/4495836151",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Engineer",
+"company": "Optimize Financial Group",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-27",
+"link": "https://ca.indeed.com/viewjob?jk=4581123a9cbd1df5",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/ai-engineer-4581123a9cbd1df5"
+},
+{
+"title": "Onboarding Support Coordinator",
+"company": "Richardson Wealth",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4461338001",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Onboarding Specialist",
+"company": "ScalePad",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495055691",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Business Systems",
+"company": "Fraser Health",
+"location": "Surrey, BC, CA",
+"posted": "2026-11-27",
+"link": "https://ca.indeed.com/viewjob?jk=708b214508be2ba3",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://jobs.fraserhealth.ca/jobs/159020/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Software developer",
+"company": "Maarut",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50812522",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur I - Assurance qualité (QA)",
+"company": "Hydro Québec",
+"location": "Varennes, QC, CA",
+"posted": "2026-11-27",
+"link": "https://ca.indeed.com/viewjob?jk=c0b324998b9c8a67",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://emploi.hydroquebec.com/job/D%C3%A9veloppeur-I-Assurance-qualit%C3%A9-%28QA%29/190118-fr_FR"
+},
+{
+"title": "Gen AI Engineer",
+"company": "Robotics Technologies",
+"location": "Remote · United States",
+"posted": "2026-11-27",
+"link": "https://www.indeed.com/viewjob?jk=b74ba4dcb0e837a8",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://roboticstechno.com/view_job?mode=apply&id=40375&hr_id=3897"
+},
+{
+"title": "Back End Developer - Java",
+"company": "Highspring",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4455939763",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer-Global Payments Engineering",
+"company": "Scotiabank",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4470025585",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer (Microsoft 365 & Azure Integrations) 1",
+"company": "OpenText",
+"location": "Richmond Hill, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4477307850",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Transportation Security Officer",
+"company": "TSA (Transportation Security Administration)",
+"location": "Remote · United States",
+"posted": "2026-11-27",
+"link": "https://www.indeed.com/viewjob?jk=d0b1b2814f341ad8",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/894422900"
+},
+{
+"title": "Architecte Données et BI",
+"company": "Michelin",
+"location": "Magog, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4478478631",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analytics & Intelligence Co-op",
+"company": "Intercept",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495321192",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Liferay Application Developer",
+"company": "McKesson",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4471614816",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II, Full Stack – Hiring Assistant (Hybrid)",
+"company": "Homebase",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4462020065",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Founding Engineer",
+"company": "Jobgether",
+"location": "",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495076944",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Support Co-op",
+"company": "Stubbe's Precast",
+"location": "Harley, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495320297",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -9843,7 +10062,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://osmh.njoyn.com/cl4/xweb/xweb.asp?tbtoken=ZltaSxkXCBIuJS5ALiReYQZ0NlEgCCBAAmNEcFhfdkhYU1kPE2BQKDFoKkoddREHcwkbUxZbT3cqWA%3D%3D&chk=ZVpaShw%3D&clid=73967&Page=JobDetails&Jobid=J1126-0662&BRID=465034&lang=1"
+"apply": "https://osmh.njoyn.com/cl4/xweb/xweb.asp?tbtoken=YFFZQx4XCG12EQd1RiRSCFNPAmNEcFgpAUggUV19ExErK0cZLUdqBxYDdgkbUxZbT3cqWA%3D%3D&chk=ZVpaShw%3D&clid=73967&Page=JobDetails&Jobid=J1126-0662&BRID=465034&lang=1"
 },
 {
 "title": "C-GSS-157 Business Intelligence and Applied AI Intern - Sustainable Procurement",
@@ -11130,7 +11349,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000192568&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000192568%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daabdc183-e9d7-11f1-8115-25a6b7ead886%26rx_job%3DR-0000192568%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261128T140408Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000192568&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000192568%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daabdc183-e9d7-11f1-8115-25a6b7ead886%26rx_job%3DR-0000192568%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261128T160407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Web developer",
@@ -16207,6 +16426,48 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "TDS Operations Analyst II",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-26",
+"link": "https://www.linkedin.com/jobs/view/4495548761",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA/QC Coordinator, Mechanical – Industrial West",
+"company": "Bird Construction",
+"location": "Richmond, British Columbia, Canada",
+"posted": "2026-11-26",
+"link": "https://www.linkedin.com/jobs/view/4487541575",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-26",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50811267",
+"source": "Job Bank",
+"country": "CA",
+"years": null,
+"part_time": true
+},
+{
+"title": "Remote Customer Success Specialist",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-11-26",
+"link": "https://www.indeed.com/viewjob?jk=456bcd60acbdea5f",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://careerspage.io/dellin-investments/remote-customer-success-specialist-de101?src=17"
 },
 {
 "title": "AI Research Engineer",
