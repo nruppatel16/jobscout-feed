@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T23:38:51+00:00",
+"updated": "2026-11-28T23:48:52+00:00",
 "jobs": [
 {
 "title": "Engineer - Machine Learning SW Verification",
@@ -1574,6 +1574,18 @@
 "country": "CA",
 "years": 1,
 "apply": "http://ca.indeed.com/job/computer-network-technician-7443561fcd69c0e8"
+},
+{
+"title": "SAP Operations Clerk Part Time Day",
+"company": "Atlantic Superstore",
+"location": "Digby, NS, CA",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=5011eacf2baf6412",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000738646",
+"part_time": true
 },
 {
 "title": "POS- Business Sales Consultant",
@@ -14811,6 +14823,206 @@
 "location": "Quebec, Canada",
 "posted": "2026-11-27",
 "link": "https://www.linkedin.com/jobs/view/4495335743",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "People AI Solutions Designer",
+"company": "McKesson",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4488020005",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Firewall engineer",
+"company": "Envision Technology Solutions",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495342324",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Firewall engineer",
+"company": "J&M Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495877249",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Voice Network Engineer",
+"company": "Apptoza Inc.",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4494213793",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Firewall engineer",
+"company": "J&M Group",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495881584",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Solaris System Administrator",
+"company": "Focus Systems Inc.",
+"location": "",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495334797",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "E2E Commissioning Process Specialist/Engineer",
+"company": "CMP - Charlottetown Metal Products",
+"location": "Charlottetown, Prince Edward Island, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495895106",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "E2E Commissioning Process Specialist/Engineer",
+"company": "FPS Food Process Solutions Corporation",
+"location": "Charlottetown, Prince Edward Island, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495335754",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Azure engineer",
+"company": "J&M Group",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495895016",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Azure Engineer",
+"company": "Apptoza Inc.",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495879662",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Site Reliability Engineering I",
+"company": "Loblaw Companies Limited",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495878914",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Engineer",
+"company": "UniSysTech Consulting",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495348108",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Environment, Developer",
+"company": "iA Financial Group (Industrial Alliance)",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495874790",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Informatica Data Ingestion Engineer",
+"company": "Tundra Technical Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495816864",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Data Engineer (18-Month Contract)",
+"company": "Centennial College",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495328695",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en données",
+"company": "iA Financial Group (Industrial Alliance)",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495822870",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SQL Developer",
+"company": "Tata Consultancy Services",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495324345",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Intelligence Specialist",
+"company": "Bevertec",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495842889",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant MarTech spécialisé en Salesforce Data 360 Cloud",
+"company": "Accenture",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495340602",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java, Angular Engineer REQ_196",
+"company": "3Pillar",
+"location": "",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495846238",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
