@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T16:39:33+00:00",
+"updated": "2026-11-28T16:49:33+00:00",
 "jobs": [
 {
 "title": "Engineer - Machine Learning SW Verification",
@@ -298,6 +298,17 @@
 "country": "US",
 "years": null,
 "apply": "http://www.indeed.com/job/market-data-engineer-7120f1cc97367d6d"
+},
+{
+"title": "Application Specialist",
+"company": "Florida Green Lawns of Orlando",
+"location": "Remote · United States",
+"posted": "2026-11-28",
+"link": "https://www.indeed.com/viewjob?jk=47687f85f22eb8fe",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/application-specialist-47687f85f22eb8fe"
 },
 {
 "title": "POS- Business Sales Consultant",
@@ -5329,7 +5340,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/8z5FbPgpRivqgB3lKWYLJROX-RDSDYbqyyvRjPPB3hU#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/dymso09RU-_IR2hGmilCWZBn-N0r-BBTCOuGDHGHKmQ#.job_boards.Indeed"
 },
 {
 "title": "Voice Network Engineer (Contact Center)",
@@ -5340,7 +5351,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/x1Dysz-jVF495_pS4lH92jscA2kMQTcWCMpTHKd51Ds#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/EoDluduNDHJYQQrmxUzDUpzY_tKl9U8yUInDEcHh0ug#.job_boards.Indeed"
 },
 {
 "title": "Analyste en informatique - Administration de systèmes et de plateformes",
@@ -5565,7 +5576,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619531&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18523063-systems-engineer-mbse%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3De34ef9b7-eaa0-11f1-9b1b-dd33ffce80bb%26rx_job%3D2619531%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261128T140404Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619531"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619531&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18523063-systems-engineer-mbse%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3De34ef9b7-eaa0-11f1-9b1b-dd33ffce80bb%26rx_job%3D2619531%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261128T160403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619531"
 },
 {
 "title": "Azure Cloud Infrastructure Engineer",
@@ -7386,6 +7397,197 @@
 "location": "Harley, Ontario, Canada",
 "posted": "2026-11-27",
 "link": "https://www.linkedin.com/jobs/view/4495320297",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Delivery Consultant - Application Modernization, AWS Professional Services",
+"company": "Amazon Web Services (AWS)",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4461571339",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Deskside Technician - AUX",
+"company": "NTT DATA North America",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495322196",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Support Analyst – Level 2.5",
+"company": "Apptoza Inc.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4493460647",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual One Port User Support Analyst",
+"company": "KPMG Canada",
+"location": "Swift Current, Saskatchewan, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4452130799",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en infrastructure technologique - enseignement et recherche",
+"company": "Polytechnique Montréal",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4493898671",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste technique - Zero Trust Network Access (ZTNA)",
+"company": "Kyndryl",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495317458",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Developer - Digital Platform",
+"company": "Air Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4493041968",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur II- Assurance qualité (QA)",
+"company": "Hydro Québec",
+"location": "Varennes, QC, CA",
+"posted": "2026-11-27",
+"link": "https://ca.indeed.com/viewjob?jk=bd96896c93dd429a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://emploi.hydroquebec.com/job/D%C3%A9veloppeur-II-Assurance-qualit%C3%A9-%28QA%29/190117-fr_FR"
+},
+{
+"title": "Data Center – ACI, Nexus",
+"company": "Tata Consultancy Services",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495304489",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Solutions Engineer - ITS - FT Support",
+"company": "Humber College",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4494208384",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste spécialisé en infrastructure de télécommunication",
+"company": "SIRIUS Consulting",
+"location": "Longueuil, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495835523",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Solutions Specialist",
+"company": "Insight Global",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495305670",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scientifique de données, Science de données et intelligence artificielle",
+"company": "PSP Investments | Investissements PSP",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4449859744",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scientifique de données",
+"company": "iA Financial Group (Industrial Alliance)",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4487784642",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scientifique de données",
+"company": "Cogeco Connexion",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495550787",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist",
+"company": "Numeris",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4481010420",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste technique en données et diagnostics",
+"company": "Otodata",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495315180",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer",
+"company": "Opendoor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4453331933",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Basis Consultant",
+"company": "Tata Consultancy Services",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495316140",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -16470,6 +16672,16 @@
 "apply": "https://careerspage.io/dellin-investments/remote-customer-success-specialist-de101?src=17"
 },
 {
+"title": "Business Analyst",
+"company": "Forbes Bros. Group of Companies",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-11-26",
+"link": "https://www.linkedin.com/jobs/view/4495563141",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "AI Research Engineer",
 "company": "Deloitte",
 "location": "Toronto, ON, CA, M5H 0A9",
@@ -16700,16 +16912,6 @@
 "source": "Microsoft careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "Embedded Implementation Consultant",
-"company": "Brex",
-"location": "Vancouver, British Columbia, Canada",
-"posted": "2026-11-25T11:53:36-05:00",
-"link": "https://www.brex.com/careers/8962401002?gh_jid=8962401002",
-"source": "Brex careers",
-"country": "CA",
-"years": 4
 }
 ]
 }
