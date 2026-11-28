@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T20:38:51+00:00",
+"updated": "2026-11-28T20:48:51+00:00",
 "jobs": [
 {
 "title": "Engineer - Machine Learning SW Verification",
@@ -1473,6 +1473,51 @@
 "country": "US",
 "years": null,
 "apply": "https://www.colormass.com/jobs/r-and-d-engineer"
+},
+{
+"title": "Développeur(euse) Java fullstack",
+"company": "CGI",
+"location": "Quebec City, QC, CA",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=6565779075317e42",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2642&BRID=1353777&sbdid=936&lang=2"
+},
+{
+"title": "Analyste fonctionnel Java",
+"company": "CGI",
+"location": "Quebec City, QC, CA",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=f572efe6057db7d8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2644&BRID=1353750&sbdid=936&lang=2",
+"french": true
+},
+{
+"title": "Intern-Stage Business Analyst - Commercial and Supply Chain - Analyste d'affaires - Commercial et chaîne d'approvisionnement",
+"company": "Canadian National Railway",
+"location": "Montréal, QC, CA",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=9524ebd588875464",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.cn.ca/job/Intern-Stage-Business-Analyst-Commercial-and-Supply-Chain-Analyste-d'affaires-Commercial-et-cha%C3%AEne-d'approvisionnement/1578-fr_CA"
+},
+{
+"title": "Entry Level SaaS Sales *Start This Week!*",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-11-28",
+"link": "https://www.indeed.com/viewjob?jk=c48bea293cfe3884",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/entry-level-saas-sales-start-week-c48bea293cfe3884"
 },
 {
 "title": "POS- Business Sales Consultant",
@@ -4326,7 +4371,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2629&BRID=1353694&sbdid=936"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2629&BRID=1353656&sbdid=936"
 },
 {
 "title": "QA Analyst II",
@@ -13455,6 +13500,288 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-11-27",
 "link": "https://www.linkedin.com/jobs/view/4495341288",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Quality Engineer - Remote in Canada",
+"company": "Cognizant",
+"location": "Halifax, Nova Scotia, Canada (remote)",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4486924176",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur logiciel - Analyse d'essai moteur / Software Developer - Engine Test Analysis",
+"company": "Pratt & Whitney",
+"location": "Longueuil, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4471129384",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IoT Developer",
+"company": "Magna International",
+"location": "London, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4488020340",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern-Stage Energy Management - Network Operations - Gestion de l'énergie - Exploitation du réseau",
+"company": "Canadian National Railway",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-11-27",
+"link": "https://ca.indeed.com/viewjob?jk=2eb19bfc4039cc7d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.cn.ca/job/Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau/1589-en_US"
+},
+{
+"title": "Sales Operations Analyst",
+"company": "Canonical",
+"location": "",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4434727193",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern-Stage People Analytics - Analytique des personnes",
+"company": "Canadian National Railway",
+"location": "Montréal, QC, CA",
+"posted": "2026-11-27",
+"link": "https://ca.indeed.com/viewjob?jk=f886ef29810c9e2a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.cn.ca/job/Intern-Stage-People-Analytics-Analytique-des-personnes/1618-en_US"
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Lake Cowichan, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50820035",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "South Huron, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50819806",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Fiber Optic Splicer/Technician",
+"company": "ROHL Global Networks Inc.",
+"location": "Acheson, Alberta, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495312962",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician I - Saguenay, QB",
+"company": "NCR Voyix",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4459962912",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste du soutien informatique / Technical Support",
+"company": "Quantum Technology Recruiting Inc. (QTR)",
+"location": "Laval, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495831183",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Solutions Engineering Co-op",
+"company": "Intercept",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495324781",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Prince Edward, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50831367",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Saint-Sulpice, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50831425",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Casselman, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50831406",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Sainte-Anne-des-Monts, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50831296",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Claremont, Nova Scotia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50831436",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Tiny, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50831227",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Saint-Amable, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50831389",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Sparwood, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50831331",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Winkler, Manitoba, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50831337",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "IT Client Support Specialist",
+"company": "Western University",
+"location": "London, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495890102",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Implementation Specialist",
+"company": "Connexall",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495831143",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Tech",
+"company": "Duravant",
+"location": "Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4442683748",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur en recherche opérationnelle et intelligence artificielle",
+"company": "Explorai",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495337440",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist Solutions (Oracle Fusion Specialist)",
+"company": "Independent Electricity System Operator (IESO)",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495096814",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Workday HR Business Analyst",
+"company": "Alquemy Search & Consulting",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495327756",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist",
+"company": "Quality IT Resourcing",
+"location": "",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495851515",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -22636,6 +22963,26 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-11-26",
 "link": "https://www.linkedin.com/jobs/view/4492074916",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Supervising Technician",
+"company": "Radio-Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-26",
+"link": "https://www.linkedin.com/jobs/view/4495562190",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Technician",
+"company": "SFC Energy North America",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-11-26",
+"link": "https://www.linkedin.com/jobs/view/4495547508",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
