@@ -1,48 +1,16 @@
 {
-"updated": "2026-11-29T10:47:07+00:00",
+"updated": "2026-11-29T10:57:07+00:00",
 "jobs": [
 {
-"title": "Professional Services Consultant",
-"company": "",
-"location": "Remote · United States",
+"title": "Dealership Administrator",
+"company": "Mainland Motors Abbotsford",
+"location": "Abbotsford, BC, CA",
 "posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=85a0b421405588cd",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695975/Advanced-Sentry-LLC/Professional-Services-Consultant?source=Indeed_Feed"
-},
-{
-"title": "Programmer analyst",
-"company": "IMP Aerospace and Defence",
-"location": "Halifax, Nova Scotia, Canada",
-"posted": "2026-11-29",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833577",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Product Developer – Tomatoes, Peppers & Cucumbers",
-"company": "Enza Zaden",
-"location": "Leamington, ON, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=fded61816997ae49",
+"link": "https://ca.indeed.com/viewjob?jk=103bc659cc2dae70",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://enzazaden.wd103.myworkdayjobs.com/Enza-Careers/job/Leamington-Canada/Product-Developer---Tomatoes--Peppers---Cucumbers_JR105911"
-},
-{
-"title": "QA Software Testing Apprenticeship Training Program (Tuition-Based)",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=0bd5ea8700b3204b",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/qa-software-testing-apprenticeship-training-program-tuition-based-0bd5ea8700b3204b"
+"apply": "http://ca.indeed.com/job/dealership-administrator-103bc659cc2dae70"
 },
 {
 "title": "Front Desk Administrator",
@@ -56,15 +24,47 @@
 "apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
 },
 {
-"title": "Dealership Administrator",
-"company": "Mainland Motors Abbotsford",
-"location": "Abbotsford, BC, CA",
+"title": "QA Software Testing Apprenticeship Training Program (Tuition-Based)",
+"company": "",
+"location": "Remote · United States",
 "posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=103bc659cc2dae70",
+"link": "https://www.indeed.com/viewjob?jk=0bd5ea8700b3204b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/qa-software-testing-apprenticeship-training-program-tuition-based-0bd5ea8700b3204b"
+},
+{
+"title": "Product Developer – Tomatoes, Peppers & Cucumbers",
+"company": "Enza Zaden",
+"location": "Leamington, ON, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=fded61816997ae49",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/dealership-administrator-103bc659cc2dae70"
+"apply": "https://enzazaden.wd103.myworkdayjobs.com/Enza-Careers/job/Leamington-Canada/Product-Developer---Tomatoes--Peppers---Cucumbers_JR105911"
+},
+{
+"title": "Programmer analyst",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-11-29",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833577",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Professional Services Consultant",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-11-29",
+"link": "https://www.indeed.com/viewjob?jk=85a0b421405588cd",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695975/Advanced-Sentry-LLC/Professional-Services-Consultant?source=Indeed_Feed"
 },
 {
 "title": "Architecte/leader technique AWS",
@@ -2655,6 +2655,96 @@
 "location": "Burnaby, British Columbia, Canada",
 "posted": "2026-11-28",
 "link": "https://www.linkedin.com/jobs/view/4495356481",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technician, Installation 2",
+"company": "AVI-SPL Canada",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4487374183",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst",
+"company": "TBWA\\Worldwide",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4452773170",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Automation Specialist",
+"company": "TMX Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488191161",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automation and Monitoring Engineer",
+"company": "UST",
+"location": "Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4486257309",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Process Automation Software Engineer - MEMS",
+"company": "Lumentum",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4486291639",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual One Port User Support Analyst",
+"company": "KPMG Canada",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4452141533",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Helpdesk Support Representative",
+"company": "Ivalua",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488182732",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Representative",
+"company": "EnerSys",
+"location": "Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4434380460",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Infrastructure Support Engineer (Remote)",
+"company": "Hired",
+"location": "(remote)",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495368478",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -7678,7 +7768,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/JBATIaqiXCEw_cHYkWwnJbrDa6v2MsfN8naNoJ_UioU#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/GIA3F6UX0cn2Aq62PaUu4IQEc7pehdjXpA_mIZ5ooT4#.job_boards.Indeed"
 },
 {
 "title": "Voice Network Engineer (Contact Center)",
@@ -7689,7 +7779,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/GQFZc4XNTrLCe6iWRO9KD16UXIEQ9U53lODj7vE2MtQ#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/IUQ3NH2ykH8c8KvH_X0v6gSObNLHb5yDNyj7kQJWYvY#.job_boards.Indeed"
 },
 {
 "title": "Analyste en informatique - Administration de systèmes et de plateformes",
@@ -18314,6 +18404,36 @@
 "source": "Job Bank",
 "country": "CA",
 "years": 2
+},
+{
+"title": "Credit Risk Strategy Data Scientist",
+"company": "Desjardins",
+"location": "Montréal-Ouest, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4485852514",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Techncien Controle/Controls Technician",
+"company": "Trane Technologies",
+"location": "Laval, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495333894",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician",
+"company": "Savaria",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495315174",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Cloud Security Specialist",
