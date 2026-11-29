@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T21:15:20+00:00",
+"updated": "2026-11-29T21:25:21+00:00",
 "jobs": [
 {
 "title": "Project Administrator-Purchasing",
@@ -5429,6 +5429,36 @@
 "location": "Markham, Ontario, Canada",
 "posted": "2026-11-28",
 "link": "https://www.linkedin.com/jobs/view/4487354623",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, ML Workload Platform",
+"company": "Cohere",
+"location": "",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4487314765",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Applied Machine Learning Scientist II",
+"company": "OpenTable",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4461940850",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Sales support (Winter 2027)",
+"company": "Bombardier",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4472261541",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -21743,6 +21773,17 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Continuous Improvement Engineer",
+"company": "Autoliv",
+"location": "Collingwood, ON, CA",
+"posted": "2026-11-27",
+"link": "https://ca.indeed.com/viewjob?jk=7042ff297fd0b4de",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careercanada.autoliv.com/jobs/8809848-continuous-improvement-engineer"
 },
 {
 "title": "Cloud Security Specialist",
