@@ -1,17 +1,6 @@
 {
-"updated": "2026-11-29T03:57:34+00:00",
+"updated": "2026-11-29T04:07:34+00:00",
 "jobs": [
-{
-"title": "Front Desk Administrator",
-"company": "",
-"location": "Port Moody, BC, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
-},
 {
 "title": "Dealership Administrator",
 "company": "Mainland Motors Abbotsford",
@@ -22,6 +11,17 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/dealership-administrator-103bc659cc2dae70"
+},
+{
+"title": "Front Desk Administrator",
+"company": "",
+"location": "Port Moody, BC, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
 },
 {
 "title": "Intern, Research and Technology, Aircraft Systems Architectures (Winter 2027)",
@@ -2095,6 +2095,16 @@
 "years": null
 },
 {
+"title": "Scrum Master, Project management",
+"company": "Desjardins",
+"location": "Montréal",
+"posted": "2026-11-28",
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Scrum-Master_R2614326-1",
+"source": "Desjardins careers",
+"country": "CA",
+"years": null
+},
+{
 "title": "POS- Business Sales Consultant",
 "company": "Rogers",
 "location": "Calgary, AB, CA",
@@ -2286,16 +2296,6 @@
 "source": "1Password careers",
 "country": "CA",
 "years": 2
-},
-{
-"title": "Scrum Master, Project management",
-"company": "Desjardins",
-"location": "Montréal",
-"posted": "2026-11-27",
-"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Scrum-Master_R2614326-1",
-"source": "Desjardins careers",
-"country": "CA",
-"years": null
 },
 {
 "title": "Diagnostic imaging technologist",
