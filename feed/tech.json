@@ -1,69 +1,16 @@
 {
-"updated": "2026-11-29T12:17:06+00:00",
+"updated": "2026-11-29T12:27:07+00:00",
 "jobs": [
 {
-"title": "Data engineer",
-"company": "Maple Supply Chain Management Inc",
-"location": "Markham, Ontario, Canada",
-"posted": "2026-11-29",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833691",
-"source": "Job Bank",
-"country": "CA",
-"years": 1
-},
-{
-"title": "Dealership Administrator",
-"company": "Mainland Motors Abbotsford",
-"location": "Abbotsford, BC, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=103bc659cc2dae70",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/dealership-administrator-103bc659cc2dae70"
-},
-{
-"title": "Front Desk Administrator",
-"company": "",
-"location": "Port Moody, BC, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
-},
-{
-"title": "QA Software Testing Apprenticeship Training Program (Tuition-Based)",
+"title": "System Support Specialist",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=0bd5ea8700b3204b",
+"link": "https://www.indeed.com/viewjob?jk=e4be86f6fa801ca6",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/qa-software-testing-apprenticeship-training-program-tuition-based-0bd5ea8700b3204b"
-},
-{
-"title": "Product Developer – Tomatoes, Peppers & Cucumbers",
-"company": "Enza Zaden",
-"location": "Leamington, ON, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=fded61816997ae49",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://enzazaden.wd103.myworkdayjobs.com/Enza-Careers/job/Leamington-Canada/Product-Developer---Tomatoes--Peppers---Cucumbers_JR105911"
-},
-{
-"title": "Programmer analyst",
-"company": "IMP Aerospace and Defence",
-"location": "Halifax, Nova Scotia, Canada",
-"posted": "2026-11-29",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833577",
-"source": "Job Bank",
-"country": "CA",
-"years": null
+"apply": "http://www.indeed.com/job/system-support-specialist-e4be86f6fa801ca6"
 },
 {
 "title": "Professional Services Consultant",
@@ -77,15 +24,68 @@
 "apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695975/Advanced-Sentry-LLC/Professional-Services-Consultant?source=Indeed_Feed"
 },
 {
-"title": "System Support Specialist",
+"title": "Programmer analyst",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-11-29",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833577",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Developer – Tomatoes, Peppers & Cucumbers",
+"company": "Enza Zaden",
+"location": "Leamington, ON, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=fded61816997ae49",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://enzazaden.wd103.myworkdayjobs.com/Enza-Careers/job/Leamington-Canada/Product-Developer---Tomatoes--Peppers---Cucumbers_JR105911"
+},
+{
+"title": "QA Software Testing Apprenticeship Training Program (Tuition-Based)",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=e4be86f6fa801ca6",
+"link": "https://www.indeed.com/viewjob?jk=0bd5ea8700b3204b",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/system-support-specialist-e4be86f6fa801ca6"
+"apply": "http://www.indeed.com/job/qa-software-testing-apprenticeship-training-program-tuition-based-0bd5ea8700b3204b"
+},
+{
+"title": "Front Desk Administrator",
+"company": "",
+"location": "Port Moody, BC, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
+},
+{
+"title": "Dealership Administrator",
+"company": "Mainland Motors Abbotsford",
+"location": "Abbotsford, BC, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=103bc659cc2dae70",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/dealership-administrator-103bc659cc2dae70"
+},
+{
+"title": "Data engineer",
+"company": "Maple Supply Chain Management Inc",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833691",
+"source": "Job Bank",
+"country": "CA",
+"years": 1
 },
 {
 "title": "Architecte/leader technique AWS",
@@ -2956,6 +2956,96 @@
 "location": "Saskatoon, Saskatchewan, Canada",
 "posted": "2026-11-28",
 "link": "https://www.linkedin.com/jobs/view/4477702857",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II - Engineer",
+"company": "Uber",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4480311088",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer",
+"company": "Nokia",
+"location": "Kanata, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4477324399",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Solutions Consultant",
+"company": "Docebo",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488446933",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Software Developer",
+"company": "Propel Holdings",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488426721",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Forward Deployed Engineer",
+"company": "UST",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4486242983",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce CPQ Developer / Support Engineer",
+"company": "UST",
+"location": "Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4486258340",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Enterprise/Commercial Account Executive – Data Foundation (MuleSoft + Informatica) or Enterprise/Commercial Account Executive - Informatica Specialist",
+"company": "Salesforce",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4451478568",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI SDLC Trainer/Coach",
+"company": "Electric Mind",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4452434483",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application Security Engineer",
+"company": "TMX Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488182561",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -7839,7 +7929,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000192442&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000192442%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De8720f93-eaa0-11f1-a79c-edc3a3b3ca05%26rx_job%3DR-0000192442%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261129T100405Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000192442&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000192442%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De8720f93-eaa0-11f1-a79c-edc3a3b3ca05%26rx_job%3DR-0000192442%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261129T120405Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "french": true
 },
 {
@@ -18662,6 +18752,36 @@
 "location": "Oshawa, Ontario, Canada",
 "posted": "2026-11-27",
 "link": "https://www.linkedin.com/jobs/view/4479719062",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Architecte solutions",
+"company": "Cofina, Services Conseils en TI",
+"location": "",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495846631",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Development Associate, Field Service",
+"company": "Geotab",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4488045248",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur .NET - Support",
+"company": "CGI",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4462746035",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
