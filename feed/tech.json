@@ -1,69 +1,16 @@
 {
-"updated": "2026-11-29T12:37:07+00:00",
+"updated": "2026-11-29T12:47:06+00:00",
 "jobs": [
 {
-"title": "Data engineer",
-"company": "Maple Supply Chain Management Inc",
-"location": "Markham, Ontario, Canada",
-"posted": "2026-11-29",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833691",
-"source": "Job Bank",
-"country": "CA",
-"years": 1
-},
-{
-"title": "Dealership Administrator",
-"company": "Mainland Motors Abbotsford",
-"location": "Abbotsford, BC, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=103bc659cc2dae70",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/dealership-administrator-103bc659cc2dae70"
-},
-{
-"title": "Front Desk Administrator",
-"company": "",
-"location": "Port Moody, BC, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
-},
-{
-"title": "QA Software Testing Apprenticeship Training Program (Tuition-Based)",
+"title": "System Support Specialist",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=0bd5ea8700b3204b",
+"link": "https://www.indeed.com/viewjob?jk=e4be86f6fa801ca6",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/qa-software-testing-apprenticeship-training-program-tuition-based-0bd5ea8700b3204b"
-},
-{
-"title": "Product Developer – Tomatoes, Peppers & Cucumbers",
-"company": "Enza Zaden",
-"location": "Leamington, ON, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=fded61816997ae49",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://enzazaden.wd103.myworkdayjobs.com/Enza-Careers/job/Leamington-Canada/Product-Developer---Tomatoes--Peppers---Cucumbers_JR105911"
-},
-{
-"title": "Programmer analyst",
-"company": "IMP Aerospace and Defence",
-"location": "Halifax, Nova Scotia, Canada",
-"posted": "2026-11-29",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833577",
-"source": "Job Bank",
-"country": "CA",
-"years": null
+"apply": "http://www.indeed.com/job/system-support-specialist-e4be86f6fa801ca6"
 },
 {
 "title": "Professional Services Consultant",
@@ -77,15 +24,68 @@
 "apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695975/Advanced-Sentry-LLC/Professional-Services-Consultant?source=Indeed_Feed"
 },
 {
-"title": "System Support Specialist",
+"title": "Programmer analyst",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-11-29",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833577",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Developer – Tomatoes, Peppers & Cucumbers",
+"company": "Enza Zaden",
+"location": "Leamington, ON, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=fded61816997ae49",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://enzazaden.wd103.myworkdayjobs.com/Enza-Careers/job/Leamington-Canada/Product-Developer---Tomatoes--Peppers---Cucumbers_JR105911"
+},
+{
+"title": "QA Software Testing Apprenticeship Training Program (Tuition-Based)",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=e4be86f6fa801ca6",
+"link": "https://www.indeed.com/viewjob?jk=0bd5ea8700b3204b",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/system-support-specialist-e4be86f6fa801ca6"
+"apply": "http://www.indeed.com/job/qa-software-testing-apprenticeship-training-program-tuition-based-0bd5ea8700b3204b"
+},
+{
+"title": "Front Desk Administrator",
+"company": "",
+"location": "Port Moody, BC, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
+},
+{
+"title": "Dealership Administrator",
+"company": "Mainland Motors Abbotsford",
+"location": "Abbotsford, BC, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=103bc659cc2dae70",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/dealership-administrator-103bc659cc2dae70"
+},
+{
+"title": "Data engineer",
+"company": "Maple Supply Chain Management Inc",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833691",
+"source": "Job Bank",
+"country": "CA",
+"years": 1
 },
 {
 "title": "Architecte/leader technique AWS",
