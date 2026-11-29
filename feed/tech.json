@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T00:08:51+00:00",
+"updated": "2026-11-29T00:18:51+00:00",
 "jobs": [
 {
 "title": "Engineer - Machine Learning SW Verification",
@@ -1586,6 +1586,87 @@
 "years": null,
 "apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000738646",
 "part_time": true
+},
+{
+"title": "Security Operations Analyst",
+"company": "Gowling WLG",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495334908",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Administrator",
+"company": "Dalhousie University",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4494453362",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Systems Analyst - EDW & ETL",
+"company": "CAA Club Group",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4494213914",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Developer",
+"company": "",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-11-28",
+"link": "https://ca.indeed.com/viewjob?jk=f8a6d2c94e1c9d07",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/full-stack-developer-f8a6d2c94e1c9d07"
+},
+{
+"title": "IT Field Support Specialist",
+"company": "Modern Niagara",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495899300",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien informatique - présentiel",
+"company": "COFOMO",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4496003158",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Desk Analyst",
+"company": "First Nations Health Authority",
+"location": "Metro Vancouver A, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495892530",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Microsoft Technology Specialist",
+"company": "Softchoice",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495351228",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "POS- Business Sales Consultant",
@@ -6466,7 +6547,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000192442&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000192442%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De8720f93-eaa0-11f1-a79c-edc3a3b3ca05%26rx_job%3DR-0000192442%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261128T220438Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000192442&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000192442%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De8720f93-eaa0-11f1-a79c-edc3a3b3ca05%26rx_job%3DR-0000192442%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261129T000407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "french": true
 },
 {
@@ -15028,6 +15109,157 @@
 "years": null
 },
 {
+"title": "Full-Stack Software Engineer, Integrations",
+"company": "Cardata",
+"location": "",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495876721",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate - Endpoint Detection & Response (EDR) Specialist",
+"company": "SecureOps",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495820579",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Specialist",
+"company": "BC College of Nurses and Midwives",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4494069995",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Delinea",
+"company": "J&M Group",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495876739",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern-Stage Liability Data Management - Gestion des données sur la responsabilité civile",
+"company": "Canadian National Railway",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-11-27",
+"link": "https://ca.indeed.com/viewjob?jk=55368f67d940f821",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.cn.ca/job/Intern-Stage-Liability-Data-Management-Gestion-des-donn%C3%A9es-sur-la-responsabilit%C3%A9-civile/1591-en_US"
+},
+{
+"title": "Technical Advisor II, Client Operations",
+"company": "Sherweb",
+"location": "Sherbrooke, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495886621",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Business Analyst",
+"company": "Canadian Cancer Society",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4492865251",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Business Analyst",
+"company": "Canadian Cancer Society",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4492846994",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Treasury Business Systems Analyst (BSA)",
+"company": "Apptoza Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4494213627",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "Aplin",
+"location": "Edmonton Metropolitan Region, Alberta, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495844261",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern-Stage Business Analyst - SAP Foundation - Analyste d'affaires - Fondations SAP",
+"company": "CN",
+"location": "Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495899131",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist",
+"company": "Allstate Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495336754",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scientifique de données",
+"company": "Croix Bleue du Québec",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4452744810",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scientifique de données, Stratégies risque de crédit-FR",
+"company": "Desjardins",
+"location": "Montréal-Ouest, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4486906894",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Solutions Implementation",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495847109",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Cloud Security Specialist",
 "company": "Ubisoft",
 "location": "Montreal, QC, Canada",
@@ -18986,7 +19218,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000192568&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000192568%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daabdc183-e9d7-11f1-8115-25a6b7ead886%26rx_job%3DR-0000192568%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261128T220438Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000192568&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000192568%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daabdc183-e9d7-11f1-8115-25a6b7ead886%26rx_job%3DR-0000192568%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261129T000407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Web developer",
@@ -24260,6 +24492,38 @@
 "apply": "https://mcgill.wd3.myworkdayjobs.com/en-US/mcgill_careers/job/Currie-Gymnasium/Technical-Specialist---Assistant-Coach-Redbird-Rugby_JR0000083754-1",
 "french": true,
 "part_time": true
+},
+{
+"title": "Java Developer with cloud development and deployment.",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-26",
+"link": "https://ca.indeed.com/viewjob?jk=358604dbacb05cb7",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.scotiabank.com/job/Toronto-Java-Developer-with-cloud-development-and-deployment_-ON-M5H1H1/608432217/"
+},
+{
+"title": "Consultant, Digitization & Automation",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-26",
+"link": "https://ca.indeed.com/viewjob?jk=f0b2877b59bff957",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.scotiabank.com/job/Toronto-Consultant%2C-Digitization-&-Automation-ON-M5H-1H1/608442717/"
+},
+{
+"title": "Frontend Developer(Next.Js)",
+"company": "PEOPLE FORCE CONSULTING INC",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-11-26",
+"link": "https://www.linkedin.com/jobs/view/4495047979",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "AI Research Engineer",
