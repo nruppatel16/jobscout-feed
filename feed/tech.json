@@ -1,17 +1,6 @@
 {
-"updated": "2026-11-29T04:37:33+00:00",
+"updated": "2026-11-29T04:47:34+00:00",
 "jobs": [
-{
-"title": "Front Desk Administrator",
-"company": "",
-"location": "Port Moody, BC, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
-},
 {
 "title": "Dealership Administrator",
 "company": "Mainland Motors Abbotsford",
@@ -22,6 +11,17 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/dealership-administrator-103bc659cc2dae70"
+},
+{
+"title": "Front Desk Administrator",
+"company": "",
+"location": "Port Moody, BC, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
 },
 {
 "title": "Intern, Research and Technology, Aircraft Systems Architectures (Winter 2027)",
@@ -2120,6 +2120,36 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-11-28",
 "link": "https://www.linkedin.com/jobs/view/4496009083",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Revenue Operations Analyst - ShareGate",
+"company": "Workleap",
+"location": "",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4494227695",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Kubernetes Engineer",
+"company": "Soho Square Solutions",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4494226443",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en infrastructure technologique (réseautique ou infrastructure serveurs/stockage)",
+"company": "LGS, an IBM Company",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4496001483",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -7133,7 +7163,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/O5N4k-uEuvSXqr0eXxxLmyNK5V6srzQAFE41UWE1jfo#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/JBATIaqiXCEw_cHYkWwnJbrDa6v2MsfN8naNoJ_UioU#.job_boards.Indeed"
 },
 {
 "title": "Voice Network Engineer (Contact Center)",
@@ -7144,7 +7174,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/Ha7hh2P_mfmldercCqalWGbUjiJDzugfODA-cjF-ao0#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/GQFZc4XNTrLCe6iWRO9KD16UXIEQ9U53lODj7vE2MtQ#.job_boards.Indeed"
 },
 {
 "title": "Analyste en informatique - Administration de systèmes et de plateformes",
@@ -16222,6 +16252,46 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-11-27",
 "link": "https://www.linkedin.com/jobs/view/4462540700",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ServiceNow Developer",
+"company": "TekStaff IT Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495855206",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Operations Support Administrator",
+"company": "Canlin Energy Corporation",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495896177",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Developer",
+"company": "TEEMA",
+"location": "",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495303903",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "System Administrator - Solaris / Oracle SPARC (ID#5619)",
+"company": "New Value Solutions",
+"location": "",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495346413",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
