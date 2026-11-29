@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T16:46:18+00:00",
+"updated": "2026-11-29T16:56:18+00:00",
 "jobs": [
 {
 "title": "Project Administrator-Purchasing",
@@ -149,8 +149,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50834108",
 "source": "Job Bank",
 "country": "CA",
-"years": 2,
-"part_time": true
+"years": 2
 },
 {
 "title": "Customer support representative - wholesale",
@@ -170,8 +169,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50834146",
 "source": "Job Bank",
 "country": "CA",
-"years": 3,
-"part_time": true
+"years": 3
 },
 {
 "title": "Data engineer",
@@ -181,8 +179,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833945",
 "source": "Job Bank",
 "country": "CA",
-"years": 2,
-"part_time": true
+"years": 2
 },
 {
 "title": "Architecte/leader technique AWS",
@@ -4282,6 +4279,86 @@
 "years": null
 },
 {
+"title": "Network Engineering TPM, Corporate Network Engineering",
+"company": "Amazon",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4462016095",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Analyst, Mortgages- Analyste AQ, Hypothèques",
+"company": "nesto",
+"location": "",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488448795",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Document Management & QA Support Coordinator",
+"company": "Nordion",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488431939",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingenieur D'Essais / Test Engineer",
+"company": "Actalent",
+"location": "Laval, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4496017075",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Developpeur, BI",
+"company": "Dollarama",
+"location": "Mont-Royal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4452390645",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Analyst, GRC",
+"company": "West Fraser",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488450865",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network, Designer",
+"company": "Dollarama",
+"location": "Mont-Royal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4479378947",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Security Analyst",
+"company": "Compugen Inc",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4487359528",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "POS- Business Sales Consultant",
 "company": "Rogers",
 "location": "Calgary, AB, CA",
@@ -7551,7 +7628,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://career4.successfactors.com/career?career%5fns=job%5flisting&company=hudbay&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=6685&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=CxPHKCiOaLv1wsfDtmLHWzhGNVMVK0yiKt3oAuaNH4M%3d"
+"apply": "https://career4.successfactors.com/career?career%5fns=job%5flisting&company=hudbay&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=6685&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=xGePtFit0iJBcPNutyu%2b0mRmeusv5WmPyYKR%2fNOP%2fMA%3d"
 },
 {
 "title": "Fiber Optic Splicer/Technician",
@@ -9300,7 +9377,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/GIA3F6UX0cn2Aq62PaUu4IQEc7pehdjXpA_mIZ5ooT4#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/T06VCQe9Dcpjm2Lu33NkjnuLKYj-7U089bGhLtGKZoQ#.job_boards.Indeed"
 },
 {
 "title": "Voice Network Engineer (Contact Center)",
@@ -9311,7 +9388,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/IUQ3NH2ykH8c8KvH_X0v6gSObNLHb5yDNyj7kQJWYvY#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/3L8eMxCcL0yqw-n_DN2RDVAj_m1l91McwTSi_7qdHLU#.job_boards.Indeed"
 },
 {
 "title": "Analyste en informatique - Administration de systèmes et de plateformes",
