@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T18:16:18+00:00",
+"updated": "2026-11-29T18:26:19+00:00",
 "jobs": [
 {
 "title": "Project Administrator-Purchasing",
@@ -224,6 +224,38 @@
 "country": "CA",
 "years": null,
 "apply": "https://newagegroup.applytojob.com/apply/NUdc6SlHhn/Apprentice-Security-Systems-Technician?source=INDE&~"
+},
+{
+"title": "Data scientist",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50834478",
+"source": "Job Bank",
+"country": "CA",
+"years": null,
+"part_time": true
+},
+{
+"title": "Embedded software engineer - Edge & on-board deployment",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-11-29",
+"link": "https://www.indeed.com/viewjob?jk=614718a901689944",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://apply.workable.com/j/CCCA09D3BB"
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Motion Concepts",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50834408",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
 },
 {
 "title": "Architecte/leader technique AWS",
@@ -4548,6 +4580,206 @@
 "location": "Saint-Eustache, Quebec, Canada",
 "posted": "2026-11-28",
 "link": "https://www.linkedin.com/jobs/view/4462489296",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "People Analytics Analyst",
+"company": "McLean & Company",
+"location": "",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4442680135",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quantitative Analyst II (Capital Structuring & Analytics)",
+"company": "Affirm",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495358850",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automation Engineer",
+"company": "The JNE Group of Companies",
+"location": "Hamilton, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4457385235",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analog and Mixed-Signal Modelling Architect (Masters or PhD New Grad)",
+"company": "Ciena",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4479397402",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Support Specialist",
+"company": "Thales",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4471802277",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Operations Support Specialist",
+"company": "Jeppesen ForeFlight",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4470036430",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Support Associate",
+"company": "Haystack",
+"location": "",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495348699",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, AI",
+"company": "Softchoice",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4470717628",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, AI",
+"company": "Softchoice",
+"location": "Oakville, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4470730264",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full-Stack Developer - IAM",
+"company": "MaintainX",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4434146107",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java J2EE Developer",
+"company": "Brainhunter Systems Ltd",
+"location": "Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495341801",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Back Office Support Specialist",
+"company": "Motorola Solutions",
+"location": "",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488432687",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Client Service Administrator-Humbodlt",
+"company": "HearingLife Canada",
+"location": "Humboldt, Saskatchewan, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495356096",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "LOA Support Representative | 2 Openings",
+"company": "McKesson",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488405298",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Product Designer [AQ-28681]",
+"company": "Aquent",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4494249425",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur.e IA I | AI Engineer I",
+"company": "Sadie",
+"location": "Saint-Laurent, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488476192",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior Technician - Digital (Payload)",
+"company": "MDA Space",
+"location": "Sainte-Anne-de-Bellevue, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495384544",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Operations Analyst",
+"company": "TEKsystems",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495892680",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Directeur.rice fonctionnel.le - ServiceNow",
+"company": "KPMG Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4480392411",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Directeur.rice fonctionnel.le - ServiceNow",
+"company": "KPMG Canada",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4480382878",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -9420,7 +9652,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000192442&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000192442%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De8720f93-eaa0-11f1-a79c-edc3a3b3ca05%26rx_job%3DR-0000192442%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261129T160406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000192442&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000192442%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De8720f93-eaa0-11f1-a79c-edc3a3b3ca05%26rx_job%3DR-0000192442%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261129T180405Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "french": true
 },
 {
@@ -20662,6 +20894,26 @@
 "years": null
 },
 {
+"title": "Full-stack Developer - Agentic Platform Support",
+"company": "Air Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4493841214",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Wireless Sales Representative",
+"company": "The Mobile Shop",
+"location": "Duncan, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495309745",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Cloud Security Specialist",
 "company": "Ubisoft",
 "location": "Montreal, QC, Canada",
@@ -20829,16 +21081,6 @@
 "posted": "2026-11-26T18:50:00+00:00",
 "link": "https://careers.kpmg.ca/jobs/38743?lang=en-us",
 "source": "KPMG careers",
-"country": "CA",
-"years": 3
-},
-{
-"title": "Technical Solutions Consultant - 12 Month Term",
-"company": "Benevity",
-"location": "Toronto, Ontario; Canada",
-"posted": "2026-11-26T18:32:56.390+00:00",
-"link": "https://jobs.ashbyhq.com/benevity/9d747bf1-f438-4173-ab4d-af1cce04b4be",
-"source": "Benevity careers",
 "country": "CA",
 "years": 3
 }
