@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T17:16:18+00:00",
+"updated": "2026-11-29T17:26:19+00:00",
 "jobs": [
 {
 "title": "Project Administrator-Purchasing",
@@ -180,6 +180,39 @@
 "source": "Job Bank",
 "country": "CA",
 "years": 2
+},
+{
+"title": "junior software engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-11-29",
+"link": "https://www.indeed.com/viewjob?jk=725b18fdcd634310",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforce.intuit.com/recruiting/cmic-api-6fd90832896436c0/ca172892-a417-48bf-81f8-614a7e645e58?source=Indeed"
+},
+{
+"title": "IBM Sterling OMS Next Gen Call Center Developer",
+"company": "Omnisolve INC",
+"location": "Remote · United States",
+"posted": "2026-11-29",
+"link": "https://www.indeed.com/viewjob?jk=34dd177f8cbc6984",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://omnisolve-inc.careerplug.com/j/037txxs"
+},
+{
+"title": "Sterling OMS Developer",
+"company": "Omnisolve INC",
+"location": "Remote · United States",
+"posted": "2026-11-29",
+"link": "https://www.indeed.com/viewjob?jk=dc3c5a52f808c237",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://omnisolve-inc.careerplug.com/j/037ty3c"
 },
 {
 "title": "Architecte/leader technique AWS",
@@ -4354,6 +4387,96 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-11-28",
 "link": "https://www.linkedin.com/jobs/view/4487359528",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "InfraOps Support Engineer, Operations Management Center (OMC)",
+"company": "Amazon",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4480538187",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Developer, System Integration",
+"company": "Dollarama",
+"location": "Mont-Royal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4452387664",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, GPU Infrastructure",
+"company": "Cohere",
+"location": "",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4487309842",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Vulnerability Management (Cybersecurity)",
+"company": "Dollarama",
+"location": "Mont-Royal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4479138393",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste, Performance et données de transport",
+"company": "BRP",
+"location": "Saint-Philippe, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4480142860",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ServiceNow Platform Specialist",
+"company": "Alimentiv",
+"location": "London, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495351605",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Workday EDM Forward Deployed Engineer (HCM Consultant)",
+"company": "Kainos",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4480512953",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Promotor, Protection and Automation",
+"company": "Siemens",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4461391796",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Linux devices software engineer - snapd",
+"company": "Canonical",
+"location": "",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4434719495",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -20401,6 +20524,49 @@
 "location": "Acheson, Alberta, Canada",
 "posted": "2026-11-27",
 "link": "https://www.linkedin.com/jobs/view/4495873705",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Entry-Level Digital Print Operator",
+"company": "The Cup Store",
+"location": "Vaughan, ON, CA",
+"posted": "2026-11-27",
+"link": "https://ca.indeed.com/viewjob?jk=03f8d5442614a7d0",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "http://ca.indeed.com/job/entry-level-digital-print-operator-03f8d5442614a7d0"
+},
+{
+"title": "Inventory & Clinic Support Assistant",
+"company": "Markham Integrative Medicine",
+"location": "Markham, ON, CA",
+"posted": "2026-11-27",
+"link": "https://ca.indeed.com/viewjob?jk=43cfe2296a403567",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/inventory-clinic-support-assistant-43cfe2296a403567",
+"part_time": true
+},
+{
+"title": "Network Voice",
+"company": "J&M Group",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495879497",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Group Retirement Solutions Specialist",
+"company": "PIB | Navacord (Programmed Insurance Brokers Inc.)",
+"location": "Elmira, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495876725",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
