@@ -1,27 +1,16 @@
 {
-"updated": "2026-11-29T08:48:33+00:00",
+"updated": "2026-11-29T08:58:34+00:00",
 "jobs": [
 {
-"title": "Product Developer – Tomatoes, Peppers & Cucumbers",
-"company": "Enza Zaden",
-"location": "Leamington, ON, CA",
+"title": "Dealership Administrator",
+"company": "Mainland Motors Abbotsford",
+"location": "Abbotsford, BC, CA",
 "posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=fded61816997ae49",
+"link": "https://ca.indeed.com/viewjob?jk=103bc659cc2dae70",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://enzazaden.wd103.myworkdayjobs.com/Enza-Careers/job/Leamington-Canada/Product-Developer---Tomatoes--Peppers---Cucumbers_JR105911"
-},
-{
-"title": "QA Software Testing Apprenticeship Training Program (Tuition-Based)",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=0bd5ea8700b3204b",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/qa-software-testing-apprenticeship-training-program-tuition-based-0bd5ea8700b3204b"
+"apply": "http://ca.indeed.com/job/dealership-administrator-103bc659cc2dae70"
 },
 {
 "title": "Front Desk Administrator",
@@ -35,15 +24,26 @@
 "apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
 },
 {
-"title": "Dealership Administrator",
-"company": "Mainland Motors Abbotsford",
-"location": "Abbotsford, BC, CA",
+"title": "QA Software Testing Apprenticeship Training Program (Tuition-Based)",
+"company": "",
+"location": "Remote · United States",
 "posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=103bc659cc2dae70",
+"link": "https://www.indeed.com/viewjob?jk=0bd5ea8700b3204b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/qa-software-testing-apprenticeship-training-program-tuition-based-0bd5ea8700b3204b"
+},
+{
+"title": "Product Developer – Tomatoes, Peppers & Cucumbers",
+"company": "Enza Zaden",
+"location": "Leamington, ON, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=fded61816997ae49",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/dealership-administrator-103bc659cc2dae70"
+"apply": "https://enzazaden.wd103.myworkdayjobs.com/Enza-Careers/job/Leamington-Canada/Product-Developer---Tomatoes--Peppers---Cucumbers_JR105911"
 },
 {
 "title": "Intern, Research and Technology, Aircraft Systems Architectures (Winter 2027)",
@@ -2315,6 +2315,16 @@
 "posted": "2026-11-28",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833555",
 "source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Developer",
+"company": "TMX Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488174979",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
@@ -17783,6 +17793,76 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Workada",
+"location": "Amqui, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50830074",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Workada",
+"location": "Greater Napanee, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50830096",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Workada",
+"location": "East St. Paul, Manitoba, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50830189",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Workada",
+"location": "Smithers, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50830618",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Workada",
+"location": "Mistissini, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828725",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Workada",
+"location": "Coldstream, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828701",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Workada",
+"location": "Fort Macleod, Alberta, Canada",
+"posted": "2026-11-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50829577",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
 },
 {
 "title": "Cloud Security Specialist",
