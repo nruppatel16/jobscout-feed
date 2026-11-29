@@ -1,81 +1,27 @@
 {
-"updated": "2026-11-29T14:47:07+00:00",
+"updated": "2026-11-29T14:57:07+00:00",
 "jobs": [
 {
-"title": "Project Administrator-Purchasing",
-"company": "Hepburn Engineering Inc",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=3a9e24d22ffde35d",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/project-administrator-purchasing-3a9e24d22ffde35d"
-},
-{
-"title": "System Support Specialist",
+"title": "E-Commerce Associate",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=e4be86f6fa801ca6",
+"link": "https://www.indeed.com/viewjob?jk=8159526a4d177c01",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/system-support-specialist-e4be86f6fa801ca6"
+"apply": "http://www.indeed.com/job/e-commerce-associate-8159526a4d177c01",
+"part_time": true
 },
 {
-"title": "Professional Services Consultant",
-"company": "",
-"location": "Remote · United States",
+"title": "Data engineer",
+"company": "Maple Supply Chain Management Inc",
+"location": "Markham, Ontario, Canada",
 "posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=85a0b421405588cd",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695975/Advanced-Sentry-LLC/Professional-Services-Consultant?source=Indeed_Feed"
-},
-{
-"title": "Programmer analyst",
-"company": "IMP Aerospace and Defence",
-"location": "Halifax, Nova Scotia, Canada",
-"posted": "2026-11-29",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833577",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833691",
 "source": "Job Bank",
 "country": "CA",
-"years": null
-},
-{
-"title": "Product Developer – Tomatoes, Peppers & Cucumbers",
-"company": "Enza Zaden",
-"location": "Leamington, ON, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=fded61816997ae49",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://enzazaden.wd103.myworkdayjobs.com/Enza-Careers/job/Leamington-Canada/Product-Developer---Tomatoes--Peppers---Cucumbers_JR105911"
-},
-{
-"title": "QA Software Testing Apprenticeship Training Program (Tuition-Based)",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=0bd5ea8700b3204b",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/qa-software-testing-apprenticeship-training-program-tuition-based-0bd5ea8700b3204b"
-},
-{
-"title": "Front Desk Administrator",
-"company": "",
-"location": "Port Moody, BC, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
+"years": 1
 },
 {
 "title": "Dealership Administrator",
@@ -89,26 +35,80 @@
 "apply": "http://ca.indeed.com/job/dealership-administrator-103bc659cc2dae70"
 },
 {
-"title": "Data engineer",
-"company": "Maple Supply Chain Management Inc",
-"location": "Markham, Ontario, Canada",
+"title": "Front Desk Administrator",
+"company": "",
+"location": "Port Moody, BC, CA",
 "posted": "2026-11-29",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833691",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
+"source": "Indeed",
 "country": "CA",
-"years": 1
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
 },
 {
-"title": "E-Commerce Associate",
+"title": "QA Software Testing Apprenticeship Training Program (Tuition-Based)",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=8159526a4d177c01",
+"link": "https://www.indeed.com/viewjob?jk=0bd5ea8700b3204b",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/e-commerce-associate-8159526a4d177c01",
-"part_time": true
+"apply": "http://www.indeed.com/job/qa-software-testing-apprenticeship-training-program-tuition-based-0bd5ea8700b3204b"
+},
+{
+"title": "Product Developer – Tomatoes, Peppers & Cucumbers",
+"company": "Enza Zaden",
+"location": "Leamington, ON, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=fded61816997ae49",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://enzazaden.wd103.myworkdayjobs.com/Enza-Careers/job/Leamington-Canada/Product-Developer---Tomatoes--Peppers---Cucumbers_JR105911"
+},
+{
+"title": "Programmer analyst",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-11-29",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833577",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Professional Services Consultant",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-11-29",
+"link": "https://www.indeed.com/viewjob?jk=85a0b421405588cd",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695975/Advanced-Sentry-LLC/Professional-Services-Consultant?source=Indeed_Feed"
+},
+{
+"title": "System Support Specialist",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-11-29",
+"link": "https://www.indeed.com/viewjob?jk=e4be86f6fa801ca6",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/system-support-specialist-e4be86f6fa801ca6"
+},
+{
+"title": "Project Administrator-Purchasing",
+"company": "Hepburn Engineering Inc",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=3a9e24d22ffde35d",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/project-administrator-purchasing-3a9e24d22ffde35d"
 },
 {
 "title": "Architecte/leader technique AWS",
@@ -3599,6 +3599,116 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-11-28",
 "link": "https://www.linkedin.com/jobs/view/4471116597",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Technician - Okanagan",
+"company": "Medline",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4477729446",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Driver Experience",
+"company": "Lyft",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4471153482",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Business Analyst (Tech)",
+"company": "REDPATH MINING",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4412904979",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrateur.trice système, Expérience TI",
+"company": "Workleap",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4480509875",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "System Administrator, IT Experience",
+"company": "Workleap",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4477720691",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrateur - Systèmes et Centre de données",
+"company": "Emballages Mitchel-Lincoln Packaging",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4487550944",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Cyber Security Engineering & Automation Specialist",
+"company": "BNP Paribas",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4469797986",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Engineer",
+"company": "Workday",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4450403414",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste TI en bureautique",
+"company": "Compugen Inc",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4479149072",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Operations & Solutions Analyst",
+"company": "Canaccord Genuity Group Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4479644265",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Control Systems IT Engineering Consultant",
+"company": "CGI",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4444254415",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -19448,6 +19558,17 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Outside Sales Representative - Ceilings & Acoustical Systems",
+"company": "PacWest Systems Supply Ltd.",
+"location": "Calgary, AB, CA",
+"posted": "2026-11-27",
+"link": "https://ca.indeed.com/viewjob?jk=6d63290837acccfd",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/outside-sales-representative-ceilings-acoustical-systems-6d63290837acccfd"
 },
 {
 "title": "Cloud Security Specialist",
