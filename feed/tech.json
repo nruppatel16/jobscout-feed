@@ -1,92 +1,16 @@
 {
-"updated": "2026-11-29T15:17:07+00:00",
+"updated": "2026-11-29T15:27:07+00:00",
 "jobs": [
 {
-"title": "E-Commerce Associate",
-"company": "",
-"location": "Remote · United States",
+"title": "Project Administrator-Purchasing",
+"company": "Hepburn Engineering Inc",
+"location": "Toronto, ON, CA (remote)",
 "posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=8159526a4d177c01",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/e-commerce-associate-8159526a4d177c01",
-"part_time": true
-},
-{
-"title": "Data engineer",
-"company": "Maple Supply Chain Management Inc",
-"location": "Markham, Ontario, Canada",
-"posted": "2026-11-29",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833691",
-"source": "Job Bank",
-"country": "CA",
-"years": 1
-},
-{
-"title": "Dealership Administrator",
-"company": "Mainland Motors Abbotsford",
-"location": "Abbotsford, BC, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=103bc659cc2dae70",
+"link": "https://ca.indeed.com/viewjob?jk=3a9e24d22ffde35d",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/dealership-administrator-103bc659cc2dae70"
-},
-{
-"title": "Front Desk Administrator",
-"company": "",
-"location": "Port Moody, BC, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
-},
-{
-"title": "QA Software Testing Apprenticeship Training Program (Tuition-Based)",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=0bd5ea8700b3204b",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/qa-software-testing-apprenticeship-training-program-tuition-based-0bd5ea8700b3204b"
-},
-{
-"title": "Product Developer – Tomatoes, Peppers & Cucumbers",
-"company": "Enza Zaden",
-"location": "Leamington, ON, CA",
-"posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=fded61816997ae49",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://enzazaden.wd103.myworkdayjobs.com/Enza-Careers/job/Leamington-Canada/Product-Developer---Tomatoes--Peppers---Cucumbers_JR105911"
-},
-{
-"title": "Programmer analyst",
-"company": "IMP Aerospace and Defence",
-"location": "Halifax, Nova Scotia, Canada",
-"posted": "2026-11-29",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833577",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Professional Services Consultant",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-11-29",
-"link": "https://www.indeed.com/viewjob?jk=85a0b421405588cd",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695975/Advanced-Sentry-LLC/Professional-Services-Consultant?source=Indeed_Feed"
+"years": 3,
+"apply": "http://ca.indeed.com/job/project-administrator-purchasing-3a9e24d22ffde35d"
 },
 {
 "title": "System Support Specialist",
@@ -100,15 +24,91 @@
 "apply": "http://www.indeed.com/job/system-support-specialist-e4be86f6fa801ca6"
 },
 {
-"title": "Project Administrator-Purchasing",
-"company": "Hepburn Engineering Inc",
-"location": "Toronto, ON, CA (remote)",
+"title": "Professional Services Consultant",
+"company": "",
+"location": "Remote · United States",
 "posted": "2026-11-29",
-"link": "https://ca.indeed.com/viewjob?jk=3a9e24d22ffde35d",
+"link": "https://www.indeed.com/viewjob?jk=85a0b421405588cd",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695975/Advanced-Sentry-LLC/Professional-Services-Consultant?source=Indeed_Feed"
+},
+{
+"title": "Programmer analyst",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-11-29",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833577",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Developer – Tomatoes, Peppers & Cucumbers",
+"company": "Enza Zaden",
+"location": "Leamington, ON, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=fded61816997ae49",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/project-administrator-purchasing-3a9e24d22ffde35d"
+"years": null,
+"apply": "https://enzazaden.wd103.myworkdayjobs.com/Enza-Careers/job/Leamington-Canada/Product-Developer---Tomatoes--Peppers---Cucumbers_JR105911"
+},
+{
+"title": "QA Software Testing Apprenticeship Training Program (Tuition-Based)",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-11-29",
+"link": "https://www.indeed.com/viewjob?jk=0bd5ea8700b3204b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/qa-software-testing-apprenticeship-training-program-tuition-based-0bd5ea8700b3204b"
+},
+{
+"title": "Front Desk Administrator",
+"company": "",
+"location": "Port Moody, BC, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=3b6fa0d79c0f372e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-administrator-3b6fa0d79c0f372e"
+},
+{
+"title": "Dealership Administrator",
+"company": "Mainland Motors Abbotsford",
+"location": "Abbotsford, BC, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=103bc659cc2dae70",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/dealership-administrator-103bc659cc2dae70"
+},
+{
+"title": "Data engineer",
+"company": "Maple Supply Chain Management Inc",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833691",
+"source": "Job Bank",
+"country": "CA",
+"years": 1
+},
+{
+"title": "E-Commerce Associate",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-11-29",
+"link": "https://www.indeed.com/viewjob?jk=8159526a4d177c01",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/e-commerce-associate-8159526a4d177c01",
+"part_time": true
 },
 {
 "title": "Architecte/leader technique AWS",
@@ -3709,6 +3709,206 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-11-28",
 "link": "https://www.linkedin.com/jobs/view/4444254415",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual BI Developer",
+"company": "Iceberg Finance",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4487354456",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Clinical Data Management Specialist",
+"company": "Everest Clinical Research",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4480575504",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Technician Field",
+"company": "Epiroc",
+"location": "Val-d’Or, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4434375560",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sprinkler Service Technician",
+"company": "Johnson Controls",
+"location": "Kitimat, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4459998655",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "PepsiCo Beverages Field Service Technician (Victoria)",
+"company": "PepsiCo",
+"location": "Saanichton, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4494230206",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Gas Compression Field Technician",
+"company": "Finning",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4442918002",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Gas Compression Field Technician",
+"company": "Finning",
+"location": "Grande Prairie, Alberta, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4442694972",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Underground Field Service Technician- FIFO- Red Lake",
+"company": "Komatsu",
+"location": "Lively, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4408282822",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Engineer",
+"company": "Weir Minerals",
+"location": "Rouyn-Noranda, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4486277832",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur(e) en conception de logiciels de systèmes de commande / Control Systems Software Design Engineer",
+"company": "Pratt & Whitney",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4480552998",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur(e) en conception de logiciels de systèmes de commande / Control Systems Software Design Engineer",
+"company": "Pratt & Whitney",
+"location": "Longueuil, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4480574076",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automation Specialist",
+"company": "AMETEK",
+"location": "Lévis, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4461100042",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Instrumentation & Controls Engineer",
+"company": "Associated Engineering",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4486266154",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI System Administrator",
+"company": "Descartes Systems Group",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488401627",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Engineer, Data",
+"company": "Bridgenext",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4486278745",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GPU Systems Software Engineer",
+"company": "AMD",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4469775876",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst (Business Improvement)",
+"company": "Affinity",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495362383",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior Rail Engineer",
+"company": "Hatch",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495350332",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technician I, Sample Management",
+"company": "Altasciences",
+"location": "Laval, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4484776418",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Wireless Sales Consultant",
+"company": "Staples Canada",
+"location": "Laval, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4480315200",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -19569,6 +19769,116 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/outside-sales-representative-ceilings-acoustical-systems-6d63290837acccfd"
+},
+{
+"title": "Heavy Duty Field Technician",
+"company": "Park Paving Ltd.",
+"location": "Sherwood Park, Alberta, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495887449",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien Controle -Controls Technician",
+"company": "Trane Technologies",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495337670",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Road Service Technician - Moncton (2026-9676)",
+"company": "Johnston Equipment",
+"location": "Moncton, New Brunswick, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495842383",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Measurement Technician",
+"company": "Enbridge",
+"location": "Timmins, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4494209427",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Installation Technician",
+"company": "Savaria",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495309379",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Embedded Software Developer",
+"company": "HMS Networks",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4484530143",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Hardware Developer",
+"company": "HMS Networks",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4485769379",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Controls Engineer",
+"company": "Actalent",
+"location": "Surrey, British Columbia, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495887470",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior Automation Specialist",
+"company": "Maple Leaf Foods Inc",
+"location": "Burlington, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4495343291",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Azure Platform Engineer",
+"company": "Pacer Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4494217503",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Analyst (18 month contract)",
+"company": "Nestlé",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-27",
+"link": "https://www.linkedin.com/jobs/view/4492077459",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Cloud Security Specialist",
