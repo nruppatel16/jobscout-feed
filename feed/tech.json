@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T23:45:21+00:00",
+"updated": "2026-11-29T23:55:20+00:00",
 "jobs": [
 {
 "title": "Project Administrator-Purchasing",
@@ -400,6 +400,29 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/showroom-administrator-e0dc11d07f9ccbe9"
+},
+{
+"title": "SAP Operations Clerk Part Time Day",
+"company": "Real Canadian Superstore",
+"location": "Westbank, BC, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=0eb98cd4a1d7065b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000738858",
+"part_time": true
+},
+{
+"title": "Wireless Sales Consultant",
+"company": "Staples Canada",
+"location": "Saskatoon, SK, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=65a832803fdaf1aa",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/78131"
 },
 {
 "title": "Architecte/leader technique AWS",
@@ -5456,7 +5479,7 @@
 "link": "https://www.linkedin.com/jobs/view/4496003588",
 "source": "LinkedIn",
 "country": "CA",
-"years": null
+"years": 3
 },
 {
 "title": "Appian Developer FCC (Contract)",
@@ -5674,6 +5697,96 @@
 "location": "(remote)",
 "posted": "2026-11-28",
 "link": "https://www.linkedin.com/jobs/view/4486979841",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II, Full Stack (Card Acquisition)",
+"company": "Affirm",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4479340127",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development Engineer, Edgelink ML, Amazon Traffic Engineering",
+"company": "Amazon",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488455921",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Developer",
+"company": "Tata Consultancy Services",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4495377196",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur, FileMaker",
+"company": "Dollarama",
+"location": "Mont-Royal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4452395587",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Backend Engineer – Workflow Execution and Orchestration, Kitchener, ON",
+"company": "Siemens",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4487377886",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior Automation Engineer (EIT)",
+"company": "BBA Consultants",
+"location": "Mont-St-Hilaire, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4471659972",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Systems Analyst - Data Governance / Data Lineage (Insurance)",
+"company": "Agility IT",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4496048120",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Sales and Field Service Engineer",
+"company": "Captiveaire - Region 114 Western PA",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4496041590",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "iOS Developer (12 month contract)",
+"company": "Rakuten Kobo Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4488451648",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -22032,6 +22145,28 @@
 "apply": "https://fa-esfc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/17209"
 },
 {
+"title": "Network Systems Administrator",
+"company": "University of Toronto",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-11-27",
+"link": "https://ca.indeed.com/viewjob?jk=ba6c857e7809be1e",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://jobs.utoronto.ca/job/Toronto-Network-Systems-Administrator-ON/608490017/"
+},
+{
+"title": "Integration Engineer",
+"company": "AtkinsRéalis",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-27",
+"link": "https://ca.indeed.com/viewjob?jk=513235e2090f99f6",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.atkinsrealis.com/en/jobs/integration-engineer-r-172206?utm_source=indeed_feed"
+},
+{
 "title": "Cloud Security Specialist",
 "company": "Ubisoft",
 "location": "Montreal, QC, Canada",
@@ -22121,36 +22256,6 @@
 "source": "Scotiabank careers",
 "country": "CA",
 "years": 5
-},
-{
-"title": "Software Engineer- Cash Management Technology",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5H 4A9",
-"posted": "2026-11-27T00:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-Cash-Management-Technology-ON-M5H-4A9/608452417/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Research Funding Administrator",
-"company": "University of Toronto",
-"location": "Toronto, ON, CA",
-"posted": "2026-11-27T00:00:00+00:00",
-"link": "https://jobs.utoronto.ca/job/Toronto-Research-Funding-Administrator-ON/608472017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "University of Toronto careers",
-"country": "CA",
-"years": 2
-},
-{
-"title": "Network Systems Administrator",
-"company": "University of Toronto",
-"location": "Toronto, ON, CA",
-"posted": "2026-11-27T00:00:00+00:00",
-"link": "https://jobs.utoronto.ca/job/Toronto-Network-Systems-Administrator-ON/608490017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "University of Toronto careers",
-"country": "CA",
-"years": 4
 }
 ]
 }
