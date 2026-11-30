@@ -1,26 +1,72 @@
 {
-"updated": "2026-11-30T05:45:34+00:00",
+"updated": "2026-11-30T05:55:34+00:00",
 "jobs": [
 {
-"title": "Privacy Operations Engineer",
-"company": "Thomson Reuters",
-"location": "Canada",
+"title": "AI Video Ad Creator & Copywriter (Real Estate Marketing, Remote)",
+"company": "Guardian Angel Home Buyers",
+"location": "Remote · United States",
 "posted": "2026-11-30",
-"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Privacy-Operations-Engineer_JREQ204759-1",
-"source": "Thomson Reuters careers",
-"country": "CA",
-"years": null
+"link": "https://www.indeed.com/viewjob?jk=e617c7a65942e928",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/ai-video-ad-creator-copywriter-real-estate-marketing-remote-e617c7a65942e928"
+},
+{
+"title": "Administrator, Database, II",
+"company": "Carrington Mortgage Services, LLC",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=96c49854a7d215d6",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://emvo.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3002/requisitions/preview/4790"
 },
 {
 "title": "Customer Success Specialist (Part-Time, Remote)",
 "company": "",
+"location": "Remote, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=d040ec910ffef951",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/customer-success-specialist-part-time-remote-d040ec910ffef951",
+"part_time": true
+},
+{
+"title": "QA Automation specialist",
+"company": "TECSYS Inc.",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=338398ae594b340e",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://apply.workable.com/j/C13123F279"
+},
+{
+"title": "SaaS Account Executive",
+"company": "Philips Nonprofit consulting",
 "location": "Remote · United States",
 "posted": "2026-11-30",
-"link": "https://www.indeed.com/viewjob?jk=ff1f26f4b638c151",
+"link": "https://www.indeed.com/viewjob?jk=a61f67f757420fa9",
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "http://www.indeed.com/job/customer-success-specialist-part-time-remote-ff1f26f4b638c151",
+"apply": "http://www.indeed.com/job/saas-account-executive-a61f67f757420fa9"
+},
+{
+"title": "Customer Solutions - Part Time - Nevada Only (Remote)",
+"company": "APLUS America",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=a6072c477194ab1a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/customer-solutions-part-time-nevada-only-remote-a6072c477194ab1a",
 "part_time": true
 },
 {
@@ -36,50 +82,26 @@
 "part_time": true
 },
 {
-"title": "Customer Solutions - Part Time - Nevada Only (Remote)",
-"company": "APLUS America",
-"location": "Remote · United States",
-"posted": "2026-11-30",
-"link": "https://www.indeed.com/viewjob?jk=a6072c477194ab1a",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/customer-solutions-part-time-nevada-only-remote-a6072c477194ab1a",
-"part_time": true
-},
-{
-"title": "SaaS Account Executive",
-"company": "Philips Nonprofit consulting",
-"location": "Remote · United States",
-"posted": "2026-11-30",
-"link": "https://www.indeed.com/viewjob?jk=a61f67f757420fa9",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "http://www.indeed.com/job/saas-account-executive-a61f67f757420fa9"
-},
-{
-"title": "QA Automation specialist",
-"company": "TECSYS Inc.",
-"location": "Montréal, QC, CA (remote)",
-"posted": "2026-11-30",
-"link": "https://ca.indeed.com/viewjob?jk=338398ae594b340e",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://apply.workable.com/j/C13123F279"
-},
-{
 "title": "Customer Success Specialist (Part-Time, Remote)",
 "company": "",
-"location": "Remote, CA",
+"location": "Remote · United States",
 "posted": "2026-11-30",
-"link": "https://ca.indeed.com/viewjob?jk=d040ec910ffef951",
+"link": "https://www.indeed.com/viewjob?jk=ff1f26f4b638c151",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": 2,
-"apply": "http://ca.indeed.com/job/customer-success-specialist-part-time-remote-d040ec910ffef951",
+"apply": "http://www.indeed.com/job/customer-success-specialist-part-time-remote-ff1f26f4b638c151",
 "part_time": true
+},
+{
+"title": "Privacy Operations Engineer",
+"company": "Thomson Reuters",
+"location": "Canada",
+"posted": "2026-11-30",
+"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Privacy-Operations-Engineer_JREQ204759-1",
+"source": "Thomson Reuters careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Security Software Engineer, Detection & Response",
