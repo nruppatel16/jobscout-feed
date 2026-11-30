@@ -1,6 +1,17 @@
 {
-"updated": "2026-11-30T02:45:34+00:00",
+"updated": "2026-11-30T02:55:34+00:00",
 "jobs": [
+{
+"title": "SaaS Account Executive",
+"company": "Philips Nonprofit consulting",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=a61f67f757420fa9",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/saas-account-executive-a61f67f757420fa9"
+},
 {
 "title": "Customer Solutions - Part Time - Nevada Only (Remote)",
 "company": "APLUS America",
@@ -12,17 +23,6 @@
 "years": null,
 "apply": "http://www.indeed.com/job/customer-solutions-part-time-nevada-only-remote-a6072c477194ab1a",
 "part_time": true
-},
-{
-"title": "SaaS Account Executive",
-"company": "Philips Nonprofit consulting",
-"location": "Remote · United States",
-"posted": "2026-11-30",
-"link": "https://www.indeed.com/viewjob?jk=a61f67f757420fa9",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "http://www.indeed.com/job/saas-account-executive-a61f67f757420fa9"
 },
 {
 "title": "Leader Méthodes Support à la Production",
@@ -603,6 +603,39 @@
 "years": 5,
 "apply": "https://careers-systra.icims.com/jobs/12050/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
 "french": true
+},
+{
+"title": "Service Desk Analyst",
+"company": "Concert Properties Ltd.",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=176fe2e2c9da2a30",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/concert/CONCERT/jobs/4604"
+},
+{
+"title": "Endpoint Specialist",
+"company": "Concert Properties Ltd.",
+"location": "Vancouver, BC, CA",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=ef93f9090a208f2e",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.dayforcehcm.com/en-US/concert/CONCERT/jobs/4415"
+},
+{
+"title": "Service Desk Analyst",
+"company": "Concert Properties Ltd.",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-11-29",
+"link": "https://ca.indeed.com/viewjob?jk=cce339344400d19e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/concert/CONCERT/jobs/4660"
 },
 {
 "title": "Architecte/leader technique AWS",
@@ -6200,6 +6233,26 @@
 "location": "Mississauga, Ontario, Canada",
 "posted": "2026-11-28",
 "link": "https://www.linkedin.com/jobs/view/4496057047",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Responsable de produit (PO) agile- GIA",
+"company": "Beneva",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4485546241",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Responsable de produit (PO) agile- GIA",
+"company": "Beneva",
+"location": "Longueuil, Quebec, Canada",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4485552061",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
