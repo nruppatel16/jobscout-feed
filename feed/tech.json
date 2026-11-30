@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T21:15:08+00:00",
+"updated": "2026-11-30T21:25:08+00:00",
 "jobs": [
 {
 "title": "Critical Environment Field Service Engineer - Data Centers",
@@ -665,7 +665,9 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50837355",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true,
+"part_time": true
 },
 {
 "title": "Information Security Analyst",
@@ -3383,6 +3385,637 @@
 "years": null
 },
 {
+"title": "Junior Administrator",
+"company": "Stubbe's",
+"location": "Harley, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=1883e0e170f1cd9d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c5888a93-a827-474b-8756-033248eea33b&ccId=19000101_000001&jobId=590780&source=IN&lang=en_CA"
+},
+{
+"title": "Application Development Intermediate Programmer Analyst, Officer",
+"company": "Citi",
+"location": "Mississauga, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=581399d80f0838af",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.citi.com/job/mississauga/application-development-intermediate-programmer-analyst-officer/287/104000645808"
+},
+{
+"title": "Application Development Intermediate Programmer Analyst -",
+"company": "Citi",
+"location": "Mississauga, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=2036fde950b84904",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.citi.com/job/mississauga/application-development-intermediate-programmer-analyst/287/104000639440"
+},
+{
+"title": "Computing & Systems Specialist",
+"company": "OCAD University",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=900527e4ce00e4c5",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=OCADU&cws=37&rid=3931"
+},
+{
+"title": "Contract Specialist, Speedy Suite (Sales Applications), Guelph, ON",
+"company": "Würth Group",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=242e69fd146242fa",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://wurth.hiringplatform.ca/processes/ace4a795-47ca-458a-a149-ad7f8c4abae9?locale=en&source=indeed"
+},
+{
+"title": "Business System Analyst - CIAM (Hybrid)",
+"company": "Cognizant",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=85fb42d67e633237",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.cognizant.com/global-en/jobs/00071481661/business-system-analyst-ciam-hybrid/"
+},
+{
+"title": "Software developer",
+"company": "McCain Foods",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50839406",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full stack developer",
+"company": "Turing",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50838224",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Software developer",
+"company": "Turing",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50838247",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Full stack developer",
+"company": "Turing",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50838250",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Software developer",
+"company": "Turing",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50838258",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Sales Engineer - Mexico",
+"company": "March Networks",
+"location": "Ottawa, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=0fe147a64a6f75d0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://apply.workable.com/j/C0BBA2CD2A"
+},
+{
+"title": "Technicien(ne) informatique et réseaux",
+"company": "Hector Solutions d'affaires inc.",
+"location": "Sainte-Julie, QC, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=b9af7a65c88fb7be",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/technicienne-informatique-et-r%C3%A9seaux-b9af7a65c88fb7be"
+},
+{
+"title": "C-IT-175 Stagiaire, technologue, soutien aux utilisateurs",
+"company": "CAE",
+"location": "Saint-Laurent, QC, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=8d70ea20e39950b4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://cae.wd3.myworkdayjobs.com/fr-CA/career/job/Montral-St-Laurent/C-IT-175-IT-Technologist-Intern_124556"
+},
+{
+"title": "Data Science and Analytics Instructor",
+"company": "DataWiz Academy",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=b5d147d0613be487",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/data-science-and-analytics-instructor-b5d147d0613be487"
+},
+{
+"title": "Technician, Pension Administration",
+"company": "Telus",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=0d0acd4745f14cff",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://lifeworks.wd3.myworkdayjobs.com/en-US/External/job/Montreal-Quebec-Canada/Technician--Pension-Administration_R-23542"
+},
+{
+"title": "Cybersecurity Analyst Instructor",
+"company": "DataWiz Academy",
+"location": "Remote, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=89fa897567a87a88",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/cybersecurity-analyst-instructor-89fa897567a87a88"
+},
+{
+"title": "Test Technician (Contract, 40 hours/week)",
+"company": "Absopulse Electronics Ltd",
+"location": "Carp, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=7c51f8e3c5b5d8e0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/test-technician-contract-40-hoursweek-7c51f8e3c5b5d8e0"
+},
+{
+"title": "Premier(ère) conseiller(ère), Spécialiste technique Salesforce (Bilingue FR/ANG )",
+"company": "PwC Canada",
+"location": "Calgary, AB, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=55a93a72f09d07e5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs-ca.pwc.com/ca/fr/job/PWCACA740473WDEXTERNALFRCA/Premier-ère-conseiller-ère-Spécialiste-technique-Salesforce-Bilingue-FR-ANG?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Service Desk Support Analyst",
+"company": "Cognizant",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=811494f0eb73cf86",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.cognizant.com/global-en/jobs/00071348184/service-desk-support-analyst/"
+},
+{
+"title": "Cloud infrastructure engineer",
+"company": "ESTI",
+"location": "Saskatoon, SK, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50839303",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Software engineer",
+"company": "Turing",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50838256",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Premier(ère) conseiller(ère), Analyste d’affaires Salesforce (Bilingue FR/ANG )",
+"company": "PwC Canada",
+"location": "Calgary, AB, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=218fd897fc2c396b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs-ca.pwc.com/ca/fr/job/PWCACA740476WDEXTERNALFRCA/Premier-ère-conseiller-ère-Analyste-d’affaires-Salesforce-Bilingue-FR-ANG?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Call Center Advisor 1 - Tier 1",
+"company": "Vetsource",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=4a2477ebd509757e",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://vetsource.wd504.myworkdayjobs.com/en-US/vetsource_careers/job/Remote-US/Call-Center-Advisor-1---Tier-1_R-101095"
+},
+{
+"title": "QUMAS & ComplianceWire Application Specialist",
+"company": "HAND Enterprise Solutions",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=cdcc9051cfb2d109",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/qumas-compliancewire-application-specialist-cdcc9051cfb2d109",
+"part_time": true
+},
+{
+"title": "Operations Coordinator - Customer Success",
+"company": "Zoll Medical Corporation",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=3ca957e549e18a16",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Atlanta-GA/Operations-Coordinator---Customer-Success_R20449"
+},
+{
+"title": "ServiceNow Developer / Information Technology",
+"company": "Children’s Nebraska",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=de3df8d0f3100cec",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://egnx.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25028/"
+},
+{
+"title": "Cloud Software Engineer 1-KR-6145",
+"company": "Onyx Point, Inc.",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=927d72433932bec7",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://onyxpointinc.catsone.com/careers/46015-General/jobs/16877145-Cloud-Software-Engineer-1KR6145/?ref=Indeed"
+},
+{
+"title": "Artificial intelligence (AI) consultant",
+"company": "Genesis",
+"location": "St. John's, Newfoundland and Labrador, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50840546",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "User support technician",
+"company": "Limestone Property Management",
+"location": "Kingston, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50839964",
+"source": "Job Bank",
+"country": "CA",
+"years": 0
+},
+{
+"title": "Contract administrator",
+"company": "Broadstreet Properties LTD",
+"location": "Campbell River, British Columbia, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50838582",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Contract administrator",
+"company": "Samtoro Building Restoration",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50838544",
+"source": "Job Bank",
+"country": "CA",
+"years": 0
+},
+{
+"title": "SAP ATTP Serialization SME",
+"company": "HAND Enterprise Solutions",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=59edbb2c634228d2",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/sap-attp-serialization-sme-59edbb2c634228d2"
+},
+{
+"title": "Behavioral Health Payer Contracting & Billing Implementation Consultant",
+"company": "reMIND Behavioral Health",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=a1c53e80e331ca6a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/behavioral-health-payer-contracting-billing-implementation-consultant-a1c53e80e331ca6a"
+},
+{
+"title": "Business Systems Analyst 3 - Central (H)",
+"company": "University of Miami",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=2e3678d8b663b51c",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://umiami.wd1.myworkdayjobs.com/en-US/UMCareerStaff/job/Miami-FL/Business-Systems-Analyst-3---Central--H-_R100103720"
+},
+{
+"title": "System Engineer 2-KR-6181",
+"company": "Onyx Point, Inc.",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=9449cba1f87119cb",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://onyxpointinc.catsone.com/careers/46015-General/jobs/16877141-System-Engineer-2KR6181/?ref=Indeed"
+},
+{
+"title": "System Engineer 2-KR-6182",
+"company": "Onyx Point, Inc.",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=ab5b0ac1b3427736",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://onyxpointinc.catsone.com/careers/46015-General/jobs/16877139-System-Engineer-2KR6182/?ref=Indeed"
+},
+{
+"title": "Roofing Service Technician",
+"company": "Jayson Global",
+"location": "Edmonton, AB, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=d30bedc99268f33d",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/roofing-service-technician-d30bedc99268f33d"
+},
+{
+"title": "Conseiller(ère) Analyste d’affaires Salesforce (Bilingue FR/ANG )",
+"company": "PwC Canada",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=2aefa99117663a9a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs-ca.pwc.com/ca/fr/job/PWCACA632012WDEXTERNALFRCA/Conseiller-ère-Analyste-d’affaires-Salesforce-Bilingue-FR-ANG?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Cloud Software Engineer 2-KR-6184",
+"company": "Onyx Point, Inc.",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=cecb629ee9269980",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://onyxpointinc.catsone.com/careers/46015-General/jobs/16877136-Cloud-Software-Engineer-2KR6184/?ref=Indeed"
+},
+{
+"title": "Intermediate Piping Designer/ 3D Scan Technician",
+"company": "Cornerstone Engineering Ltd",
+"location": "Calgary, AB, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=9c53853e35e57014",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/intermediate-piping-designer-3d-scan-technician-9c53853e35e57014"
+},
+{
+"title": "Applications analyst - computer systems",
+"company": "Metro Vancouver",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50838642",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technology Procurement Specialist",
+"company": "Blackline Safety",
+"location": "Calgary, AB, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=6decab50af7e8be1",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://recruiting.ultipro.ca/BLA5100BLSA/JobBoard/4ffce787-75d4-4321-9f94-209458b0ad0f/OpportunityDetail?opportunityId=72bcc435-b643-4425-8fde-0683372eba02&postingId=93239e7d-621f-4776-94c7-c5366294a858"
+},
+{
+"title": "Instrumentation & Control Technician",
+"company": "Mid-State Industrial Maintenance",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=f8fdabad1489e1a8",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=74d44d78-5b6e-4a43-9432-74487868689b&ccId=19000101_000001&jobId=573736&source=IN&lang=en_US"
+},
+{
+"title": "Low-Voltage Field Technician",
+"company": "ECAM",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=a3b51b58dee7cca3",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://click.appcast.io/t/34SVdecZPEWmmxzajKxCr341sFcwSZJ0Whkp20oR_aE="
+},
+{
+"title": "Software Developer II",
+"company": "OICR",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=08083db22b266d7e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://oicr.bamboohr.com/careers/476?source=indeed&src=indeed&postedDate=2026-11-30"
+},
+{
+"title": "ECE/IT Teacher",
+"company": "Adventure Growth Space",
+"location": "Richmond, BC, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=13bb5a5e2cd47db4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/eceit-teacher-13bb5a5e2cd47db4"
+},
+{
+"title": "SoC Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=a10bd60297f448ad",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://niobium.bamboohr.com/careers/90?source=indeed&src=indeed&postedDate=2026-11-30"
+},
+{
+"title": "Cloud Software Engineer 2-KR-5992",
+"company": "Onyx Point, Inc.",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=36bd9b7b473c4f13",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://onyxpointinc.catsone.com/careers/46015-General/jobs/16877153-Cloud-Software-Engineer-2KR5992/?ref=Indeed"
+},
+{
+"title": "Data Engineer",
+"company": "Peraton",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=907ea65f760fb13c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.careers.peraton.com/jobs/data-engineer-washington-d-c-178500-jobs--information-technology--"
+},
+{
+"title": "MRAM Materials Research Engineer",
+"company": "WD",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=cfba20902bc25e8f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.smartrecruiters.com/WesternDigital/744000164396428-mram-materials-research-engineer"
+},
+{
+"title": "Technical sales specialist - exports",
+"company": "Microart Services Inc.",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50840787",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Electronics technician - consumer products",
+"company": "Chatr Mobile",
+"location": "Sherbrooke, Quebec, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50839970",
+"source": "Job Bank",
+"country": "CA",
+"years": 3,
+"french": true
+},
+{
+"title": "Security systems technician",
+"company": "RISER TECHNOLOGIES INC",
+"location": "Surrey, British Columbia, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50839934",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technician, radio installation and repair",
+"company": "Norquip Services Ltd.",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50839269",
+"source": "Job Bank",
+"country": "CA",
+"years": 0
+},
+{
+"title": "City administrator",
+"company": "Municipalité de sainte-élizabeth-de-warwick",
+"location": "Warwick, Quebec, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50840017",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Medical radiation technologist (MRT)",
+"company": "Ontario Diagnostic Centres",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50840794",
+"source": "Job Bank",
+"country": "CA",
+"years": 0
+},
+{
+"title": "Rope access technician (RAT)",
+"company": "Aurum Property Care",
+"location": "Woodbridge, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50839933",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Ophthalmic technician",
+"company": "Prism Eye Institute",
+"location": "Oakville, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50839472",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
 "title": "Integration Reliability Engineer, Payment Intelligence",
 "company": "Stripe",
 "location": "Toronto",
@@ -3787,7 +4420,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50834478",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"part_time": true
 },
 {
 "title": "Embedded software engineer - Edge & on-board deployment",
@@ -4310,7 +4944,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50837162",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"part_time": true
 },
 {
 "title": "Software Engineer I",
@@ -4820,16 +5455,6 @@
 "posted": "2026-11-29",
 "link": "https://www.linkedin.com/jobs/view/4446941012",
 "source": "LinkedIn",
-"country": "CA",
-"years": null
-},
-{
-"title": "Product engineer",
-"company": "Leading Edge",
-"location": "Ottawa, Ontario, Canada",
-"posted": "2026-11-29",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50834145",
-"source": "Job Bank",
 "country": "CA",
 "years": null
 },
@@ -5483,6 +6108,46 @@
 "location": "Prince Edward Island, Canada",
 "posted": "2026-11-29",
 "link": "https://www.linkedin.com/jobs/view/4480515613",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Infrastructure Developer, Platform Engineering",
+"company": "MaintainX",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.linkedin.com/jobs/view/4461930164",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Mgr, IT / Gestionnaire, TI",
+"company": "TD SYNNEX North America",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.linkedin.com/jobs/view/4470541343",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Test & Integration Technician Co-op",
+"company": "L3Harris Technologies",
+"location": "Waterdown, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.linkedin.com/jobs/view/4463152693",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Accounting Specialist",
+"company": "Baker Tilly Canada",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.linkedin.com/jobs/view/4488739655",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -6451,7 +7116,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50824754",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Information technology (IT) analyst",
@@ -9308,7 +9974,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50833053",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"part_time": true
 },
 {
 "title": "Junior Analyst, Telecommunications",
@@ -11616,36 +12283,6 @@
 "years": null
 },
 {
-"title": "Data engineer",
-"company": "49 Solutions",
-"location": "Ottawa, Ontario, Canada",
-"posted": "2026-11-28",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50837234",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Site reliability engineer",
-"company": "STACK IT Recruitment",
-"location": "Fernie, British Columbia, Canada",
-"posted": "2026-11-28",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50837193",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "KittySpout",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-11-28",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50837081",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Intern-Stage Software Engineering Developer - Développeur en génie logiciel",
 "company": "Canadian National Railway",
 "location": "Montréal, QC, CA (remote)",
@@ -11686,6 +12323,36 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Software developer",
+"company": "Workada",
+"location": "Canada",
+"posted": "2026-11-28",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50829378",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Champlain Park, Ontario, Canada",
+"posted": "2026-11-28",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50830653",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Edmundston, New Brunswick, Canada",
+"posted": "2026-11-28",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50828841",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
 },
 {
 "title": "POS- Business Sales Consultant",
