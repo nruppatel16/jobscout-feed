@@ -1,27 +1,29 @@
 {
-"updated": "2026-11-30T04:15:35+00:00",
+"updated": "2026-11-30T04:25:35+00:00",
 "jobs": [
 {
-"title": "QA Automation specialist",
-"company": "TECSYS Inc.",
-"location": "Montréal, QC, CA (remote)",
-"posted": "2026-11-30",
-"link": "https://ca.indeed.com/viewjob?jk=338398ae594b340e",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://apply.workable.com/j/C13123F279"
-},
-{
-"title": "SaaS Account Executive",
-"company": "Philips Nonprofit consulting",
+"title": "Customer Success Specialist (Part-Time, Remote)",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-11-30",
-"link": "https://www.indeed.com/viewjob?jk=a61f67f757420fa9",
+"link": "https://www.indeed.com/viewjob?jk=ff1f26f4b638c151",
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "http://www.indeed.com/job/saas-account-executive-a61f67f757420fa9"
+"apply": "http://www.indeed.com/job/customer-success-specialist-part-time-remote-ff1f26f4b638c151",
+"part_time": true
+},
+{
+"title": "Online Computer Science Teacher",
+"company": "Stoneridge Preparatory School",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=3e22da91f21296d1",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/online-computer-science-teacher-3e22da91f21296d1",
+"part_time": true
 },
 {
 "title": "Customer Solutions - Part Time - Nevada Only (Remote)",
@@ -36,16 +38,26 @@
 "part_time": true
 },
 {
-"title": "Online Computer Science Teacher",
-"company": "Stoneridge Preparatory School",
+"title": "SaaS Account Executive",
+"company": "Philips Nonprofit consulting",
 "location": "Remote · United States",
 "posted": "2026-11-30",
-"link": "https://www.indeed.com/viewjob?jk=3e22da91f21296d1",
+"link": "https://www.indeed.com/viewjob?jk=a61f67f757420fa9",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/online-computer-science-teacher-3e22da91f21296d1",
-"part_time": true
+"years": 2,
+"apply": "http://www.indeed.com/job/saas-account-executive-a61f67f757420fa9"
+},
+{
+"title": "QA Automation specialist",
+"company": "TECSYS Inc.",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=338398ae594b340e",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://apply.workable.com/j/C13123F279"
 },
 {
 "title": "Leader Méthodes Support à la Production",
@@ -702,6 +714,26 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/associ%C3%A9e-commerciale-repr%C3%A9sentante-des-ventes-b2b-solutions-cloud-devsecops-c6ffbebb086fef00"
+},
+{
+"title": "Hiring Platform Engineer in Toronto, ON",
+"company": "Artech",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.linkedin.com/jobs/view/4495876859",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems Developer - Technology",
+"company": "Compassion Canada",
+"location": "",
+"posted": "2026-11-29",
+"link": "https://www.linkedin.com/jobs/view/4495608049",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Architecte/leader technique AWS",
