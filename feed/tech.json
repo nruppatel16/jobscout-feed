@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T21:44:11+00:00",
+"updated": "2026-11-30T21:54:11+00:00",
 "jobs": [
 {
 "title": "Critical Environment Field Service Engineer - Data Centers",
@@ -2354,17 +2354,6 @@
 "apply": "https://elvk.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/9724"
 },
 {
-"title": "ASIC Physical Design Developer",
-"company": "Cisco",
-"location": "Vancouver, BC, CA",
-"posted": "2026-11-30",
-"link": "https://ca.indeed.com/viewjob?jk=c49a48f6a4a19a5b",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2031276"
-},
-{
 "title": "Security Engineer, Enterprise Security",
 "company": "Spotify",
 "location": "Toronto, ON, CA (remote)",
@@ -3952,8 +3941,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50839970",
 "source": "Job Bank",
 "country": "CA",
-"years": 3,
-"french": true
+"years": 3
 },
 {
 "title": "Security systems technician",
@@ -4014,6 +4002,302 @@
 "source": "Job Bank",
 "country": "CA",
 "years": null
+},
+{
+"title": "Technicien.ne informatique (SOU.2627-1001)",
+"company": "La Cité",
+"location": "Ottawa, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=c1b88ad5b577a77c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.collegelacite.ca/carriere/emploi?Id=20261130001",
+"french": true
+},
+{
+"title": "Technical Analyst",
+"company": "Province of Manitoba",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=99372769ee9e384f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://jobsearch.gov.mb.ca/jow/advancedResult.action?ID=130519"
+},
+{
+"title": "Salesforce Delivery Analyst",
+"company": "McKesson",
+"location": "Mississauga, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=75ee0a3906811bd7",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://careers.mckesson.com/en/job/mississauga/salesforce-delivery-analyst/733/104007115680"
+},
+{
+"title": "Data Analyst- Geology",
+"company": "Wesdome Gold Mines",
+"location": "Wawa, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=9f2ef077e25a9e44",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=c2ab7c00-951d-4a33-97e3-1e1960dfedf1&ccId=9201394902301_2&jobId=595832&source=IN&lang=en_CA"
+},
+{
+"title": "Data Linkage Analyst - IT3 (AESES)",
+"company": "University of Manitoba",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=f5831b146f55cb1a",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://viprecprod.ad.umanitoba.ca/default.aspx?REQ_ID=52073&Language=1"
+},
+{
+"title": "Electronics Repair Technician",
+"company": "Dashboard Instrument Cluster",
+"location": "North York, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=4ee0c3e3c7f0c027",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/electronics-repair-technician-4ee0c3e3c7f0c027"
+},
+{
+"title": "Design Engineer - Architectural Interiors (New Product Development)",
+"company": "Teknion Ltd",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=bb8a90d6e8b550da",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://recruiting.ultipro.ca/TEK5000TEKNL/JobBoard/83cf78c5-f7fa-4e96-8fb5-29010b0bfa28/OpportunityDetail?opportunityId=fac2a940-a6d9-40de-bb59-f193719f7022&postingId=5e5c5398-7a93-4ac1-8441-5df017ac162b"
+},
+{
+"title": "Design Engineer Intern",
+"company": "Current Lighting Employee Co LLC",
+"location": "Montréal, QC, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=9d80b4391cede30c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=47265edf-244d-45d7-ad34-fc81d446a318&ccId=19000101_000001&jobId=625481&source=IN&lang=en_US"
+},
+{
+"title": "ASIC Physical Design Developer",
+"company": "Cisco",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-11-30",
+"link": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Vancouver-British-Columbia-Canada/ASIC-Physical-Design-Developer_2031276",
+"source": "Cisco careers",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Repair Engineer & Technical Liaison",
+"company": "Ciena",
+"location": "2 Locations, Canada",
+"posted": "2026-11-30",
+"link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/Repair-Engineer---Technical-Liaison_R031957-1",
+"source": "Ciena careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Administrator",
+"company": "West Coast Robotics Ltd.",
+"location": "Agassiz, BC, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=07d2b4ff9de4786a",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-administrator-07d2b4ff9de4786a"
+},
+{
+"title": "Quality Assurance Specialist, Investigations",
+"company": "Centre de production de produits biologiques (CPPB) Inc. / Biologics Manufacturing Centre (BMC) Inc.",
+"location": "Montréal, QC, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=395463cb130d8c4f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e22dd92e-7aae-45db-9658-2a77bd3857eb&ccId=19000101_000001&jobId=1012605&source=IN&lang=en_CA"
+},
+{
+"title": "Marketing Technology Specialist",
+"company": "ILSC Education Group",
+"location": "Remote, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=abf52a958f0f60de",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://ilsc.bamboohr.com/careers/746?source=indeed&src=indeed&postedDate=2026-11-30"
+},
+{
+"title": "Quality Assurance Specialist, Product Release",
+"company": "Centre de production de produits biologiques (CPPB) Inc. / Biologics Manufacturing Centre (BMC) Inc.",
+"location": "Montréal, QC, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=26835aea4dfaddeb",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e22dd92e-7aae-45db-9658-2a77bd3857eb&ccId=19000101_000001&jobId=1012604&source=IN&lang=en_CA"
+},
+{
+"title": "Industrial Operations Technician - Red Deer",
+"company": "Tenaris",
+"location": "Red Deer, AB, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=278f6d99df1bc2c0",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://career4.successfactors.com/career?career%5fns=job%5flisting&company=Tenaris&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=131793"
+},
+{
+"title": "Marketing CRM Automation Specialist",
+"company": "Resolve Sleep Health Inc",
+"location": "CA (remote)",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=2e79da0fda7200a7",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=142bdced-8206-4e60-9aae-d60f8176a093&ccId=19000101_000001&jobId=593004&source=IN&lang=en_CA"
+},
+{
+"title": "Administrative Sales Support",
+"company": "APC Filters Inc.",
+"location": "Brantford, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=7dcdc8834972203a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/administrative-sales-support-7dcdc8834972203a"
+},
+{
+"title": "Sales Engineer - Healthcare (Remote Southeast)",
+"company": "Zebra Technologies",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=ec620a55a023804b",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Florida-Offsite/Sales-Engineer---Healthcare--Remote-Southeast-_JR104125"
+},
+{
+"title": "Network Engineer - Eastern Region - US Remote",
+"company": "Motorola Solutions",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=026f4bb4b3b2ce53",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/New-York-Remote-Work/Network-Engineer---Eastern-Region---US-Remote_R70315"
+},
+{
+"title": "Rogers Business Sales Administrator",
+"company": "Skynet Wireless",
+"location": "Langley, BC, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=2b02842a73052082",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://gethired.com/job/rogers-business-sales-administrator-1?rcid=inply"
+},
+{
+"title": "Application Support Engineer",
+"company": "Dev Technology Group",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=8227bbdf82dd5e1e",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/47dgz8cs2us"
+},
+{
+"title": "Model Risk and AI Validation Analyst",
+"company": "Green Dot Corporation",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=24f19e8b6edb87fd",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://greendotcorp.wd1.myworkdayjobs.com/en-US/gdc/job/United-States-USA/Model-Risk-and-AI-Validation-Analyst_R4254"
+},
+{
+"title": "AI Software Developer",
+"company": "Global Dimensions, LLC",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=1de0740b4c729335",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/sprlfil39us"
+},
+{
+"title": "2027 Summer Internship Program - Software Engineer",
+"company": "CareSource",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=fc9d280e512915fd",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://caresource.wd1.myworkdayjobs.com/en-US/CareSource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137"
+},
+{
+"title": "Software Development Intern",
+"company": "Agile5 Technologies, Inc.",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=4ac6a7f5fd344493",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=18bcd225-9065-4e78-8585-763a250b6ab5&ccId=19000101_000001&jobId=647504&source=IN&lang=en_US"
+},
+{
+"title": "Help Desk Technician",
+"company": "AHC Inc",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=c8436aa842522b57",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=83f1b0de-f21b-46ff-814d-0ea72b3c29fa&ccId=19000101_000001&jobId=576247&source=IN&lang=en_US"
+},
+{
+"title": "Control Systems Design Coordinator",
+"company": "HDR",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=418f553a995a115f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://hdr.taleo.net/careersection/ex/jobdetail.ftl?job=198257&tz=GMT-06%3A00&tzname=America%2FChicago"
 },
 {
 "title": "Integration Reliability Engineer, Payment Intelligence",
@@ -4175,6 +4459,26 @@
 "posted": "2026-11-30T00:00:00+00:00",
 "link": "https://jobs.hydroone.com/job/Toronto-Administrative-Assistant-%28Cybersecurity%29-ON/1291810347/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "source": "Hydro One careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Staﬀ Scientist (Organic)",
+"company": "University of Toronto",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-30T00:00:00+00:00",
+"link": "https://jobs.utoronto.ca/job/Toronto-Sta%EF%AC%80-Scientist-%28Organic%29-ON/608535717/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "University of Toronto careers",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Data Scientist, AML Models and Analytics - Client Risk Rating",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA, M5H 1A1",
+"posted": "2026-11-30T00:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-Data-Scientist%2C-AML-Models-and-Analytics-Client-Risk-Rating-ON-M5H-1A1/608536517/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
 "country": "CA",
 "years": null
 },
@@ -6148,6 +6452,56 @@
 "location": "Guelph, Ontario, Canada",
 "posted": "2026-11-29",
 "link": "https://www.linkedin.com/jobs/view/4488739655",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Line Technician",
+"company": "Canadian Armed Forces | Forces armées canadiennes",
+"location": "Moncton, New Brunswick, Canada",
+"posted": "2026-11-29",
+"link": "https://www.linkedin.com/jobs/view/4451208836",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Level 1 Security Systems Technician",
+"company": "New Age Group",
+"location": "Concord, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.linkedin.com/jobs/view/4496075727",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technologist 2 - Instrumentation & Communication",
+"company": "FortisBC",
+"location": "Penticton, British Columbia, Canada",
+"posted": "2026-11-29",
+"link": "https://www.linkedin.com/jobs/view/4479627201",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Aerospace Telecommunications and Information Systems Technician",
+"company": "Canadian Armed Forces | Forces armées canadiennes",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-11-29",
+"link": "https://www.linkedin.com/jobs/view/4451215895",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Services - Security Systems Specialists",
+"company": "New Age Group",
+"location": "Concord, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.linkedin.com/jobs/view/4496088080",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
