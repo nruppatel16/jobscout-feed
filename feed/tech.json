@@ -1,16 +1,17 @@
 {
-"updated": "2026-11-30T03:15:34+00:00",
+"updated": "2026-11-30T03:25:35+00:00",
 "jobs": [
 {
-"title": "SaaS Account Executive",
-"company": "Philips Nonprofit consulting",
+"title": "Online Computer Science Teacher",
+"company": "Stoneridge Preparatory School",
 "location": "Remote · United States",
 "posted": "2026-11-30",
-"link": "https://www.indeed.com/viewjob?jk=a61f67f757420fa9",
+"link": "https://www.indeed.com/viewjob?jk=3e22da91f21296d1",
 "source": "Indeed",
 "country": "US",
-"years": 2,
-"apply": "http://www.indeed.com/job/saas-account-executive-a61f67f757420fa9"
+"years": null,
+"apply": "http://www.indeed.com/job/online-computer-science-teacher-3e22da91f21296d1",
+"part_time": true
 },
 {
 "title": "Customer Solutions - Part Time - Nevada Only (Remote)",
@@ -23,6 +24,17 @@
 "years": null,
 "apply": "http://www.indeed.com/job/customer-solutions-part-time-nevada-only-remote-a6072c477194ab1a",
 "part_time": true
+},
+{
+"title": "SaaS Account Executive",
+"company": "Philips Nonprofit consulting",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=a61f67f757420fa9",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/saas-account-executive-a61f67f757420fa9"
 },
 {
 "title": "Leader Méthodes Support à la Production",
@@ -636,6 +648,38 @@
 "country": "CA",
 "years": null,
 "apply": "https://jobs.dayforcehcm.com/en-US/concert/CONCERT/jobs/4660"
+},
+{
+"title": "Web developer",
+"company": "EllisDon",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50836496",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Application Specialist - Cambridge, MA Area",
+"company": "Sartorius",
+"location": "Remote · United States",
+"posted": "2026-11-29",
+"link": "https://www.indeed.com/viewjob?jk=9fea51a486f77ba9",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://www.sartorius.com/en/company/careers/vacancies-job-opportunities/field-application-specialist-cambridge-ma-area-cambridge-ma-united-states-of-america-1893576?locale=en&source=Indeed"
+},
+{
+"title": "Field Application Specialist - Bioreactor Technologies- Southeast Region",
+"company": "Sartorius",
+"location": "Remote · United States",
+"posted": "2026-11-29",
+"link": "https://www.indeed.com/viewjob?jk=de453b4a99eea89c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.sartorius.com/en/company/careers/vacancies-job-opportunities/field-application-specialist-bioreactor-technologies-southeast-region-home-office-north-carolina-1893580?locale=en&source=Indeed"
 },
 {
 "title": "Architecte/leader technique AWS",
@@ -6253,6 +6297,16 @@
 "location": "Longueuil, Quebec, Canada",
 "posted": "2026-11-28",
 "link": "https://www.linkedin.com/jobs/view/4485552061",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Gestionnaire, Développement logiciel - Équipe de planification",
+"company": "AlayaCare",
+"location": "",
+"posted": "2026-11-28",
+"link": "https://www.linkedin.com/jobs/view/4486282984",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
