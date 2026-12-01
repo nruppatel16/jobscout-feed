@@ -1,27 +1,16 @@
 {
-"updated": "2026-12-01T02:04:11+00:00",
+"updated": "2026-12-01T02:14:11+00:00",
 "jobs": [
 {
-"title": "Customer Success Associate",
-"company": "BLuemyth Technologies Inc.",
-"location": "North York, ON, CA",
+"title": "Linux Cloud Engineers",
+"company": "DMS International",
+"location": "Remote · United States",
 "posted": "2026-12-01",
-"link": "https://ca.indeed.com/viewjob?jk=c08eb40667d69952",
+"link": "https://www.indeed.com/viewjob?jk=df40f127fcc834f3",
 "source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/customer-success-associate-c08eb40667d69952"
-},
-{
-"title": "Production Engineer",
-"company": "SATURN OIL AND GAS",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-01",
-"link": "https://ca.indeed.com/viewjob?jk=ea23659c7ce7d9ef",
-"source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": 4,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0be41a93-f6e0-415f-9234-6d84da315486&jobId=641840"
+"apply": "https://dms-international.breezy.hr/p/5e1dd3b58b9f-linux-cloud-engineers?source=indeed"
 },
 {
 "title": "Back-End JavaScript Developer",
@@ -35,15 +24,46 @@
 "apply": "https://carbonhound-inc.breezy.hr/p/b42d5d1170bf-back-end-javascript-developer?source=indeed"
 },
 {
-"title": "Linux Cloud Engineers",
-"company": "DMS International",
-"location": "Remote · United States",
+"title": "Production Engineer",
+"company": "SATURN OIL AND GAS",
+"location": "Calgary, AB, CA",
 "posted": "2026-12-01",
-"link": "https://www.indeed.com/viewjob?jk=df40f127fcc834f3",
+"link": "https://ca.indeed.com/viewjob?jk=ea23659c7ce7d9ef",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": 4,
-"apply": "https://dms-international.breezy.hr/p/5e1dd3b58b9f-linux-cloud-engineers?source=indeed"
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0be41a93-f6e0-415f-9234-6d84da315486&jobId=641840"
+},
+{
+"title": "Customer Success Associate",
+"company": "BLuemyth Technologies Inc.",
+"location": "North York, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=c08eb40667d69952",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/customer-success-associate-c08eb40667d69952"
+},
+{
+"title": "AI Engineer (Data Scientist)",
+"company": "Hydro One",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-01T02:00:00+00:00",
+"link": "https://jobs.hydroone.com/job/Toronto-AI-Engineer-%28Data-Scientist%29-ON/1291715047/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Hydro One careers",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Business Systems Analyst - Transfer Agency Operations",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA, M5H1B6",
+"posted": "2026-12-01T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-Business-Systems-Analyst-Transfer-Agency-Operations-ON-M5H1B6/606716817/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": 5
 },
 {
 "title": "Technical Sourcer - Data Science/Machine Learning",
