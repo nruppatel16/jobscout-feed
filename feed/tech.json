@@ -1,60 +1,60 @@
 {
-"updated": "2026-12-01T02:43:01+00:00",
+"updated": "2026-12-01T02:53:01+00:00",
 "jobs": [
 {
-"title": "Application Engineer",
-"company": "Trillium Flow Technologies",
+"title": "Junior Systems Administrator",
+"company": "SPRCHRGR",
 "location": "Remote · United States",
 "posted": "2026-12-01",
-"link": "https://www.indeed.com/viewjob?jk=4142d5398692f075",
+"link": "https://www.indeed.com/viewjob?jk=a8496de22b6c3c31",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/e03zgomw6us"
+},
+{
+"title": "Customer Support Analyst II - Applications",
+"company": "GHX",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=257e2ac960ebe60c",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://grnh.se/u675ctgu5us"
+},
+{
+"title": "Business Systems Analyst, Manufacturing & Finance Systems",
+"company": "Electric Hydrogen",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=f1f8a67baf4f9f6d",
 "source": "Indeed",
 "country": "US",
 "years": 3,
-"apply": "https://careers.trilliumflow.com/job/Fresno-Application-Engineer-CA-93706-4533/1379152455/"
+"apply": "https://grnh.se/snxyqpz35us"
 },
 {
-"title": "Product Support Engineer",
-"company": "Immortals",
-"location": "Remote · United States",
-"posted": "2026-12-01",
-"link": "https://www.indeed.com/viewjob?jk=15e5e51a361f3a08",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://apply.workable.com/j/F7CE751C27"
-},
-{
-"title": "SCADA System Engineer – Canada & US",
-"company": "Xideral",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-01",
-"link": "https://ca.indeed.com/viewjob?jk=69bc694264a057f5",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://xideral.recruiterbox.com/jobs/fk0zck5?fjb_hash=ezLpq610"
-},
-{
-"title": "Customer Success Associate",
-"company": "BLuemyth Technologies Inc.",
-"location": "North York, ON, CA",
-"posted": "2026-12-01",
-"link": "https://ca.indeed.com/viewjob?jk=c08eb40667d69952",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/customer-success-associate-c08eb40667d69952"
-},
-{
-"title": "Production Engineer",
-"company": "SATURN OIL AND GAS",
+"title": "Intermediate Systems Integration Specialist",
+"company": "Mott MacDonald",
 "location": "Calgary, AB, CA",
 "posted": "2026-12-01",
-"link": "https://ca.indeed.com/viewjob?jk=ea23659c7ce7d9ef",
+"link": "https://ca.indeed.com/viewjob?jk=b61f5d102c5dd27e",
 "source": "Indeed",
 "country": "CA",
 "years": 4,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0be41a93-f6e0-415f-9234-6d84da315486&jobId=641840"
+"apply": "https://www.mottmac.com/en-gb/careers/explore-our-careers/intermediate-systems-integration-specialist-18588/"
+},
+{
+"title": "Linux Cloud Engineers",
+"company": "DMS International",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=df40f127fcc834f3",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://dms-international.breezy.hr/p/5e1dd3b58b9f-linux-cloud-engineers?source=indeed"
 },
 {
 "title": "Back-End JavaScript Developer",
@@ -68,15 +68,59 @@
 "apply": "https://carbonhound-inc.breezy.hr/p/b42d5d1170bf-back-end-javascript-developer?source=indeed"
 },
 {
-"title": "Linux Cloud Engineers",
-"company": "DMS International",
+"title": "Production Engineer",
+"company": "SATURN OIL AND GAS",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=ea23659c7ce7d9ef",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0be41a93-f6e0-415f-9234-6d84da315486&jobId=641840"
+},
+{
+"title": "Customer Success Associate",
+"company": "BLuemyth Technologies Inc.",
+"location": "North York, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=c08eb40667d69952",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/customer-success-associate-c08eb40667d69952"
+},
+{
+"title": "SCADA System Engineer – Canada & US",
+"company": "Xideral",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=69bc694264a057f5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://xideral.recruiterbox.com/jobs/fk0zck5?fjb_hash=ezLpq610"
+},
+{
+"title": "Product Support Engineer",
+"company": "Immortals",
 "location": "Remote · United States",
 "posted": "2026-12-01",
-"link": "https://www.indeed.com/viewjob?jk=df40f127fcc834f3",
+"link": "https://www.indeed.com/viewjob?jk=15e5e51a361f3a08",
 "source": "Indeed",
 "country": "US",
-"years": 4,
-"apply": "https://dms-international.breezy.hr/p/5e1dd3b58b9f-linux-cloud-engineers?source=indeed"
+"years": null,
+"apply": "https://apply.workable.com/j/F7CE751C27"
+},
+{
+"title": "Application Engineer",
+"company": "Trillium Flow Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=4142d5398692f075",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://careers.trilliumflow.com/job/Fresno-Application-Engineer-CA-93706-4533/1379152455/"
 },
 {
 "title": "AI Engineer (Data Scientist)",
@@ -3267,7 +3311,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2532&BRID=1353935&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2532&BRID=1353928&sbdid=936&lang=2"
 },
 {
 "title": "Five9 System Integrator",
@@ -3423,7 +3467,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2683&BRID=1353903&sbdid=936&lang=2",
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2683&BRID=1353894&sbdid=936&lang=2",
 "french": true
 },
 {
@@ -7146,6 +7190,72 @@
 "apply": "https://jobs.dayforcehcm.com/en-US/ajholdingsltd/CANDIDATEPORTAL/jobs/3773"
 },
 {
+"title": "Cybersecurity Strategist",
+"company": "CGI",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=8b56b60f454013f5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1026-1903&BRID=1354055&sbdid=936"
+},
+{
+"title": "Online Content & UX Advisor - Term (13 months)",
+"company": "City of Airdrie",
+"location": "Airdrie, AB, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=80d1ed39118d2e4e",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://indeed.njoyn.com/cl2/xweb/XWeb.asp?page=jobdetails&clid=61430&JobID=J1126-0237&BRID=384218&sbdid=936"
+},
+{
+"title": "Développeur Full Stack Python",
+"company": "CGI",
+"location": "Montréal, QC, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=fd7971823354d528",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2698&BRID=1354067&sbdid=936&lang=2"
+},
+{
+"title": "Programmer Analyst I, Remote- US",
+"company": "Fortrea",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=b5ff821fc0c01c59",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://fortrea.wd1.myworkdayjobs.com/en-US/Fortrea/job/Durham/Programmer-Analyst-I--Remote--US_267127-1"
+},
+{
+"title": "Information System Security Officer (ISSO)",
+"company": "Sabre Systems",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=5c9fb7d329c5c2dd",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.sabresystems.com/jobs/4933/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Information Technology Generalist",
+"company": "Minnesota Sports and Entertainment",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=d9a3a40d0a0a6782",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/mse/CANDIDATEPORTAL/jobs/840"
+},
+{
 "title": "Integration Reliability Engineer, Payment Intelligence",
 "company": "Stripe",
 "location": "Toronto",
@@ -9590,6 +9700,16 @@
 "location": "Kanata, Ontario, Canada",
 "posted": "2026-11-29",
 "link": "https://www.linkedin.com/jobs/view/4495645448",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Client Executive - IT Solutions",
+"company": "Xerox",
+"location": "British Columbia, Canada",
+"posted": "2026-11-29",
+"link": "https://www.linkedin.com/jobs/view/4453253418",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
