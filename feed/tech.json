@@ -1,27 +1,49 @@
 {
-"updated": "2026-12-01T02:14:11+00:00",
+"updated": "2026-12-01T02:24:11+00:00",
 "jobs": [
 {
-"title": "Linux Cloud Engineers",
-"company": "DMS International",
+"title": "Application Engineer",
+"company": "Trillium Flow Technologies",
 "location": "Remote · United States",
 "posted": "2026-12-01",
-"link": "https://www.indeed.com/viewjob?jk=df40f127fcc834f3",
+"link": "https://www.indeed.com/viewjob?jk=4142d5398692f075",
 "source": "Indeed",
 "country": "US",
-"years": 4,
-"apply": "https://dms-international.breezy.hr/p/5e1dd3b58b9f-linux-cloud-engineers?source=indeed"
+"years": 3,
+"apply": "https://careers.trilliumflow.com/job/Fresno-Application-Engineer-CA-93706-4533/1379152455/"
 },
 {
-"title": "Back-End JavaScript Developer",
-"company": "Carbonhound",
-"location": "Toronto, ON, CA (remote)",
+"title": "Product Support Engineer",
+"company": "Immortals",
+"location": "Remote · United States",
 "posted": "2026-12-01",
-"link": "https://ca.indeed.com/viewjob?jk=da00b5524b7d222c",
+"link": "https://www.indeed.com/viewjob?jk=15e5e51a361f3a08",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://apply.workable.com/j/F7CE751C27"
+},
+{
+"title": "SCADA System Engineer – Canada & US",
+"company": "Xideral",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=69bc694264a057f5",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://carbonhound-inc.breezy.hr/p/b42d5d1170bf-back-end-javascript-developer?source=indeed"
+"apply": "https://xideral.recruiterbox.com/jobs/fk0zck5?fjb_hash=ezLpq610"
+},
+{
+"title": "Customer Success Associate",
+"company": "BLuemyth Technologies Inc.",
+"location": "North York, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=c08eb40667d69952",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/customer-success-associate-c08eb40667d69952"
 },
 {
 "title": "Production Engineer",
@@ -35,15 +57,26 @@
 "apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0be41a93-f6e0-415f-9234-6d84da315486&jobId=641840"
 },
 {
-"title": "Customer Success Associate",
-"company": "BLuemyth Technologies Inc.",
-"location": "North York, ON, CA",
+"title": "Back-End JavaScript Developer",
+"company": "Carbonhound",
+"location": "Toronto, ON, CA (remote)",
 "posted": "2026-12-01",
-"link": "https://ca.indeed.com/viewjob?jk=c08eb40667d69952",
+"link": "https://ca.indeed.com/viewjob?jk=da00b5524b7d222c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/customer-success-associate-c08eb40667d69952"
+"apply": "https://carbonhound-inc.breezy.hr/p/b42d5d1170bf-back-end-javascript-developer?source=indeed"
+},
+{
+"title": "Linux Cloud Engineers",
+"company": "DMS International",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=df40f127fcc834f3",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://dms-international.breezy.hr/p/5e1dd3b58b9f-linux-cloud-engineers?source=indeed"
 },
 {
 "title": "AI Engineer (Data Scientist)",
@@ -6993,6 +7026,126 @@
 "years": null
 },
 {
+"title": "Technical Support Analyst",
+"company": "BDO",
+"location": "Calgary, AB, CA (remote)",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=f039e1026f431470",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Calgary---8th-Ave-SW/Technical-Support-Analyst_JR7456"
+},
+{
+"title": "Data Analyst, Reliability",
+"company": "IREN",
+"location": "Vancouver, BC, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=5c897f1057bd0f22",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://iren.careers.hibob.com/jobs/f7c73078-93c9-4f1f-acf5-6043838d726a"
+},
+{
+"title": "Technical Support Analyst",
+"company": "BDO",
+"location": "Winnipeg, MB, CA (remote)",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=513fb721cbe48d81",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Winnipeg/Technical-Support-Analyst_JR7455"
+},
+{
+"title": "Junior Firmware Development Engineer",
+"company": "Jabil",
+"location": "Ottawa, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=a525a34af7a54b5a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Ottawa/Junior-Firmware-Development-Engineer_J2473858"
+},
+{
+"title": "Data Engineer Specialist",
+"company": "NASDAQ",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=96c7d26804c4eb7c",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://nasdaq.wd1.myworkdayjobs.com/en-US/Global_External_Site/job/CA-Toronto-York-St-2425/Data-Engineer-Specialist_R0027359"
+},
+{
+"title": "AGG Processing & Handling Systems Mgr",
+"company": "Amrize",
+"location": "Surrey, BC, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=f792cd0c9d03e455",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.amrize.com/Amrize/job/Surrey-AGG-Processing-&-Handling-Systems-Mgr-Brit-V3W-1J8/1454526400/"
+},
+{
+"title": "Platform Support Engineer",
+"company": "Mosaic North America",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=2d3dc454b41678ba",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://eczy.fa.us2.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/45481"
+},
+{
+"title": "Help Desk Technician (113026.1) FULL TIME",
+"company": "Bitterroot Health",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=0f21d6b36031f54a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/bhealth/CANDIDATEPORTAL/jobs/9113"
+},
+{
+"title": "Product Specialist - Data platform",
+"company": "Game Companies",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4494801360",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Manufacturing Applications Assoicate",
+"company": "General Dynamics Land Systems",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=2601562666fd7209",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://jobseeker.ohiomeansjobs.monster.com/jobview/GetJob.aspx?JobId=293563523"
+},
+{
+"title": "Bus Support - Procurement Specialist",
+"company": "AstenJohnson",
+"location": "Ottawa, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=831b40f99fc791e6",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.dayforcehcm.com/en-US/ajholdingsltd/CANDIDATEPORTAL/jobs/3773"
+},
+{
 "title": "Integration Reliability Engineer, Payment Intelligence",
 "company": "Stripe",
 "location": "Toronto",
@@ -9427,6 +9580,16 @@
 "location": "Waterloo, Ontario, Canada",
 "posted": "2026-11-29",
 "link": "https://www.linkedin.com/jobs/view/4495647588",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Coherent Optical Systems Engineer (35886)",
+"company": "Myticas Consulting",
+"location": "Kanata, Ontario, Canada",
+"posted": "2026-11-29",
+"link": "https://www.linkedin.com/jobs/view/4495645448",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
