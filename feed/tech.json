@@ -1,60 +1,16 @@
 {
-"updated": "2026-12-01T02:33:01+00:00",
+"updated": "2026-12-01T02:43:01+00:00",
 "jobs": [
 {
-"title": "Linux Cloud Engineers",
-"company": "DMS International",
+"title": "Application Engineer",
+"company": "Trillium Flow Technologies",
 "location": "Remote · United States",
 "posted": "2026-12-01",
-"link": "https://www.indeed.com/viewjob?jk=df40f127fcc834f3",
+"link": "https://www.indeed.com/viewjob?jk=4142d5398692f075",
 "source": "Indeed",
 "country": "US",
-"years": 4,
-"apply": "https://dms-international.breezy.hr/p/5e1dd3b58b9f-linux-cloud-engineers?source=indeed"
-},
-{
-"title": "Back-End JavaScript Developer",
-"company": "Carbonhound",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-01",
-"link": "https://ca.indeed.com/viewjob?jk=da00b5524b7d222c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://carbonhound-inc.breezy.hr/p/b42d5d1170bf-back-end-javascript-developer?source=indeed"
-},
-{
-"title": "Production Engineer",
-"company": "SATURN OIL AND GAS",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-01",
-"link": "https://ca.indeed.com/viewjob?jk=ea23659c7ce7d9ef",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0be41a93-f6e0-415f-9234-6d84da315486&jobId=641840"
-},
-{
-"title": "Customer Success Associate",
-"company": "BLuemyth Technologies Inc.",
-"location": "North York, ON, CA",
-"posted": "2026-12-01",
-"link": "https://ca.indeed.com/viewjob?jk=c08eb40667d69952",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/customer-success-associate-c08eb40667d69952"
-},
-{
-"title": "SCADA System Engineer – Canada & US",
-"company": "Xideral",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-01",
-"link": "https://ca.indeed.com/viewjob?jk=69bc694264a057f5",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://xideral.recruiterbox.com/jobs/fk0zck5?fjb_hash=ezLpq610"
+"years": 3,
+"apply": "https://careers.trilliumflow.com/job/Fresno-Application-Engineer-CA-93706-4533/1379152455/"
 },
 {
 "title": "Product Support Engineer",
@@ -68,15 +24,59 @@
 "apply": "https://apply.workable.com/j/F7CE751C27"
 },
 {
-"title": "Application Engineer",
-"company": "Trillium Flow Technologies",
+"title": "SCADA System Engineer – Canada & US",
+"company": "Xideral",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=69bc694264a057f5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://xideral.recruiterbox.com/jobs/fk0zck5?fjb_hash=ezLpq610"
+},
+{
+"title": "Customer Success Associate",
+"company": "BLuemyth Technologies Inc.",
+"location": "North York, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=c08eb40667d69952",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/customer-success-associate-c08eb40667d69952"
+},
+{
+"title": "Production Engineer",
+"company": "SATURN OIL AND GAS",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=ea23659c7ce7d9ef",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0be41a93-f6e0-415f-9234-6d84da315486&jobId=641840"
+},
+{
+"title": "Back-End JavaScript Developer",
+"company": "Carbonhound",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=da00b5524b7d222c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://carbonhound-inc.breezy.hr/p/b42d5d1170bf-back-end-javascript-developer?source=indeed"
+},
+{
+"title": "Linux Cloud Engineers",
+"company": "DMS International",
 "location": "Remote · United States",
 "posted": "2026-12-01",
-"link": "https://www.indeed.com/viewjob?jk=4142d5398692f075",
+"link": "https://www.indeed.com/viewjob?jk=df40f127fcc834f3",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "https://careers.trilliumflow.com/job/Fresno-Application-Engineer-CA-93706-4533/1379152455/"
+"years": 4,
+"apply": "https://dms-international.breezy.hr/p/5e1dd3b58b9f-linux-cloud-engineers?source=indeed"
 },
 {
 "title": "AI Engineer (Data Scientist)",
