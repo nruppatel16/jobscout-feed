@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T17:41:28+00:00",
+"updated": "2026-12-01T17:51:28+00:00",
 "jobs": [
 {
 "title": "Customer Success Specialist",
@@ -1265,8 +1265,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50845089",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"part_time": true
+"years": null
 },
 {
 "title": "Junior R&D Design Engineer",
@@ -1877,6 +1876,203 @@
 "country": "US",
 "years": 4,
 "apply": "http://www.indeed.com/job/data-bricks-administrator-90d6cbd3f38a6413"
+},
+{
+"title": "Programmer/Analyst (ESIS)",
+"company": "School District #36 (Surrey)",
+"location": "Surrey, BC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=b4d9377d2517040d",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://sd36-makeafuture.simplication.com/Applicant/jobposting/jobdetails.aspx?JOB_POSTING_ID=1b0bfab4-ab20-4f52-9448-420d995e8842&PAGE=1&locale=en&maf=0&sReferer=ATEINDEEDFEEDSIMP"
+},
+{
+"title": "Network Analyst",
+"company": "Dufferin-Peel Catholic District School Board",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=c761e86623a5eb51",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://dpcdsb.simplication.com/Applicant/jobposting/jobdetails.aspx?JOB_POSTING_ID=e3426495-4cf6-4332-b50b-4ee2f4634cb2&PAGE=1&locale=en&maf=0&sReferer=ATEINDEEDFEEDSIMP"
+},
+{
+"title": "Network Administrator (1.0 FTE Permanent)",
+"company": "Thunder Bay Catholic District School Board",
+"location": "Thunder Bay, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=6f0c262f78fd5ebc",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://tbcschools.simplication.com/Applicant/jobposting/jobdetails.aspx?JOB_POSTING_ID=106c5296-0580-4169-b7a4-50faa6963af3&PAGE=1&locale=en&maf=0&sReferer=ATEINDEEDFEEDSIMP"
+},
+{
+"title": "EXTERNAL - Permanent Client Services Technician - Bluewater District School Board Education Centre, Chesley, Ontario",
+"company": "Bluewater district",
+"location": "Chesley, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=4c85279d0ebc4484",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://bwdsb.simplication.com/Applicant/jobposting/jobdetails.aspx?JOB_POSTING_ID=73354520-ea29-4a69-9425-55125f3f4f11&PAGE=1&locale=en&maf=0&sReferer=ATEINDEEDFEEDSIMP"
+},
+{
+"title": "IMS & zConnect Systems Programmer - IT Build Analyst",
+"company": "TD",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=b953570a9f3d079f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/IMS---zConnect-Systems-Programmer---IT-Build-Analyst_R_1524893"
+},
+{
+"title": "Junior Data Developer, Enterprise Risk Management",
+"company": "ATB Financial",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=8c4b1ac1ac08c806",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.atb.com/careers/job/1125899907745207"
+},
+{
+"title": "Application Engineer",
+"company": "Hawboldt Industries",
+"location": "Chester, NS, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=744e1c964f87e5ce",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/application-engineer-744e1c964f87e5ce"
+},
+{
+"title": "Generalist Business Analyst",
+"company": "FINTECH PROFESSIONALS CORP",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=0065e9a22b4c73be",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://fintech-professionals-corp.careerplug.com/j/037x3eu"
+},
+{
+"title": "Administrator/ Client Experience Specialist",
+"company": "Vitality Physiotherapy and Wellness Centre",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=d3f3c6f1ccbfb10a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/administrator-client-experience-specialist-d3f3c6f1ccbfb10a"
+},
+{
+"title": "Field Service Technician",
+"company": "Ideal Scientific",
+"location": "Greater Toronto Area, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=9ae244421585ea79",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/field-service-technician-9ae244421585ea79"
+},
+{
+"title": "Capturing Technician",
+"company": "AGAT Laboratories",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=3eca2fbdde72f8d8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://agatlaboratories.applytojob.com/apply/DdYnU3MAff/Capturing-Technician?source=INDE&~"
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Maarut",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50845128",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Palantir Administrator",
+"company": "Yesdi Inc",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=d7765456bd837f41",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/palantir-administrator-d7765456bd837f41"
+},
+{
+"title": "Pressroom Operator — Web, Sheetfed, and Digital",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=67a5131be0e89a0d",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://100hires.com/j/tRdEHDQ"
+},
+{
+"title": "Restaurant POS Specialist (fluent in Mandarin)- Toast POS",
+"company": "Arista Enterprises",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=2ad57a43fcac1ac0",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "http://www.indeed.com/job/restaurant-pos-specialist-fluent-mandarin-toast-pos-2ad57a43fcac1ac0"
+},
+{
+"title": "Field Engineer II",
+"company": "Acuative Corporation",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=98ec1a620023d3aa",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d2d1195d-4e18-4381-90b5-d30d98e6e78e&ccId=19000101_000001&jobId=968994&source=IN&lang=en_US"
+},
+{
+"title": "Fundraising & Database Administrator",
+"company": "Trillium Health Partners",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=f2894c6fb6862463",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://iadyup.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/9513"
+},
+{
+"title": "Operations and Test Engineer",
+"company": "SciTec",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=7374276a9425744c",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://apply.workable.com/j/6F5321D28F"
 },
 {
 "title": "Sound Technician",
@@ -11502,6 +11698,166 @@
 "years": null
 },
 {
+"title": "Frontend Engineer",
+"company": "US Mobile",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4494686037",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Co-op or Intern, Full-Stack Developer (January 2027)",
+"company": "BDO Canada",
+"location": "Oakville, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4492770974",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Certinia Developer",
+"company": "LTM",
+"location": "Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496358315",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Engineer - Electronics (Night Shift)",
+"company": "MDA Space",
+"location": "Sainte-Anne-de-Bellevue, Quebec, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4487902172",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Platform Administrator (Cloud Admin)",
+"company": "Canadian Forces Morale and Welfare Services",
+"location": "",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496391153",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "System Administrator",
+"company": "InSync Systems",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4495987640",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Backend Developer | Hybrid | Montreal, Canada",
+"company": "Blutic",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496392025",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur(euse) sénior – systèmes embarqués et applications",
+"company": "Jyga Technologies - GESTAL",
+"location": "Saint-Lambert-de-Lauzon, Quebec, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496378536",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Fullstack Software Developer (Open to New Graduates) - Hybrid",
+"company": "Wonderbrands",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4481204483",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Engineer",
+"company": "Tata Consultancy Services",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4495979405",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Solution Developer, Power Platform & D365",
+"company": "MNP",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4487684684",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Support Technician",
+"company": "MNP",
+"location": "Sherbrooke, Quebec, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4487689596",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Services de Soutien TI",
+"company": "MNP",
+"location": "Sherbrooke, Quebec, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4487915807",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Tester",
+"company": "Iris Software Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4492591526",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Test Automation Engineer with Playwright",
+"company": "Iris Software Inc.",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4485775028",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Meteorology Software QA",
+"company": "Jobgether",
+"location": "",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4495978543",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Integration Reliability Engineer, Payment Intelligence",
 "company": "Stripe",
 "location": "Toronto",
@@ -14078,8 +14434,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50835974",
 "source": "Job Bank",
 "country": "CA",
-"years": 2,
-"part_time": true
+"years": 2
 },
 {
 "title": "Architecte/leader technique AWS",
