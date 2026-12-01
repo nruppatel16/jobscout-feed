@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01T21:14:00+00:00",
+"updated": "2026-12-01T21:24:01+00:00",
 "jobs": [
 {
 "title": "Software Development Engineer 3",
@@ -2614,8 +2614,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50847384",
 "source": "Job Bank",
 "country": "CA",
-"years": 2,
-"french": true
+"years": 2
 },
 {
 "title": "Network support technician",
@@ -2778,7 +2777,7 @@
 "link": "https://moneris.wd3.myworkdayjobs.com/Moneris/job/Toronto/Analyst--Configuration-Management_JR106136-1",
 "source": "Moneris careers",
 "country": "CA",
-"years": null
+"years": 5
 },
 {
 "title": "Quality Control Technician Nuclear Manufacturing",
@@ -3528,6 +3527,423 @@
 "source": "CAE careers",
 "country": "CA",
 "years": null
+},
+{
+"title": "Calibration Technician",
+"company": "",
+"location": "Oshawa, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=f23cd440eb19ff7c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/calibration-technician-f23cd440eb19ff7c"
+},
+{
+"title": "CYBERSECURITY: Vulnerability Mgmt_EVENING COURSE_HIVER 2027",
+"company": "John Abbott College",
+"location": "Sainte-Anne-de-Bellevue, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=7683a27e045fef29",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://johnabbott.hiringplatform.ca/processes/e2ba312f-11e9-4fc9-b6c0-d94a41c0b630?locale=fr_CA&source=indeed"
+},
+{
+"title": "CYB-02: Cyber Defense_EVENING COURSE_WINTER 2027",
+"company": "John Abbott College",
+"location": "Sainte-Anne-de-Bellevue, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=153a7982ee53f07b",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://johnabbott.hiringplatform.ca/processes/a354b1a1-bd75-413d-900e-6276e1b9ad23?locale=en&source=indeed",
+"french": true
+},
+{
+"title": "CYB-02: Cyber Threat & Risk Analysis_EVENING COURSE_WINTER 2027",
+"company": "John Abbott College",
+"location": "Sainte-Anne-de-Bellevue, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=e3277519a54a178d",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://johnabbott.hiringplatform.ca/processes/93eee9db-50cf-4912-bc9f-afceda135a53?locale=en&source=indeed",
+"french": true
+},
+{
+"title": "CYB-02: Cyber Threat & Risk Analysis_EVENING COURSE_HIVER 2027",
+"company": "John Abbott College",
+"location": "Sainte-Anne-de-Bellevue, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=d1e8309ba06c0968",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://johnabbott.hiringplatform.ca/processes/93eee9db-50cf-4912-bc9f-afceda135a53?locale=fr_CA&source=indeed"
+},
+{
+"title": "CYB-02: Vulnerability Mgmt_EVENING COURSE_WINTER 2027",
+"company": "John Abbott College",
+"location": "Sainte-Anne-de-Bellevue, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=43030ad2f146037c",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://johnabbott.hiringplatform.ca/processes/e2ba312f-11e9-4fc9-b6c0-d94a41c0b630?locale=en&source=indeed",
+"french": true
+},
+{
+"title": "Field Technician and Inbound Technical Support Representative",
+"company": "Telera Systems Inc",
+"location": "Greater Toronto Area, ON, CA (remote)",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=032089c273fb7ca4",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/field-technician-and-inbound-technical-support-representative-032089c273fb7ca4"
+},
+{
+"title": "Business Analyst-Digital",
+"company": "Alterna",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=8c69cf6aa9e91608",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://recruiting.ultipro.ca/ALT5000ASCUL/JobBoard/5cf23382-2cd5-42f4-8a95-48fc4c5822db/OpportunityDetail?opportunityId=f732bd10-e29e-4f03-8bbb-74d21e80e693&postingId=bf3c81db-1747-43bb-ae45-c48918fb5a7d"
+},
+{
+"title": "Direct Support Specialist - Toronto",
+"company": "CBI Home Health",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=02e310088fc0fe23",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://recruiting.ultipro.ca/CBI5100CBIH/JobBoard/2283e39b-0f5a-4099-9ae1-d73296c1c782/OpportunityDetail?opportunityId=d9fdc947-eef3-4f12-b9a3-d9caf8ab57b2&postingId=a5561ef3-a8ec-4e0e-a4a2-1dd3603baf59",
+"part_time": true
+},
+{
+"title": "Cybersecurity Incident Response Coordinator",
+"company": "iA Groupe financier",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=407e1d9e6d847a44",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ia.ca/en/carrieres/job/JR10028493"
+},
+{
+"title": "Coordonateur(trice) de la réponse aux incidents de cybersécurité",
+"company": "iA Groupe financier",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=27b0b3a731e5ae80",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ia.ca/fr/carrieres/job/JR10028493"
+},
+{
+"title": "AI Evaluators, T1 | Finance & Insurance SME - Customer Service Reps",
+"company": "Volga Partners",
+"location": "ON, CA (remote)",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=efb6006bb40b3bcd",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "https://apply.workable.com/j/E11A356E76"
+},
+{
+"title": "Ingénieur Full Stack",
+"company": "Pharmacie Martin Gilbert affilié à BioScript",
+"location": "Châteauguay, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=d2d3fd868ab780e8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/ing%C3%A9nieur-full-stack-d2d3fd868ab780e8"
+},
+{
+"title": "Business Analyst, High Value Fundraising",
+"company": "International Rescue Committee",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=f4dc23672813d32d",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/New-York-NY-HQ-USA/Business-Analyst--High-Value-Fundraising_JR00006292"
+},
+{
+"title": "Network Engineer",
+"company": "AGE Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=b27248262122ced0",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/xizpu9ji8us"
+},
+{
+"title": "HR Operations Technician",
+"company": "iA Groupe financier",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=32c6fc7742a612e0",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://ia.ca/en/carrieres/job/JR10028470"
+},
+{
+"title": "Consultant, Databricks Data Engineer",
+"company": "Guidehouse",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=e82078345ef7dbd5",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-Arlington/Consultant--Databricks-Data-Engineer_46119"
+},
+{
+"title": "Sales Enterprise Account Executive, Higher Education Student Information Systems (SIS)",
+"company": "Blackbaud",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=b5b84568eba25bdd",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.blackbaud.com/us/en/job/BLBBUSR0014982EXTERNALENUS/Sales-Enterprise-Account-Executive-Higher-Education-Student-Information-Systems-SIS?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "SAP BTP/UI5 Developer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=d3fbcce9268e87f0",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/fgqpyh5y9us"
+},
+{
+"title": "Technical Support Specialist - Level II",
+"company": "Vibrant Emotional Health",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=317519fdf1715ba3",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://vibrant.wd5.myworkdayjobs.com/en-US/VEH_EXTERNAL_CAREER_SITE/job/Remote-USA/Technical-Support-Specialist---Level-II_JR100323-2"
+},
+{
+"title": "Technical Service Desk Analyst II",
+"company": "Banner Health",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=ec7b23d2512ffd04",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://bannerhealth.wd108.myworkdayjobs.com/Careers/job/Remote-Arizona/Technical-Service-Desk-Analyst-II_R4457798"
+},
+{
+"title": "Lube technician",
+"company": "Ryder System",
+"location": "Dartmouth, NS, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=9f92f4ab61de2f5a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ryder.wd5.myworkdayjobs.com/RyderCareers/job/CAN---Dartmouth-NS-B3B-1V8/Lube-technician_R190390"
+},
+{
+"title": "Wind Hub Technician - Century Oak (TX14)",
+"company": "GE Vernova",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=5991b932104d1253",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://careers.gevernova.com/wind-hub-technician-century-oak-tx14/job/R5060454"
+},
+{
+"title": "Information Technology Specialist",
+"company": "PYA, P.C.",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=69b0883548af234d",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://secure7.saashr.com/ta/6196930.careers?ShowJob=654799116"
+},
+{
+"title": "Application Developer",
+"company": "SharkForce Consulting",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=d274ebc3d7c61973",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/application-developer-d274ebc3d7c61973"
+},
+{
+"title": "Software Engineer - Integrations",
+"company": "Topsort",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=fd433946e75073e8",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://grnh.se/ulg37zsa8us"
+},
+{
+"title": "Sales Engineer - Utah or Nevada",
+"company": "Infoblox",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=d2dfc26de77e70fb",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://efpv.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/8352"
+},
+{
+"title": "Service Technician - Edmonton, AB",
+"company": "Zedcor Security Solutions",
+"location": "Leduc, AB, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=0e642fceaff6e0b7",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://zedcor.bamboohr.com/careers/329?source=indeed&src=indeed&postedDate=2026-12-01"
+},
+{
+"title": "Business Support Coordinator",
+"company": "AstraZeneca",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=c945a962a1e1b96a",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.astrazeneca.com/job/mississauga/business-support-coordinator/7684/104042775600"
+},
+{
+"title": "Tech Implementation Specialist - Midwest",
+"company": "LAZ Parking",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=3883ba3829a0b8d0",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://us-2.fountain.com/apply/laz-parking-2/opening/tech-implementation-specialist-midwest?utm_source=indeed"
+},
+{
+"title": "Financial Controls and Data Analyst",
+"company": "Encorp Pacific",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=edb60847570d6e36",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://encorppacificcanada.bamboohr.com/careers/69?source=indeed&src=indeed&postedDate=2026-12-01"
+},
+{
+"title": "Security Service Specialist 1",
+"company": "Convergint",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=11c35b1f79f694e6",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://convergint.wd501.myworkdayjobs.com/Gbl/job/US-CO-Centennial/Security-Service-Specialist-1_R-1193"
+},
+{
+"title": "Service Technician",
+"company": "Convergint",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=301c9f5ad3addd56",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://convergint.wd501.myworkdayjobs.com/Gbl/job/Remote-Albany-OR/Service-Technician_R-1087"
+},
+{
+"title": "Software developer",
+"company": "BetterPro",
+"location": "North Vancouver, British Columbia, Canada",
+"posted": "2026-12-01",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50847642",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Sales engineer - technical support",
+"company": "SolutionStack",
+"location": "North York, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50847401",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Administrative technician",
+"company": "Ville de malartic",
+"location": "Malartic, Quebec, Canada",
+"posted": "2026-12-01",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50847698",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sales administrator",
+"company": "Accu-Temp Cooling & Heating Systems Inc.",
+"location": "Burlington, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50847737",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Property administrator",
+"company": "Prica GS Inc",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50847441",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
 },
 {
 "title": "Sound Technician",
@@ -5678,7 +6094,7 @@
 },
 {
 "title": "Quality Assurance Analyst",
-"company": "",
+"company": "Nobelia Wealth Inc",
 "location": "Toronto, ON, CA",
 "posted": "2026-11-30",
 "link": "https://ca.indeed.com/viewjob?jk=5862f5e0292e18d3",
@@ -5700,7 +6116,7 @@
 },
 {
 "title": "Technical Analyst",
-"company": "",
+"company": "Nobelia Wealth Inc",
 "location": "Toronto, ON, CA",
 "posted": "2026-11-30",
 "link": "https://ca.indeed.com/viewjob?jk=d2d274c454a7c1ce",
@@ -5777,7 +6193,7 @@
 },
 {
 "title": "Advisor & Client Support Specialist (English/French)",
-"company": "",
+"company": "Nobelia Wealth Inc",
 "location": "Montréal, QC, CA",
 "posted": "2026-11-30",
 "link": "https://ca.indeed.com/viewjob?jk=e91238ce5e007d55",
@@ -5845,7 +6261,7 @@
 },
 {
 "title": "Advisor & Client Support Specialist (English/French)",
-"company": "",
+"company": "Nobelia Wealth Inc",
 "location": "Toronto, ON, CA",
 "posted": "2026-11-30",
 "link": "https://ca.indeed.com/viewjob?jk=51a27ba346bdd30f",
@@ -5901,7 +6317,7 @@
 },
 {
 "title": "Advisor & Client Support Specialist (English/French)",
-"company": "",
+"company": "Nobelia Wealth Inc",
 "location": "Calgary, AB, CA",
 "posted": "2026-11-30",
 "link": "https://ca.indeed.com/viewjob?jk=657f61d79b57d236",
@@ -5924,7 +6340,7 @@
 },
 {
 "title": "Advisor & Client Support Specialist (English/French)",
-"company": "",
+"company": "Nobelia Wealth Inc",
 "location": "Vancouver, BC, CA",
 "posted": "2026-11-30",
 "link": "https://ca.indeed.com/viewjob?jk=01c9829bf46d24b6",
@@ -7527,7 +7943,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://oicr.bamboohr.com/careers/476?source=indeed&src=indeed&postedDate=2026-11-30"
+"apply": "https://oicr.bamboohr.com/careers/476?source=indeed&src=indeed&postedDate=2026-12-01"
 },
 {
 "title": "ECE/IT Teacher",
@@ -14579,6 +14995,66 @@
 "posted": "2026-11-30",
 "link": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/C-IT-175-IT-Technologist-Intern_124556",
 "source": "CAE careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "Lakeside Process Controls",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4494584037",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ERP System Developer",
+"company": "Lakeside Process Controls",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4494576216",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Looking for ServiceNow CMDB Consultant in Toronto, CA Hybrid Job",
+"company": "KPG99 INC",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496390559",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur DevOps",
+"company": "InnovMetric",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496398917",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Linux Administrator",
+"company": "HireOn Tech",
+"location": "Quebec, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496217367",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrator, Sustaining Projects",
+"company": "Cameco Corporation",
+"location": "Saskatoon, Saskatchewan, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496309725",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
