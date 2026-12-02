@@ -1,38 +1,40 @@
 {
-"updated": "2026-12-02T02:16:01+00:00",
+"updated": "2026-12-02T02:26:01+00:00",
 "jobs": [
 {
-"title": "Computer Science Teacher",
-"company": "ForBest Academy",
-"location": "Vancouver, BC, CA",
+"title": "Property Management software Specialist",
+"company": "ISLANDER RESORT",
+"location": "Remote · United States",
 "posted": "2026-12-02",
-"link": "https://ca.indeed.com/viewjob?jk=02f539c8e181895a",
+"link": "https://www.indeed.com/viewjob?jk=086083fed80d4b51",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/computer-science-teacher-02f539c8e181895a"
+"apply": "http://www.indeed.com/job/property-management-software-specialist-086083fed80d4b51",
+"part_time": true
 },
 {
-"title": "Associate Data Solutions Consultant, Summer 2027",
-"company": "Klick Health",
-"location": "Toronto, ON, CA",
+"title": "IT Field Engineer Level 2 or 3 (Saskatoon)",
+"company": "Global IT Star Consulting Corp",
+"location": "Saskatoon, SK, CA",
 "posted": "2026-12-02",
-"link": "https://ca.indeed.com/viewjob?jk=87fe4a6674da06ac",
+"link": "https://ca.indeed.com/viewjob?jk=4974e0a8cce527ee",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "https://jobs.smartrecruiters.com/Klick1/744000164670508-associate-data-solutions-consultant-summer-2027"
+"years": 2,
+"apply": "http://ca.indeed.com/job/it-field-engineer-level-2-or-3-saskatoon-4974e0a8cce527ee",
+"part_time": true
 },
 {
-"title": "Associate Business Systems Analyst, Summer 2027",
-"company": "Klick Health",
-"location": "Toronto, ON, CA",
+"title": "Full Stack Developer",
+"company": "",
+"location": "Remote · United States",
 "posted": "2026-12-02",
-"link": "https://ca.indeed.com/viewjob?jk=8906ed7926b78653",
+"link": "https://www.indeed.com/viewjob?jk=da625bc8f8279ba1",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": null,
-"apply": "https://jobs.smartrecruiters.com/Klick1/744000164670558-associate-business-systems-analyst-summer-2027"
+"apply": "http://www.indeed.com/job/full-stack-developer-da625bc8f8279ba1"
 },
 {
 "title": "Production Support",
@@ -46,15 +48,37 @@
 "apply": "https://wyld.pinpointhq.com/postings/7377db85-899c-44da-b121-794f0e3de808?utm_medium=job_board&utm_source=indeed"
 },
 {
-"title": "Full Stack Developer",
-"company": "",
-"location": "Remote · United States",
+"title": "Associate Business Systems Analyst, Summer 2027",
+"company": "Klick Health",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-02",
-"link": "https://www.indeed.com/viewjob?jk=da625bc8f8279ba1",
+"link": "https://ca.indeed.com/viewjob?jk=8906ed7926b78653",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/full-stack-developer-da625bc8f8279ba1"
+"apply": "https://jobs.smartrecruiters.com/Klick1/744000164670558-associate-business-systems-analyst-summer-2027"
+},
+{
+"title": "Associate Data Solutions Consultant, Summer 2027",
+"company": "Klick Health",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=87fe4a6674da06ac",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.smartrecruiters.com/Klick1/744000164670508-associate-data-solutions-consultant-summer-2027"
+},
+{
+"title": "Computer Science Teacher",
+"company": "ForBest Academy",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=02f539c8e181895a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/computer-science-teacher-02f539c8e181895a"
 },
 {
 "title": "Security Operations Analyst",
@@ -103,6 +127,16 @@
 "posted": "2026-12-02T02:00:00+00:00",
 "link": "https://careers.cmhc-schl.gc.ca/job/Ottawa-Sp%C3%A9cialiste%2C-ing%C3%A9nierie-logicielle-%28SDET%29/606746717/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "source": "CMHC careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst, Toronto",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA, M5H 0B4",
+"posted": "2026-12-02T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-Business-Analyst%2C-Toronto-ON-M5H-0B4/606727217/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
 "country": "CA",
 "years": null
 },
@@ -1687,7 +1721,7 @@
 "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/ASIC-Mix-Signal-Production-Test-Development-Engineer--On-site-Ottawa_R032208-1",
 "source": "Ciena careers",
 "country": "CA",
-"years": null
+"years": 5
 },
 {
 "title": "Technicien support technique - Siège social et pharmacies",
@@ -3387,7 +3421,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2712&BRID=1354391&sbdid=936"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2712&BRID=1354377&sbdid=936"
 },
 {
 "title": "Business Systems Analyst- Digital Marketing",
@@ -5750,7 +5784,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://bestbuycanadaorganic.broadbeanapply.com/Job/605137079?etd=MUVP6CXQ22IN42WS2HYKBZMWSO3PKC4AJV4YFCM2CEDOEZFWP6SY5EXDKSUQ4QVYJL4VIYF3DNVD3I6IMII67ZTJWYSFZH3HBMEZZB2AHIT47V3G3T4Q%3d%3d%3d%3d"
+"apply": "https://bestbuycanadaorganic.broadbeanapply.com/Job/605137079?etd=MUVP6CXQ22IN42WS2HYKBZMWSO3PKC4AJV4YFCM2CEDOEZFWP6SY5EXDKSUQ4QVYJL4VIYF3DNVD3I6IMII67ZTJWYSFZH3HBMEZZB5DPFPVJDC5W35A%3d%3d%3d%3d"
 },
 {
 "title": "Project Controls Engineer - Data Centers",
@@ -6132,6 +6166,169 @@
 "location": "Calgary, Alberta, Canada (remote)",
 "posted": "2026-12-01",
 "link": "https://www.linkedin.com/jobs/view/4496545456",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT SPECIALIST (Straight Afternoons)",
+"company": "Voltava",
+"location": "Oshawa, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=7a753121b170b62c",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.dayforcehcm.com/en-US/androidind/ANDROIDIND/jobs/26692"
+},
+{
+"title": "Analyste de Données Data Analyst",
+"company": "Intrado",
+"location": "Saint-Laurent, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=fdf1d422ccef23ef",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://careers.intrado.com/careers-home/jobs/4695?lang=en-us&previousLocale=en-US",
+"french": true
+},
+{
+"title": "Développeur / Ingénieur IA générative – Agents IA",
+"company": "Xideral",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=e65c3012285511fe",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://xideral.recruiterbox.com/jobs/fk0zagf?fjb_hash=ezLpq610"
+},
+{
+"title": "Data Analytics Development Student",
+"company": "Bruce Power",
+"location": "Tiverton, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=1f179206c1aa89f3",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://brucepower.wd3.myworkdayjobs.com/en-US/BrucePower/job/Bruce-Power/Data-Analytics-Development-Student_10014343"
+},
+{
+"title": "Information Technology Development Student",
+"company": "Bruce Power",
+"location": "Tiverton, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=2b3555b439596c17",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://brucepower.wd3.myworkdayjobs.com/en-US/BrucePower/job/Bruce-Power/Information-Technology-Development-Student_10014329"
+},
+{
+"title": "Field Service Technician",
+"company": "MasonLift Ltd",
+"location": "Surrey, BC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=461d56344f0c5d6f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.dayforcehcm.com/en-US/liftow/MasonLift/jobs/2045"
+},
+{
+"title": "ServiceNow Developer",
+"company": "The Amatriot Group",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=78bcd1af530aca02",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://apply.clearcompany.com/amatriot?jobId=4e1209a1-000e-9197-cb70-b0244b7d7879&source=JB-1014"
+},
+{
+"title": "Customer Solutions Representative",
+"company": "HP",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=073cba3fdf83bdc4",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Rio-Rancho-New-Mexico-United-States-of-America/Customer-Solutions-Representative_3171117-1"
+},
+{
+"title": "AV Systems Specialist, Information Technologies",
+"company": "University of Calgary",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=0157356a0c430727",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.ucalgary.ca/jobs/18532980-av-systems-specialist-information-technologies?tm_job=39277-1A&tm_event=view&tm_company=1828"
+},
+{
+"title": "Automation Engineering Specialist",
+"company": "UPS",
+"location": "Caledon, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=a804a8815e5b7bf9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.jobs-ups.com/ca/en/job/UPBUPSGLOBALR26042601EXTERNALENCA/Automation-Engineering-Specialist?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Surgical Technology Associate",
+"company": "Tribe Medical Group",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=d7c18e1eac4e562e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6916dad2-c6c2-4492-b8d8-36dfa04cb163&ccId=9201231959161_3&jobId=590438&jwId=9201231959161_1&source=IN&lang=en_CA"
+},
+{
+"title": "Quality Assurance Advisor",
+"company": "Desjardins",
+"location": "Lévis, Quebec, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4494587790",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien(ne) informatique",
+"company": "Mino Obigiwasin Services Enfance & Famille Anicinape",
+"location": "Val-d’Or, Quebec, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496254324",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Developer",
+"company": "Magpie Health Analytics",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=926b38cf7b3cb28d",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://magpie-health-analytics.breezy.hr/p/8fd2e25133cf-salesforce-developer?source=indeed"
+},
+{
+"title": "Quality Assurance Advisor",
+"company": "Desjardins",
+"location": "Montréal-Ouest, Quebec, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4494592539",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -9445,7 +9642,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2532&BRID=1353935&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2532&BRID=1353928&sbdid=936&lang=2"
 },
 {
 "title": "Five9 System Integrator",
@@ -9601,7 +9798,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2683&BRID=1353903&sbdid=936&lang=2",
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2683&BRID=1353894&sbdid=936&lang=2",
 "french": true
 },
 {
@@ -13326,7 +13523,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2698&BRID=1354057&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2698&BRID=1354067&sbdid=936&lang=2"
 },
 {
 "title": "Programmer Analyst I, Remote- US",
@@ -13970,7 +14167,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01887345&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01887345%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3Daa9526a6-eceb-11f1-a60a-ab8db3a6325e%26rx_job%3D01887345%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261201T220406Z%26rx_vp%3Dcpc",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3426&rx_jobId=01887345&rx_url=https%3A%2F%2Fcareers.rtx.com%2Fglobal%2Fen%2Fjob%2F01887345%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122223%26rx_id%3Daa9526a6-eceb-11f1-a60a-ab8db3a6325e%26rx_job%3D01887345%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261202T020409Z%26rx_vp%3Dcpc",
 "french": true
 },
 {
@@ -14323,7 +14520,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3394&rx_jobId=26021538&rx_url=https%3A%2F%2Fjobs.bswhealth.com%2Fus%2Fen%2Fjob%2F26021538%2FData-Scientist-2%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D119123%26rx_id%3Dad195610-ed1d-11f1-84d1-c965be5b5756%26rx_job%3D26021538%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261202T000409Z%26rx_vp%3Dcpc"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3394&rx_jobId=26021538&rx_url=https%3A%2F%2Fjobs.bswhealth.com%2Fus%2Fen%2Fjob%2F26021538%2FData-Scientist-2%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D119123%26rx_id%3Dad195610-ed1d-11f1-84d1-c965be5b5756%26rx_job%3D26021538%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261202T020417Z%26rx_vp%3Dcpc"
 },
 {
 "title": "Technical Field Representative",
@@ -18657,6 +18854,46 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-11-30",
 "link": "https://www.linkedin.com/jobs/view/4496538231",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Performance Test Engineer (LoadRunner)",
+"company": "K&K Global Talent Solutions INC.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496510747",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller ou conseillère, Assurance qualité-FR",
+"company": "Desjardins",
+"location": "Lévis, Quebec, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496243260",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ATE / Test Automation Software Engineer",
+"company": "Actalent",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496537037",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Specialist I (Technical Quality)",
+"company": "Gilead Sciences",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496228902",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
