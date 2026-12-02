@@ -1,38 +1,16 @@
 {
-"updated": "2026-12-02T02:06:01+00:00",
+"updated": "2026-12-02T02:16:01+00:00",
 "jobs": [
 {
-"title": "Full Stack Developer",
-"company": "",
-"location": "Remote · United States",
+"title": "Computer Science Teacher",
+"company": "ForBest Academy",
+"location": "Vancouver, BC, CA",
 "posted": "2026-12-02",
-"link": "https://www.indeed.com/viewjob?jk=da625bc8f8279ba1",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/full-stack-developer-da625bc8f8279ba1"
-},
-{
-"title": "Production Support",
-"company": "WYLD",
-"location": "Pitt Meadows, BC, CA",
-"posted": "2026-12-02",
-"link": "https://ca.indeed.com/viewjob?jk=de1ffd546efd83b4",
+"link": "https://ca.indeed.com/viewjob?jk=02f539c8e181895a",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://wyld.pinpointhq.com/postings/7377db85-899c-44da-b121-794f0e3de808?utm_medium=job_board&utm_source=indeed"
-},
-{
-"title": "Associate Business Systems Analyst, Summer 2027",
-"company": "Klick Health",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-02",
-"link": "https://ca.indeed.com/viewjob?jk=8906ed7926b78653",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://jobs.smartrecruiters.com/Klick1/744000164670558-associate-business-systems-analyst-summer-2027"
+"apply": "http://ca.indeed.com/job/computer-science-teacher-02f539c8e181895a"
 },
 {
 "title": "Associate Data Solutions Consultant, Summer 2027",
@@ -46,15 +24,87 @@
 "apply": "https://jobs.smartrecruiters.com/Klick1/744000164670508-associate-data-solutions-consultant-summer-2027"
 },
 {
-"title": "Computer Science Teacher",
-"company": "ForBest Academy",
-"location": "Vancouver, BC, CA",
+"title": "Associate Business Systems Analyst, Summer 2027",
+"company": "Klick Health",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-02",
-"link": "https://ca.indeed.com/viewjob?jk=02f539c8e181895a",
+"link": "https://ca.indeed.com/viewjob?jk=8906ed7926b78653",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/computer-science-teacher-02f539c8e181895a"
+"apply": "https://jobs.smartrecruiters.com/Klick1/744000164670558-associate-business-systems-analyst-summer-2027"
+},
+{
+"title": "Production Support",
+"company": "WYLD",
+"location": "Pitt Meadows, BC, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=de1ffd546efd83b4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://wyld.pinpointhq.com/postings/7377db85-899c-44da-b121-794f0e3de808?utm_medium=job_board&utm_source=indeed"
+},
+{
+"title": "Full Stack Developer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=da625bc8f8279ba1",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/full-stack-developer-da625bc8f8279ba1"
+},
+{
+"title": "Security Operations Analyst",
+"company": "Cerebras",
+"location": "Remote · United States",
+"posted": "2026-12-02T02:06:23.595+00:00",
+"link": "https://jobs.ashbyhq.com/cerebras/197ab2bf-2079-4487-aacb-9ebca2848318",
+"source": "Cerebras careers",
+"country": "US",
+"years": null
+},
+{
+"title": "Student Intern, Human Resources Information Systems (HRIS)",
+"company": "Celestica",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-02T02:01:00+00:00",
+"link": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Human-Resources-Information-Systems-%28HRIS%29-ON/1454028033/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Celestica careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Total Wealth Planning Associate, National Support - Toronto, ON",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA, M5H 4A9",
+"posted": "2026-12-02T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-Total-Wealth-Planning-Associate%2C-National-Support-Toronto%2C-ON-ON-M5H-4A9/607704017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist, Software Engineering (SDET)",
+"company": "CMHC",
+"location": "Ottawa",
+"posted": "2026-12-02T02:00:00+00:00",
+"link": "https://careers.cmhc-schl.gc.ca/job/Ottawa-Specialist%2C-Software-Engineering-%28SDET%29/606746617/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "CMHC careers",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Spécialiste, ingénierie logicielle (SDET)",
+"company": "CMHC",
+"location": "Ottawa",
+"posted": "2026-12-02T02:00:00+00:00",
+"link": "https://careers.cmhc-schl.gc.ca/job/Ottawa-Sp%C3%A9cialiste%2C-ing%C3%A9nierie-logicielle-%28SDET%29/606746717/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "CMHC careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Software Engineer I, Fullstack (Disputes Platform)",
