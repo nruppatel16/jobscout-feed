@@ -1,94 +1,27 @@
 {
-"updated": "2026-12-02T04:15:08+00:00",
+"updated": "2026-12-02T04:25:07+00:00",
 "jobs": [
 {
-"title": "Software Engineer",
-"company": "denexus",
-"location": "Remote · United States",
+"title": "System Administrator (Remote Contract)",
+"company": "REDDSOL CONSULTANCY SERVICES",
+"location": "Remote, CA",
 "posted": "2026-12-02",
-"link": "https://www.indeed.com/viewjob?jk=04c57356e53903a3",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/software-engineer-04c57356e53903a3"
-},
-{
-"title": "Software Engineer II, Fullstack (Zero to One Labs)",
-"company": "Affirm",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-02",
-"link": "https://ca.indeed.com/viewjob?jk=6928969c1c754ff3",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://grnh.se/64o7fn123us"
-},
-{
-"title": "Computer Science Teacher",
-"company": "ForBest Academy",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-02",
-"link": "https://ca.indeed.com/viewjob?jk=02f539c8e181895a",
+"link": "https://ca.indeed.com/viewjob?jk=333cf1c93bfebc8b",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/computer-science-teacher-02f539c8e181895a"
+"apply": "http://ca.indeed.com/job/system-administrator-remote-contract-333cf1c93bfebc8b"
 },
 {
-"title": "Associate Data Solutions Consultant, Summer 2027",
-"company": "Klick Health",
-"location": "Toronto, ON, CA",
+"title": "Battery Data Scientist - Diagnostics and Prognostics",
+"company": "Moment Energy",
+"location": "Surrey, BC, CA",
 "posted": "2026-12-02",
-"link": "https://ca.indeed.com/viewjob?jk=87fe4a6674da06ac",
+"link": "https://ca.indeed.com/viewjob?jk=f9712828aa6ff3d6",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "https://jobs.smartrecruiters.com/Klick1/744000164670508-associate-data-solutions-consultant-summer-2027"
-},
-{
-"title": "Associate Business Systems Analyst, Summer 2027",
-"company": "Klick Health",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-02",
-"link": "https://ca.indeed.com/viewjob?jk=8906ed7926b78653",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://jobs.smartrecruiters.com/Klick1/744000164670558-associate-business-systems-analyst-summer-2027"
-},
-{
-"title": "Production Support",
-"company": "WYLD",
-"location": "Pitt Meadows, BC, CA",
-"posted": "2026-12-02",
-"link": "https://ca.indeed.com/viewjob?jk=de1ffd546efd83b4",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://wyld.pinpointhq.com/postings/7377db85-899c-44da-b121-794f0e3de808?utm_medium=job_board&utm_source=indeed"
-},
-{
-"title": "Full Stack Developer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-02",
-"link": "https://www.indeed.com/viewjob?jk=da625bc8f8279ba1",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/full-stack-developer-da625bc8f8279ba1"
-},
-{
-"title": "IT Field Engineer Level 2 or 3 (Saskatoon)",
-"company": "Global IT Star Consulting Corp",
-"location": "Saskatoon, SK, CA",
-"posted": "2026-12-02",
-"link": "https://ca.indeed.com/viewjob?jk=4974e0a8cce527ee",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/it-field-engineer-level-2-or-3-saskatoon-4974e0a8cce527ee",
-"part_time": true
+"years": 3,
+"apply": "https://grnh.se/7z31e82m9us"
 },
 {
 "title": "Property Management software Specialist",
@@ -103,15 +36,93 @@
 "part_time": true
 },
 {
-"title": "Battery Data Scientist - Diagnostics and Prognostics",
-"company": "Moment Energy",
-"location": "Surrey, BC, CA",
+"title": "IT Field Engineer Level 2 or 3 (Saskatoon)",
+"company": "Global IT Star Consulting Corp",
+"location": "Saskatoon, SK, CA",
 "posted": "2026-12-02",
-"link": "https://ca.indeed.com/viewjob?jk=f9712828aa6ff3d6",
+"link": "https://ca.indeed.com/viewjob?jk=4974e0a8cce527ee",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "https://grnh.se/7z31e82m9us"
+"years": 2,
+"apply": "http://ca.indeed.com/job/it-field-engineer-level-2-or-3-saskatoon-4974e0a8cce527ee",
+"part_time": true
+},
+{
+"title": "Full Stack Developer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=da625bc8f8279ba1",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/full-stack-developer-da625bc8f8279ba1"
+},
+{
+"title": "Production Support",
+"company": "WYLD",
+"location": "Pitt Meadows, BC, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=de1ffd546efd83b4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://wyld.pinpointhq.com/postings/7377db85-899c-44da-b121-794f0e3de808?utm_medium=job_board&utm_source=indeed"
+},
+{
+"title": "Associate Business Systems Analyst, Summer 2027",
+"company": "Klick Health",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=8906ed7926b78653",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.smartrecruiters.com/Klick1/744000164670558-associate-business-systems-analyst-summer-2027"
+},
+{
+"title": "Associate Data Solutions Consultant, Summer 2027",
+"company": "Klick Health",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=87fe4a6674da06ac",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.smartrecruiters.com/Klick1/744000164670508-associate-data-solutions-consultant-summer-2027"
+},
+{
+"title": "Computer Science Teacher",
+"company": "ForBest Academy",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=02f539c8e181895a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/computer-science-teacher-02f539c8e181895a"
+},
+{
+"title": "Software Engineer II, Fullstack (Zero to One Labs)",
+"company": "Affirm",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=6928969c1c754ff3",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://grnh.se/64o7fn123us"
+},
+{
+"title": "Software Engineer",
+"company": "denexus",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=04c57356e53903a3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/software-engineer-04c57356e53903a3"
 },
 {
 "title": "Security Operations Analyst",
@@ -5817,7 +5828,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://bestbuycanadaorganic.broadbeanapply.com/Job/605137079?etd=MUVP6CXQ22IN42WS2HYKBZMWSO3PKC4AJV4YFCM2CEDOEZFWP6SY5EXDKSUQ4QVYJL4VIYF3DNVD3I6IMII67ZTJWYSFZH3HBMEZZB7HB4J32FGW6CQA%3d%3d%3d%3d"
+"apply": "https://bestbuycanadaorganic.broadbeanapply.com/Job/605137079?etd=MUVP6CXQ22IN42WS2HYKBZMWSO3PKC4AJV4YFCM2CEDOEZFWP6SY5EXDKSUQ4QVYJL4VIYF3DNVD3I6IMII67ZTJWYSFZH3HBMEZZB5WGHWJWHSJV56Q%3d%3d%3d%3d"
 },
 {
 "title": "Project Controls Engineer - Data Centers",
@@ -6717,6 +6728,101 @@
 "posted": "2026-12-01",
 "link": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/Vancouver-British-Columbia-Canada/ASIC-Development-Technical-Leader_2030952-1",
 "source": "Cisco careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Platform Engineer - Sales and Incentive Applications",
+"company": "Four Seasons",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=3a6dcc72d0b71fe6",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.fourseasons.com/us/en/job/REQ10399794"
+},
+{
+"title": "AI & Technology Co-op",
+"company": "ARYZE Development and Construction Services",
+"location": "Victoria, BC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=6267d5f4fa3ebd87",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.risepeople.com/aryze-developments-inc/en/18132"
+},
+{
+"title": "Service Desk Associate Part Time - BOLTON",
+"company": "Home Depot Canada",
+"location": "Bolton, ON, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=2576727067248d40",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.homedepot.ca/job-view-id/2115821?utm_campaign=Indeed.ca",
+"part_time": true
+},
+{
+"title": "Full stack developer",
+"company": "Automotiv",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-01",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50843696",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI/ML Engineer",
+"company": "Commence",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=64bb767db570e124",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702151/Commence/AIML-Engineer?source=Indeed_Feed"
+},
+{
+"title": "SAP PI/PO Consultant",
+"company": "Pandit View Software LLC",
+"location": "",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496563827",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Client Enablement Specialist (Tier 2)",
+"company": "Diversys Software, Inc.",
+"location": "Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496560645",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Applications Analyst (Permanent/Full-Time)",
+"company": "CoreFactor",
+"location": "Burlington, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496580077",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Geotechnical Data Specialist",
+"company": "AtkinsRéalis",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496568800",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
@@ -14867,7 +14973,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3394&rx_jobId=26021538&rx_url=https%3A%2F%2Fjobs.bswhealth.com%2Fus%2Fen%2Fjob%2F26021538%2FData-Scientist-2%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D119123%26rx_id%3Dad195610-ed1d-11f1-84d1-c965be5b5756%26rx_job%3D26021538%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261202T020417Z%26rx_vp%3Dcpc"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3394&rx_jobId=26021538&rx_url=https%3A%2F%2Fjobs.bswhealth.com%2Fus%2Fen%2Fjob%2F26021538%2FData-Scientist-2%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D119123%26rx_id%3Dad195610-ed1d-11f1-84d1-c965be5b5756%26rx_job%3D26021538%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261202T040407Z%26rx_vp%3Dcpc"
 },
 {
 "title": "Technical Field Representative",
@@ -19301,6 +19407,26 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-11-30",
 "link": "https://www.linkedin.com/jobs/view/4496219962",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Backend Engineer, Abuse Engineering",
+"company": "GitLab",
+"location": "",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496394837",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automation Integration Specialist - Junior",
+"company": "Powerhouse Controls Ltd",
+"location": "Cambridge, Ontario, Canada",
+"posted": "2026-11-30",
+"link": "https://www.linkedin.com/jobs/view/4496229836",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
