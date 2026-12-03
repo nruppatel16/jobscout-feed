@@ -1,15 +1,115 @@
 {
-"updated": "2026-12-03T04:48:21+00:00",
+"updated": "2026-12-03T04:58:20+00:00",
 "jobs": [
 {
-"title": "Software Developer",
-"company": "NAV CANADA",
-"location": "Ottawa",
+"title": "Technical Writer",
+"company": "Team Consulting Inc.",
+"location": "Remote · United States",
 "posted": "2026-12-03",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8508",
-"source": "NAV CANADA careers",
+"link": "https://www.indeed.com/viewjob?jk=8887101d06a78466",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/technical-writer-8887101d06a78466"
+},
+{
+"title": "IT Support Specialist II",
+"company": "COG Research Foundation, LLC",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=b234572765be4884",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://grnh.se/ou6p13qa9us"
+},
+{
+"title": "Data Engineer",
+"company": "Enpira",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=d4c526693b308f7f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-engineer-d4c526693b308f7f"
+},
+{
+"title": "Platform Infrastructure Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=579c207cfd0427bf",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/platform-infrastructure-engineer-579c207cfd0427bf"
+},
+{
+"title": "Sales Administrator",
+"company": "Air Electro, Inc",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=8ee1e8c10d984506",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/sales-administrator-8ee1e8c10d984506"
+},
+{
+"title": "EHR Automation and Telehealth Administrator",
+"company": "Salud Family Health",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=647e146e6977777d",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164918008-ehr-automation-and-telehealth-administrator"
+},
+{
+"title": "IT Business Specialist",
+"company": "Trillium Health Resources",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=3e1a22cb038e9a3a",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=86242cb5-2fdf-4468-b205-d8aef6aa10d5&ccId=19000101_000001&jobId=595892&source=IN&lang=en_US"
+},
+{
+"title": "E-commerce Website Operations Specialist (Shopify / WooCommerce)",
+"company": "Worthpath Human Resources Inc.",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=b279262ba3b8cfd4",
+"source": "Indeed",
 "country": "CA",
-"years": null
+"years": 1,
+"apply": "http://ca.indeed.com/job/e-commerce-website-operations-specialist-shopify-woocommerce-b279262ba3b8cfd4"
+},
+{
+"title": "Access Control System Technician",
+"company": "Kraken Security Ltd.",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=1b5afee4e6719567",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/access-control-system-technician-1b5afee4e6719567"
+},
+{
+"title": "Penetration Tester",
+"company": "Zero Day Security",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=6869f09481f939f2",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/penetration-tester-6869f09481f939f2"
 },
 {
 "title": "Developer for Website Integrations & App Build (Squarespace, GoHighLevel)",
@@ -24,103 +124,14 @@
 "part_time": true
 },
 {
-"title": "Penetration Tester",
-"company": "Zero Day Security",
-"location": "Toronto, ON, CA (remote)",
+"title": "Software Developer",
+"company": "NAV CANADA",
+"location": "Ottawa",
 "posted": "2026-12-03",
-"link": "https://ca.indeed.com/viewjob?jk=6869f09481f939f2",
-"source": "Indeed",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8508",
+"source": "NAV CANADA careers",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/penetration-tester-6869f09481f939f2"
-},
-{
-"title": "Access Control System Technician",
-"company": "Kraken Security Ltd.",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-03",
-"link": "https://ca.indeed.com/viewjob?jk=1b5afee4e6719567",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/access-control-system-technician-1b5afee4e6719567"
-},
-{
-"title": "E-commerce Website Operations Specialist (Shopify / WooCommerce)",
-"company": "Worthpath Human Resources Inc.",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-03",
-"link": "https://ca.indeed.com/viewjob?jk=b279262ba3b8cfd4",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/e-commerce-website-operations-specialist-shopify-woocommerce-b279262ba3b8cfd4"
-},
-{
-"title": "IT Business Specialist",
-"company": "Trillium Health Resources",
-"location": "Remote · United States",
-"posted": "2026-12-03",
-"link": "https://www.indeed.com/viewjob?jk=3e1a22cb038e9a3a",
-"source": "Indeed",
-"country": "US",
-"years": 4,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=86242cb5-2fdf-4468-b205-d8aef6aa10d5&ccId=19000101_000001&jobId=595892&source=IN&lang=en_US"
-},
-{
-"title": "EHR Automation and Telehealth Administrator",
-"company": "Salud Family Health",
-"location": "Remote · United States",
-"posted": "2026-12-03",
-"link": "https://www.indeed.com/viewjob?jk=647e146e6977777d",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164918008-ehr-automation-and-telehealth-administrator"
-},
-{
-"title": "Sales Administrator",
-"company": "Air Electro, Inc",
-"location": "Remote · United States",
-"posted": "2026-12-03",
-"link": "https://www.indeed.com/viewjob?jk=8ee1e8c10d984506",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "http://www.indeed.com/job/sales-administrator-8ee1e8c10d984506"
-},
-{
-"title": "Platform Infrastructure Engineer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-03",
-"link": "https://www.indeed.com/viewjob?jk=579c207cfd0427bf",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/platform-infrastructure-engineer-579c207cfd0427bf"
-},
-{
-"title": "Data Engineer",
-"company": "Enpira",
-"location": "Remote · United States",
-"posted": "2026-12-03",
-"link": "https://www.indeed.com/viewjob?jk=d4c526693b308f7f",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-engineer-d4c526693b308f7f"
-},
-{
-"title": "IT Support Specialist II",
-"company": "COG Research Foundation, LLC",
-"location": "Remote · United States",
-"posted": "2026-12-03",
-"link": "https://www.indeed.com/viewjob?jk=b234572765be4884",
-"source": "Indeed",
-"country": "US",
-"years": 4,
-"apply": "https://grnh.se/ou6p13qa9us"
+"years": null
 },
 {
 "title": "Solutions Engineer",
@@ -6286,8 +6297,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855392",
 "source": "Job Bank",
 "country": "CA",
-"years": 1,
-"part_time": true
+"years": 1
 },
 {
 "title": "Information technology (IT) analyst",
@@ -6297,8 +6307,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855316",
 "source": "Job Bank",
 "country": "CA",
-"years": 5,
-"french": true
+"years": 5
 },
 {
 "title": "Information technology (IT) analyst",
@@ -6319,8 +6328,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50855279",
 "source": "Job Bank",
 "country": "CA",
-"years": 5,
-"french": true
+"years": 5
 },
 {
 "title": "Software developer",
@@ -6490,6 +6498,144 @@
 "source": "Medtronic careers",
 "country": "CA",
 "years": 0
+},
+{
+"title": "Install / Projects Administrator",
+"company": "Mr. Rooter Plumbing of Calgary",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=5ab9c775dddad6cc",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/install-projects-administrator-5ab9c775dddad6cc"
+},
+{
+"title": "Full Stack Developer",
+"company": "teleion",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=8c28494ab6aad200",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4704934/Teleion-Inc/Full-Stack-Developer?source=Indeed_Feed"
+},
+{
+"title": "Physical Scientist (EDGE)",
+"company": "US Geological Survey",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=dfd0b6c3895a1116",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.usajobs.gov:443/job/894934500"
+},
+{
+"title": "Applications Support Analyst",
+"company": "Thomson Reuters",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=330a051b4fe6cde7",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-Frisco-Texas/Applications-Support-Analyst_JREQ205393"
+},
+{
+"title": "Software Engineer I - Development and Quality Engineering",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4497243669",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Developer (SiteTracker)",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=c1fe70a6d18cd1fe",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4705606/Tillman-FiberCo/Salesforce-Developer-SiteTracker?source=Indeed_Feed"
+},
+{
+"title": "Electronic Data Processing",
+"company": "State of Delaware",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=2c20594acc21078e",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://www.jobapscloud.com/DE/sup/bulpreview.asp?b=&R1=120226&R2=MUAD19&R3=150200"
+},
+{
+"title": "SUPERVISORY GENERAL ENGINEER",
+"company": "US Naval Sea Systems Command",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=f66f39f9de62256f",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/894802500"
+},
+{
+"title": "Field Asset Implementation Specialist",
+"company": "Securitas",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=5c8736e42551b144",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://ekaw.fa.us2.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/177807"
+},
+{
+"title": "Scrum Master sénior",
+"company": "COFOMO",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4497262396",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scrum Master - Gestionnaire de livraison agile (Contractuel)",
+"company": "Uzinakod",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4497255669",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application Support Specialist – Intermediate",
+"company": "Joblinxsapp",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4496951695",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI & Analytics Engineer",
+"company": "Upbound Group",
+"location": "Field, British Columbia, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4495132488",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Technical Localization Specialist",
@@ -8099,7 +8245,7 @@
 "link": "https://www.indeed.com/viewjob?jk=8843d44538a3eea8",
 "source": "Indeed",
 "country": "US",
-"years": null,
+"years": 1,
 "apply": "https://www.usajobs.gov:443/job/894273600"
 },
 {
@@ -19255,6 +19401,59 @@
 "location": "Terrebonne, Quebec, Canada",
 "posted": "2026-12-01",
 "link": "https://www.linkedin.com/jobs/view/4494897134",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Pre-Sales Transfer Agent (SQA011827)",
+"company": "SelectQuote",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=bed1857cf5679ab8",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.selectquote.com/jobs/7854/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "OT Site Security Analyst",
+"company": "Cognizant",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=fae18b8baebc736d",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.cognizant.com/global-en/jobs/00071371401/ot-site-security-analyst/"
+},
+{
+"title": "Draft Service Technician",
+"company": "Breakthru Beverage Group",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=1e1eaf24f42f3937",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://breakthru.wd5.myworkdayjobs.com/BBG-US/job/Las-Vegas-NV-USA/Draft-Service-Technician_R0044729-1"
+},
+{
+"title": "Scrum Master",
+"company": "Air Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4495101508",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Workday FIN & Reporting Consultant",
+"company": "J&M Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4497200096",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -32313,6 +32512,17 @@
 "apply": "https://jobs.hydroone.com/job/Rexdale-ITMC-Telecommunications-EngOff-ON/1291812147/"
 },
 {
+"title": "Transportation Technician 12 (National Bridge Inventory Specialist)",
+"company": "State of Michigan",
+"location": "Remote · United States",
+"posted": "2026-11-30",
+"link": "https://www.indeed.com/viewjob?jk=fc531a35bd1829c1",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://www.governmentjobs.com/careers/michigan/jobs/5560177/transportation-technician-12-national-bridge-inventory-specialist"
+},
+{
 "title": "Integration Reliability Engineer, Payment Intelligence",
 "company": "Stripe",
 "location": "Toronto",
@@ -32341,16 +32551,6 @@
 "source": "Ubisoft careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "Security Software Engineer, Detection & Response",
-"company": "Vercel",
-"location": "Remote · United States",
-"posted": "2026-11-30T00:05:39-05:00",
-"link": "https://job-boards.greenhouse.io/vercel/jobs/6273062004",
-"source": "Vercel careers",
-"country": "US",
-"years": 4
 }
 ]
 }
