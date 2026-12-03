@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03T21:52:10+00:00",
+"updated": "2026-12-03T22:02:10+00:00",
 "jobs": [
 {
 "title": "AI Deployment Strategist",
@@ -3617,7 +3617,7 @@
 "apply": "https://jobs.smartrecruiters.com/Ubisoft2/744000165130448-r-d-developer-rendering-la-forge"
 },
 {
-"title": "Training and Data Analyst, (Term), Qualico",
+"title": "Training and Data Analyst, (Term)",
 "company": "Qualico",
 "location": "Edmonton, AB, CA",
 "posted": "2026-12-03",
@@ -3950,6 +3950,213 @@
 "apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=578956&source=IN&lang=en_US"
 },
 {
+"title": "Développeur de logiciels, professionnel I/ Software Engineer, Professional I",
+"company": "Zebra Technologies",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=2b51437f40d906cc",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Montreal-Canada/Dveloppeur-de-logiciels--professionnel-I--Software-Engineer--Professional-I_JR104225",
+"french": true
+},
+{
+"title": "PHP JavaScript Developer",
+"company": "Compugen Inc",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=60a0ac32db8d8171",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://compugen-pc.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN10269&portal=ITR"
+},
+{
+"title": "iOS Mobile Developer - VAZA (Consumer Platform)",
+"company": "Vaza",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=a0dbaaa4e945e707",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/ios-mobile-developer-vaza-consumer-platform-a0dbaaa4e945e707"
+},
+{
+"title": "Network and Security Analyst",
+"company": "Digital Commerce Bank",
+"location": "Calgary, AB, CA (remote)",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=0733d29deffb6898",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/network-and-security-analyst-0733d29deffb6898"
+},
+{
+"title": "Technicien soutien informatique niveau intermédiaire à Québec",
+"company": "Compugen Inc",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=8c90e4e307fae50d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://compugen-pc.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN10268&portal=ITR"
+},
+{
+"title": "Technology Coordinator",
+"company": "York University",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=0671e22bc38cb175",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://jobs-ca.technomedia.com/yorkuniversity/?_4x1F8B08000000000000FF6DCF3D0F83201006E07FC3688EF3A3656068441BE7C6D9A860835520A049FDF7358DED646E7DEE7DEF9C7595E440AC97CA734AFA769A945F572D797AC992188035C8601FC486D6346D80620624BCD47657466CE6D4FD99F50B17C52327A7916913D73439ACF3B65721548B9AB9DBF7DA291A6DE76C58B47946234520DEB6D2AC73B79F7AD68A4792367AA9EB4A9CA25F5D78F7DC0E83F25A7EBFE18C25B0E33CBF31CCB2A21450A48CDE4A8A25A2C0EB07653DA50F2B010000&offerid=15075"
+},
+{
+"title": "Software quality assurance (QA) analyst",
+"company": "MUTEX TECHSOLUTIONS CORPORATION",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50860301",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Client Support Representative I (Product Support Representative I) - REMOTE",
+"company": "Net Health",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=7b5b4a6634e791a5",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://recruiting.ultipro.com/NET1005/JobBoard/b22acd37-08dd-cbc0-295a-dc154ea3fb93/OpportunityDetail?opportunityId=d6a1705a-d58b-4189-8a03-0ed74e60ab67&postingId=2596e067-0cf7-4e87-a001-dc1a95d10d44"
+},
+{
+"title": "Administrateur système et Réseau TI/TO",
+"company": "",
+"location": "Saint-jean-baptiste, QC, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=4e2a608fb4667b6d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/administrateur-syst%C3%A8me-et-r%C3%A9seau-ti-4e2a608fb4667b6d"
+},
+{
+"title": "Mgr Mobile Development",
+"company": "Thryv",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=4daf1ccf47823752",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://recruiting2.ultipro.com/SUP1002SPRM/JobBoard/d7242952-1f26-44c3-bd0e-5dda7e739f73/OpportunityDetail?opportunityId=f01efc4d-e8b8-44e0-85d5-8d0c5f30b25e&postingId=c775724f-d3c0-4e25-8f1c-e074c8375b9a"
+},
+{
+"title": "Client Success Coach",
+"company": "LoLo",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=49cf43659180b003",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/client-success-coach-49cf43659180b003"
+},
+{
+"title": "Remote Medical Doctors – AI Training Projects (Pathologists, Clinical Pathologists or Endoscopy)",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=1fd0520581394369",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/remote-medical-doctors-ai-training-projects-pathologists-clinical-pathologists-or-endoscopy-1fd0520581394369"
+},
+{
+"title": "Salesforce Account Executive",
+"company": "Fast Slow Motion",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=96d334ec2b19ada9",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.fastslowmotion.com/salesforce-account-executive/"
+},
+{
+"title": "Associate, Technology & Operations Business Management, Strategy & Operating Office",
+"company": "CPP Investments | Investissements RPC",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=da6ac85e5627e8c7",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://cppib.wd10.myworkdayjobs.com/en-US/cppinvestments/job/Toronto/Associate--Technology---Operations-Business-Management--Strategy---Operating-Office_JR00975"
+},
+{
+"title": "IT Help Desk Support - Bilingual",
+"company": "YM Inc",
+"location": "Mont-royal, QC, CA (remote)",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=f1dc519e9cf758a0",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/it-help-desk-support-bilingual-f1dc519e9cf758a0",
+"french": true
+},
+{
+"title": "Project Administrator",
+"company": "Equinox Engineering",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=98bc760b9f6acdb3",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.equinox-eng.com/postings/c67ca5c2-1506-464d-b8b5-13eb07e0d262?utm_medium=job_board&utm_source=indeed"
+},
+{
+"title": "Regional administrator, social services",
+"company": "The Métis Nation of Ontario",
+"location": "Atikokan, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50860296",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Information technology (IT) support technician",
+"company": "Conifex Mackenzie Forest Products Inc",
+"location": "Prince George, British Columbia, Canada",
+"posted": "2026-12-03",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50860263",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business data analyst",
+"company": "Prime Floor Distribution Inc",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-03",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50860597",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
 "title": "Esports Web Developer - Rainbow Six Siege",
 "company": "Ubisoft",
 "location": "Montreal, QC, Canada",
@@ -4227,6 +4434,16 @@
 "country": "CA",
 "years": null,
 "french": true
+},
+{
+"title": "Architecte de solutions clients (sécurité d'entreprise, secteur commercial)",
+"company": "TELUS",
+"location": "Montréal, QC, CA, H3B 1S6",
+"posted": "2026-12-03T00:00:00+00:00",
+"link": "https://careers.telus.com/job/Montr%C3%A9al-Architecte-de-solutions-clients-%28s%C3%A9curit%C3%A9-d'entreprise%2C-secteur-commercial%29-QC-H3B-1S6/608677017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "TELUS careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Forward Deployed Engineer (FDE) - AI Infra - SF",
@@ -8229,7 +8446,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://jobs-ca.technomedia.com/yorkuniversity/?_4x1F8B08000000000000FF6D8FBD0EC2201845DF86D1F0F16719181A694C67C3DCD482066D81409BD8B7B731EAD4FDDC7BEE4D31B5566114B37559011AFA71747959BC55FCC889E4987644622129810E0CF00E03111895A75BCF2EE835EC727F2CE659E9E67242BB95ACA306D8974D390EAE947676934A5BAE1F0F8F784DB1CC3EDC0F0F2018E5D8DBB04CD76DEA9E957C9B7CF0B331ADDE857EBAF21A54BCDD5CF6F6F3463594D5B5A834D315085C03E54C33D044322EB914F40DCFC860532B010000&offerid=15072"
+"apply": "https://jobs-ca.technomedia.com/yorkuniversity/?_4x1F8B08000000000000FF6DCF3D0F83201006E07FC3688EF3A3656068441BE7C6D9A860835520A049FDF7358DED646E7DEE7DEF9C7595E440AC97CA734AFA769A945F572D797AC992188035C8601FC486D6346D80620624BCD47657466CE6D4FD99F50B17C52327A7916913D73439ACF3B65721548B9AB9DBF7DA291A6DE76C58B47946234520DEB6D2AC73B79F7AD68A4792367AA9EB4A9CA25F5D78F7DC0E83F25A7EBFE18C25B0E33CBF31CCB2A21450A48CDE4A8A25A2C0EB07653DA50F2B010000&offerid=15072"
 },
 {
 "title": "Systems Analyst II - EDI/Edifecs",
@@ -10863,7 +11080,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 4,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2617824-OTHLOC-300000649964702&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18535742-sharepoint-web-application-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Da4f2c655-ee8e-11f1-8e0e-cb836abc65a5%26rx_job%3D2617824-OTHLOC-300000649964702%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261203T200402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2617824-OTHLOC-300000649964702"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2617824-OTHLOC-300000649964702&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18535742-sharepoint-web-application-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Da4f2c655-ee8e-11f1-8e0e-cb836abc65a5%26rx_job%3D2617824-OTHLOC-300000649964702%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261203T220403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2617824-OTHLOC-300000649964702"
 },
 {
 "title": "Analyste d’affaires – ERP et solutions applicatives (BSA)",
@@ -15411,6 +15628,67 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-02",
 "link": "https://www.linkedin.com/jobs/view/4497810206",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "STAGE – Site Reliability Engineer (SRE) – AIOps & Intelligence Artificielle",
+"company": "OVHcloud",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4496959527",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Accessible Vehicle Technician",
+"company": "Savaria",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4481771376",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Business Analyst Internship (Knowledge Enablement) – Summer 2027",
+"company": "Jack Henry & Associates",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=e66529871c050254",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.jackhenry.com/job/united-states/technical-business-analyst-internship-knowledge-enablement-summer-2027/42859/104132992640"
+},
+{
+"title": "Customer Success Associate",
+"company": "HighlightTA",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4497819338",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IAM & Backup Analyst",
+"company": "Tundra Technical Solutions",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4496962610",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information Security Specialist – RBAC",
+"company": "Cognizant",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4497822828",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -28716,6 +28994,17 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "L’Architecte Solution",
+"company": "Société Générale",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-01",
+"link": "https://ca.indeed.com/viewjob?jk=98af382f3969e778",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.societegenerale.com/offres-d-emploi/larchitecte-solution-26000E9F-fr"
 },
 {
 "title": "Sound Technician",
