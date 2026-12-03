@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02T23:49:34+00:00",
+"updated": "2026-12-02T23:59:34+00:00",
 "jobs": [
 {
 "title": "IT Business Specialist",
@@ -729,7 +729,7 @@
 "apply": "https://jobs.smartrecruiters.com/Klick1/744000164670508-associate-data-solutions-consultant-summer-2027"
 },
 {
-"title": "Computer Science Teacher",
+"title": "AP Computer Science Teacher",
 "company": "ForBest Academy",
 "location": "Vancouver, BC, CA",
 "posted": "2026-12-02",
@@ -737,7 +737,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/computer-science-teacher-02f539c8e181895a"
+"apply": "http://ca.indeed.com/job/ap-computer-science-teacher-02f539c8e181895a"
 },
 {
 "title": "Software Engineer II, Fullstack (Zero to One Labs)",
@@ -1648,8 +1648,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "http://ca.indeed.com/job/front-desk-administrator-4aef9c6a17633a0d",
-"part_time": true
+"apply": "http://ca.indeed.com/job/front-desk-administrator-4aef9c6a17633a0d"
 },
 {
 "title": "Software Engineer, AI-Native",
@@ -4696,6 +4695,127 @@
 "country": "US",
 "years": 1,
 "apply": "https://zaxbys.wd108.myworkdayjobs.com/Corporate_Careers/job/Atlanta-Georgia-2002-Perimeter-Summit-Blvd/Technical-Support-Agent--Restaurant-Support_JR101478"
+},
+{
+"title": "Help Desk Analyst, Information Technology - Temporary Full-Time",
+"company": "County of Essex",
+"location": "Essex, ON, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=1d827154ee23dff0",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://countyofessex.applytojob.com/apply/luPjLGJnwl/Help-Desk-Analyst-Information-Technology-Temporary-FullTime?source=INDE&~"
+},
+{
+"title": "IT Support",
+"company": "AMJ",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=d03b6888c93739a3",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/it-support-d03b6888c93739a3"
+},
+{
+"title": "Technical Support Technician",
+"company": "University Health Network",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=3b595896545aacff",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://forms.uhn.ca/UHNCareers/Home/Posting/744000164873159"
+},
+{
+"title": "UTP Cable Installer Technician",
+"company": "",
+"location": "Regina, SK, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=43cf42ccb409ffea",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/utp-cable-installer-technician-43cf42ccb409ffea"
+},
+{
+"title": "Salesforce Program Management Advisor - Cigna Healthcare - Remote",
+"company": "The Cigna Group",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=9d2127e915ee7690",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://jobs.thecignagroup.com/us/en/job/CIGNUS26013243EXTERNALENUS/Salesforce-Program-Management-Advisor-Cigna-Healthcare-Remote?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Associate Software Support Representative (Remote - US)",
+"company": "Nextech Systems",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=c88347e1fbf3d873",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://jobs.lever.co/nextech/18313fab-9a03-404c-b865-db91b4c55fbc"
+},
+{
+"title": "Business Analyst- Life Sciences",
+"company": "RCH Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=f8b1b7af5b69df90",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://rchsolutions.applytojob.com/apply/O1AGKHHPb8/Business-Analyst-Life-Sciences?source=INDE&~"
+},
+{
+"title": "AI Operations Engineer (Agentic Workflows)",
+"company": "The Predictive Index",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=bbecd8811ca4dc89",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://job-boards.greenhouse.io/predictiveindex/jobs/8962511002"
+},
+{
+"title": "Solutions Engineer, Post-Sales - US - Remote (West Coast)",
+"company": "RudderStack",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=e0d0150c12b6bdc1",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://ats.rippling.com/rudderstack-careers/jobs/2047d021-58c9-47e1-bb81-2227614ed322?jobSite=Indeed"
+},
+{
+"title": "PEGA Software Developer",
+"company": "Trilogy Innovations",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=a3f3bdfcb2582015",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://trilogyinnovations.applytojob.com/apply/H5M9AICDdI/PEGA-Software-Developer?source=INDE&~"
+},
+{
+"title": "Window Cleaning Technician (Starts Spring 2027)",
+"company": "PEAR Window Cleaning",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=faca55db199d35c1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/window-cleaning-technician-starts-spring-2027-faca55db199d35c1"
 },
 {
 "title": "Technical Localization Specialist",
@@ -16509,6 +16629,187 @@
 "location": "London, Ontario, Canada",
 "posted": "2026-12-01",
 "link": "https://www.linkedin.com/jobs/view/4497225602",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "FPGA Development Tools Engineer",
+"company": "Altera",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4489177556",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "(Junior) Data Developer (12-Month Contract)",
+"company": "BC Financial Services Authority",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496672561",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Oracle DBA + Developer",
+"company": "Pacer Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496663577",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Oracle Database Administrator",
+"company": "Avanciers Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4495110006",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Engineer with strong expertise in SQL, Data Warehousing, and Snowflake at Mississauga, ON (Hybrid)",
+"company": "Zodiac Solutions, Inc",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4494880257",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Support Specialist 1",
+"company": "Park Bank",
+"location": "Remote · United States",
+"posted": "2026-12-01",
+"link": "https://www.indeed.com/viewjob?jk=1994b4a4ab6b0356",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702939/Park-Bank/IT-Support-Specialist-1?source=Indeed_Feed"
+},
+{
+"title": "Product & Application Specialist - Service",
+"company": "Alfa Laval",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4497235006",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Support Engineer",
+"company": "HCLTech",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496686211",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller ou conseillère en soutien Oracle Cloud - gestion du capital humain - Services d'exécution 1",
+"company": "Deloitte",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496626772",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller ou conseillère en soutien Oracle Cloud - gestion du capital humain - Services d'exécution 1",
+"company": "Deloitte",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496644080",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Engineer, Growth",
+"company": "Fabric",
+"location": "",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4497238622",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer - Application Development & Integration",
+"company": "Shared Health-Soins Communs",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4497227798",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ERP UI/UX Fiori Developer",
+"company": "Teck Resources Limited",
+"location": "Greater Vancouver, British Columbia, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4476638651",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant en implantation ERP",
+"company": "NOVIPRO",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496673680",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Functional Consultant, D365 Customer Engagement",
+"company": "Long View Systems",
+"location": "",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4495100770",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Functional Consultant, D365 Finance & Operations",
+"company": "Long View Systems",
+"location": "",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4495101781",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller ou conseillère, processus de la commande à l'encaissement (O2C) dans Oracle Cloud ERP",
+"company": "Deloitte",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496645050",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Clinical Applications Analyst",
+"company": "Royal Victoria Regional Health Centre",
+"location": "Barrie, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4494217230",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -29564,6 +29865,39 @@
 "years": null
 },
 {
+"title": "Data Scientist, AML Models and Analytics - Client Risk Rating",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=16900aa2ad39b90e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.scotiabank.com/job/Toronto-Data-Scientist%2C-AML-Models-and-Analytics-Client-Risk-Rating-ON-M5H-1A1/608536517/"
+},
+{
+"title": "Staﬀ Scientist (Organic)",
+"company": "University of Toronto",
+"location": "Toronto, ON, CA",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=7e8e0de3b4ec8ce2",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.utoronto.ca/job/Toronto-Sta%EF%AC%80-Scientist-%28Organic%29-ON/608535717/"
+},
+{
+"title": "ITMC Telecommunications Eng/Off",
+"company": "Hydro One",
+"location": "Rexdale, ON, CA (remote)",
+"posted": "2026-11-30",
+"link": "https://ca.indeed.com/viewjob?jk=5496385103c5f58c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.hydroone.com/job/Rexdale-ITMC-Telecommunications-EngOff-ON/1291812147/"
+},
+{
 "title": "Integration Reliability Engineer, Payment Intelligence",
 "company": "Stripe",
 "location": "Toronto",
@@ -29723,46 +30057,6 @@
 "posted": "2026-11-30T02:00:00+00:00",
 "link": "https://jobs.bombardier.com/job/Dorval-Analyste-Assurance-Qualit%C3%A9-Qu%C3%A9b-H4S-2A3/1433574933/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "source": "Bombardier careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Administrative Assistant (Cybersecurity)",
-"company": "Hydro One",
-"location": "Toronto, ON, CA",
-"posted": "2026-11-30T00:00:00+00:00",
-"link": "https://jobs.hydroone.com/job/Toronto-Administrative-Assistant-%28Cybersecurity%29-ON/1291810347/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Hydro One careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Staﬀ Scientist (Organic)",
-"company": "University of Toronto",
-"location": "Toronto, ON, CA",
-"posted": "2026-11-30T00:00:00+00:00",
-"link": "https://jobs.utoronto.ca/job/Toronto-Sta%EF%AC%80-Scientist-%28Organic%29-ON/608535717/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "University of Toronto careers",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Data Scientist, AML Models and Analytics - Client Risk Rating",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5H 1A1",
-"posted": "2026-11-30T00:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Data-Scientist%2C-AML-Models-and-Analytics-Client-Risk-Rating-ON-M5H-1A1/608536517/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "ITMC Telecommunications Eng/Off",
-"company": "Hydro One",
-"location": "Rexdale, ON, CA",
-"posted": "2026-11-30T00:00:00+00:00",
-"link": "https://jobs.hydroone.com/job/Rexdale-ITMC-Telecommunications-EngOff-ON/1291812147/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Hydro One careers",
 "country": "CA",
 "years": null
 }
