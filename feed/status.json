@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03T07:08:21+00:00",
+ "updated": "2026-12-03T07:18:21+00:00",
  "mode": "quick",
  "last_full": "2026-12-03T06:58:21+00:00",
  "searches_run": {
-  "Employer career sites": 54,
   "Tech company boards": 129,
-  "Employer boards": 77
+  "Employer boards": 77,
+  "Employer career sites": 54
  },
  "found_this_run": {
-  "Employer career sites": 138,
   "Tech company boards": 110,
-  "Employer boards": 99
+  "Employer boards": 75,
+  "Employer career sites": 138
  },
  "in_feed": 3107,
  "us_remote_in_feed": 831,
@@ -28,5 +28,5 @@
   "Employer boards": 0,
   "Tech company boards": 0
  },
- "seconds": 19
+ "seconds": 17
 }
