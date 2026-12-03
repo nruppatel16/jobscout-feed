@@ -1,6 +1,28 @@
 {
-"updated": "2026-12-03T00:49:34+00:00",
+"updated": "2026-12-03T00:59:34+00:00",
 "jobs": [
+{
+"title": "Sales Administrator",
+"company": "Air Electro, Inc",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=8ee1e8c10d984506",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/sales-administrator-8ee1e8c10d984506"
+},
+{
+"title": "EHR Automation and Telehealth Administrator",
+"company": "Salud Family Health",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=647e146e6977777d",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.smartrecruiters.com/SaludFamilyHealthCenters/744000164918008-ehr-automation-and-telehealth-administrator"
+},
 {
 "title": "IT Business Specialist",
 "company": "Trillium Health Resources",
@@ -5030,7 +5052,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jobs.lever.co/veeva/c536085f-0d05-4b80-908e-5cb84d186ac6?lever-source=Indeed"
+"apply": "https://veevasystems.contacthr.com/154390046"
 },
 {
 "title": "Administrateur ou Administratrice de systèmes (DevOps)",
@@ -5114,6 +5136,190 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-02",
 "link": "https://www.linkedin.com/jobs/view/4496689724",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer, Front-End Infrastructure",
+"company": "Clio",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=d93cf0802cf41955",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://clio.wd3.myworkdayjobs.com/en-US/ClioCareerSite/job/Vancouver/Software-Developer--Front-End-Infrastructure_REQ-5614"
+},
+{
+"title": "Software Engineer, New Products",
+"company": "EvenUp",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=81abf205bcc2f15f",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.ashbyhq.com/evenup/483986c4-bbce-4c32-be73-a57295ef89b9?utm_source=qrwm0P0aXz"
+},
+{
+"title": "Site Reliability Engineer II",
+"company": "OpenTable",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=21eb4820d5829bf7",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://grnh.se/0a74u9l02us"
+},
+{
+"title": "Software Development Engineer in Test II",
+"company": "Akamai",
+"location": "CA (remote)",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=34343930554214c4",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/4592"
+},
+{
+"title": "Provincial Information & Technology Learning Advisor (Permanent)",
+"company": "Community Living BC",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=ecf1b44b979b950b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://communitylivingbc.prevueaps.ca/jobs/32085-10372.html"
+},
+{
+"title": "Support Analyst",
+"company": "Cotiviti",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=8790759041394b5f",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://careers-cotiviti.icims.com/jobs/24975/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "ServiceNow Technical Consultant - ITSM - NIH",
+"company": "Alldus",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=856203a3879d285a",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://alldus.com/job/60008-servicenow-technical-consultant-itsm-nih-santa-clara-california/"
+},
+{
+"title": "IT Support Engineer",
+"company": "Assured",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=bd040b2f48c4009a",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.ashbyhq.com/assured/b1e0c5e5-dd62-4ece-afd7-f827d18d7be4?utm_source=b65aGm2m63"
+},
+{
+"title": "Mid Level React/Redux Frontend Developer (Remote)",
+"company": "GovCIO",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=2e1159275107a888",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.govcio.com/careers-home/jobs/12273/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "It Enterprise Risk Mgt Analyst",
+"company": "RadNet",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=3a925278fc76f153",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.radnet.com/jobs/23001/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Qlik Developer",
+"company": "Gov Solutions Group",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=3f234f196910dd2a",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a7885a8a1f5f45301a237eefbae4d2f&source=Indeed+Free"
+},
+{
+"title": "Data Analyst - 2025958",
+"company": "World Relief Corporation",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=2ce563a6e19a0ad7",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://jobs.lever.co/wr/1ac9b391-2c72-4d54-b00d-0ad90f4fa136?lever-source=Indeed"
+},
+{
+"title": "BI Data Modeler - Remote",
+"company": "Ferguson",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=a98f7ee43b1ce064",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/BI-Data-Modeler---Remote_R-141419"
+},
+{
+"title": "IT Support Specialist",
+"company": "The NRP Group",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=1b60528eeb8a2c7f",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://nrpgroup.wd1.myworkdayjobs.com/NRP/job/Cleveland-OH/IT-Support-Specialist_R4261"
+},
+{
+"title": "Software Engineer, Financial Operations Engineering",
+"company": "Warner Music Group",
+"location": "Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4497268081",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Data Solutions Consultant, Summer 2027",
+"company": "Klick",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4496904106",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Co-op, Business Technology",
+"company": "Coca-Cola Canada Bottling Limited",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4495105669",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -17261,6 +17467,126 @@
 "location": "Mississauga, Ontario, Canada",
 "posted": "2026-12-01",
 "link": "https://www.linkedin.com/jobs/view/4497239560",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "Deloitte",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496767645",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Agentic Engineer, Innovation",
+"company": "Manulife",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496671883",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer - AI & Intelligent Automation",
+"company": "Medinet Health Systems Inc",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496669050",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Site Reliability Engineer (SRE)",
+"company": "Samsung Electronics",
+"location": "",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4485865916",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Observability Platform Consultant (Datadog/AWS)",
+"company": "CGI",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4478628933",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Software Developer, DevOps",
+"company": "Coveo",
+"location": "",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496683301",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste-programmeur .NET",
+"company": "Fujitsu",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4494191572",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Design Engineer",
+"company": "Actalent",
+"location": "Nepean, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4496779047",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Programmeur(euse) service après-ventes (PLC Robot)",
+"company": "NūMove Robotics & Vision",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4497225849",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Applications Associate Specialist",
+"company": "General Dynamics Land Systems–Canada",
+"location": "London, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4497228806",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Chargé(e) de documentation technique infrastructures ferroviaires",
+"company": "LGM North America",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4497213552",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "Global Technical Talent, an Inc. 5000 Company",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-01",
+"link": "https://www.linkedin.com/jobs/view/4494889534",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
