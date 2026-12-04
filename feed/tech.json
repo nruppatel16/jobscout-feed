@@ -1,82 +1,27 @@
 {
-"updated": "2026-12-04T02:53:39+00:00",
+"updated": "2026-12-04T03:03:39+00:00",
 "jobs": [
 {
-"title": "Entry-level Electronic Assembly Technician",
-"company": "Business Control Systems",
-"location": "Calgary, AB, CA",
+"title": "GitHub Platform Consultant",
+"company": "Lantern",
+"location": "Edmonton, AB, CA",
 "posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=aeec5a3f7fbfa176",
+"link": "https://ca.indeed.com/viewjob?jk=c11e17cd85d21c45",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/entry-level-electronic-assembly-technician-aeec5a3f7fbfa176"
+"years": 4,
+"apply": "https://grnh.se/tmwi0pqf8us"
 },
 {
-"title": "Administrator - Microsoft Azure - IaaS, Azure Kubernetes Service",
-"company": "HCLTech",
-"location": "Mississauga, ON, CA",
+"title": "Junior/Intermediate telecommunication technician",
+"company": "Incentive Cabling Inc.",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=9927685edf08cdbd",
+"link": "https://ca.indeed.com/viewjob?jk=f8fad85879798d6d",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201559&lang=en_US&jobPipeline=Indeed"
-},
-{
-"title": "Python Engineer",
-"company": "Arima",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=50cca70fa4addb2a",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/python-engineer-50cca70fa4addb2a"
-},
-{
-"title": "PBRC Technician",
-"company": "Eaton",
-"location": "Kitchener, ON, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=8672f5b443f725fb",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79123&lang=en_US&jobPipeline=Indeed"
-},
-{
-"title": "SME - Kubernetes, Terraform",
-"company": "HCLTech",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=9cb34b22d48801b7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201550&lang=en_US&jobPipeline=Indeed"
-},
-{
-"title": "Bilingual Inside Sales Engineer – Industrial Automation",
-"company": "CALTI",
-"location": "Scarborough, ON, CA (remote)",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=296f14f0f6bc2c29",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/bilingual-inside-sales-engineer-industrial-automation-296f14f0f6bc2c29"
-},
-{
-"title": "Transportation Analyst / Technologist",
-"company": "Bunt & Associates Engineering Ltd.",
-"location": "Kelowna, BC, CA (remote)",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=14311390909a4204",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/transportation-analyst-technologist-14311390909a4204"
+"years": 0,
+"apply": "http://ca.indeed.com/job/juniorintermediate-telecommunication-technician-f8fad85879798d6d"
 },
 {
 "title": "IT Support (Tier 2) - Remote",
@@ -90,15 +35,81 @@
 "apply": "https://ht-jobs.net/h3cqjuk?s=in"
 },
 {
-"title": "Junior/Intermediate telecommunication technician",
-"company": "Incentive Cabling Inc.",
-"location": "Toronto, ON, CA",
+"title": "Transportation Analyst / Technologist",
+"company": "Bunt & Associates Engineering Ltd.",
+"location": "Kelowna, BC, CA (remote)",
 "posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=f8fad85879798d6d",
+"link": "https://ca.indeed.com/viewjob?jk=14311390909a4204",
 "source": "Indeed",
 "country": "CA",
-"years": 0,
-"apply": "http://ca.indeed.com/job/juniorintermediate-telecommunication-technician-f8fad85879798d6d"
+"years": null,
+"apply": "http://ca.indeed.com/job/transportation-analyst-technologist-14311390909a4204"
+},
+{
+"title": "Bilingual Inside Sales Engineer – Industrial Automation",
+"company": "CALTI",
+"location": "Scarborough, ON, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=296f14f0f6bc2c29",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/bilingual-inside-sales-engineer-industrial-automation-296f14f0f6bc2c29"
+},
+{
+"title": "SME - Kubernetes, Terraform",
+"company": "HCLTech",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=9cb34b22d48801b7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201550&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "PBRC Technician",
+"company": "Eaton",
+"location": "Kitchener, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=8672f5b443f725fb",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79123&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Python Engineer",
+"company": "Arima",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=50cca70fa4addb2a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/python-engineer-50cca70fa4addb2a"
+},
+{
+"title": "Administrator - Microsoft Azure - IaaS, Azure Kubernetes Service",
+"company": "HCLTech",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=9927685edf08cdbd",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201559&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Entry-level Electronic Assembly Technician",
+"company": "Business Control Systems",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=aeec5a3f7fbfa176",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/entry-level-electronic-assembly-technician-aeec5a3f7fbfa176"
 },
 {
 "title": "(CONTRACT) - Professional Engineering - Systems Installation Integrator",
@@ -865,7 +876,7 @@
 "apply": "http://www.indeed.com/job/platform-infrastructure-engineer-579c207cfd0427bf"
 },
 {
-"title": "Data Engineer",
+"title": "Data & Software Engineer (Remote, AWS)",
 "company": "Enpira",
 "location": "Remote · United States",
 "posted": "2026-12-03",
@@ -873,7 +884,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/data-engineer-d4c526693b308f7f"
+"apply": "http://www.indeed.com/job/data-software-engineer-remote-aws-d4c526693b308f7f"
 },
 {
 "title": "IT Support Specialist II",
@@ -3953,7 +3964,7 @@
 "apply": "https://emilanderson.bamboohr.com/careers/330?source=indeed&src=indeed&postedDate=2026-12-03"
 },
 {
-"title": "Business Technology Analyst",
+"title": "Business Technology Analyst (Sherbrooke, QC)",
 "company": "PwC Canada",
 "location": "Montréal, QC, CA",
 "posted": "2026-12-03",
@@ -3961,7 +3972,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jobs-ca.pwc.com/ca/en/job/PWCACA773933WDEXTERNALENCA/Business-Technology-Analyst?utm_source=indeed&utm_medium=phenom-feeds",
+"apply": "https://jobs-ca.pwc.com/ca/en/job/PWCACA773933WDEXTERNALENCA/Business-Technology-Analyst-Sherbrooke-QC?utm_source=indeed&utm_medium=phenom-feeds",
 "french": true
 },
 {
@@ -6302,6 +6313,80 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-03",
 "link": "https://www.linkedin.com/jobs/view/4402856437",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Research Systems Dev-Ops Analyst",
+"company": "University of Victoria",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497346773",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste Workday HCM",
+"company": "CGI",
+"location": "Shawinigan, QC, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=6d39e4f6d41a2136",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0364&BRID=1355395&sbdid=936&lang=2"
+},
+{
+"title": "IT Financial Analyst",
+"company": "Trulieve",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=85e8661dcba35ce6",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://career41.sapsf.com/career?company=trulieve&career_ns=job_listing&career_job_req_id=22258&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "GIS Technician, Calgary",
+"company": "Midwest",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=6f4e32f82cf2ee2d",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://midwest.startdate.ca/#/career/info/public/792?language=en"
+},
+{
+"title": "AI Learning and Development Specialist",
+"company": "Blu Omega LLC",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=f17802a69136958d",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://bluomega.com/wp-content/plugins/bullhorn-oscp/#/jobs/2559"
+},
+{
+"title": "Software Developer",
+"company": "Fidelity Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4400874414",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur ou développeuse, Cúram",
+"company": "Deloitte",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4496975558",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -18982,6 +19067,56 @@
 "location": "Mississauga, Ontario, Canada",
 "posted": "2026-12-02",
 "link": "https://www.linkedin.com/jobs/view/4473288532",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer Embedded Systems I (Full Time) - Canada",
+"company": "Cisco",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4497801430",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Étudiant en ingénierie - Ingénierie des Test Procédures - hiver 2027",
+"company": "MDA Space",
+"location": "Sainte-Anne-de-Bellevue, Quebec, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4496945351",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste Support Technique Production",
+"company": "Pharmascience",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4495417993",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Product Developer",
+"company": "DemandBridge",
+"location": "",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4489629988",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur·se de produits IA | AI Product Developer",
+"company": "DemandBridge",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4489640163",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
