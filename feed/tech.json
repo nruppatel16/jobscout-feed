@@ -1,135 +1,38 @@
 {
-"updated": "2026-12-04T04:53:39+00:00",
+"updated": "2026-12-04T05:03:39+00:00",
 "jobs": [
 {
-"title": "Enterprise Account Executive, Data 360 (FRENCH SPEAKING)",
-"company": "Salesforce",
-"location": "3 Locations, Canada",
+"title": "Data Engineer",
+"company": "Questrade Financial Group",
+"location": "North York, ON, CA",
 "posted": "2026-12-04",
-"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Montreal-Metro---Remote/Enterprise-Account-Executive--Data-360_JR370420",
-"source": "Salesforce careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Entry-level Electronic Assembly Technician",
-"company": "Business Control Systems",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=aeec5a3f7fbfa176",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/entry-level-electronic-assembly-technician-aeec5a3f7fbfa176"
-},
-{
-"title": "Administrator - Microsoft Azure - IaaS, Azure Kubernetes Service",
-"company": "HCLTech",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=9927685edf08cdbd",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201559&lang=en_US&jobPipeline=Indeed"
-},
-{
-"title": "Python Engineer",
-"company": "Arima",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=50cca70fa4addb2a",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/python-engineer-50cca70fa4addb2a"
-},
-{
-"title": "PBRC Technician",
-"company": "Eaton",
-"location": "Kitchener, ON, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=8672f5b443f725fb",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79123&lang=en_US&jobPipeline=Indeed"
-},
-{
-"title": "SME - Kubernetes, Terraform",
-"company": "HCLTech",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=9cb34b22d48801b7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201550&lang=en_US&jobPipeline=Indeed"
-},
-{
-"title": "Bilingual Inside Sales Engineer – Industrial Automation",
-"company": "CALTI",
-"location": "Scarborough, ON, CA (remote)",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=296f14f0f6bc2c29",
+"link": "https://ca.indeed.com/viewjob?jk=b9164e58a532196c",
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "http://ca.indeed.com/job/bilingual-inside-sales-engineer-industrial-automation-296f14f0f6bc2c29"
+"apply": "https://grnh.se/33zhu7mt9us"
 },
 {
-"title": "Transportation Analyst / Technologist",
-"company": "Bunt & Associates Engineering Ltd.",
-"location": "Kelowna, BC, CA (remote)",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=14311390909a4204",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/transportation-analyst-technologist-14311390909a4204"
-},
-{
-"title": "IT Support (Tier 2) - Remote",
-"company": "FIRST CALL",
-"location": "Remote · United States",
-"posted": "2026-12-04",
-"link": "https://www.indeed.com/viewjob?jk=e14e74bc29c2fd36",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://ht-jobs.net/h3cqjuk?s=in"
-},
-{
-"title": "Junior/Intermediate telecommunication technician",
-"company": "Incentive Cabling Inc.",
+"title": "Software Engineer",
+"company": "Questrade Financial Group",
 "location": "Toronto, ON, CA",
 "posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=f8fad85879798d6d",
+"link": "https://ca.indeed.com/viewjob?jk=28e8d03ecf237789",
 "source": "Indeed",
 "country": "CA",
-"years": 0,
-"apply": "http://ca.indeed.com/job/juniorintermediate-telecommunication-technician-f8fad85879798d6d"
+"years": 2,
+"apply": "https://grnh.se/gdka09ya9us"
 },
 {
-"title": "GitHub Platform Consultant",
-"company": "Lantern",
-"location": "Edmonton, AB, CA",
+"title": "Software Engineer ( Banking domain with coding in MUMPS and PSL scripting language) - Remote",
+"company": "COMPEST SOLUTIONS INDIA PRIVATE LIMITED",
+"location": "Remote · United States",
 "posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=c11e17cd85d21c45",
+"link": "https://www.indeed.com/viewjob?jk=12ff34fd5459c7da",
 "source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://grnh.se/tmwi0pqf8us"
-},
-{
-"title": "Laboratory Surveillance Data Analyst",
-"company": "Public Health Ontario",
-"location": "PHO Corporate Office & Toronto Laboratory, 661 University Avenue, Toronto, ON",
-"posted": "2026-12-04",
-"link": "https://publichealthontario.wd10.myworkdayjobs.com/PHOCareerSite/job/PHO-Corporate-Office--Toronto-Laboratory-661-University-Avenue-Toronto-ON/Laboratory-Surveillance-Data-Analyst_JR102498",
-"source": "Public Health Ontario careers",
-"country": "CA",
-"years": null
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/software-engineer-banking-domain-coding-mumps-and-psl-scripting-language-remote-12ff34fd5459c7da"
 },
 {
 "title": "Installation & Repair TELUS Technician",
@@ -143,15 +46,134 @@
 "apply": "http://ca.indeed.com/job/installation-repair-telus-technician-b6e858de4ca401d0"
 },
 {
-"title": "Software Engineer ( Banking domain with coding in MUMPS and PSL scripting language) - Remote",
-"company": "COMPEST SOLUTIONS INDIA PRIVATE LIMITED",
+"title": "Laboratory Surveillance Data Analyst",
+"company": "Public Health Ontario",
+"location": "PHO Corporate Office & Toronto Laboratory, 661 University Avenue, Toronto, ON",
+"posted": "2026-12-04",
+"link": "https://publichealthontario.wd10.myworkdayjobs.com/PHOCareerSite/job/PHO-Corporate-Office--Toronto-Laboratory-661-University-Avenue-Toronto-ON/Laboratory-Surveillance-Data-Analyst_JR102498",
+"source": "Public Health Ontario careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "GitHub Platform Consultant",
+"company": "Lantern",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=c11e17cd85d21c45",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://grnh.se/tmwi0pqf8us"
+},
+{
+"title": "Junior/Intermediate telecommunication technician",
+"company": "Incentive Cabling Inc.",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=f8fad85879798d6d",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "http://ca.indeed.com/job/juniorintermediate-telecommunication-technician-f8fad85879798d6d"
+},
+{
+"title": "IT Support (Tier 2) - Remote",
+"company": "FIRST CALL",
 "location": "Remote · United States",
 "posted": "2026-12-04",
-"link": "https://www.indeed.com/viewjob?jk=12ff34fd5459c7da",
+"link": "https://www.indeed.com/viewjob?jk=e14e74bc29c2fd36",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/software-engineer-banking-domain-coding-mumps-and-psl-scripting-language-remote-12ff34fd5459c7da"
+"years": null,
+"apply": "https://ht-jobs.net/h3cqjuk?s=in"
+},
+{
+"title": "Transportation Analyst / Technologist",
+"company": "Bunt & Associates Engineering Ltd.",
+"location": "Kelowna, BC, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=14311390909a4204",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/transportation-analyst-technologist-14311390909a4204"
+},
+{
+"title": "Bilingual Inside Sales Engineer – Industrial Automation",
+"company": "CALTI",
+"location": "Scarborough, ON, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=296f14f0f6bc2c29",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/bilingual-inside-sales-engineer-industrial-automation-296f14f0f6bc2c29"
+},
+{
+"title": "SME - Kubernetes, Terraform",
+"company": "HCLTech",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=9cb34b22d48801b7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201550&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "PBRC Technician",
+"company": "Eaton",
+"location": "Kitchener, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=8672f5b443f725fb",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79123&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Python Engineer",
+"company": "Arima",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=50cca70fa4addb2a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/python-engineer-50cca70fa4addb2a"
+},
+{
+"title": "Administrator - Microsoft Azure - IaaS, Azure Kubernetes Service",
+"company": "HCLTech",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=9927685edf08cdbd",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201559&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Entry-level Electronic Assembly Technician",
+"company": "Business Control Systems",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=aeec5a3f7fbfa176",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/entry-level-electronic-assembly-technician-aeec5a3f7fbfa176"
+},
+{
+"title": "Enterprise Account Executive, Data 360 (FRENCH SPEAKING)",
+"company": "Salesforce",
+"location": "3 Locations, Canada",
+"posted": "2026-12-04",
+"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Montreal-Metro---Remote/Enterprise-Account-Executive--Data-360_JR370420",
+"source": "Salesforce careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "(CONTRACT) - Professional Engineering - Systems Installation Integrator",
@@ -6715,6 +6737,90 @@
 "years": null
 },
 {
+"title": "CLDRSRC10539 - Application Support Specialist - Intermediate - Bilingual (EN FR)- Onsite - Toronto",
+"company": "Cloud Resourcing",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=16a2eddc431c96d1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://candidateportal.ceipal.com/job-details/dzJyCexIfrVC9qbd8ze0W3BLkMDbBW5VGu6OxBA71r4#.job_boards.Indeed"
+},
+{
+"title": "Business Intelligence Analyst",
+"company": "Galderma",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=ba8713c625ed5e50",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://galderma.wd3.myworkdayjobs.com/en-US/External/job/Toronto/Business-Intelligence-Analyst_JR022088-1"
+},
+{
+"title": "CLDRSRC10548 - Privacy Impact Assessment (PIA) Specialist - Junior - Onsite - Toronto",
+"company": "Cloud Resourcing",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=bd75e35796e4984f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://candidateportal.ceipal.com/job-details/DXRk4L8aXZtHmBJ-Fv4frjqxNz7KwCE6NyV4Vx95xEA#.job_boards.Indeed"
+},
+{
+"title": "Network Voice Administrator",
+"company": "Pacer Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4495455049",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "NBA Digital Content Programmer - NBA App, NBA.com (Fixed-Term, Remote)",
+"company": "LDM Worldwide Productions",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=04f8c99d90fe6b43",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://www.teamworkonline.com/sports-technology-jobs/ldm/ldm-jobs/nba-digital-content-programmer-nba-app-nba-com-fixed-term-remote-2202040?source=Indeed"
+},
+{
+"title": "End User Services Support",
+"company": "ESCO Group LLC",
+"location": "Port Hope, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4495460142",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Workforce Development Coordinator – Application deadline: January 8, 2027",
+"company": "Yellowknives Dene First Nation",
+"location": "Yellowknife, Northwest Territories, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497876975",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Governance, Risk & Compliance (GRC) Analyst",
+"company": "Alignerr",
+"location": "",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497895289",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Esports Web Developer - Rainbow Six Siege",
 "company": "Ubisoft",
 "location": "Montreal, QC, Canada",
@@ -7012,6 +7118,16 @@
 "source": "University of Toronto careers",
 "country": "CA",
 "years": 4
+},
+{
+"title": "Data Management Clerk- AMI (10 - Halton Regional Centre - , 10 - Halton Regional Centre - 1151 Bronte Road, Oakville (Public Works), Canada)",
+"company": "Halton Region",
+"location": "Oakville, ON, CA",
+"posted": "2026-12-03T00:00:00+00:00",
+"link": "https://careers.halton.ca/job/10-Halton-Regional-Centre-Data-Management-Clerk-AMI-10/608641317/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Halton Region careers",
+"country": "CA",
+"years": 2
 },
 {
 "title": "Forward Deployed Engineer (FDE) - AI Infra - SF",
@@ -19703,6 +19819,46 @@
 "posted": "2026-12-02",
 "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
 "source": "NVIDIA careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Global Mobility & Immigration Administrator (12 Month Contract)",
+"company": "Ontario Transit Group - Ontario Line - Southern Civil, Stations & Tunnel",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4496966277",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur logiciel embarqué – Avionique/Embedded Software Developer – Avionics",
+"company": "Bell Flight",
+"location": "Mirabel, Quebec, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4496992277",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Android Developer",
+"company": "Konrad",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4495436442",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Android Developer",
+"company": "Yochana",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4496990045",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
