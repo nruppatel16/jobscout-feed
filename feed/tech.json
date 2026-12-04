@@ -1,38 +1,60 @@
 {
-"updated": "2026-12-04T02:23:39+00:00",
+"updated": "2026-12-04T02:33:40+00:00",
 "jobs": [
 {
-"title": "Junior/Intermediate telecommunication technician",
-"company": "Incentive Cabling Inc.",
-"location": "Toronto, ON, CA",
+"title": "Entry-level Electronic Assembly Technician",
+"company": "Business Control Systems",
+"location": "Calgary, AB, CA",
 "posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=f8fad85879798d6d",
-"source": "Indeed",
-"country": "CA",
-"years": 0,
-"apply": "http://ca.indeed.com/job/juniorintermediate-telecommunication-technician-f8fad85879798d6d"
-},
-{
-"title": "IT Support (Tier 2) - Remote",
-"company": "FIRST CALL",
-"location": "Remote · United States",
-"posted": "2026-12-04",
-"link": "https://www.indeed.com/viewjob?jk=e14e74bc29c2fd36",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://ht-jobs.net/h3cqjuk?s=in"
-},
-{
-"title": "Transportation Analyst / Technologist",
-"company": "Bunt & Associates Engineering Ltd.",
-"location": "Kelowna, BC, CA (remote)",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=14311390909a4204",
+"link": "https://ca.indeed.com/viewjob?jk=aeec5a3f7fbfa176",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/transportation-analyst-technologist-14311390909a4204"
+"apply": "http://ca.indeed.com/job/entry-level-electronic-assembly-technician-aeec5a3f7fbfa176"
+},
+{
+"title": "Administrator - Microsoft Azure - IaaS, Azure Kubernetes Service",
+"company": "HCLTech",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=9927685edf08cdbd",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201559&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Python Engineer",
+"company": "Arima",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=50cca70fa4addb2a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/python-engineer-50cca70fa4addb2a"
+},
+{
+"title": "PBRC Technician",
+"company": "Eaton",
+"location": "Kitchener, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=8672f5b443f725fb",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79123&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "SME - Kubernetes, Terraform",
+"company": "HCLTech",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=9cb34b22d48801b7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201550&lang=en_US&jobPipeline=Indeed"
 },
 {
 "title": "Bilingual Inside Sales Engineer – Industrial Automation",
@@ -46,9 +68,42 @@
 "apply": "http://ca.indeed.com/job/bilingual-inside-sales-engineer-industrial-automation-296f14f0f6bc2c29"
 },
 {
+"title": "Transportation Analyst / Technologist",
+"company": "Bunt & Associates Engineering Ltd.",
+"location": "Kelowna, BC, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=14311390909a4204",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/transportation-analyst-technologist-14311390909a4204"
+},
+{
+"title": "IT Support (Tier 2) - Remote",
+"company": "FIRST CALL",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=e14e74bc29c2fd36",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://ht-jobs.net/h3cqjuk?s=in"
+},
+{
+"title": "Junior/Intermediate telecommunication technician",
+"company": "Incentive Cabling Inc.",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=f8fad85879798d6d",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "http://ca.indeed.com/job/juniorintermediate-telecommunication-technician-f8fad85879798d6d"
+},
+{
 "title": "(CONTRACT) - Professional Engineering - Systems Installation Integrator",
 "company": "Bombardier",
-"location": "St-Laurent, Québec, CA, H4S 2A9",
+"location": "St-Laurent, Qu√©bec, CA, H4S 2A9",
 "posted": "2026-12-04T02:01:00+00:00",
 "link": "https://jobs.bombardier.com/job/St-Laurent-%28CONTRACT%29-Professional-Engineering-Systems-Installation-Integrator-Qu%C3%A9b-H4S-2A9/1435013433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "source": "Bombardier careers",
@@ -65,6 +120,16 @@
 "country": "CA",
 "years": null,
 "french": true
+},
+{
+"title": "Technologist, Manufacturing Engineering, innovation/project management",
+"company": "Bombardier",
+"location": "Dorval, Québec, CA, H4S 1Y9",
+"posted": "2026-12-04T02:01:00+00:00",
+"link": "https://jobs.bombardier.com/job/Dorval-Technologist%2C-Manufacturing-Engineering%2C-innovationproject-management-Qu%C3%A9b-H4S-1Y9/1454916833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Ultrasound Technologist",
@@ -3741,7 +3806,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2723&BRID=1355299&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2723&BRID=1355290&sbdid=936&lang=2"
 },
 {
 "title": "IT Systems Administrator",
@@ -5067,7 +5132,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://bestbuycanadaorganic.broadbeanapply.com/Job/605151272?etd=MUVP6CXQ22IN4P3WL4NCSBZWVFORTNX57MDZ7757Z3CQTLADS7JMEQTXWSORV3DSU23LUQPHSNUD6WLKIUTHAQJ4BZUBQMI2NWNIGK625W5TKWLH5J7Q%3d%3d%3d%3d"
+"apply": "https://bestbuycanadaorganic.broadbeanapply.com/Job/605151272?etd=MUVP6CXQ22IN4P3WL4NCSBZWVFORTNX57MDZ7757Z3CQTLADS7JMEQTXWSORV3DSU23LUQPHSNUD6WLKIUTHAQJ4BZUBQMI2NWNIGK2SYWLD4U2MMICA%3d%3d%3d%3d"
 },
 {
 "title": "Cloud administrator",
@@ -6128,6 +6193,115 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-03",
 "link": "https://www.linkedin.com/jobs/view/4497863489",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Systems Analyst",
+"company": "Canfor",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=26a9cd43ec7604ec",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://career17.sapsf.com/career?company=canadianfoP&career_ns=job_listing&career_job_req_id=30145&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Web Developer",
+"company": "Western University",
+"location": "London, ON, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=8d2206c8fa8d5e45",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://recruit.uwo.ca/psc/hrprdwebER/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&JobOpeningId=45267&SiteId=1&PostingSeq=1"
+},
+{
+"title": "Data Information Management Advisor",
+"company": "Skilled Trades Ontario",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=5b70b956e827d9f6",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.skilledtradesontario.ca/wp-content/uploads/2026/12/STO-83-26-Data-Information-Management-Advisor.pdf"
+},
+{
+"title": "Project Engineer Pipe Stress",
+"company": "Mott MacDonald",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=15aaf6c4b6feb07b",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://www.mottmac.com/en-gb/careers/explore-our-careers/project-engineer-pipe-stress-18632/"
+},
+{
+"title": "Stagiaire en informatique – service de proximité",
+"company": "CHU de Québec",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=ca5e4449a35f1840",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://chudequebec.carrieresante.gouv.qc.ca/poste/stagiaire-en-informatique-service-de-proximite/",
+"part_time": true
+},
+{
+"title": "Spécialiste technique des ventes - Technical Sales Specialist - Montreal/Ottawa",
+"company": "IPG",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=fab611d0f4fc50c9",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://jobs.dayforcehcm.com/en-US/ipg/IPG/jobs/7260"
+},
+{
+"title": "Salesforce Tester (REMOTE)",
+"company": "Koniag Government Services",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=df6e76801d9f4a47",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/16922"
+},
+{
+"title": "Spécialiste de l’intégration de données",
+"company": "Co-operators Assurance et services financiers",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4496986078",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Success Executive",
+"company": "Koers Bedrijfspsychologie",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=a79fc65ad78d327a",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://lifeworks.wd3.myworkdayjobs.com/en-US/External/job/Vancouver-British-Columbia-Canada/Customer-Success-Executive_R-23579"
+},
+{
+"title": "Software Product Designer, Investly",
+"company": "Fidelity Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4402856437",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -12198,7 +12372,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2554&BRID=1354997&sbdid=936&lang=2",
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2554&BRID=1355008&sbdid=936&lang=2",
 "french": true
 },
 {
@@ -12276,7 +12450,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0054&BRID=1354935&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0054&BRID=1354920&sbdid=936&lang=2"
 },
 {
 "title": "IT CYBERSECURITY SPECIALIST (INFOSEC)",
@@ -13044,7 +13218,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 4,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619634&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18537211-cybersecurity-ops-associate-3rd-shift%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D120460%26rx_id%3Da4f350cf-ee8e-11f1-92f0-cb836abc65a5%26rx_job%3D2619634%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T000402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619634"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619634&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18537211-cybersecurity-ops-associate-3rd-shift%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D120460%26rx_id%3Da4f350cf-ee8e-11f1-92f0-cb836abc65a5%26rx_job%3D2619634%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T020403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619634"
 },
 {
 "title": "Mapping and GIS Specialist (5 year FTT)",
@@ -18746,6 +18920,68 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-02",
 "link": "https://www.linkedin.com/jobs/view/4495118321",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Support",
+"company": "ECS Limited",
+"location": "Remote · United States",
+"posted": "2026-12-02",
+"link": "https://www.indeed.com/viewjob?jk=6823dd7285b27804",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://careers.ecslimited.com/jobs/41693/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Bath Installation Technician",
+"company": "Lifestyle Home Products",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-02",
+"link": "https://ca.indeed.com/viewjob?jk=6ce77ea564eb4177",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://lifestylehomeproducts.applytojob.com/apply/uWxNlXBgul/Bath-Installation-Technician?source=INDE&~"
+},
+{
+"title": "SQL Developer",
+"company": "Smart IT Frame LLC",
+"location": "",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4496985458",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Premier(-ère) analyste, Intégration et données de référence- FR",
+"company": "La Caisse (Caisse de dépôt et placement du Québec)",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4496983351",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Network Infrastructure",
+"company": "Render",
+"location": "United Counties of Stormont, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4414023971",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Enterprise IT VMO",
+"company": "McKesson",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4473288532",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -26004,7 +26240,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619566&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18531311-servicenow-platform-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D6d247461-edd6-11f1-ae4d-07a70264885a%26rx_job%3D2619566%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T000402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619566"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619566&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18531311-servicenow-platform-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D6d247461-edd6-11f1-ae4d-07a70264885a%26rx_job%3D2619566%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T020403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619566"
 },
 {
 "title": "Customer Service Technician Support II",
