@@ -1,169 +1,37 @@
 {
-"updated": "2026-12-04T06:22:23+00:00",
+"updated": "2026-12-04T06:32:23+00:00",
 "jobs": [
 {
-"title": "Machine Learning & Game Tech Developer",
-"company": "CD PROJEKT RED",
-"location": "Montréal, QC, CA (remote)",
+"title": "Business Intelligence Developer, Information and Communications Technology",
+"company": "University of Saskatchewan",
+"location": "Saskatoon, SK, CA",
 "posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=f2981b8ca110f6f3",
+"link": "https://ca.indeed.com/viewjob?jk=8e873b9c4353f062",
 "source": "Indeed",
 "country": "CA",
-"years": 5,
-"apply": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000165167289-machine-learning-game-tech-developer"
+"years": 3,
+"apply": "https://usask.csod.com/ux/ats/careersite/14/home/requisition/15880?c=usask"
 },
 {
-"title": "Data Engineer",
-"company": "Questrade Financial Group",
-"location": "North York, ON, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=b9164e58a532196c",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://grnh.se/33zhu7mt9us"
-},
-{
-"title": "Software Engineer",
-"company": "Questrade Financial Group",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=28e8d03ecf237789",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://grnh.se/gdka09ya9us"
-},
-{
-"title": "Software Engineer ( Banking domain with coding in MUMPS and PSL scripting language) - Remote",
-"company": "COMPEST SOLUTIONS INDIA PRIVATE LIMITED",
+"title": "Ignition Application Support Engineer",
+"company": "Sarvin",
 "location": "Remote · United States",
 "posted": "2026-12-04",
-"link": "https://www.indeed.com/viewjob?jk=12ff34fd5459c7da",
+"link": "https://www.indeed.com/viewjob?jk=064c6b7ee601c13a",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/software-engineer-banking-domain-coding-mumps-and-psl-scripting-language-remote-12ff34fd5459c7da"
+"years": 3,
+"apply": "http://www.indeed.com/job/ignition-application-support-engineer-064c6b7ee601c13a"
 },
 {
-"title": "Installation & Repair TELUS Technician",
-"company": "Worldwide",
-"location": "Calgary, AB, CA",
+"title": "Enterprise Account Executive, Data 360 (FRENCH SPEAKING)",
+"company": "Salesforce",
+"location": "3 Locations, Canada",
 "posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=b6e858de4ca401d0",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/installation-repair-telus-technician-b6e858de4ca401d0"
-},
-{
-"title": "Laboratory Surveillance Data Analyst",
-"company": "Public Health Ontario",
-"location": "PHO Corporate Office & Toronto Laboratory, 661 University Avenue, Toronto, ON",
-"posted": "2026-12-04",
-"link": "https://publichealthontario.wd10.myworkdayjobs.com/PHOCareerSite/job/PHO-Corporate-Office--Toronto-Laboratory-661-University-Avenue-Toronto-ON/Laboratory-Surveillance-Data-Analyst_JR102498",
-"source": "Public Health Ontario careers",
+"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Montreal-Metro---Remote/Enterprise-Account-Executive--Data-360_JR370420",
+"source": "Salesforce careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "GitHub Platform Consultant",
-"company": "Lantern",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=c11e17cd85d21c45",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://grnh.se/tmwi0pqf8us"
-},
-{
-"title": "Junior/Intermediate telecommunication technician",
-"company": "Incentive Cabling Inc.",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=f8fad85879798d6d",
-"source": "Indeed",
-"country": "CA",
-"years": 0,
-"apply": "http://ca.indeed.com/job/juniorintermediate-telecommunication-technician-f8fad85879798d6d"
-},
-{
-"title": "IT Support (Tier 2) - Remote",
-"company": "FIRST CALL",
-"location": "Remote · United States",
-"posted": "2026-12-04",
-"link": "https://www.indeed.com/viewjob?jk=e14e74bc29c2fd36",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://ht-jobs.net/h3cqjuk?s=in"
-},
-{
-"title": "Transportation Analyst / Technologist",
-"company": "Bunt & Associates Engineering Ltd.",
-"location": "Kelowna, BC, CA (remote)",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=14311390909a4204",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/transportation-analyst-technologist-14311390909a4204"
-},
-{
-"title": "Bilingual Inside Sales Engineer – Industrial Automation",
-"company": "CALTI",
-"location": "Scarborough, ON, CA (remote)",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=296f14f0f6bc2c29",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/bilingual-inside-sales-engineer-industrial-automation-296f14f0f6bc2c29"
-},
-{
-"title": "SME - Kubernetes, Terraform",
-"company": "HCLTech",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=9cb34b22d48801b7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201550&lang=en_US&jobPipeline=Indeed"
-},
-{
-"title": "PBRC Technician",
-"company": "Eaton",
-"location": "Kitchener, ON, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=8672f5b443f725fb",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79123&lang=en_US&jobPipeline=Indeed"
-},
-{
-"title": "Python Engineer",
-"company": "Arima",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=50cca70fa4addb2a",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/python-engineer-50cca70fa4addb2a"
-},
-{
-"title": "Administrator - Microsoft Azure - IaaS, Azure Kubernetes Service",
-"company": "HCLTech",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-04",
-"link": "https://ca.indeed.com/viewjob?jk=9927685edf08cdbd",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201559&lang=en_US&jobPipeline=Indeed"
 },
 {
 "title": "Entry-level Electronic Assembly Technician",
@@ -177,25 +45,168 @@
 "apply": "http://ca.indeed.com/job/entry-level-electronic-assembly-technician-aeec5a3f7fbfa176"
 },
 {
-"title": "Enterprise Account Executive, Data 360 (FRENCH SPEAKING)",
-"company": "Salesforce",
-"location": "3 Locations, Canada",
+"title": "Administrator - Microsoft Azure - IaaS, Azure Kubernetes Service",
+"company": "HCLTech",
+"location": "Mississauga, ON, CA",
 "posted": "2026-12-04",
-"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Montreal-Metro---Remote/Enterprise-Account-Executive--Data-360_JR370420",
-"source": "Salesforce careers",
+"link": "https://ca.indeed.com/viewjob?jk=9927685edf08cdbd",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201559&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Python Engineer",
+"company": "Arima",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=50cca70fa4addb2a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/python-engineer-50cca70fa4addb2a"
+},
+{
+"title": "PBRC Technician",
+"company": "Eaton",
+"location": "Kitchener, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=8672f5b443f725fb",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79123&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "SME - Kubernetes, Terraform",
+"company": "HCLTech",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=9cb34b22d48801b7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=201550&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Bilingual Inside Sales Engineer – Industrial Automation",
+"company": "CALTI",
+"location": "Scarborough, ON, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=296f14f0f6bc2c29",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/bilingual-inside-sales-engineer-industrial-automation-296f14f0f6bc2c29"
+},
+{
+"title": "Transportation Analyst / Technologist",
+"company": "Bunt & Associates Engineering Ltd.",
+"location": "Kelowna, BC, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=14311390909a4204",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/transportation-analyst-technologist-14311390909a4204"
+},
+{
+"title": "IT Support (Tier 2) - Remote",
+"company": "FIRST CALL",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=e14e74bc29c2fd36",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://ht-jobs.net/h3cqjuk?s=in"
+},
+{
+"title": "Junior/Intermediate telecommunication technician",
+"company": "Incentive Cabling Inc.",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=f8fad85879798d6d",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "http://ca.indeed.com/job/juniorintermediate-telecommunication-technician-f8fad85879798d6d"
+},
+{
+"title": "GitHub Platform Consultant",
+"company": "Lantern",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=c11e17cd85d21c45",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://grnh.se/tmwi0pqf8us"
+},
+{
+"title": "Laboratory Surveillance Data Analyst",
+"company": "Public Health Ontario",
+"location": "PHO Corporate Office & Toronto Laboratory, 661 University Avenue, Toronto, ON",
+"posted": "2026-12-04",
+"link": "https://publichealthontario.wd10.myworkdayjobs.com/PHOCareerSite/job/PHO-Corporate-Office--Toronto-Laboratory-661-University-Avenue-Toronto-ON/Laboratory-Surveillance-Data-Analyst_JR102498",
+"source": "Public Health Ontario careers",
 "country": "CA",
 "years": null
 },
 {
-"title": "Ignition Application Support Engineer",
-"company": "Sarvin",
+"title": "Installation & Repair TELUS Technician",
+"company": "Worldwide",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=b6e858de4ca401d0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/installation-repair-telus-technician-b6e858de4ca401d0"
+},
+{
+"title": "Software Engineer ( Banking domain with coding in MUMPS and PSL scripting language) - Remote",
+"company": "COMPEST SOLUTIONS INDIA PRIVATE LIMITED",
 "location": "Remote · United States",
 "posted": "2026-12-04",
-"link": "https://www.indeed.com/viewjob?jk=064c6b7ee601c13a",
+"link": "https://www.indeed.com/viewjob?jk=12ff34fd5459c7da",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "http://www.indeed.com/job/ignition-application-support-engineer-064c6b7ee601c13a"
+"years": 5,
+"apply": "http://www.indeed.com/job/software-engineer-banking-domain-coding-mumps-and-psl-scripting-language-remote-12ff34fd5459c7da"
+},
+{
+"title": "Software Engineer",
+"company": "Questrade Financial Group",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=28e8d03ecf237789",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://grnh.se/gdka09ya9us"
+},
+{
+"title": "Data Engineer",
+"company": "Questrade Financial Group",
+"location": "North York, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=b9164e58a532196c",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://grnh.se/33zhu7mt9us"
+},
+{
+"title": "Machine Learning & Game Tech Developer",
+"company": "CD PROJEKT RED",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=f2981b8ca110f6f3",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/CDPROJEKTRED/744000165167289-machine-learning-game-tech-developer"
 },
 {
 "title": "(CONTRACT) - Professional Engineering - Systems Installation Integrator",
@@ -718,7 +729,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193874&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193874%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D3a01ba8d-eeb0-11f1-a330-952e0f7c1c2a%26rx_job%3DR-0000193874%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T040418Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193874&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193874%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D3a01ba8d-eeb0-11f1-a330-952e0f7c1c2a%26rx_job%3DR-0000193874%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T060512Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "UX Designer, YouTube Ads Living Room",
@@ -5209,7 +5220,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://bestbuycanadaorganic.broadbeanapply.com/Job/605151272?etd=MUVP6CXQ22IN4P3WL4NCSBZWVFORTNX57MDZ7757Z3CQTLADS7JMEQTXWSORV3DSU23LUQPHSNUD6WLKIUTHAQJ4BZUBQMI2NWNIGKZC5XE2WWD424NQ%3d%3d%3d%3d"
+"apply": "https://bestbuycanadaorganic.broadbeanapply.com/Job/605151272?etd=MUVP6CXQ22IN4P3WL4NCSBZWVFORTNX57MDZ7757Z3CQTLADS7JMEQTXWSORV3DSU23LUQPHSNUD6WLKIUTHAQJ4BZUBQMI2NWNIGK4BLQ2F745AWXLA%3d%3d%3d%3d"
 },
 {
 "title": "Cloud administrator",
@@ -6661,7 +6672,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193908&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193908%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De98d791d-ef57-11f1-ba74-99826e55579e%26rx_job%3DR-0000193908%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T040418Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193908&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193908%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De98d791d-ef57-11f1-ba74-99826e55579e%26rx_job%3DR-0000193908%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T060512Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Quality Assurance Analyst",
@@ -7014,6 +7025,70 @@
 "country": "US",
 "years": 1,
 "apply": "https://cornerstoneoperations.isolvedhire.com/jobs/1915920-260666.html"
+},
+{
+"title": "Deskside Support Analyst",
+"company": "Aviva",
+"location": "Markham, ON, CA (remote)",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=1e66917503c464f6",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://aviva.wd1.myworkdayjobs.com/en-US/External/job/Markham/Deskside-Support-Analyst_R-175353-1"
+},
+{
+"title": "Technical Patent Advisor - Software, computer, electrical engineering, IT or programming",
+"company": "IPH Limited",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=93a2717c344f0c63",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.iphlimited.com/ROBIC/job/Technical-Patent-Advisor-Software%2C-computer%2C-electrical-engineering%2C-IT-or-programming/781-en_GB"
+},
+{
+"title": "Cybersecurity Analyst",
+"company": "SAIC",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=c2af736798a4c7bb",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619668&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18540626-cybersecurity-analyst%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3De218f3ca-ef57-11f1-9f4a-a5836f9b518e%26rx_job%3D2619668%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T060408Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619668"
+},
+{
+"title": "Appliance Warranty Specialist-Customer Support",
+"company": "Pacific Kitchen Life",
+"location": "Remote · United States",
+"posted": "2026-12-03",
+"link": "https://www.indeed.com/viewjob?jk=52d31343bc25621c",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/appliance-warranty-specialist-customer-support-52d31343bc25621c"
+},
+{
+"title": "Public Affairs Data Analyst",
+"company": "The Salvation Army in Canada",
+"location": "",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497111153",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Global Network & Communications Administrator",
+"company": "IKO North America",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4495449167",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Esports Web Developer - Rainbow Six Siege",
@@ -13906,7 +13981,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619633&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18536815-qa-automation-engineer-selenium-and-playwright%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Da4f331bd-ee8e-11f1-b2fa-cb836abc65a5%26rx_job%3D2619633%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T040407Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619633"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619633&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18536815-qa-automation-engineer-selenium-and-playwright%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Da4f331bd-ee8e-11f1-b2fa-cb836abc65a5%26rx_job%3D2619633%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T060408Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619633"
 },
 {
 "title": "Technical Support Coordinator - P2",
@@ -13949,7 +14024,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 4,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2617824-OTHLOC-300000649964702&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18535742-sharepoint-web-application-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Da4f2c655-ee8e-11f1-8e0e-cb836abc65a5%26rx_job%3D2617824-OTHLOC-300000649964702%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T040407Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2617824-OTHLOC-300000649964702"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2617824-OTHLOC-300000649964702&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18535742-sharepoint-web-application-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Da4f2c655-ee8e-11f1-8e0e-cb836abc65a5%26rx_job%3D2617824-OTHLOC-300000649964702%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T060408Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2617824-OTHLOC-300000649964702"
 },
 {
 "title": "Analyste d’affaires – ERP et solutions applicatives (BSA)",
@@ -14373,7 +14448,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619663&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18539090-cybersecurity-assessor%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Df1a7dfd2-eec0-11f1-beeb-8764b1de73a6%26rx_job%3D2619663%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T040407Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619663"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619663&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18539090-cybersecurity-assessor%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Df1a7dfd2-eec0-11f1-beeb-8764b1de73a6%26rx_job%3D2619663%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T060408Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619663"
 },
 {
 "title": "Software Engineering Intern (2027)",
@@ -18783,7 +18858,7 @@
 "years": null
 },
 {
-"title": "Software Developer in Test (SDET)",
+"title": "Software Developer in Test (SDET), MacOS",
 "company": "McAfee",
 "location": "Ontario, Canada",
 "posted": "2026-12-02",
@@ -19935,7 +20010,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200697739-4102-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-ca%2Fdetails%2F200697739-4102%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Db0ade37b-ef58-11f1-b1a4-fd60538ced50%26rx_job%3D200697739-4102-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T040417Z%26rx_vp%3Dcpc"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200697739-4102-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-ca%2Fdetails%2F200697739-4102%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Db0ade37b-ef58-11f1-b1a4-fd60538ced50%26rx_job%3D200697739-4102-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T060528Z%26rx_vp%3Dcpc"
 },
 {
 "title": "Data Engineering Specialist",
@@ -20103,6 +20178,26 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-02",
 "link": "https://www.linkedin.com/jobs/view/4495575247",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant - Full Stack Engineer",
+"company": "Data SEA Consulting",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4494883846",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Backup Deskside Support (Oncall)",
+"company": "TECEZE",
+"location": "Richmond, Ontario, Canada",
+"posted": "2026-12-02",
+"link": "https://www.linkedin.com/jobs/view/4496954929",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -27341,7 +27436,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619566&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18531311-servicenow-platform-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D6d247461-edd6-11f1-ae4d-07a70264885a%26rx_job%3D2619566%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T040407Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619566"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619566&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18531311-servicenow-platform-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D6d247461-edd6-11f1-ae4d-07a70264885a%26rx_job%3D2619566%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261204T060408Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619566"
 },
 {
 "title": "Customer Service Technician Support II",
