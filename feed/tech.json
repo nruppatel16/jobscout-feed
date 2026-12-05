@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T18:44:48+00:00",
+"updated": "2026-12-05T18:54:49+00:00",
 "jobs": [
 {
 "title": "Business Development Representative (Web Design Services)",
@@ -621,6 +621,28 @@
 "country": "US",
 "years": 3,
 "apply": "http://www.indeed.com/job/kia-warranty-administrator-remote-aae52bc898979c1d"
+},
+{
+"title": "Software Developer",
+"company": "",
+"location": "Whitby, ON, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=bf42b0c02bafcb07",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/software-developer-bf42b0c02bafcb07"
+},
+{
+"title": "Health Data Exchange Consultant",
+"company": "Health Care Service Corporation",
+"location": "Remote · United States",
+"posted": "2026-12-05",
+"link": "https://www.indeed.com/viewjob?jk=3328b05a5624340f",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.hcsc.com/job/richardson/health-data-exchange-consultant/43046/104209111760"
 },
 {
 "title": "Data Analyst",
@@ -10183,6 +10205,126 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-04",
 "link": "https://www.linkedin.com/jobs/view/4472652123",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "RPA UiPath Business Analyst - Banking",
+"company": "Enterprise Solutions Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496621269",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "Tekgence Inc",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497544174",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en solutions technologiques émergentes",
+"company": "Transition Consulting Services",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497562455",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ServiceNow Platform Developer",
+"company": "Ontario Power Generation",
+"location": "Oshawa, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496110978",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Strategic Operations Analyst",
+"company": "Super.com",
+"location": "",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498566788",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP iXp Intern – CIS Software / AI Developer",
+"company": "SAP",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4488583427",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate, Product & Technology",
+"company": "Rates.ca",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497525793",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Stage de M1 : Mise en place d’une supervision applicative, PostgreSQL et Kubernetes",
+"company": "INRAE",
+"location": "Orleans, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4495275772",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Forward Deployed Engineer",
+"company": "Tailscale",
+"location": "",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4452524307",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Power Systems Technical Specialist",
+"company": "NEXSOURCE POWER",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497541169",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cnsl, Gestion de la réussite client bilingue, TELUS Santé, Solutions aux employeurs",
+"company": "TELUS",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4482179812",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Success Associate",
+"company": "Achievers",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4475868175",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -23772,16 +23914,6 @@
 "source": "D2L careers",
 "country": "CA",
 "years": 2
-},
-{
-"title": "Customer Success Engineer, Northeast or Toronto (Strategic)",
-"company": "Cribl",
-"location": "Remote · United States",
-"posted": "2026-12-02T13:59:10-05:00",
-"link": "https://cribl.io/job-detail/?gh_jid=6119995004",
-"source": "Cribl careers",
-"country": "US",
-"years": null
 }
 ]
 }
