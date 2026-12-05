@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-05T17:44:48+00:00",
+"updated": "2026-12-05T17:54:48+00:00",
 "jobs": [
 {
 "title": "Business Development Representative (Web Design Services)",
@@ -598,6 +598,29 @@
 "source": "Job Bank",
 "country": "CA",
 "years": 5
+},
+{
+"title": "SAP Operations Clerk Part Time Day",
+"company": "Real Canadian Superstore",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=c0896834b4d0f208",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000740876",
+"part_time": true
+},
+{
+"title": "Kia Warranty Administrator (Remote)",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-05",
+"link": "https://www.indeed.com/viewjob?jk=aae52bc898979c1d",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/kia-warranty-administrator-remote-aae52bc898979c1d"
 },
 {
 "title": "Data Analyst",
@@ -9619,6 +9642,276 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-04",
 "link": "https://www.linkedin.com/jobs/view/4490377064",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Full Stack Software Engineer",
+"company": "Super.com",
+"location": "",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498579020",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer in Test II",
+"company": "Motorola Solutions",
+"location": "",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498552569",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Engineer - Physical AI hub, Kitchener",
+"company": "Siemens",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4472507129",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineering Intern - Vehicle Controls (May - December 2027)",
+"company": "Rivian and Volkswagen Group Technologies",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4481648237",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Writer",
+"company": "Capco",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4482798367",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Writer",
+"company": "TEEMA",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497555280",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Electrical Technology Content Writer",
+"company": "Colorstech Solar",
+"location": "Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496121444",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Accessories Certification Engineer",
+"company": "BRP",
+"location": "Valcourt, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4479407893",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Aviation Technical Trainer",
+"company": "Carter Murray",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496124095",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Intelligence Analyst",
+"company": "OSL Retail Services",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4494192837",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst (Health/Economic Research)",
+"company": "Impact Economic Consultants",
+"location": "Orangeville, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496128121",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en données - Marketing",
+"company": "GO ROCK IT",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4476950311",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SPECIALIST, DEFENCE SUPPLY CHAIN DATA & ANALYTICS",
+"company": "BDC",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4489514016",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Marketing Cloud Administrator",
+"company": "Merrithew®",
+"location": "Scarborough, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4493898618",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Marketing Cloud Consultant",
+"company": "K&K Global Talent Solutions INC.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498551380",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist, Marketing Data & Web Operations",
+"company": "Reliance Home Comfort",
+"location": "North York, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4489507122",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Marketing Cloud Developer",
+"company": "BULL INFORMATION SYSTEMS LIMITED",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497538494",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Docebo LMS Administrator",
+"company": "Applicantz",
+"location": "",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498558739",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Solutions Consultant",
+"company": "Vena Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4473512557",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Solutions Consultant 2",
+"company": "Palo Alto Networks",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496124586",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst, Junior",
+"company": "Linamar Corporation",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4488395667",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrateur de bases de données SQL Server",
+"company": "TEHORA inc.",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498584117",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cyber Security Specialist",
+"company": "Canaccord Genuity Group Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4481389145",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information Security Specialist",
+"company": "Aylo",
+"location": "",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4421861333",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Linux Security Engineer",
+"company": "Zodiac Solutions, Inc",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496128353",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security GRC Analyst, Mergers & Acquisitions",
+"company": "Kraken",
+"location": "",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4489277227",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevSecOps, Specialist",
+"company": "Interac Corp.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4489280528",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -22776,6 +23069,46 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-03",
 "link": "https://www.linkedin.com/jobs/view/4497338354",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QE Automation Developer/SDET with FircoSoft",
+"company": "Galent",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4495746202",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scientifique de données réclamations assurance de dommage",
+"company": "Co-operators Assurance et services financiers",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497345563",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scientifique de données réclamations assurance de dommage",
+"company": "Co-operators Assurance et services financiers",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497340722",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Data 360 Cloud MarTech Consultant",
+"company": "Accenture",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497356404",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
