@@ -1,38 +1,16 @@
 {
-"updated": "2026-12-05T02:28:03+00:00",
+"updated": "2026-12-05T02:38:03+00:00",
 "jobs": [
 {
-"title": "Rental Launch administrator",
-"company": "Whitetail Homes",
-"location": "Langley, BC, CA",
+"title": "Fit technician",
+"company": "X-Company",
+"location": "Laval, QC, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=d3baa989cf580cc0",
+"link": "https://ca.indeed.com/viewjob?jk=a65e1d35f51e312a",
 "source": "Indeed",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/rental-launch-administrator-d3baa989cf580cc0"
-},
-{
-"title": "Engineer II, Full Stack",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-05",
-"link": "https://www.indeed.com/viewjob?jk=9828e0126a1df695",
-"source": "Indeed",
-"country": "US",
 "years": null,
-"apply": "https://jobs.lever.co/bellese/921046e3-384f-4cab-9d30-4b2cc2d2a40f?lever-source=Indeed"
-},
-{
-"title": "Copy of Tech Field Service Rep",
-"company": "Sika Corporation",
-"location": "Remote · United States",
-"posted": "2026-12-05",
-"link": "https://www.indeed.com/viewjob?jk=7c794cb36af32e20",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://jobs.smartrecruiters.com/SikaAG/744000165345388-copy-of-tech-field-service-rep"
+"apply": "http://ca.indeed.com/job/fit-technician-a65e1d35f51e312a"
 },
 {
 "title": "Administrateur système SAP",
@@ -46,15 +24,37 @@
 "apply": "https://www.glencore.com/en/careers/jobs/AP-062-26-01"
 },
 {
-"title": "Fit technician",
-"company": "X-Company",
-"location": "Laval, QC, CA",
+"title": "Copy of Tech Field Service Rep",
+"company": "Sika Corporation",
+"location": "Remote · United States",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=a65e1d35f51e312a",
+"link": "https://www.indeed.com/viewjob?jk=7c794cb36af32e20",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.smartrecruiters.com/SikaAG/744000165345388-copy-of-tech-field-service-rep"
+},
+{
+"title": "Engineer II, Full Stack",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-05",
+"link": "https://www.indeed.com/viewjob?jk=9828e0126a1df695",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.lever.co/bellese/921046e3-384f-4cab-9d30-4b2cc2d2a40f?lever-source=Indeed"
+},
+{
+"title": "Rental Launch administrator",
+"company": "Whitetail Homes",
+"location": "Langley, BC, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=d3baa989cf580cc0",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/fit-technician-a65e1d35f51e312a"
+"years": 2,
+"apply": "http://ca.indeed.com/job/rental-launch-administrator-d3baa989cf580cc0"
 },
 {
 "title": "Technologist, Manufacturing Engineering FTC",
