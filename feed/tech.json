@@ -1,38 +1,16 @@
 {
-"updated": "2026-12-05T02:18:02+00:00",
+"updated": "2026-12-05T02:28:03+00:00",
 "jobs": [
 {
-"title": "Fit technician",
-"company": "X-Company",
-"location": "Laval, QC, CA",
+"title": "Rental Launch administrator",
+"company": "Whitetail Homes",
+"location": "Langley, BC, CA",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=a65e1d35f51e312a",
+"link": "https://ca.indeed.com/viewjob?jk=d3baa989cf580cc0",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/fit-technician-a65e1d35f51e312a"
-},
-{
-"title": "Administrateur système SAP",
-"company": "Glencore",
-"location": "Salaberry-de-Valleyfield, QC, CA",
-"posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=94c070538dac6449",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://www.glencore.com/en/careers/jobs/AP-062-26-01"
-},
-{
-"title": "Copy of Tech Field Service Rep",
-"company": "Sika Corporation",
-"location": "Remote · United States",
-"posted": "2026-12-05",
-"link": "https://www.indeed.com/viewjob?jk=7c794cb36af32e20",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://jobs.smartrecruiters.com/SikaAG/744000165345388-copy-of-tech-field-service-rep"
+"years": 2,
+"apply": "http://ca.indeed.com/job/rental-launch-administrator-d3baa989cf580cc0"
 },
 {
 "title": "Engineer II, Full Stack",
@@ -46,15 +24,37 @@
 "apply": "https://jobs.lever.co/bellese/921046e3-384f-4cab-9d30-4b2cc2d2a40f?lever-source=Indeed"
 },
 {
-"title": "Rental Launch administrator",
-"company": "Whitetail Homes",
-"location": "Langley, BC, CA",
+"title": "Copy of Tech Field Service Rep",
+"company": "Sika Corporation",
+"location": "Remote · United States",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=d3baa989cf580cc0",
+"link": "https://www.indeed.com/viewjob?jk=7c794cb36af32e20",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.smartrecruiters.com/SikaAG/744000165345388-copy-of-tech-field-service-rep"
+},
+{
+"title": "Administrateur système SAP",
+"company": "Glencore",
+"location": "Salaberry-de-Valleyfield, QC, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=94c070538dac6449",
 "source": "Indeed",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/rental-launch-administrator-d3baa989cf580cc0"
+"years": null,
+"apply": "https://www.glencore.com/en/careers/jobs/AP-062-26-01"
+},
+{
+"title": "Fit technician",
+"company": "X-Company",
+"location": "Laval, QC, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=a65e1d35f51e312a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/fit-technician-a65e1d35f51e312a"
 },
 {
 "title": "Technologist, Manufacturing Engineering FTC",
@@ -120,6 +120,27 @@
 "french": true
 },
 {
+"title": "Intern, Information Systems Analyst (Winter 2027)",
+"company": "Bombardier",
+"location": "Dorval, Québec, CA, H4S 1Y9",
+"posted": "2026-12-05T02:01:00+00:00",
+"link": "https://jobs.bombardier.com/job/Dorval-Intern%2C-Information-Systems-Analyst-%28Winter-2027%29-Qu%C3%A9b-H4S-1Y9/1445728433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": null,
+"french": true
+},
+{
+"title": "Professionnel·le, Ingénierie, Gestion de la Configuration",
+"company": "Bombardier",
+"location": "Dorval, Québec, CA, H4S 1Y9",
+"posted": "2026-12-05T02:01:00+00:00",
+"link": "https://jobs.bombardier.com/job/Dorval-Professionnel%C2%B7le%2C-Ing%C3%A9nierie%2C-Gestion-de-la-Configuration-Qu%C3%A9b-H4S-1Y9/1445840233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": null
+},
+{
 "title": "Data Scientist",
 "company": "Scotiabank",
 "location": "Toronto, ON, CA, M5C2V9",
@@ -138,6 +159,26 @@
 "source": "Scotiabank careers",
 "country": "CA",
 "years": 5
+},
+{
+"title": "Business Quality Assurance- Global Payments Engineering ( Future Opportunites)",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-05T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-Business-Quality-Assurance-Global-Payments-Engineering-%28-Future-Opportunites%29-ON/605929917/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Application Specialist, Training & Change Management - Toronto, ON",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA, B4V2G9",
+"posted": "2026-12-05T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-Business-Application-Specialist%2C-Training-&-Change-Management-Toronto%2C-ON-ON-B4V2G9/607676017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Software Engineer, Safety Data Flywheel",
@@ -6114,6 +6155,82 @@
 "years": null
 },
 {
+"title": "Workday Financials Specialist",
+"company": "BDO",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=7a922bb830a5c35b",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Toronto---Wellington-St/Workday-Financials-Specialist_JR7480"
+},
+{
+"title": "Bilingual Customer Support & Logistics Analyst (12 month FTC)",
+"company": "Hologic",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=7177bcc7df26475c",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://careers.hologic.com/search/300000496548618/bilingual-customer-support-logistics-analyst-12-month-ftc",
+"french": true
+},
+{
+"title": "Software QA Specialist - Coop",
+"company": "",
+"location": "Surrey, BC, CA (remote)",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=ce3555a4c1a2afd8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://apply.clearcompany.com/deltacontrols?jobId=ce1e9574-c51d-f0cd-7995-ae4dc174dfba&source=JB-1014"
+},
+{
+"title": "Development Technician",
+"company": "BWX Technologies",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=51f9e7a057a4eebe",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.bwxt.com/job/Ottawa-Development-Technician-ON/1456074900/"
+},
+{
+"title": "People Technology Analyst (Workday)",
+"company": "Lithia & Driveway",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=a83fe1e67189d9c5",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://lithia.wd504.myworkdayjobs.com/LithiaCareers/job/Remote---USA/People-Technology-Analyst--Workday-_R122268"
+},
+{
+"title": "Software QA Specialist - Coop",
+"company": "Delta Controls",
+"location": "Surrey, British Columbia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497577533",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Technology Analyst (Sherbrooke, QC)",
+"company": "PwC Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497351779",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Data Engineer - Corporate Data, Analytics & AI",
 "company": "Lyft",
 "location": "Toronto, Canada",
@@ -6796,7 +6913,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193874&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193874%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D3a01ba8d-eeb0-11f1-a330-952e0f7c1c2a%26rx_job%3DR-0000193874%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T000404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193874&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193874%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D3a01ba8d-eeb0-11f1-a330-952e0f7c1c2a%26rx_job%3DR-0000193874%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020505Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "UX Designer, YouTube Ads Living Room",
@@ -9640,7 +9757,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jobs.mdanderson.org/search/jobdetails/coordinator-research-data---lymphoma-myeloma/adf48d89-a64e-4ec5-8591-f67c3d17d458?utm_campaign=indeed_organic&utm_medium=organic_job_board&utm_source=indeed"
+"apply": "https://jobs.mdanderson.org/search/jobdetails/coordinator-research-data---lymphoma-myeloma/42430ba9-d100-4248-9a9e-ac5d59d6a321?utm_campaign=indeed_organic&utm_medium=organic_job_board&utm_source=indeed"
 },
 {
 "title": "QA HACCP Coordinator",
@@ -9774,7 +9891,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0317&BRID=1355284&sbdid=936"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0317&BRID=1355285&sbdid=936"
 },
 {
 "title": "Information Technology - IT Service Specialist, Service Excellence",
@@ -9851,7 +9968,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2696&BRID=1355318&sbdid=936"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2696&BRID=1355310&sbdid=936"
 },
 {
 "title": "Help desk specialist",
@@ -12730,7 +12847,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193908&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193908%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De98d791d-ef57-11f1-ba74-99826e55579e%26rx_job%3DR-0000193908%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T000404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193908&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193908%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De98d791d-ef57-11f1-ba74-99826e55579e%26rx_job%3DR-0000193908%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020505Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Quality Assurance Analyst",
@@ -13630,7 +13747,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 4,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619709&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18545233-junior-cyber-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Ded5b2dd1-ef9a-11f1-b0b2-515e7ba09fa7%26rx_job%3D2619709%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T000402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619709"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619709&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18545233-junior-cyber-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Ded5b2dd1-ef9a-11f1-b0b2-515e7ba09fa7%26rx_job%3D2619709%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020436Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619709"
 },
 {
 "title": "Help Desk Support Technician",
@@ -18160,6 +18277,87 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-03",
 "link": "https://www.linkedin.com/jobs/view/4497341439",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Responsable - assurance qualité",
+"company": "Boralex Inc.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4495041930",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Directeur(trice) Données SAP et transformation par l'IA",
+"company": "Deloitte",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4463822845",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technician - Sample Management",
+"company": "Charles River Laboratories",
+"location": "Senneville, QC, CA",
+"posted": "2026-12-03",
+"link": "https://ca.indeed.com/viewjob?jk=576e6cc1c06c2bec",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.criver.com/job/24286998/technician-sample-management-montreal-ca/"
+},
+{
+"title": "Analyste infrastructure et infonuagique- observabilité",
+"company": "Beneva",
+"location": "Chicoutimi, Quebec, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4495728935",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste infrastructure et infonuagique- observabilité",
+"company": "Beneva",
+"location": "Longueuil, Quebec, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4495731811",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems Analyst - CAN - Project Management Office",
+"company": "IREN",
+"location": "",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4498258466",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Virtualization Platform Specialist",
+"company": "Bombardier",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4488606979",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Power Systems Engineer",
+"company": "Henderson Scott",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497196487",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -25118,7 +25316,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 4,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2617824-OTHLOC-300000649964702&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18535742-sharepoint-web-application-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Da4f2c655-ee8e-11f1-8e0e-cb836abc65a5%26rx_job%3D2617824-OTHLOC-300000649964702%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T000402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2617824-OTHLOC-300000649964702"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2617824-OTHLOC-300000649964702&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18535742-sharepoint-web-application-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Da4f2c655-ee8e-11f1-8e0e-cb836abc65a5%26rx_job%3D2617824-OTHLOC-300000649964702%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020436Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2617824-OTHLOC-300000649964702"
 },
 {
 "title": "Analyste d’affaires – ERP et solutions applicatives (BSA)",
@@ -25542,7 +25740,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619663&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18539090-cybersecurity-assessor%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Df1a7dfd2-eec0-11f1-beeb-8764b1de73a6%26rx_job%3D2619663%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T000402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619663"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619663&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18539090-cybersecurity-assessor%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Df1a7dfd2-eec0-11f1-beeb-8764b1de73a6%26rx_job%3D2619663%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020436Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619663"
 },
 {
 "title": "Software Engineering Intern (2027)",
@@ -31094,7 +31292,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200697739-4102-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-ca%2Fdetails%2F200697739-4102%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Db0ade37b-ef58-11f1-b1a4-fd60538ced50%26rx_job%3D200697739-4102-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T000405Z%26rx_vp%3Dcpc"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200697739-4102-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-ca%2Fdetails%2F200697739-4102%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Db0ade37b-ef58-11f1-b1a4-fd60538ced50%26rx_job%3D200697739-4102-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261205T020507Z%26rx_vp%3Dcpc"
 },
 {
 "title": "Data Engineering Specialist",
