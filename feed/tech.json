@@ -1,38 +1,27 @@
 {
-"updated": "2026-12-05T02:48:02+00:00",
+"updated": "2026-12-05T02:58:02+00:00",
 "jobs": [
 {
-"title": "Rental Launch administrator",
-"company": "Whitetail Homes",
-"location": "Langley, BC, CA",
+"title": "Bilingual Customer Support Representative (French Canadian)",
+"company": "OpenTable",
+"location": "Toronto, ON, CA (remote)",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=d3baa989cf580cc0",
+"link": "https://ca.indeed.com/viewjob?jk=b1d2faf2710b9fd9",
 "source": "Indeed",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/rental-launch-administrator-d3baa989cf580cc0"
+"years": 1,
+"apply": "https://grnh.se/r1uw73tg2us"
 },
 {
-"title": "Engineer II, Full Stack",
-"company": "",
-"location": "Remote · United States",
+"title": "Fit technician",
+"company": "X-Company",
+"location": "Laval, QC, CA",
 "posted": "2026-12-05",
-"link": "https://www.indeed.com/viewjob?jk=9828e0126a1df695",
+"link": "https://ca.indeed.com/viewjob?jk=a65e1d35f51e312a",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "https://jobs.lever.co/bellese/921046e3-384f-4cab-9d30-4b2cc2d2a40f?lever-source=Indeed"
-},
-{
-"title": "Copy of Tech Field Service Rep",
-"company": "Sika Corporation",
-"location": "Remote · United States",
-"posted": "2026-12-05",
-"link": "https://www.indeed.com/viewjob?jk=7c794cb36af32e20",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://jobs.smartrecruiters.com/SikaAG/744000165345388-copy-of-tech-field-service-rep"
+"apply": "http://ca.indeed.com/job/fit-technician-a65e1d35f51e312a"
 },
 {
 "title": "Administrateur système SAP",
@@ -46,15 +35,37 @@
 "apply": "https://www.glencore.com/en/careers/jobs/AP-062-26-01"
 },
 {
-"title": "Fit technician",
-"company": "X-Company",
-"location": "Laval, QC, CA",
+"title": "Copy of Tech Field Service Rep",
+"company": "Sika Corporation",
+"location": "Remote · United States",
 "posted": "2026-12-05",
-"link": "https://ca.indeed.com/viewjob?jk=a65e1d35f51e312a",
+"link": "https://www.indeed.com/viewjob?jk=7c794cb36af32e20",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.smartrecruiters.com/SikaAG/744000165345388-copy-of-tech-field-service-rep"
+},
+{
+"title": "Engineer II, Full Stack",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-05",
+"link": "https://www.indeed.com/viewjob?jk=9828e0126a1df695",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.lever.co/bellese/921046e3-384f-4cab-9d30-4b2cc2d2a40f?lever-source=Indeed"
+},
+{
+"title": "Rental Launch administrator",
+"company": "Whitetail Homes",
+"location": "Langley, BC, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=d3baa989cf580cc0",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/fit-technician-a65e1d35f51e312a"
+"years": 2,
+"apply": "http://ca.indeed.com/job/rental-launch-administrator-d3baa989cf580cc0"
 },
 {
 "title": "Technologist, Manufacturing Engineering FTC",
@@ -6226,6 +6237,80 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-04",
 "link": "https://www.linkedin.com/jobs/view/4497351779",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer",
+"company": "Broadcom",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=17d1b4a57422932a",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://broadcom.wd1.myworkdayjobs.com/es/External_Career/job/Ottawa-March-Road/Software-Engineer_R028179"
+},
+{
+"title": "Développeur·euse C# / C++ – Systèmes temps réel et marchés financiers",
+"company": "CGI",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=3a5181a8bf5955d6",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0366&BRID=1355833&sbdid=936&lang=2"
+},
+{
+"title": "Quality Assurance Associate",
+"company": "Canadian Blood Services",
+"location": "British Columbia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497371095",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Operations Project Intern (Search Model Data) - 2027 Start - Project Intern (TikTok AI Data Service and Operations) - 2027 Start",
+"company": "TikTok",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=75fc5af696a74593",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://lifeattiktok.com/search/7715247750312544517"
+},
+{
+"title": "Computer Engineering - Intern (Spring 2027)",
+"company": "Parsons",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=966dcf341c733d8c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.parsons.com/jobs/computer-engineering-intern-spring-2027-virtual-r-189303-jobs--internship-program--"
+},
+{
+"title": "Développeur logiciel",
+"company": "Fix Network World",
+"location": "Blainville, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4495756443",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Success Specialist | Housing",
+"company": "EliseAI",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4495760523",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -18358,6 +18443,96 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-03",
 "link": "https://www.linkedin.com/jobs/view/4497196487",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Generative AI Engineer",
+"company": "NLB Services",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497339721",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Scientist & Engineer, Assurance Innovation Lab",
+"company": "BDO Canada",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4498258603",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Agentic AI Developer",
+"company": "Equifax",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4452773279",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Software Engineer - Audit",
+"company": "Quest Software",
+"location": "Quebec, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4464120035",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Traitement de données de test python",
+"company": "MDA Space",
+"location": "Sainte-Anne-de-Bellevue, Quebec, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4498240970",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Coordinator - System",
+"company": "Linamar Corporation",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497313746",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application Developer, Mobile",
+"company": "Postmedia Network Inc.",
+"location": "",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4498266289",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Infrastructure Transition and Transformation Leader",
+"company": "Yochana",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4497338256",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Planning Transformation Analyst",
+"company": "Air Canada",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-03",
+"link": "https://www.linkedin.com/jobs/view/4494569649",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
