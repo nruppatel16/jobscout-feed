@@ -1,16 +1,27 @@
 {
-"updated": "2026-12-06T05:46:15+00:00",
+"updated": "2026-12-06T05:56:15+00:00",
 "jobs": [
 {
-"title": "Website Developer",
-"company": "Viderity",
+"title": "Technology Consultant, Capital Markets",
+"company": "THSoft",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
+"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
+"years": null,
+"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
+},
+{
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
 },
 {
 "title": "Healthcare IT Support & Security Specialist",
@@ -25,26 +36,15 @@
 "part_time": true
 },
 {
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
+"title": "Website Developer",
+"company": "Viderity",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
-},
-{
-"title": "Technology Consultant, Capital Markets",
-"company": "THSoft",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
+"years": 5,
+"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
 },
 {
 "title": "Analyst, Quality Assurance - Supplier Quality Liaison",
@@ -1336,6 +1336,37 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/4497595528",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "BAS Technician",
+"company": "Modern Niagara",
+"location": "Port Coquitlam, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498838412",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sales Support Associate I",
+"company": "Coach",
+"location": "Tsawwassen, BC, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=4f51a9aa0358cc3e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://tapestry.wd108.myworkdayjobs.com/en-US/Tapestry_Careers/job/Tsawwassen-Mills-British-Columbia-CANTsawwassen-Mills---Coach/Sales-Support-Associate-I_JR24314"
+},
+{
+"title": "Full Stack Engineer, Growth",
+"company": "Fabric",
+"location": "",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497238622",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -14480,6 +14511,76 @@
 "years": null
 },
 {
+"title": "Field Service Technician",
+"company": "Boston Scientific",
+"location": "",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497865817",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician",
+"company": "ABB",
+"location": "Greater Sudbury, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4487562147",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Automation Technician",
+"company": "Epiroc",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4489513445",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Systems & Data Advisor",
+"company": "McCain Foods",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4482807540",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevOps Engineer",
+"company": "Insight Global",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497533500",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AEM Engineer",
+"company": "Epsilon Solutions Ltd.",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4495200484",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ITSM Developer/Consultant",
+"company": "Envision Technology Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497553271",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Data Engineer - Corporate Data, Analytics & AI",
 "company": "Lyft",
 "location": "Toronto, Canada",
@@ -23979,16 +24080,6 @@
 "location": "Alberta, Canada",
 "posted": "2026-12-03",
 "link": "https://www.linkedin.com/jobs/view/4496004185",
-"source": "LinkedIn",
-"country": "CA",
-"years": null
-},
-{
-"title": "Field Service Technician",
-"company": "Boston Scientific",
-"location": "",
-"posted": "2026-12-03",
-"link": "https://www.linkedin.com/jobs/view/4497865817",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
