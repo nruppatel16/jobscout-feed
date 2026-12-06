@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T17:06:12+00:00",
+"updated": "2026-12-06T17:16:13+00:00",
 "jobs": [
 {
 "title": "Upper Technician",
@@ -191,6 +191,17 @@
 "country": "US",
 "years": 1,
 "apply": "http://www.indeed.com/job/cloud-engineer-e61c77572ea52fc7"
+},
+{
+"title": "Fiber Optic Technician",
+"company": "Ben-H Securité Solution Inc",
+"location": "Cambridge, ON, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=8e75c7c2065829fb",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/fiber-optic-technician-8e75c7c2065829fb"
 },
 {
 "title": "Consultant, Actuarial Insurance Solutions (AIS) - Life & Health (Kitchener)",
@@ -2938,6 +2949,106 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/3999500777",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Implementations Configuration Specialist - Canada",
+"company": "AutoFi",
+"location": "",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4481907473",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Risk Analyst (Onboarding)",
+"company": "Relay",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4464812980",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intégratrice ou intégrateur de solution SAP",
+"company": "BRP",
+"location": "",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4455752811",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cyber Security Operations Center Analyst",
+"company": "Finastra",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4453384190",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
+"company": "EY",
+"location": "Saint John, New Brunswick, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4473821427",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Stagiaire en Ingénierie des solutions avancées et ingénierie des applications",
+"company": "Dana Incorporated",
+"location": "Boucherville, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4482754427",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Analyst 4 (Ansible/Linux)",
+"company": "FortisBC",
+"location": "Surrey, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4445797729",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste de soutien à la production TI",
+"company": "Onepoint",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4452538192",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste digitalisation et configuration produit (Plateforme Genesis) / Product data specialist (Platform PLM Genesis)",
+"company": "GE Vernova",
+"location": "Saint-Tite-des-Caps, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4489812101",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Software QA Tester",
+"company": "Alimentiv",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4496986894",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -16988,6 +17099,38 @@
 "location": "Ottawa, Ontario, Canada",
 "posted": "2026-12-04",
 "link": "https://www.linkedin.com/jobs/view/4498812563",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "1099 Sales Contractor Remote - $500 Commissions - Selling AI Voice Agents",
+"company": "AI Growth Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=c6a39ecad2be6da6",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/1099-sales-contractor-remote-500-commissions-selling-ai-voice-agents-c6a39ecad2be6da6"
+},
+{
+"title": "Licensed US Physician, AI Clinical Advisor (Remote, USD 150/hr)",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=15412a052ee082f6",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/licensed-us-physician-ai-clinical-advisor-remote-usd-150hr-15412a052ee082f6"
+},
+{
+"title": "Data Engineer",
+"company": "Manulife",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497575943",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
