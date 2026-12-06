@@ -1,17 +1,6 @@
 {
-"updated": "2026-12-06T03:52:37+00:00",
+"updated": "2026-12-06T04:02:38+00:00",
 "jobs": [
-{
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
-},
 {
 "title": "Healthcare IT Support & Security Specialist",
 "company": "",
@@ -23,6 +12,17 @@
 "years": 3,
 "apply": "http://www.indeed.com/job/healthcare-it-support-security-specialist-d25c4776acae5cb1",
 "part_time": true
+},
+{
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
 },
 {
 "title": "Analyst, Quality Assurance - Supplier Quality Liaison",
@@ -1155,6 +1155,26 @@
 "years": null
 },
 {
+"title": "Technician, Product administration",
+"company": "Desjardins",
+"location": "Québec",
+"posted": "2026-12-05",
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Qubec/Technicien-ou-technicienne--Administration-des-produits--Relation-avec-la-clientle_R2614882",
+"source": "Desjardins careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Advisor, Business development and sales support",
+"company": "Desjardins",
+"location": "Montréal",
+"posted": "2026-12-05",
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Conseiller-ou-conseillre--Soutien-au-dveloppement-des-affaires_R2614619-1",
+"source": "Desjardins careers",
+"country": "CA",
+"years": 2
+},
+{
 "title": "Data Analyst",
 "company": "PCL Construction",
 "location": "Edmonton, AB, CA",
@@ -1387,26 +1407,6 @@
 "source": "Instacart careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "Technician, Product administration",
-"company": "Desjardins",
-"location": "Québec",
-"posted": "2026-12-04",
-"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Qubec/Technicien-ou-technicienne--Administration-des-produits--Relation-avec-la-clientle_R2614882",
-"source": "Desjardins careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Advisor, Business development and sales support",
-"company": "Desjardins",
-"location": "Montréal",
-"posted": "2026-12-04",
-"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Conseiller-ou-conseillre--Soutien-au-dveloppement-des-affaires_R2614619-1",
-"source": "Desjardins careers",
-"country": "CA",
-"years": 2
 },
 {
 "title": "Science & Engineering (Math, Chemistry, Biology, Physics) AI Evaluator",
@@ -14081,6 +14081,26 @@
 "years": null
 },
 {
+"title": "Laboratory Surveillance Data Analyst",
+"company": "Public Health Ontario",
+"location": "PHO Corporate Office & Toronto Laboratory, 661 University Avenue, Toronto, ON",
+"posted": "2026-12-04",
+"link": "https://publichealthontario.wd10.myworkdayjobs.com/PHOCareerSite/job/PHO-Corporate-Office--Toronto-Laboratory-661-University-Avenue-Toronto-ON/Laboratory-Surveillance-Data-Analyst_JR102498",
+"source": "Public Health Ontario careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Enterprise Account Executive, Data 360 (FRENCH SPEAKING)",
+"company": "Salesforce",
+"location": "3 Locations, Canada",
+"posted": "2026-12-04",
+"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Montreal-Metro---Remote/Enterprise-Account-Executive--Data-360_JR370420",
+"source": "Salesforce careers",
+"country": "CA",
+"years": null
+},
+{
 "title": "Data Engineer - Corporate Data, Analytics & AI",
 "company": "Lyft",
 "location": "Toronto, Canada",
@@ -14491,26 +14511,6 @@
 "link": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792",
 "source": "Coinbase careers",
 "country": "US",
-"years": null
-},
-{
-"title": "Laboratory Surveillance Data Analyst",
-"company": "Public Health Ontario",
-"location": "PHO Corporate Office & Toronto Laboratory, 661 University Avenue, Toronto, ON",
-"posted": "2026-12-03",
-"link": "https://publichealthontario.wd10.myworkdayjobs.com/PHOCareerSite/job/PHO-Corporate-Office--Toronto-Laboratory-661-University-Avenue-Toronto-ON/Laboratory-Surveillance-Data-Analyst_JR102498",
-"source": "Public Health Ontario careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Enterprise Account Executive, Data 360 (FRENCH SPEAKING)",
-"company": "Salesforce",
-"location": "3 Locations, Canada",
-"posted": "2026-12-03",
-"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Montreal-Metro---Remote/Enterprise-Account-Executive--Data-360_JR370420",
-"source": "Salesforce careers",
-"country": "CA",
 "years": null
 },
 {
@@ -27371,6 +27371,16 @@
 "country": "CA",
 "years": null,
 "apply": "https://compugen-pc.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN10275&portal=ITR"
+},
+{
+"title": "Software Developer",
+"company": "NAV CANADA",
+"location": "Ottawa",
+"posted": "2026-12-03",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8508",
+"source": "NAV CANADA careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Esports Web Developer - Rainbow Six Siege",
