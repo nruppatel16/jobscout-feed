@@ -1,72 +1,60 @@
 {
-"updated": "2026-12-06T10:56:27+00:00",
+"updated": "2026-12-06T11:06:27+00:00",
 "jobs": [
 {
-"title": "Systems Administrator",
-"company": "CyberSquad IT",
-"location": "Greater Montreal Area, QC, CA (remote)",
+"title": "Administrative technician",
+"company": "Kativik Ilisarniliriniq (La commission scolaire du Nunavik)",
+"location": "Montréal, Quebec, Canada",
 "posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=251777008ade46fb",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50872850",
+"source": "Job Bank",
 "country": "CA",
-"years": 3,
-"apply": "https://cyberescouadeti.com/en/careers#postings",
-"french": true
+"years": 2
 },
 {
-"title": "Computer Technician",
-"company": "CyberSquad IT",
-"location": "Greater Montreal Area, QC, CA (remote)",
+"title": "Hairstylist / Scalp Care Support",
+"company": "Medi Hair Loss & Scalp Clinic",
+"location": "Ottawa, ON, CA",
 "posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=f346a5175cdafd13",
+"link": "https://ca.indeed.com/viewjob?jk=313a2b3ce8290e6a",
 "source": "Indeed",
 "country": "CA",
-"years": 1,
-"apply": "https://cyberescouadeti.com/en/careers#postings"
+"years": null,
+"apply": "http://ca.indeed.com/job/hairstylist-scalp-care-support-313a2b3ce8290e6a",
+"part_time": true
 },
 {
-"title": "Payment Solutions Consultant",
-"company": "Paytring",
+"title": "Server Administrator",
+"company": "ThirdEye CyberSecurity",
+"location": "Remote, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984"
+},
+{
+"title": "Technology Consultant, Capital Markets",
+"company": "THSoft",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=829ff99879f7f1a3",
+"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/payment-solutions-consultant-829ff99879f7f1a3"
+"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
 },
 {
-"title": "Vue Front-End Developer, Remote",
-"company": "Plott Labs",
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7c6249a12c1e9507",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "https://plottlabs.com/vue-front-end-developer-remote/"
-},
-{
-"title": "Vue Full-Stack Developer, Remote",
-"company": "Plott Labs",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=bd35316f415d8e06",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://plottlabs.com/vue-full-stack-developer-remote/"
-},
-{
-"title": "Website Developer",
-"company": "Viderity",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
+"years": null,
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
 },
 {
 "title": "Healthcare IT Support & Security Specialist",
@@ -81,37 +69,71 @@
 "part_time": true
 },
 {
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
+"title": "Website Developer",
+"company": "Viderity",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
+},
+{
+"title": "Vue Full-Stack Developer, Remote",
+"company": "Plott Labs",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=bd35316f415d8e06",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://plottlabs.com/vue-full-stack-developer-remote/"
+},
+{
+"title": "Vue Front-End Developer, Remote",
+"company": "Plott Labs",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=7c6249a12c1e9507",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://plottlabs.com/vue-front-end-developer-remote/"
+},
+{
+"title": "Payment Solutions Consultant",
+"company": "Paytring",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=829ff99879f7f1a3",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
+"apply": "http://www.indeed.com/job/payment-solutions-consultant-829ff99879f7f1a3"
 },
 {
-"title": "Technology Consultant, Capital Markets",
-"company": "THSoft",
-"location": "Remote · United States",
+"title": "Computer Technician",
+"company": "CyberSquad IT",
+"location": "Greater Montreal Area, QC, CA (remote)",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
-},
-{
-"title": "Server Administrator",
-"company": "ThirdEye CyberSecurity",
-"location": "Remote, CA",
-"posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
+"link": "https://ca.indeed.com/viewjob?jk=f346a5175cdafd13",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984"
+"years": 1,
+"apply": "https://cyberescouadeti.com/en/careers#postings"
+},
+{
+"title": "Systems Administrator",
+"company": "CyberSquad IT",
+"location": "Greater Montreal Area, QC, CA (remote)",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=251777008ade46fb",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://cyberescouadeti.com/en/careers#postings",
+"french": true
 },
 {
 "title": "Consultant, Actuarial Insurance Solutions (AIS) - Life & Health (Kitchener)",
@@ -1727,6 +1749,46 @@
 "location": "Québec, Quebec, Canada",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/4489582665",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Engineer",
+"company": "Branch",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4456338793",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste SOC Niveau 2 – Cybersécurité",
+"company": "KPMG Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4491039287",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste SOC Niveau 2 – Cybersécurité",
+"company": "KPMG Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4491039291",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Software Engineer",
+"company": "Manulife",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4489801404",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -15315,6 +15377,47 @@
 "country": "CA",
 "years": 2,
 "apply": "http://ca.indeed.com/job/category-administrator-d9abb59ca846e478"
+},
+{
+"title": "Test Engineer II",
+"company": "Arcfield",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=7e0c7751d72b4873",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://careers.arcfield.com/jobs/9131/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Salesforce Developer",
+"company": "TekStaff IT Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498599684",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Developer",
+"company": "Delpath",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498588971",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service & Technical Advising Specialist",
+"company": "Wabtec Corporation",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498807062",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Data Engineer - Corporate Data, Analytics & AI",
