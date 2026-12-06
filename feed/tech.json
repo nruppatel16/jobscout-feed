@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T21:07:09+00:00",
+"updated": "2026-12-06T21:17:09+00:00",
 "jobs": [
 {
 "title": "Upper Technician",
@@ -310,6 +310,29 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/pest-control-technician-ec97aa086ef6f08f"
+},
+{
+"title": "Telecommunication technician trainees",
+"company": "",
+"location": "Westbank, BC, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=59b027da3f046cd2",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/telecommunication-technician-trainees-59b027da3f046cd2"
+},
+{
+"title": "Technician - Assembly, Process group",
+"company": "Excelitas Technologies",
+"location": "Vaudreuil-Dorion, QC, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=96a723c7b2444a5a",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.excelitas.com/job/Vaudreuil-Dorion-Technician-Assembly%2C-Process-group-Queb-J7V-8P7/1445360533/?feedId=417933&utm_source=Indeed",
+"french": true
 },
 {
 "title": "Consultant, Actuarial Insurance Solutions (AIS) - Life & Health (Kitchener)",
@@ -3970,6 +3993,108 @@
 "location": "Burnaby, British Columbia, Canada",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/4482769491",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Wireless Sales Consultant",
+"company": "Staples Canada",
+"location": "Saint John, NB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=f020be2dc13d8fa2",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/78384",
+"part_time": true
+},
+{
+"title": "Controls Systems Technician",
+"company": "Johnson Controls",
+"location": "Richmond Hill, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4480618238",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Controls Tech Support Specialist",
+"company": "Parker Hannifin",
+"location": "Mirabel, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4430182287",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Event Technical Specialist- Calgary Telus Convention Centre",
+"company": "Encore Canada",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4464816263",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur Applicatif Full-Stack Sénior (Kotlin-Java/React)",
+"company": "Equisoft",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4481008256",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur Applicatif Full-Stack Sénior (Kotlin-Java/React)",
+"company": "Equisoft",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4480697635",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Fullstack Java Developer",
+"company": "Scotiabank",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4489582548",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Welding Application Technologist",
+"company": "Fronius Canada",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4465824393",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Power Generation Engineer",
+"company": "Jereh North America Group",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4494724347",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Coordonnateur RH -Workday Learning Administration",
+"company": "COFOMO",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498832597",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -18647,26 +18772,6 @@
 "source": "Snowflake careers",
 "country": "US",
 "years": null
-},
-{
-"title": "R&D Developer (Simulation) - La Forge",
-"company": "Ubisoft",
-"location": "Montreal, QC, Canada",
-"posted": "2026-12-03T21:19:54.924Z",
-"link": "https://jobs.smartrecruiters.com/Ubisoft2/744000165130084",
-"source": "Ubisoft careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software Engineer, Trust & Safety",
-"company": "Notion",
-"location": "Remote · United States",
-"posted": "2026-12-03T21:10:21.235+00:00",
-"link": "https://jobs.ashbyhq.com/notion/17338911-9313-4146-90f5-abd9fa5a17b0",
-"source": "Notion careers",
-"country": "US",
-"years": 3
 }
 ]
 }
