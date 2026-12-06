@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T23:05:44+00:00",
+"updated": "2026-12-06T23:15:43+00:00",
 "jobs": [
 {
 "title": "Upper Technician",
@@ -4350,6 +4350,56 @@
 "location": "Vernon, British Columbia, Canada",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/4472987217",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Radiation Oncology Clinical Implementation Consultant (Remote/Travel)",
+"company": "Siemens Healthineers",
+"location": "Calgary, Alberta, Canada (remote)",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4487883658",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Programmeur en vision par ordinateur / Computer Vision Programmer",
+"company": "GE Vernova",
+"location": "Longueuil, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4489598829",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual Technical Help Analyst - French and English",
+"company": "Bilingual Source",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498939205",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Analyst",
+"company": "Spait Infotech",
+"location": "",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497778078",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste des plateformes Linux et Open Source",
+"company": "Bombardier",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4490785575",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -18797,6 +18847,39 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Front Desk Administrator",
+"company": "Aeolus Group",
+"location": "St. Catharines, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=dd6cd3e2f9bfa9c5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://aeolusgroup.careers-page.com/jobs/937b14bf-6bc7-43cf-99ca-72b6d36c5e06?utm_medium=free_job_board&utm_source=indeed"
+},
+{
+"title": "CANES Network Engineer",
+"company": "Arcfield",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=8add28204dced33b",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://careers.arcfield.com/jobs/9154/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Microsoft Cloud & Applications Engineer II",
+"company": "FoodScience Corporation",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=4ad902084e8aa705",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77ab85a5-c01a-4a75-8194-2594f6462029&ccId=19000101_000001&jobId=600220&source=IN&lang=en_US"
 },
 {
 "title": "Data Engineer - Corporate Data, Analytics & AI",
