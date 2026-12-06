@@ -1,6 +1,17 @@
 {
-"updated": "2026-12-06T03:42:38+00:00",
+"updated": "2026-12-06T03:52:37+00:00",
 "jobs": [
+{
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
+},
 {
 "title": "Healthcare IT Support & Security Specialist",
 "company": "",
@@ -12,17 +23,6 @@
 "years": 3,
 "apply": "http://www.indeed.com/job/healthcare-it-support-security-specialist-d25c4776acae5cb1",
 "part_time": true
-},
-{
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
 },
 {
 "title": "Analyst, Quality Assurance - Supplier Quality Liaison",
@@ -1111,6 +1111,48 @@
 "country": "US",
 "years": null,
 "apply": "https://suretest.health/blog/job-opening/test-automation-developer-engineer/"
+},
+{
+"title": "AI Engineer: Agentic Frameworks in Education",
+"company": "Atypical AI",
+"location": "Remote · United States",
+"posted": "2026-12-05",
+"link": "https://www.indeed.com/viewjob?jk=506a524207edeec3",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://www.atypicalai.com/jobs/ai-engineer-agentic-frameworks-in-education"
+},
+{
+"title": "AI Engineer: Multimodal Agentic Tutor",
+"company": "Atypical AI",
+"location": "Remote · United States",
+"posted": "2026-12-05",
+"link": "https://www.indeed.com/viewjob?jk=884c3ae13091d8f2",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://www.atypicalai.com/jobs/ai-engineer-multimodal-agentic-tutor"
+},
+{
+"title": "Quality Assurance Auditor",
+"company": "NPAworldwide",
+"location": "Windsor, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4496901201",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Configuration Engineer",
+"company": "Cover Genius",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498847612",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Data Analyst",
@@ -5235,7 +5277,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://jobs-ca.technomedia.com/yorkuniversity/?_4x1F8B08000000000000FF6D8FCB0E82301444FFA64BD27B69792CBA501E86B5614D805653C5B6692191BF971874C5FECC9C19675D230525D64BE50590B19F26E597454BC1339EE58CB20E734CE214B18316784701134AC253AD1765CAD51C727FCCFA5994D5B52087954917B7C076D6793BAA109A59BD84DB72FD143DECE06C98B5B9470F404ABCEDA5595EC336F5C88A7B93367A6EDBA63C847EBAF01E85BDDD94D7F2FB46D4E7E2C463801C6A6475596DD998B294F3E25C6355151F78972E702B010000&offerid=15083"
+"apply": "https://jobs-ca.technomedia.com/yorkuniversity/?_4x1F8B08000000000000FF6D8FBB0E83200045FF86D1F0B4383034828D73E36C5468835520A049FDFB9AC67672BEE7BE820FB51610F8A84D14080CDD3499B8AE560BC673CE11272D2E306704E3163588B510E11C82F432DBCD38B9B953EE8FF9B808A9EE25388DCC5BD2207AB021FAC1A4542F661661F7755336FA3EF8B458F7CC46842188BED36E9DFB7DEA592B3E92ACB34BD3D4F214FAD5A5F720FCE361A2D5DF374241CAA0ACD82EB392504AB894945E4AAAAAE20A99FA00B8BDAEAB2B010000&offerid=15083"
 },
 {
 "title": "Backend Software Engineer II",
@@ -13932,6 +13974,108 @@
 "location": "Québec, Quebec, Canada",
 "posted": "2026-12-04",
 "link": "https://www.linkedin.com/jobs/view/4498563967",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Electronics Validation and Test Engineer/Designer",
+"company": "MDA Space",
+"location": "Sainte-Anne-de-Bellevue, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497591277",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Plant Engineer",
+"company": "Evonik",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4481611948",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Experienced DevOps Engineer - EA Sports Tech",
+"company": "EA SPORTS",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496133993",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce DevOps Engineer (AWS – Banking Domain)",
+"company": "Enterprise Solutions Inc.",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497565982",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Consultant",
+"company": "HCLTech",
+"location": "British Columbia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497581198",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "INFORMATION TECHNOLOGY SPECIALIST (NETWORK SERVICES)",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=e062ee38bf47e6d1",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895296200"
+},
+{
+"title": "Quality Assurance Technician",
+"company": "Sofina Foods Canada",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498595439",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "T24 Migration Test Analyst",
+"company": "J&M Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498808241",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=415e6248bf1da4b1",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://statejobsny.com/public/vacancyDetailsView.cfm?id=230160"
+},
+{
+"title": "Business Analyst AISF",
+"company": "Maarut Inc",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498818155",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
