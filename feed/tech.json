@@ -1,38 +1,72 @@
 {
-"updated": "2026-12-06T10:26:28+00:00",
+"updated": "2026-12-06T10:36:27+00:00",
 "jobs": [
 {
-"title": "Server Administrator",
-"company": "ThirdEye CyberSecurity",
-"location": "Remote, CA",
+"title": "Systems Administrator",
+"company": "CyberSquad IT",
+"location": "Greater Montreal Area, QC, CA (remote)",
 "posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
+"link": "https://ca.indeed.com/viewjob?jk=251777008ade46fb",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984"
+"years": 3,
+"apply": "https://cyberescouadeti.com/en/careers#postings",
+"french": true
 },
 {
-"title": "Technology Consultant, Capital Markets",
-"company": "THSoft",
+"title": "Computer Technician",
+"company": "CyberSquad IT",
+"location": "Greater Montreal Area, QC, CA (remote)",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=f346a5175cdafd13",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://cyberescouadeti.com/en/careers#postings"
+},
+{
+"title": "Payment Solutions Consultant",
+"company": "Paytring",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
+"link": "https://www.indeed.com/viewjob?jk=829ff99879f7f1a3",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
+"apply": "http://www.indeed.com/job/payment-solutions-consultant-829ff99879f7f1a3"
 },
 {
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
+"title": "Vue Front-End Developer, Remote",
+"company": "Plott Labs",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"link": "https://www.indeed.com/viewjob?jk=7c6249a12c1e9507",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
+"years": 3,
+"apply": "https://plottlabs.com/vue-front-end-developer-remote/"
+},
+{
+"title": "Vue Full-Stack Developer, Remote",
+"company": "Plott Labs",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=bd35316f415d8e06",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://plottlabs.com/vue-full-stack-developer-remote/"
+},
+{
+"title": "Website Developer",
+"company": "Viderity",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
 },
 {
 "title": "Healthcare IT Support & Security Specialist",
@@ -47,48 +81,37 @@
 "part_time": true
 },
 {
-"title": "Website Developer",
-"company": "Viderity",
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
-},
-{
-"title": "Vue Full-Stack Developer, Remote",
-"company": "Plott Labs",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=bd35316f415d8e06",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://plottlabs.com/vue-full-stack-developer-remote/"
-},
-{
-"title": "Vue Front-End Developer, Remote",
-"company": "Plott Labs",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7c6249a12c1e9507",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://plottlabs.com/vue-front-end-developer-remote/"
-},
-{
-"title": "Payment Solutions Consultant",
-"company": "Paytring",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=829ff99879f7f1a3",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/payment-solutions-consultant-829ff99879f7f1a3"
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
+},
+{
+"title": "Technology Consultant, Capital Markets",
+"company": "THSoft",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
+},
+{
+"title": "Server Administrator",
+"company": "ThirdEye CyberSecurity",
+"location": "Remote, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984"
 },
 {
 "title": "Consultant, Actuarial Insurance Solutions (AIS) - Life & Health (Kitchener)",
@@ -1299,7 +1322,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/vlcUqhZZdoUMiLEFAo-UboJqCEfkA1lwwXoiX-aI4Hc#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/mI4fUqTbrQv3QKXt9bx-58Jg5EDfNVO1owSh1btRu48#.job_boards.Indeed"
 },
 {
 "title": "CLDRSRC10550 - UX Designer - Toronto",
@@ -1310,7 +1333,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/TkQ26FREClNTxt2soZh-i_dqAzKt6Opoj7lOZ4-Ewhw#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/yECd7qjRnVR-If-uSzcvrN3818pQz8od8zHLJnFiN_k#.job_boards.Indeed"
 },
 {
 "title": "CLDRSRC10554 - Business Analyst - Toronto",
@@ -1321,7 +1344,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/ltxAl-b70FNzgQ_-8UTnl7TvjnhSfSVBfaJ45xAAK2A#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/mL8qhenkzi0IwF625AB0H63d3RgX6HsEdrLRcZHDw7w#.job_boards.Indeed"
 },
 {
 "title": "CLDRSRC10556 - PowerBI Report Developer - Toronto",
@@ -1332,7 +1355,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 4,
-"apply": "https://candidateportal.ceipal.com/job-details/ETWntki5-1GlW_EBAaLarE6go7IYN7MtlqLzfpI4AfM#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/U2mIsoBAuuQf39txGPDTlhzV1eHUmbZmjhv4CFxr4Nc#.job_boards.Indeed"
 },
 {
 "title": "CLDRSRC10547- Scrum Master - Toronto - Onsite",
@@ -1343,7 +1366,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/eTlW6ivb7Pl9qjvcCY8kNXJzsxswNtf45C4djsfsyn4#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/GqMAj5nSJNj0NYcKMN9OBhGmkuCbJdASCBok_7gURVo#.job_boards.Indeed"
 },
 {
 "title": "CLDRSRC10543 - Data Analytical Specialist/Scientist - Mobile Communication/ Radio network - Toronto",
@@ -1354,7 +1377,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://candidateportal.ceipal.com/job-details/_4oIW9KVaIvrXauWmpIBUNB1ZujI_FBVYDc7tjZp9i8#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/IcqYBPlwRPQOEE0d2TBO-80FVZw0carfDcnjY6rnm6A#.job_boards.Indeed"
 },
 {
 "title": "Master Data Governance Steward***Responsable de la gouvernance des données de base",
@@ -1634,6 +1657,76 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/4186438519",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Data Engineer",
+"company": "Manulife",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4489828739",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Regional Field Service Technician - Greater Toronto Area, ON",
+"company": "Intralox",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4429595627",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern Full Stack Developer (C#)",
+"company": "Kinaxis",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4465045403",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI/Machine Learning Experience Engineer",
+"company": "Equinix",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4488958132",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste‑Programmeur",
+"company": "Societe Generale",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4472956235",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Developpeur Python",
+"company": "Actalent",
+"location": "Sainte-Anne-de-Bellevue, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497715240",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeuse, Développeur",
+"company": "La Maison Simons",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4489582665",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -6397,7 +6490,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 3,
-"apply": "https://candidateportal.ceipal.com/job-details/kIBS8OwGQLmZObzXH9PiERD4Iie7ctUXxXEL1epvwUU#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/A0Gel8TqF5uhaUMj4NTa5-43zXfiZ2WesP8T4AARTUs#.job_boards.Indeed"
 },
 {
 "title": "Chef de service - Données et IA",
@@ -15183,16 +15276,6 @@
 "years": null
 },
 {
-"title": "Network administrator",
-"company": "PCL Construction",
-"location": "Halifax, Nova Scotia, Canada",
-"posted": "2026-12-04",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50867963",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Workday Financials Specialist",
 "company": "BDO Canada",
 "location": "Vancouver, British Columbia, Canada",
@@ -15211,6 +15294,27 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "AI/ML Ops Engineer",
+"company": "Blackpoint Cyber",
+"location": "",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4454291026",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Category Administrator",
+"company": "Adonis Groupe",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=d9abb59ca846e478",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/category-administrator-d9abb59ca846e478"
 },
 {
 "title": "Data Engineer - Corporate Data, Analytics & AI",
