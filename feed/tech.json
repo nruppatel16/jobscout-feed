@@ -1,49 +1,38 @@
 {
-"updated": "2026-12-06T09:55:09+00:00",
+"updated": "2026-12-06T10:05:10+00:00",
 "jobs": [
 {
-"title": "Payment Solutions Consultant",
-"company": "Paytring",
+"title": "Server Administrator",
+"company": "ThirdEye CyberSecurity",
+"location": "Remote, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984"
+},
+{
+"title": "Technology Consultant, Capital Markets",
+"company": "THSoft",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=829ff99879f7f1a3",
+"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/payment-solutions-consultant-829ff99879f7f1a3"
+"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
 },
 {
-"title": "Vue Front-End Developer, Remote",
-"company": "Plott Labs",
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7c6249a12c1e9507",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "https://plottlabs.com/vue-front-end-developer-remote/"
-},
-{
-"title": "Vue Full-Stack Developer, Remote",
-"company": "Plott Labs",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=bd35316f415d8e06",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://plottlabs.com/vue-full-stack-developer-remote/"
-},
-{
-"title": "Website Developer",
-"company": "Viderity",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
+"years": null,
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
 },
 {
 "title": "Healthcare IT Support & Security Specialist",
@@ -58,37 +47,48 @@
 "part_time": true
 },
 {
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
+"title": "Website Developer",
+"company": "Viderity",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
+},
+{
+"title": "Vue Full-Stack Developer, Remote",
+"company": "Plott Labs",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=bd35316f415d8e06",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://plottlabs.com/vue-full-stack-developer-remote/"
+},
+{
+"title": "Vue Front-End Developer, Remote",
+"company": "Plott Labs",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=7c6249a12c1e9507",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://plottlabs.com/vue-front-end-developer-remote/"
+},
+{
+"title": "Payment Solutions Consultant",
+"company": "Paytring",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=829ff99879f7f1a3",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
-},
-{
-"title": "Technology Consultant, Capital Markets",
-"company": "THSoft",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
-},
-{
-"title": "Server Administrator",
-"company": "ThirdEye CyberSecurity",
-"location": "Remote, CA",
-"posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984"
+"apply": "http://www.indeed.com/job/payment-solutions-consultant-829ff99879f7f1a3"
 },
 {
 "title": "Consultant, Actuarial Insurance Solutions (AIS) - Life & Health (Kitchener)",
@@ -453,7 +453,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193687&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193687%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D8121e0d5-f042-11f1-ac16-a78acd1c8dde%26rx_job%3DR-0000193687%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T080422Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193687&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193687%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D8121e0d5-f042-11f1-ac16-a78acd1c8dde%26rx_job%3DR-0000193687%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T100404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Workday Domain Analyst – Core HCM & Security (Contract)",
@@ -464,7 +464,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194180&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194180%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D81221a41-f042-11f1-80ea-a78acd1c8dde%26rx_job%3DR-0000194180%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T080422Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194180&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194180%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D81221a41-f042-11f1-80ea-a78acd1c8dde%26rx_job%3DR-0000194180%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T100404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Software Developer Intern – AI & Integrations",
@@ -487,7 +487,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194180_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194180%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D81222a84-f042-11f1-bd5a-a78acd1c8dde%26rx_job%3DR-0000194180_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T080422Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194180_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194180%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D81222a84-f042-11f1-bd5a-a78acd1c8dde%26rx_job%3DR-0000194180_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T100404Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "AI Security and Risk Analyst",
@@ -1574,6 +1574,66 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/4472842943",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Controls Systems Technician",
+"company": "Johnson Controls",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4489321158",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Energy Services Technician I",
+"company": "Clean Harbors",
+"location": "Grande Prairie, Alberta, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497701641",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Analyst II",
+"company": "Alberta Health Services",
+"location": "",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497744069",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Linux Engineering Intern",
+"company": "Aptiv",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4482817382",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "HVP/Cert Engineer Intern",
+"company": "Aptiv",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4482772214",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consulting Associate/Cybersecurity & Incident Response (Forensic Services practice)",
+"company": "Charles River Associates",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4186438519",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -5701,7 +5761,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://jobs-ca.technomedia.com/yorkuniversity/?_4x1F8B08000000000000FF6D8FBB0E83200045FF86D1F0B4383034828D73E36C5468835520A049FDFB9AC67672BEE7BE820FB51610F8A84D14080CDD3499B8AE560BC673CE11272D2E306704E3163588B510E11C82F432DBCD38B9B953EE8FF9B808A9EE25388DCC5BD2207AB021FAC1A4542F661661F7755336FA3EF8B458F7CC46842188BED36E9DFB7DEA592B3E92ACB34BD3D4F214FAD5A5F720FCE361A2D5DF374241CAA0ACD82EB392504AB894945E4AAAAAE20A99FA00B8BDAEAB2B010000&offerid=15083"
+"apply": "https://jobs-ca.technomedia.com/yorkuniversity/?_4x1F8B08000000000000FF6D8FBD0E82301485DFA623E9BDB4850E1D508C6136CC046935456C9B1612797B895127B6337CE72FF8D06845898FDA440564E8A7C9C465B15AF1B290AC44EC50E654C84D400BBCA3808292F430EBD9B87A75BBDC1FF37156F5E97224BB91A2CB5B605F36443F98949AD93C55D87CFD948DFE1A7C9AADBB67232025D1F7DA2DCFEB3675AF15BF49D6D9B96D9B7A17FAD5A5D7A0FCED66A2D59F37AA128C09C92AA4E2447328800B595407E4394209257F03FB56DC952B010000&offerid=15083"
 },
 {
 "title": "Backend Software Engineer II",
@@ -8156,7 +8216,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619723&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18547600-help-desk-agent-i%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D029060c1-f021-11f1-8b64-0dfe9a75e7a4%26rx_job%3D2619723%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T080408Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619723"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619723&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18547600-help-desk-agent-i%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D029060c1-f021-11f1-8b64-0dfe9a75e7a4%26rx_job%3D2619723%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261206T100402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619723"
 },
 {
 "title": "Information Security Analyst (Remote)",
@@ -15091,6 +15151,66 @@
 "country": "US",
 "years": 5,
 "apply": "http://www.indeed.com/job/microsoft-dynamics-365-erp-engineer-37b20117f210039d"
+},
+{
+"title": "Solar Technician - Utility Sites",
+"company": "Spark Power ⚡",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4416577650",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Service Representative Marine & Protective Coatings - Halifax",
+"company": "AkzoNobel",
+"location": "Dartmouth, Nova Scotia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4481631299",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Integration Specialist",
+"company": "Systematix",
+"location": "",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497562836",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network administrator",
+"company": "PCL Construction",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50867963",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Workday Financials Specialist",
+"company": "BDO Canada",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498574097",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Electronics Engineer (Experienced) / Ingénieur(e) en électronique (expérimenté)",
+"company": "dormakaba",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4426158637",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Data Engineer - Corporate Data, Analytics & AI",
