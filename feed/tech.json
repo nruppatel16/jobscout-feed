@@ -1,72 +1,72 @@
 {
-"updated": "2026-12-06T14:32:27+00:00",
+"updated": "2026-12-06T14:42:27+00:00",
 "jobs": [
 {
-"title": "Technical Support Representative, Représentant(e) en soutien technique - HVAC",
-"company": "Senville",
-"location": "Dorval, QC, CA (remote)",
+"title": "Systems Administrator",
+"company": "CyberSquad IT",
+"location": "Greater Montreal Area, QC, CA (remote)",
 "posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=97646bdc9638cde0",
+"link": "https://ca.indeed.com/viewjob?jk=251777008ade46fb",
 "source": "Indeed",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/technical-support-representative-repr%C3%A9sentante-en-soutien-technique-hvac-97646bdc9638cde0",
+"years": 3,
+"apply": "https://cyberescouadeti.com/en/careers#postings",
 "french": true
 },
 {
-"title": "Administrative technician",
-"company": "Kativik Ilisarniliriniq (La commission scolaire du Nunavik)",
-"location": "Montréal, Quebec, Canada",
+"title": "Computer Technician",
+"company": "CyberSquad IT",
+"location": "Greater Montreal Area, QC, CA (remote)",
 "posted": "2026-12-06",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50872850",
-"source": "Job Bank",
-"country": "CA",
-"years": 2
-},
-{
-"title": "Hairstylist / Scalp Care Support",
-"company": "Medi Hair Loss & Scalp Clinic",
-"location": "Ottawa, ON, CA",
-"posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=313a2b3ce8290e6a",
+"link": "https://ca.indeed.com/viewjob?jk=f346a5175cdafd13",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/hairstylist-scalp-care-support-313a2b3ce8290e6a",
-"part_time": true
+"years": 1,
+"apply": "https://cyberescouadeti.com/en/careers#postings"
 },
 {
-"title": "Server Administrator",
-"company": "ThirdEye CyberSecurity",
-"location": "Remote, CA",
-"posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984"
-},
-{
-"title": "Technology Consultant, Capital Markets",
-"company": "THSoft",
+"title": "Payment Solutions Consultant",
+"company": "Paytring",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
+"link": "https://www.indeed.com/viewjob?jk=829ff99879f7f1a3",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
+"apply": "http://www.indeed.com/job/payment-solutions-consultant-829ff99879f7f1a3"
 },
 {
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
+"title": "Vue Front-End Developer, Remote",
+"company": "Plott Labs",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"link": "https://www.indeed.com/viewjob?jk=7c6249a12c1e9507",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
+"years": 3,
+"apply": "https://plottlabs.com/vue-front-end-developer-remote/"
+},
+{
+"title": "Vue Full-Stack Developer, Remote",
+"company": "Plott Labs",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=bd35316f415d8e06",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://plottlabs.com/vue-full-stack-developer-remote/"
+},
+{
+"title": "Website Developer",
+"company": "Viderity",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
 },
 {
 "title": "Healthcare IT Support & Security Specialist",
@@ -81,70 +81,70 @@
 "part_time": true
 },
 {
-"title": "Website Developer",
-"company": "Viderity",
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
-},
-{
-"title": "Vue Full-Stack Developer, Remote",
-"company": "Plott Labs",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=bd35316f415d8e06",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://plottlabs.com/vue-full-stack-developer-remote/"
-},
-{
-"title": "Vue Front-End Developer, Remote",
-"company": "Plott Labs",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7c6249a12c1e9507",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://plottlabs.com/vue-front-end-developer-remote/"
-},
-{
-"title": "Payment Solutions Consultant",
-"company": "Paytring",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=829ff99879f7f1a3",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/payment-solutions-consultant-829ff99879f7f1a3"
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
 },
 {
-"title": "Computer Technician",
-"company": "CyberSquad IT",
-"location": "Greater Montreal Area, QC, CA (remote)",
+"title": "Technology Consultant, Capital Markets",
+"company": "THSoft",
+"location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=f346a5175cdafd13",
+"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
 "source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "https://cyberescouadeti.com/en/careers#postings"
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
 },
 {
-"title": "Systems Administrator",
-"company": "CyberSquad IT",
-"location": "Greater Montreal Area, QC, CA (remote)",
+"title": "Server Administrator",
+"company": "ThirdEye CyberSecurity",
+"location": "Remote, CA",
 "posted": "2026-12-06",
-"link": "https://ca.indeed.com/viewjob?jk=251777008ade46fb",
+"link": "https://ca.indeed.com/viewjob?jk=7273fe8b00732984",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "https://cyberescouadeti.com/en/careers#postings",
+"years": null,
+"apply": "http://ca.indeed.com/job/server-administrator-7273fe8b00732984"
+},
+{
+"title": "Hairstylist / Scalp Care Support",
+"company": "Medi Hair Loss & Scalp Clinic",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=313a2b3ce8290e6a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/hairstylist-scalp-care-support-313a2b3ce8290e6a",
+"part_time": true
+},
+{
+"title": "Administrative technician",
+"company": "Kativik Ilisarniliriniq (La commission scolaire du Nunavik)",
+"location": "Montréal, Quebec, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50872850",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Technical Support Representative, Représentant(e) en soutien technique - HVAC",
+"company": "Senville",
+"location": "Dorval, QC, CA (remote)",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=97646bdc9638cde0",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/technical-support-representative-repr%C3%A9sentante-en-soutien-technique-hvac-97646bdc9638cde0",
 "french": true
 },
 {
@@ -2371,6 +2371,96 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/4481646781",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems Engineer",
+"company": "Company 3",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4489846021",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Technician",
+"company": "Microserve",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4496156894",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Business Analyst (xVA Technology)",
+"company": "Scotiabank",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4472820474",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst - Case Management",
+"company": "PLATO",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497736952",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development Engineer Intern, ROBOTICS - 2027",
+"company": "Amazon",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4465355392",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer Embedded Systems I (Co-op) - Canada",
+"company": "Cisco",
+"location": "Saint-Laurent, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4468304717",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer Embedded Systems I (Co-op) - Canada",
+"company": "Cisco",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4468290893",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Indigenous Software Tester Training",
+"company": "PLATO",
+"location": "Gatineau, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4495061526",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Power Systems Engineering (4-12 month) - Milton, ON",
+"company": "Eaton",
+"location": "Milton, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4488920633",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -8578,7 +8668,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0366&BRID=1355833&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0366&BRID=1355843&sbdid=936&lang=2"
 },
 {
 "title": "Quality Assurance Associate",
@@ -15694,7 +15784,7 @@
 "link": "https://www.linkedin.com/jobs/view/4497555290",
 "source": "LinkedIn",
 "country": "CA",
-"years": null
+"years": 5
 },
 {
 "title": "Auditrice ou auditeur interne, Cybersécurité des véhicules de sports motorisés",
@@ -16198,6 +16288,37 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-04",
 "link": "https://www.linkedin.com/jobs/view/4497562123",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application Engineer - Agentic AI for Transmission",
+"company": "Electric Power Research Institute",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=b13faa1f5142a06a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/EEU---Ireland-Home-Office/Application-Engineer---Agentic-AI-for-Transmission_REQ-4192-1"
+},
+{
+"title": "UiPath RPA Platform Engineer",
+"company": "Apptoza Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496136877",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Sales Representative",
+"company": "SIGA North America",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4474609115",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
