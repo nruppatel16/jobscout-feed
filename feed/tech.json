@@ -1,38 +1,27 @@
 {
-"updated": "2026-12-06T06:49:25+00:00",
+"updated": "2026-12-06T06:59:26+00:00",
 "jobs": [
 {
-"title": "Vue Front-End Developer, Remote",
-"company": "Plott Labs",
+"title": "Technology Consultant, Capital Markets",
+"company": "THSoft",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7c6249a12c1e9507",
+"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "https://plottlabs.com/vue-front-end-developer-remote/"
+"years": null,
+"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
 },
 {
-"title": "Vue Full-Stack Developer, Remote",
-"company": "Plott Labs",
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=bd35316f415d8e06",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "https://plottlabs.com/vue-full-stack-developer-remote/"
-},
-{
-"title": "Website Developer",
-"company": "Viderity",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
+"years": null,
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
 },
 {
 "title": "Healthcare IT Support & Security Specialist",
@@ -47,26 +36,37 @@
 "part_time": true
 },
 {
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
+"title": "Website Developer",
+"company": "Viderity",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
+"years": 5,
+"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
 },
 {
-"title": "Technology Consultant, Capital Markets",
-"company": "THSoft",
+"title": "Vue Full-Stack Developer, Remote",
+"company": "Plott Labs",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
+"link": "https://www.indeed.com/viewjob?jk=bd35316f415d8e06",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
+"years": 3,
+"apply": "https://plottlabs.com/vue-full-stack-developer-remote/"
+},
+{
+"title": "Vue Front-End Developer, Remote",
+"company": "Plott Labs",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=7c6249a12c1e9507",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://plottlabs.com/vue-front-end-developer-remote/"
 },
 {
 "title": "Analyst, Quality Assurance - Supplier Quality Liaison",
@@ -1419,6 +1419,37 @@
 "location": "Guelph, Ontario, Canada",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/4489014709",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "German-Speaking Customer Support Representative",
+"company": "Ignite Travel",
+"location": "St. Paul's Bay, ON, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=c09511798b91584a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://eco-plus-solutions-ab-2.careers-page.com/jobs/7a0cd176-2d51-4383-bc68-0bbd778c5621?utm_medium=free_job_board&utm_source=indeed"
+},
+{
+"title": "Développeur(euse) logiciel Back-End/DevOps",
+"company": "Mirego",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498839620",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller en gouvernance des données",
+"company": "COFOMO",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498830583",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -14725,6 +14756,26 @@
 "years": null
 },
 {
+"title": "Intern, Systems Integration, Avionics (Winter 2027)",
+"company": "Bombardier",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4482405235",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrateur(trice) plateforme – Jira & Confluence (migration SaaS",
+"company": "ODESIA INTELLIGENCE",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4496151230",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Data Engineer - Corporate Data, Analytics & AI",
 "company": "Lyft",
 "location": "Toronto, Canada",
@@ -22127,8 +22178,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50864067",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Customer support representative - wholesale",
@@ -28008,22 +28058,22 @@
 "apply": "https://jobs.coresite.com/jobs/18545257-critical-operations-engineer-ii-swing-sv1?tm_job=2097&tm_event=view&tm_company=96672"
 },
 {
-"title": "Site reliability engineer",
-"company": "ADECCO",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-03",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50856129",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
 "company": "NVIDIA",
 "location": "2 Locations, Canada",
 "posted": "2026-12-03",
 "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
 "source": "NVIDIA careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity consultant",
+"company": "VectorVue",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50858321",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
