@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T18:37:09+00:00",
+"updated": "2026-12-06T18:47:10+00:00",
 "jobs": [
 {
 "title": "Upper Technician",
@@ -438,7 +438,7 @@
 "link": "https://www.indeed.com/viewjob?jk=a70d16a0245ae59c",
 "source": "Indeed",
 "country": "US",
-"years": null,
+"years": 1,
 "apply": "http://www.indeed.com/job/business-development-representative-web-design-services-a70d16a0245ae59c",
 "part_time": true
 },
@@ -3397,6 +3397,87 @@
 "years": null
 },
 {
+"title": "Implementation Consultant Professional Services (AI Companies)",
+"company": "Stripe",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4491006152",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Fractional AI & Enterprise Security Advisor – Remote, Contract",
+"company": "Software Development",
+"location": "Remote · United States",
+"posted": "2026-12-05",
+"link": "https://www.indeed.com/viewjob?jk=c11a2577eaf31d03",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/fractional-ai-enterprise-security-advisor-remote-contract-c11a2577eaf31d03"
+},
+{
+"title": "Customer Service / Tech Support Rep (Bilingual English / French) On-Site",
+"company": "Concentrix",
+"location": "Belleville, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4490793300",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Support Representative",
+"company": "Roche",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4490743987",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Representative - Canada East - Quebec and Maritimes",
+"company": "Sinoboom North America",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498882232",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technology Change & Adoption Specialist",
+"company": "GardaWorld",
+"location": "Montréal-Ouest, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4490380062",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant(e) OT/IT",
+"company": "Amaris Consulting | Part of Mantu",
+"location": "Clarke City, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498838359",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Networking (Dataplane)",
+"company": "Tailscale",
+"location": "",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4463919442",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Data Analyst",
 "company": "PCL Construction",
 "location": "Edmonton, AB, CA",
@@ -6258,8 +6339,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50865841",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"part_time": true
+"years": null
 },
 {
 "title": "Turbine Systems Consultant",
@@ -17544,6 +17624,36 @@
 "location": "Ontario, Canada",
 "posted": "2026-12-04",
 "link": "https://www.linkedin.com/jobs/view/4498809268",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Robotics Software Co-op Student (Winter 2027)",
+"company": "4AG Robotics",
+"location": "Salmon Arm, British Columbia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498547700",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Coordinator",
+"company": "Musashi Americas",
+"location": "Arthur, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498809328",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Automation Professional",
+"company": "Englobe",
+"location": "Lethbridge, Alberta, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4491591045",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
