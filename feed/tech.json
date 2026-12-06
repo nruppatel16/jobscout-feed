@@ -1,16 +1,28 @@
 {
-"updated": "2026-12-06T05:12:37+00:00",
+"updated": "2026-12-06T05:22:37+00:00",
 "jobs": [
 {
-"title": "Technology Consultant, Capital Markets",
-"company": "THSoft",
+"title": "Website Developer",
+"company": "Viderity",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
+"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
+"years": 5,
+"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
+},
+{
+"title": "Healthcare IT Support & Security Specialist",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=d25c4776acae5cb1",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/healthcare-it-support-security-specialist-d25c4776acae5cb1",
+"part_time": true
 },
 {
 "title": "Unity Developer (RevShare)",
@@ -24,16 +36,15 @@
 "apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
 },
 {
-"title": "Healthcare IT Support & Security Specialist",
-"company": "",
+"title": "Technology Consultant, Capital Markets",
+"company": "THSoft",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=d25c4776acae5cb1",
+"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "http://www.indeed.com/job/healthcare-it-support-security-specialist-d25c4776acae5cb1",
-"part_time": true
+"years": null,
+"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
 },
 {
 "title": "Analyst, Quality Assurance - Supplier Quality Liaison",
@@ -666,9 +677,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50868525",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true,
-"part_time": true
+"years": null
 },
 {
 "title": "Technologist, nuclear medicine",
@@ -1270,6 +1279,66 @@
 "country": "CA",
 "years": 3,
 "apply": "https://candidateportal.ceipal.com/job-details/_4oIW9KVaIvrXauWmpIBUNB1ZujI_FBVYDc7tjZp9i8#.job_boards.Indeed"
+},
+{
+"title": "Master Data Governance Steward***Responsable de la gouvernance des données de base",
+"company": "IPEX by Aliaxis",
+"location": "Oakville, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498860876",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "Source Code",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50868351",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Opérateur/opératrice de informatique classe 1",
+"company": "Centre de services scolaire René-Lévesque",
+"location": "Bonaventure, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497725131",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "CA-Technical Specialist",
+"company": "Apple",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498851546",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien/technicienne en informatique",
+"company": "Centre de services scolaire René-Lévesque",
+"location": "Bonaventure, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497725135",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AEM Full Stack Developer",
+"company": "INNOCEAN Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497595528",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Data Analyst",
@@ -14295,6 +14364,117 @@
 "location": "Edmonton, Alberta, Canada",
 "posted": "2026-12-04",
 "link": "https://www.linkedin.com/jobs/view/4498568289",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste Support aux Opérations",
+"company": "Dyno Nobel",
+"location": "Laval, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4480081602",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrateur(trice) système SAP",
+"company": "CEZinc",
+"location": "Valleyfield, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498578728",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network administrator",
+"company": "PCL Construction",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-04",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50867963",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Fully Remote Full Stack .Net Developer (With Python/Django Experience)",
+"company": "TEKsystems",
+"location": "Toronto, Ontario, Canada (remote)",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497368415",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Full Stack Developer",
+"company": "Apptoza Inc.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4495417738",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java/Scala Developer",
+"company": "Randstad Enterprise",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497579245",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Writer-Editor",
+"company": "US Joint Activities",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=b689a248e01da81f",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://www.usajobs.gov:443/job/894847000"
+},
+{
+"title": "Administrateur de bases de données MySQL",
+"company": "TEHORA inc.",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498843124",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems Analyst",
+"company": "Regional Municipality of Wood Buffalo",
+"location": "Fort McMurray, Alberta, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497571426",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Technician",
+"company": "University Health Network",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4498820965",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual/French IT Help Desk Support",
+"company": "TEKsystems",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-04",
+"link": "https://www.linkedin.com/jobs/view/4497362628",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -27591,6 +27771,16 @@
 "country": "US",
 "years": 2,
 "apply": "https://jobs.coresite.com/jobs/18545257-critical-operations-engineer-ii-swing-sv1?tm_job=2097&tm_event=view&tm_company=96672"
+},
+{
+"title": "Site reliability engineer",
+"company": "ADECCO",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-03",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50856129",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "Esports Web Developer - Rainbow Six Siege",
