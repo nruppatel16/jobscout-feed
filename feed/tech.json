@@ -1,27 +1,38 @@
 {
-"updated": "2026-12-06T06:59:26+00:00",
+"updated": "2026-12-06T07:11:42+00:00",
 "jobs": [
 {
-"title": "Technology Consultant, Capital Markets",
-"company": "THSoft",
+"title": "Vue Front-End Developer, Remote",
+"company": "Plott Labs",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
+"link": "https://www.indeed.com/viewjob?jk=7c6249a12c1e9507",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
+"years": 3,
+"apply": "https://plottlabs.com/vue-front-end-developer-remote/"
 },
 {
-"title": "Unity Developer (RevShare)",
-"company": "Obsidian Claymore",
+"title": "Vue Full-Stack Developer, Remote",
+"company": "Plott Labs",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
+"link": "https://www.indeed.com/viewjob?jk=bd35316f415d8e06",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
+"years": 3,
+"apply": "https://plottlabs.com/vue-full-stack-developer-remote/"
+},
+{
+"title": "Website Developer",
+"company": "Viderity",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
 },
 {
 "title": "Healthcare IT Support & Security Specialist",
@@ -36,37 +47,26 @@
 "part_time": true
 },
 {
-"title": "Website Developer",
-"company": "Viderity",
+"title": "Unity Developer (RevShare)",
+"company": "Obsidian Claymore",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=53222483942d5492",
+"link": "https://www.indeed.com/viewjob?jk=7fa15659cfed406f",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://viderity.recruitee.com/o/website-developer?source=Indeed"
+"years": null,
+"apply": "http://www.indeed.com/job/unity-developer-revshare-7fa15659cfed406f"
 },
 {
-"title": "Vue Full-Stack Developer, Remote",
-"company": "Plott Labs",
+"title": "Technology Consultant, Capital Markets",
+"company": "THSoft",
 "location": "Remote · United States",
 "posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=bd35316f415d8e06",
+"link": "https://www.indeed.com/viewjob?jk=dc8a80b8292859ac",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "https://plottlabs.com/vue-full-stack-developer-remote/"
-},
-{
-"title": "Vue Front-End Developer, Remote",
-"company": "Plott Labs",
-"location": "Remote · United States",
-"posted": "2026-12-06",
-"link": "https://www.indeed.com/viewjob?jk=7c6249a12c1e9507",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://plottlabs.com/vue-front-end-developer-remote/"
+"years": null,
+"apply": "http://www.indeed.com/job/technology-consultant-capital-markets-dc8a80b8292859ac"
 },
 {
 "title": "Analyst, Quality Assurance - Supplier Quality Liaison",
