@@ -1,49 +1,16 @@
 {
-"updated": "2026-12-07T04:04:26+00:00",
+"updated": "2026-12-07T04:14:26+00:00",
 "jobs": [
 {
-"title": "C++ / C# Developer — GMD Pricing Services Core",
-"company": "CGI",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=58e54569c2bdade7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://cgi-5.betterteam.com/c-c-developer-gmd-pricing-services-core?utm_source=indeed&utm_medium=web_xmlfeed&utm_campaign=indeed_organic"
-},
-{
-"title": "Family Support Aide and Clinic Assistant",
+"title": "Telecommunication technician trainee",
 "company": "",
-"location": "Airdrie, AB, CA",
+"location": "Takla Landing, BC, CA",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=e51a5f33c00b5082",
+"link": "https://ca.indeed.com/viewjob?jk=b527062435d6b744",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/family-support-aide-and-clinic-assistant-e51a5f33c00b5082"
-},
-{
-"title": "Data Scientist",
-"company": "",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb"
-},
-{
-"title": "Full-Stack Software Developer",
-"company": "egridSMART",
-"location": "Brampton, ON, CA (remote)",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=ec904f0973eedeee",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "http://ca.indeed.com/job/full-stack-software-developer-ec904f0973eedeee"
+"apply": "http://ca.indeed.com/job/telecommunication-technician-trainee-b527062435d6b744"
 },
 {
 "title": "Mobile Application Developer",
@@ -57,15 +24,48 @@
 "apply": "http://ca.indeed.com/job/mobile-application-developer-5ba274c66e271c4d"
 },
 {
-"title": "Telecommunication technician trainee",
-"company": "",
-"location": "Takla Landing, BC, CA",
+"title": "Full-Stack Software Developer",
+"company": "egridSMART",
+"location": "Brampton, ON, CA (remote)",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=b527062435d6b744",
+"link": "https://ca.indeed.com/viewjob?jk=ec904f0973eedeee",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "http://ca.indeed.com/job/full-stack-software-developer-ec904f0973eedeee"
+},
+{
+"title": "Data Scientist",
+"company": "",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/telecommunication-technician-trainee-b527062435d6b744"
+"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb"
+},
+{
+"title": "Family Support Aide and Clinic Assistant",
+"company": "",
+"location": "Airdrie, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=e51a5f33c00b5082",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/family-support-aide-and-clinic-assistant-e51a5f33c00b5082"
+},
+{
+"title": "C++ / C# Developer — GMD Pricing Services Core",
+"company": "CGI",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=58e54569c2bdade7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://cgi-5.betterteam.com/c-c-developer-gmd-pricing-services-core?utm_source=indeed&utm_medium=web_xmlfeed&utm_campaign=indeed_organic"
 },
 {
 "title": "Technologist, Manufacturing Engineering, Production Support, Natural Team",
@@ -266,7 +266,7 @@
 },
 {
 "title": "Computer Technician",
-"company": "",
+"company": "CyberSquad IT",
 "location": "Greater Montreal Area, QC, CA (remote)",
 "posted": "2026-12-06",
 "link": "https://ca.indeed.com/viewjob?jk=f346a5175cdafd13",
@@ -559,6 +559,17 @@
 "country": "CA",
 "years": null,
 "apply": "https://april.talentnest.com/fr/posting/246960/location/295563?source=indeed"
+},
+{
+"title": "Secretary (Office Automation)",
+"company": "United States Department Of Defense",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=40a21ae15a9bbc81",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895449400"
 },
 {
 "title": "Consultant, Actuarial Insurance Solutions (AIS) - Life & Health (Kitchener)",
@@ -923,7 +934,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193687&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193687%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D8121e0d5-f042-11f1-ac16-a78acd1c8dde%26rx_job%3DR-0000193687%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261207T020405Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193687&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193687%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D8121e0d5-f042-11f1-ac16-a78acd1c8dde%26rx_job%3DR-0000193687%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261207T040406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Workday Domain Analyst – Core HCM & Security (Contract)",
@@ -934,7 +945,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194180&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194180%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D81221a41-f042-11f1-80ea-a78acd1c8dde%26rx_job%3DR-0000194180%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261207T020405Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194180&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194180%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D81221a41-f042-11f1-80ea-a78acd1c8dde%26rx_job%3DR-0000194180%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261207T040406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Software Developer Intern – AI & Integrations",
@@ -957,7 +968,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194180_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194180%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D81222a84-f042-11f1-bd5a-a78acd1c8dde%26rx_job%3DR-0000194180_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261207T020405Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194180_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194180%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D81222a84-f042-11f1-bd5a-a78acd1c8dde%26rx_job%3DR-0000194180_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261207T040406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "AI Security and Risk Analyst",
@@ -1138,7 +1149,7 @@
 },
 {
 "title": "Site Reliability Engineer",
-"company": "",
+"company": "Fellow",
 "location": "Toronto, ON, CA (remote)",
 "posted": "2026-12-05",
 "link": "https://ca.indeed.com/viewjob?jk=30687c5a0ca8fc7b",
@@ -5021,6 +5032,36 @@
 "source": "Desjardins careers",
 "country": "CA",
 "years": 2
+},
+{
+"title": "Technical Sales Representative",
+"company": "Lincoln Electric",
+"location": "Dundas, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4489586843",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Inside Sales - Industrial Manufacturing",
+"company": "DMC Recruitment Group",
+"location": "Surrey, British Columbia, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4497705715",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste Support aux Opérations de Trading",
+"company": "Societe Generale",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4472954362",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Data Analyst",
