@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T17:37:02+00:00",
+"updated": "2026-12-07T17:47:03+00:00",
 "jobs": [
 {
 "title": "Software Engineer, Infrastructure Security",
@@ -1460,7 +1460,252 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50876031",
 "source": "Job Bank",
 "country": "CA",
+"years": 0
+},
+{
+"title": "DOT Market Engineer",
+"company": "Atlantic Industries",
+"location": "Remote, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=111a24eef7824b62",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f38a12c4-686f-4363-a55e-f353eb7970c9&ccId=19000101_000001&jobId=523547&source=IN&lang=en_CA"
+},
+{
+"title": "Front End Clerk Part Time Evening",
+"company": "Dominion",
+"location": "St. John's, NL, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=5e26a13313683b81",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/front-end-clerk-part-time-evening/job/R2000741192",
+"part_time": true
+},
+{
+"title": "Développeuse/développeur - SailPoint",
+"company": "Bank of Canada",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=ad6bba976c14b926",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2490141&toggleLanguage=fr"
+},
+{
+"title": "Automation Services",
+"company": "Wood",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=b67024471ea8c081",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/34060",
+"part_time": true
+},
+{
+"title": "Intégratrice/intégrateur de solutions, gouvernance et administration de l'identité",
+"company": "Bank of Canada",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=d0d6e3ac536e9360",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://emploisfp-psjobs.cfp-psc.gc.ca/psrs-srfp/applicant/page1800?poster=2490149&toggleLanguage=fr"
+},
+{
+"title": "Quality Assurance and Document Control Specialist",
+"company": "Ja-co Welding And Consulting LTD",
+"location": "Nisku, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=14d3d16e2cccd680",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/quality-assurance-and-document-control-specialist-14d3d16e2cccd680"
+},
+{
+"title": "Technician, Quality (SNE)",
+"company": "Celanese",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=99a9ea1da2d6fd65",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "https://celanese.applytojob.com/apply/Ow6ITcgcFD/Technician-Quality-SNE?source=INDE&~"
+},
+{
+"title": "Confluent Software Engineering Intern 2027 - Toronto",
+"company": "IBM",
+"location": "Toronto, CA, Canada",
+"posted": "2026-12-07",
+"link": "https://careers.ibm.com/careers/JobDetail?jobId=147695",
+"source": "IBM careers",
+"country": "CA",
 "years": null
+},
+{
+"title": "SAP Operations Clerk Part Time Day",
+"company": "Atlantic Superstore",
+"location": "Halifax, NS, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=66cc7158b3de4233",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000741220",
+"part_time": true
+},
+{
+"title": "SAP Operations Clerk Part Time Day",
+"company": "Loblaw",
+"location": "Guelph, ON, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=3b25561e1d5b6d84",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000741229",
+"part_time": true
+},
+{
+"title": "DOT Market Engineer",
+"company": "Atlantic Industries",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=40df11e1911ee6b6",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=f38a12c4-686f-4363-a55e-f353eb7970c9&ccId=19000101_000001&jobId=523547&source=IN&lang=en_CA"
+},
+{
+"title": "Systems Administrator",
+"company": "Imagineeer",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=cc4474f143bfd3f6",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://ats.rippling.com/imagineeer/jobs/7fecf38a-adee-4887-9e40-3a40cb284491?jobSite=Indeed"
+},
+{
+"title": "Software Developer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=e98458bdeb9c06ec",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/software-developer-e98458bdeb9c06ec"
+},
+{
+"title": "Junior Front-End Developer",
+"company": "GuruSchools",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=c541fd3599cf3935",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://guruschools.oorwin.ai/#/careers/index.html/job/details/8b8d31132121fc9fb26b0d7f67b388fa13c0343e?source=indeed&postedby=11"
+},
+{
+"title": "Claude AI Engineer",
+"company": "InfoZen Inc",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=181539e00535b5d7",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://infozen-inc.careerplug.com/j/0384zm9"
+},
+{
+"title": "All4U Software Solutions LLC is looking for talented female IT professionals for remote opportunitie",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=ad74f6b9bea427c5",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/all4u-software-solutions-llc-looking-talented-female-it-professionals-remote-opportunitie-ad74f6b9bea427c5"
+},
+{
+"title": "Technical Communication Specialist – Remote",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=27cebe3ce86ea089",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/technical-communication-specialist-remote-27cebe3ce86ea089"
+},
+{
+"title": "Field Service Technician Req# 11011",
+"company": "Burroughs",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=245d61000552f845",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/loomis/Burroughs/jobs/139507"
+},
+{
+"title": "Spécialiste en soutien technique – Diagnostics de base (Ouest du Québec)",
+"company": "Abbott",
+"location": "Quebec City, QC, CA (remote)",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=a0d1b8103023a2f3",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://www.jobs.abbott/us/en/job/ABLAUS31169202ENUSEXTERNAL/Spécialiste-en-soutien-technique-Diagnostics-de-base-Ouest-du-Québec?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Journeyman Conveyor Service Technician",
+"company": "Viacore",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=69d37c900ff12711",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "http://ca.indeed.com/job/journeyman-conveyor-service-technician-69d37c900ff12711"
+},
+{
+"title": "Database Engineer",
+"company": "Imagineeer",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=188403af086af04e",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://ats.rippling.com/imagineeer/jobs/565b49dd-19ca-4cc8-8b31-35453927dccd?jobSite=Indeed"
+},
+{
+"title": "Systems Integration Engineer",
+"company": "Imagineeer",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=87dcb008009c384e",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://ats.rippling.com/imagineeer/jobs/b4f11789-6bc8-4205-822b-6038a0333658?jobSite=Indeed"
 },
 {
 "title": "Geotechnical Engineer, Data Center Development",
@@ -3096,51 +3341,52 @@
 "years": null
 },
 {
-"title": "Information technology (IT) analyst",
-"company": "Source Code",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-06",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50874409",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Information technology (IT) analyst",
-"company": "Tech Talent International",
-"location": "Vancouver, British Columbia, Canada",
-"posted": "2026-12-06",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50873775",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software developer",
-"company": "Source Code",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-06",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50873751",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Electronic commerce (e-commerce) Web site developer",
-"company": "ScaleJet",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-06",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50873754",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Security Engineer",
 "company": "Varicent",
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-06",
 "link": "https://www.linkedin.com/jobs/view/4482362536",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Illustrator (AI Tools)",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=601cbb6b7319cd02",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/digital-illustrator-ai-tools-601cbb6b7319cd02"
+},
+{
+"title": "Security Engineer, AWS Security",
+"company": "Amazon Web Services (AWS)",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-06",
+"link": "https://www.linkedin.com/jobs/view/4465372263",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity - Cyber Threat Readiness - Consultant",
+"company": "EY",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-06",
+"link": "https://www.linkedin.com/jobs/view/4472838671",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cryptography Engineer",
+"company": "Capco",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-06",
+"link": "https://www.linkedin.com/jobs/view/4429106073",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -3815,7 +4061,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50868375",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"part_time": true
 },
 {
 "title": "Customer support representative - wholesale",
@@ -7967,6 +8214,18 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "SAP Operations Clerk Part Time Day",
+"company": "Real Canadian Superstore",
+"location": "Sherwood Park, AB, CA",
+"posted": "2026-12-05",
+"link": "https://ca.indeed.com/viewjob?jk=036310a8cabadb49",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000740981",
+"part_time": true
 },
 {
 "title": "Data Analyst",
