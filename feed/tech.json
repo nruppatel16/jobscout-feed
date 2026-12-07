@@ -1,71 +1,16 @@
 {
-"updated": "2026-12-07T05:24:25+00:00",
+"updated": "2026-12-07T05:34:25+00:00",
 "jobs": [
 {
-"title": "Spécialiste en IA générative (LLM et RAG)",
-"company": "Liary solutions",
-"location": "Remote, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=708aabf8e776fa22",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sp%C3%A9cialiste-en-ia-g%C3%A9n%C3%A9rative-llm-et-rag-708aabf8e776fa22"
-},
-{
-"title": "Architecte de solution infonuagique AWS et sécurité",
-"company": "Liary solutions",
-"location": "Remote, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=5ed1df7f32b97fa6",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/architecte-de-solution-infonuagique-aws-et-s%C3%A9curit%C3%A9-5ed1df7f32b97fa6"
-},
-{
-"title": "C++ / C# Developer — GMD Pricing Services Core",
-"company": "CGI",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=58e54569c2bdade7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://cgi-5.betterteam.com/c-c-developer-gmd-pricing-services-core?utm_source=indeed&utm_medium=web_xmlfeed&utm_campaign=indeed_organic"
-},
-{
-"title": "Family Support Aide and Clinic Assistant",
+"title": "Telecommunication technician trainee",
 "company": "",
-"location": "Airdrie, AB, CA",
+"location": "Takla Landing, BC, CA",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=e51a5f33c00b5082",
+"link": "https://ca.indeed.com/viewjob?jk=b527062435d6b744",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/family-support-aide-and-clinic-assistant-e51a5f33c00b5082"
-},
-{
-"title": "Data Scientist",
-"company": "",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb"
-},
-{
-"title": "Full-Stack Software Developer",
-"company": "egridSMART",
-"location": "Brampton, ON, CA (remote)",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=ec904f0973eedeee",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "http://ca.indeed.com/job/full-stack-software-developer-ec904f0973eedeee"
+"apply": "http://ca.indeed.com/job/telecommunication-technician-trainee-b527062435d6b744"
 },
 {
 "title": "Mobile Application Developer",
@@ -79,15 +24,70 @@
 "apply": "http://ca.indeed.com/job/mobile-application-developer-5ba274c66e271c4d"
 },
 {
-"title": "Telecommunication technician trainee",
-"company": "",
-"location": "Takla Landing, BC, CA",
+"title": "Full-Stack Software Developer",
+"company": "egridSMART",
+"location": "Brampton, ON, CA (remote)",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=b527062435d6b744",
+"link": "https://ca.indeed.com/viewjob?jk=ec904f0973eedeee",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "http://ca.indeed.com/job/full-stack-software-developer-ec904f0973eedeee"
+},
+{
+"title": "Data Scientist",
+"company": "",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/telecommunication-technician-trainee-b527062435d6b744"
+"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb"
+},
+{
+"title": "Family Support Aide and Clinic Assistant",
+"company": "",
+"location": "Airdrie, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=e51a5f33c00b5082",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/family-support-aide-and-clinic-assistant-e51a5f33c00b5082"
+},
+{
+"title": "C++ / C# Developer — GMD Pricing Services Core",
+"company": "CGI",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=58e54569c2bdade7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://cgi-5.betterteam.com/c-c-developer-gmd-pricing-services-core?utm_source=indeed&utm_medium=web_xmlfeed&utm_campaign=indeed_organic"
+},
+{
+"title": "Architecte de solution infonuagique AWS et sécurité",
+"company": "Liary solutions",
+"location": "Remote, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=5ed1df7f32b97fa6",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/architecte-de-solution-infonuagique-aws-et-s%C3%A9curit%C3%A9-5ed1df7f32b97fa6"
+},
+{
+"title": "Spécialiste en IA générative (LLM et RAG)",
+"company": "Liary solutions",
+"location": "Remote, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=708aabf8e776fa22",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sp%C3%A9cialiste-en-ia-g%C3%A9n%C3%A9rative-llm-et-rag-708aabf8e776fa22"
 },
 {
 "title": "Technologist, Manufacturing Engineering, Production Support, Natural Team",
