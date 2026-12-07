@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T16:37:02+00:00",
+"updated": "2026-12-07T16:47:02+00:00",
 "jobs": [
 {
 "title": "Software Engineer, Infrastructure Security",
@@ -1042,7 +1042,218 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50876057",
 "source": "Job Bank",
 "country": "CA",
+"years": 2,
+"french": true
+},
+{
+"title": "Bilingual IT Support Analyst (12 Month Contract)",
+"company": "Dormez-Vous",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=707614b382bc0732",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://eklv.fa.ca3.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/1041",
+"french": true
+},
+{
+"title": "Technician, Product administration",
+"company": "Desjardins",
+"location": "Montréal",
+"posted": "2026-12-07",
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Reprsentant-principal-ou-reprsentante-principale-au-service--la-clientle_R2614755-1",
+"source": "Desjardins careers",
+"country": "CA",
 "years": null
+},
+{
+"title": "Quality Assurance Software Development Automation Tester",
+"company": "Air Canada",
+"location": "Dorval, QC, CA (remote)",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=75587432c1f8de20",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.aircanada.com/ca/en/job/AIPACICA40598EXTERNALENCA/Quality-Assurance-Software-Development-Automation-Tester?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Développeur du logiciel et testeur - Automatisation",
+"company": "Air Canada",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=2c60815bf8360f46",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.aircanada.com/ca/fr/job/AIPACICA40598EXTERNALFRCA/Développeur-du-logiciel-et-testeur-Automatisation?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Développeur Support Full Stack .NET (intermédiaire)",
+"company": "Groupe SII",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=44b7a95e29823c0b",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://sii-group.com/fr-FR/node/23683"
+},
+{
+"title": "Cybersecurity Design and Integration Specialist",
+"company": "CMA CGM",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=43c4b3fc5d6f0d2f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.cmacgm-group.com/job-invite/596098/?utm_source=Indeed&locale=fr_FR"
+},
+{
+"title": "PLC Programmer",
+"company": "Magna International",
+"location": "Penetanguishene, ON, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=9eaf42003b728a96",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Penetanguishene-Ontario-CA/Robotics-and-Automation-Technician--Programmer-_R00268572"
+},
+{
+"title": "Product Engineer",
+"company": "Wabtec",
+"location": "London, ON, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=f7b343d638533060",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.smartrecruiters.com/Wabtec/3743990017280145-product-engineer"
+},
+{
+"title": "Cybersecurity Engineer",
+"company": "ALSTOM",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=afd77646225a6070",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobsearch.alstom.com/job/Toronto-Cybersecurity-Engineer-ON/1463934933/"
+},
+{
+"title": "Analyste bilingue, Soutien TI (contrat de 12 mois)",
+"company": "Dormez-Vous",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=1c79f8b39f5eccef",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://eklv.fa.ca3.oraclecloud.com:443/hcmUI/CandidateExperience/fr-CA/job/1041",
+"french": true
+},
+{
+"title": "Residential Generator Technician",
+"company": "Prima Power Systems Inc.",
+"location": "Abbotsford, BC, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=e36f2b3dac1ec226",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/residential-generator-technician-e36f2b3dac1ec226"
+},
+{
+"title": "Junior Scrum Master",
+"company": "GuruSchools",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=91febb8eb102f2fc",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://guruschools.oorwin.ai/#/careers/index.html/job/details/660834e0b9650c0d81a8ff519c359895fd83521d?source=indeed&postedby=11"
+},
+{
+"title": "Junior Salesforce Developer",
+"company": "GuruSchools",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=5213d23705f25669",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://guruschools.oorwin.ai/#/careers/index.html/job/details/b31463484ce73f557b4785f04947c83528fffa5b?source=indeed&postedby=11"
+},
+{
+"title": "Support Specialist",
+"company": "DoorDash",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=aef7d2b620cfdc63",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://grnh.se/ex38i4dz1us"
+},
+{
+"title": "Acumatica Support Specialist",
+"company": "Revive ERP",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=f70ca814d84eb1eb",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "http://www.indeed.com/job/acumatica-support-specialist-f70ca814d84eb1eb"
+},
+{
+"title": "Data Analyst 2 - Remote",
+"company": "Optum",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=ff60a89194cec5cf",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2399816&lang=en"
+},
+{
+"title": "Clincial Specialist, CRM- South Boston",
+"company": "Medtronic",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=730982a56823aae9",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Boston-Massachusetts-United-States-of-America/Clincial-Specialist--CRM--South-Boston_R83334-1"
+},
+{
+"title": "Network Security Engineer",
+"company": "Imagineeer",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=f55d0fbfdf8945a5",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://ats.rippling.com/imagineeer/jobs/aa67bd92-fdf0-44ab-95e1-3e7a5ce9d86f?jobSite=Indeed"
+},
+{
+"title": "Machine Learning Engineer",
+"company": "Resmed",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=8c74acb2ccf85a0d",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://resmed.wd3.myworkdayjobs.com/en-US/ResMed_External_Careers/job/San-Diego-CA-United-States/Machine-Learning-Engineer_JR_054695-1"
 },
 {
 "title": "Geotechnical Engineer, Data Center Development",
@@ -1176,6 +1387,16 @@
 "country": "CA",
 "years": null,
 "french": true
+},
+{
+"title": "Consultant, SAP Tax and Revenue Management (TRM) - Operate",
+"company": "Deloitte",
+"location": "Toronto, ON, CA, M5H 0A9",
+"posted": "2026-12-07T00:00:00+00:00",
+"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Consultant%2C-SAP-Tax-and-Revenue-Management-%28TRM%29-Operate-ON-M5H-0A9/1456408500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Deloitte careers",
+"country": "CA",
+"years": 5
 },
 {
 "title": "Upper Technician",
@@ -2618,6 +2839,46 @@
 "years": null
 },
 {
+"title": "Développeur C#.NET (Intermédiaire)",
+"company": "SII Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-06",
+"link": "https://www.linkedin.com/jobs/view/4456786204",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Representative",
+"company": "ChampionX",
+"location": "Edson, Alberta, Canada",
+"posted": "2026-12-06",
+"link": "https://www.linkedin.com/jobs/view/4453480170",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sales Engineer",
+"company": "Oetiker Group",
+"location": "Alliston, Ontario, Canada",
+"posted": "2026-12-06",
+"link": "https://www.linkedin.com/jobs/view/4454122274",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Programmeur·euse graphique sénior·e",
+"company": "Cloud Chamber",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-06",
+"link": "https://www.linkedin.com/jobs/view/4410097953",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Consultant, Actuarial Insurance Solutions (AIS) - Life & Health (Kitchener)",
 "company": "Deloitte",
 "location": "Kitchener, ON, CA, N2P 2G5",
@@ -3836,7 +4097,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/kV9fnv82FbVxoA6vCzQsMlm1nsAxLewfKsTwnP9clFU#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/jueFwbJtJsT8j2AJRqHsINOeY43fcT-v2uhde1SNZ7k#.job_boards.Indeed"
 },
 {
 "title": "CLDRSRC10550 - UX Designer - Toronto",
@@ -3847,7 +4108,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/hS2SIHC_rMSpz69rc6bTxnUtDWV2GwdYkYu5eVvo0bU#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/NYUuZ8m9kfYtKzb7gplV6cQZPcEsu8oToNKEjJ8ys8s#.job_boards.Indeed"
 },
 {
 "title": "CLDRSRC10554 - Business Analyst - Toronto",
@@ -3858,7 +4119,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/DYiOcWYdqND0AXdwkSFOPzMl73yoXkeodEDHytkirFg#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/WnpIkn-i0OyK6hQ3s8Ci1q-g-LQWL5U8gxWb3dQ5IlA#.job_boards.Indeed"
 },
 {
 "title": "CLDRSRC10556 - PowerBI Report Developer - Toronto",
@@ -3869,7 +4130,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 4,
-"apply": "https://candidateportal.ceipal.com/job-details/jhu2E1nCd6Yd8rQGGY9-o8qDC8V1P3NgU-VfuxecHmc#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/ClMtJQRrj4V7i52D9g2b75OUyYCfpZCDoLCUCU6gGKU#.job_boards.Indeed"
 },
 {
 "title": "CLDRSRC10547- Scrum Master - Toronto - Onsite",
@@ -3880,7 +4141,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/N3PSipTh-6OGRJhK-uzMfeUdeabcsV4FoOM2BUcp9hM#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/_Wy2ZCiSHkEFlvL-nwfuTEX7FmHLARYWXfiWs-6O41A#.job_boards.Indeed"
 },
 {
 "title": "CLDRSRC10543 - Data Analytical Specialist/Scientist - Mobile Communication/ Radio network - Toronto",
@@ -3891,7 +4152,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://candidateportal.ceipal.com/job-details/nCszlDZTrRYH8OUPJJC_CZxtzlCHcigeyyoY5YUJBQY#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/J4HR2nLpxUJWOkLab1IG7cChltiWpAsQ99vJhHFST-E#.job_boards.Indeed"
 },
 {
 "title": "Master Data Governance Steward***Responsable de la gouvernance des données de base",
