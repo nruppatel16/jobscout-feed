@@ -1,71 +1,38 @@
 {
-"updated": "2026-12-07T05:34:25+00:00",
+"updated": "2026-12-07T05:44:25+00:00",
 "jobs": [
 {
-"title": "Telecommunication technician trainee",
+"title": "Low Voltage data Technician-Travel Required",
+"company": "Skyline Networks Inc.",
+"location": "Greater Toronto Area, ON, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=47f2f5bbff68c8a4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/low-voltage-data-technician-travel-required-47f2f5bbff68c8a4"
+},
+{
+"title": "Graphic & UX/UI Designer",
 "company": "",
-"location": "Takla Landing, BC, CA",
+"location": "Waterloo, ON, CA (remote)",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=b527062435d6b744",
+"link": "https://ca.indeed.com/viewjob?jk=d5756687351b1cd8",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/telecommunication-technician-trainee-b527062435d6b744"
+"apply": "http://ca.indeed.com/job/graphic-uxui-designer-d5756687351b1cd8"
 },
 {
-"title": "Mobile Application Developer",
-"company": "egridSMART",
-"location": "Brampton, ON, CA (remote)",
+"title": "Spécialiste en IA générative (LLM et RAG)",
+"company": "Liary solutions",
+"location": "Remote, CA",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=5ba274c66e271c4d",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-5ba274c66e271c4d"
-},
-{
-"title": "Full-Stack Software Developer",
-"company": "egridSMART",
-"location": "Brampton, ON, CA (remote)",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=ec904f0973eedeee",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "http://ca.indeed.com/job/full-stack-software-developer-ec904f0973eedeee"
-},
-{
-"title": "Data Scientist",
-"company": "",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
+"link": "https://ca.indeed.com/viewjob?jk=708aabf8e776fa22",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb"
-},
-{
-"title": "Family Support Aide and Clinic Assistant",
-"company": "",
-"location": "Airdrie, AB, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=e51a5f33c00b5082",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/family-support-aide-and-clinic-assistant-e51a5f33c00b5082"
-},
-{
-"title": "C++ / C# Developer — GMD Pricing Services Core",
-"company": "CGI",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=58e54569c2bdade7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://cgi-5.betterteam.com/c-c-developer-gmd-pricing-services-core?utm_source=indeed&utm_medium=web_xmlfeed&utm_campaign=indeed_organic"
+"apply": "http://ca.indeed.com/job/sp%C3%A9cialiste-en-ia-g%C3%A9n%C3%A9rative-llm-et-rag-708aabf8e776fa22"
 },
 {
 "title": "Architecte de solution infonuagique AWS et sécurité",
@@ -79,15 +46,70 @@
 "apply": "http://ca.indeed.com/job/architecte-de-solution-infonuagique-aws-et-s%C3%A9curit%C3%A9-5ed1df7f32b97fa6"
 },
 {
-"title": "Spécialiste en IA générative (LLM et RAG)",
-"company": "Liary solutions",
-"location": "Remote, CA",
+"title": "C++ / C# Developer — GMD Pricing Services Core",
+"company": "CGI",
+"location": "Montréal, QC, CA",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=708aabf8e776fa22",
+"link": "https://ca.indeed.com/viewjob?jk=58e54569c2bdade7",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/sp%C3%A9cialiste-en-ia-g%C3%A9n%C3%A9rative-llm-et-rag-708aabf8e776fa22"
+"apply": "https://cgi-5.betterteam.com/c-c-developer-gmd-pricing-services-core?utm_source=indeed&utm_medium=web_xmlfeed&utm_campaign=indeed_organic"
+},
+{
+"title": "Family Support Aide and Clinic Assistant",
+"company": "",
+"location": "Airdrie, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=e51a5f33c00b5082",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/family-support-aide-and-clinic-assistant-e51a5f33c00b5082"
+},
+{
+"title": "Data Scientist",
+"company": "",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb"
+},
+{
+"title": "Full-Stack Software Developer",
+"company": "egridSMART",
+"location": "Brampton, ON, CA (remote)",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=ec904f0973eedeee",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "http://ca.indeed.com/job/full-stack-software-developer-ec904f0973eedeee"
+},
+{
+"title": "Mobile Application Developer",
+"company": "egridSMART",
+"location": "Brampton, ON, CA (remote)",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=5ba274c66e271c4d",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "http://ca.indeed.com/job/mobile-application-developer-5ba274c66e271c4d"
+},
+{
+"title": "Telecommunication technician trainee",
+"company": "",
+"location": "Takla Landing, BC, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=b527062435d6b744",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/telecommunication-technician-trainee-b527062435d6b744"
 },
 {
 "title": "Technologist, Manufacturing Engineering, Production Support, Natural Team",
@@ -5164,6 +5186,46 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/4474766511",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Transaction Technician",
+"company": "iA Financial",
+"location": "Vancouver, British Columbia",
+"posted": "2026-12-05",
+"link": "https://ia.wd3.myworkdayjobs.com/professional/job/Vancouver-British-Columbia/Technicien-ne--aux-transactions_JR10028625",
+"source": "iA Financial careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "P&C Product Business Analyst",
+"company": "iA Financial",
+"location": "Vancouver, British Columbia",
+"posted": "2026-12-05",
+"link": "https://ia.wd3.myworkdayjobs.com/professional/job/Vancouver-British-Columbia/P-C-Product---Business-Analyst_JR10028521",
+"source": "iA Financial careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Captcha Solver Engineer",
+"company": "SearchApi",
+"location": "",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498943122",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Loop Engineer",
+"company": "SearchApi",
+"location": "",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498929468",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -19541,15 +19603,15 @@
 "apply": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/South-Boston-Virginia-United-States-of-America/Field-Service-Technician-Class-C_R0143072"
 },
 {
-"title": "Assembly Technician I - Instrument",
+"title": "Assembly Technician I / II - Instrument",
 "company": "VITALBIO",
 "location": "Oakville, ON, CA",
 "posted": "2026-12-04",
 "link": "https://ca.indeed.com/viewjob?jk=b4a703ea88e38c11",
 "source": "Indeed",
 "country": "CA",
-"years": 1,
-"apply": "https://vitalbio.na.teamtailor.com/jobs/754072-assembly-technician-i-instrument"
+"years": 2,
+"apply": "https://vitalbio.na.teamtailor.com/jobs/754072-assembly-technician-i-ii-instrument"
 },
 {
 "title": "dbt Analytics Engineer",
@@ -19688,6 +19750,28 @@
 "country": "US",
 "years": 2,
 "apply": "https://jsv3.recruitics.com/redirect?rx_cid=3436&rx_jobId=R-01376679&rx_url=https%3A%2F%2Fjobs.thermofisher.com%2Fglobal%2Fen%2Fjob%2FR-01376679%2FData-Reviewer-Cell-Lab-Sunday-Thursday%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D123525%26rx_id%3D8b09657f-f042-11f1-8dfb-89cec3f96b04%26rx_job%3DR-01376679%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261207T040416Z%26rx_vp%3Dcpc%26utm_medium%3Dppc%26utm_source%3Drecruitics_indeedorganic"
+},
+{
+"title": "Production Technician",
+"company": "Genus Plc",
+"location": "Carlyle, SK, CA",
+"posted": "2026-12-04",
+"link": "https://ca.indeed.com/viewjob?jk=af5ed69773abfe99",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers-genusplc.icims.com/jobs/15530/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Systems Integrator",
+"company": "Arcfield",
+"location": "Remote · United States",
+"posted": "2026-12-04",
+"link": "https://www.indeed.com/viewjob?jk=0bf000e6baa2e1de",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.arcfield.com/jobs/9129/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
 },
 {
 "title": "Data Engineer - Corporate Data, Analytics & AI",
