@@ -1,49 +1,16 @@
 {
-"updated": "2026-12-07T03:45:43+00:00",
+"updated": "2026-12-07T03:54:26+00:00",
 "jobs": [
 {
-"title": "C++ / C# Developer — GMD Pricing Services Core",
-"company": "CGI",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=58e54569c2bdade7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://cgi-5.betterteam.com/c-c-developer-gmd-pricing-services-core?utm_source=indeed&utm_medium=web_xmlfeed&utm_campaign=indeed_organic"
-},
-{
-"title": "Family Support Aide and Clinic Assistant",
+"title": "Telecommunication technician trainee",
 "company": "",
-"location": "Airdrie, AB, CA",
+"location": "Takla Landing, BC, CA",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=e51a5f33c00b5082",
+"link": "https://ca.indeed.com/viewjob?jk=b527062435d6b744",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/family-support-aide-and-clinic-assistant-e51a5f33c00b5082"
-},
-{
-"title": "Data Scientist",
-"company": "",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb"
-},
-{
-"title": "Full-Stack Software Developer",
-"company": "egridSMART",
-"location": "Brampton, ON, CA (remote)",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=ec904f0973eedeee",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "http://ca.indeed.com/job/full-stack-software-developer-ec904f0973eedeee"
+"apply": "http://ca.indeed.com/job/telecommunication-technician-trainee-b527062435d6b744"
 },
 {
 "title": "Mobile Application Developer",
@@ -57,15 +24,48 @@
 "apply": "http://ca.indeed.com/job/mobile-application-developer-5ba274c66e271c4d"
 },
 {
-"title": "Telecommunication technician trainee",
-"company": "",
-"location": "Takla Landing, BC, CA",
+"title": "Full-Stack Software Developer",
+"company": "egridSMART",
+"location": "Brampton, ON, CA (remote)",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=b527062435d6b744",
+"link": "https://ca.indeed.com/viewjob?jk=ec904f0973eedeee",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "http://ca.indeed.com/job/full-stack-software-developer-ec904f0973eedeee"
+},
+{
+"title": "Data Scientist",
+"company": "",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/telecommunication-technician-trainee-b527062435d6b744"
+"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb"
+},
+{
+"title": "Family Support Aide and Clinic Assistant",
+"company": "",
+"location": "Airdrie, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=e51a5f33c00b5082",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/family-support-aide-and-clinic-assistant-e51a5f33c00b5082"
+},
+{
+"title": "C++ / C# Developer — GMD Pricing Services Core",
+"company": "CGI",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=58e54569c2bdade7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://cgi-5.betterteam.com/c-c-developer-gmd-pricing-services-core?utm_source=indeed&utm_medium=web_xmlfeed&utm_campaign=indeed_organic"
 },
 {
 "title": "Technologist, Manufacturing Engineering, Production Support, Natural Team",
