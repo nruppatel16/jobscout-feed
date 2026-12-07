@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T00:35:44+00:00",
+"updated": "2026-12-07T00:45:43+00:00",
 "jobs": [
 {
 "title": "Upper Technician",
@@ -409,6 +409,28 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/graphic-designer-web-uiux-c101c28b11baa18d"
+},
+{
+"title": "Solutions Engineer",
+"company": "KEV Group",
+"location": "Remote · United States",
+"posted": "2026-12-06",
+"link": "https://www.indeed.com/viewjob?jk=188e4fc8a0e60577",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.ashbyhq.com/kev-group/e700fdd1-f68d-4dc9-9535-a4232e39ea46?utm_source=bWO3xxK8zo"
+},
+{
+"title": "Quality Assurance",
+"company": "KEV Group",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-06",
+"link": "https://ca.indeed.com/viewjob?jk=946adbc8ee352812",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.ashbyhq.com/kev-group/0d9063f3-4029-4255-82b1-f552fe7a7abe?utm_source=bWO3xxK8zo"
 },
 {
 "title": "Consultant, Actuarial Insurance Solutions (AIS) - Life & Health (Kitchener)",
@@ -4564,6 +4586,57 @@
 "location": "(remote)",
 "posted": "2026-12-05",
 "link": "https://www.linkedin.com/jobs/view/4494247034",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Solutions Consultant",
+"company": "Docebo",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4488446933",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "MEDICAL SUPPORT ASSISTANT",
+"company": "US Military Treatment Facilities under DHA",
+"location": "Remote · United States",
+"posted": "2026-12-05",
+"link": "https://www.indeed.com/viewjob?jk=fa155d53d048c7da",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895146200"
+},
+{
+"title": "Systems Engineering Specialist",
+"company": "L3Harris Technologies",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4498913074",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Quality Assurance Coordinator",
+"company": "Bombardier",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4410095975",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Prototype Build-Test Technician",
+"company": "STERIS",
+"location": "",
+"posted": "2026-12-05",
+"link": "https://www.linkedin.com/jobs/view/4491009965",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -12442,16 +12515,6 @@
 "location": "",
 "posted": "2026-12-04",
 "link": "https://www.linkedin.com/jobs/view/4490376327",
-"source": "LinkedIn",
-"country": "CA",
-"years": null
-},
-{
-"title": "Product Solutions Consultant",
-"company": "Docebo",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-04",
-"link": "https://www.linkedin.com/jobs/view/4488446933",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
