@@ -1,126 +1,27 @@
 {
-"updated": "2026-12-07T07:25:02+00:00",
+"updated": "2026-12-07T07:35:02+00:00",
 "jobs": [
 {
-"title": "Electronic Engineer (Contract)",
+"title": "AI Video Evaluator",
 "company": "",
-"location": "Toronto, ON, CA",
+"location": "Remote · United States",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=129c29b38047e978",
+"link": "https://www.indeed.com/viewjob?jk=0bf5b62ad4e17bef",
 "source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/electronic-engineer-contract-129c29b38047e978"
+"country": "US",
+"years": 1,
+"apply": "http://www.indeed.com/job/ai-video-evaluator-0bf5b62ad4e17bef"
 },
 {
-"title": "Low Voltage data Technician-Travel Required",
-"company": "Skyline Networks Inc.",
-"location": "Greater Toronto Area, ON, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=47f2f5bbff68c8a4",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/low-voltage-data-technician-travel-required-47f2f5bbff68c8a4"
-},
-{
-"title": "Graphic & UX/UI Designer",
+"title": "AI Sales Executive: SaaS (Remote, 1099, Commission)",
 "company": "",
-"location": "Waterloo, ON, CA (remote)",
+"location": "Remote · United States",
 "posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=d5756687351b1cd8",
+"link": "https://www.indeed.com/viewjob?jk=8c03f583e53b8bc4",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/graphic-uxui-designer-d5756687351b1cd8"
-},
-{
-"title": "Spécialiste en IA générative (LLM et RAG)",
-"company": "Liary solutions",
-"location": "Remote, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=708aabf8e776fa22",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sp%C3%A9cialiste-en-ia-g%C3%A9n%C3%A9rative-llm-et-rag-708aabf8e776fa22"
-},
-{
-"title": "Architecte de solution infonuagique AWS et sécurité",
-"company": "Liary solutions",
-"location": "Remote, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=5ed1df7f32b97fa6",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/architecte-de-solution-infonuagique-aws-et-s%C3%A9curit%C3%A9-5ed1df7f32b97fa6"
-},
-{
-"title": "C++ / C# Developer — GMD Pricing Services Core",
-"company": "CGI",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=58e54569c2bdade7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://cgi-5.betterteam.com/c-c-developer-gmd-pricing-services-core?utm_source=indeed&utm_medium=web_xmlfeed&utm_campaign=indeed_organic"
-},
-{
-"title": "Family Support Aide and Clinic Assistant",
-"company": "",
-"location": "Airdrie, AB, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=e51a5f33c00b5082",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/family-support-aide-and-clinic-assistant-e51a5f33c00b5082"
-},
-{
-"title": "Data Scientist",
-"company": "",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb"
-},
-{
-"title": "Full-Stack Software Developer",
-"company": "egridSMART",
-"location": "Brampton, ON, CA (remote)",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=ec904f0973eedeee",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "http://ca.indeed.com/job/full-stack-software-developer-ec904f0973eedeee"
-},
-{
-"title": "Mobile Application Developer",
-"company": "egridSMART",
-"location": "Brampton, ON, CA (remote)",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=5ba274c66e271c4d",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-5ba274c66e271c4d"
-},
-{
-"title": "Telecommunication technician trainee",
-"company": "",
-"location": "Takla Landing, BC, CA",
-"posted": "2026-12-07",
-"link": "https://ca.indeed.com/viewjob?jk=b527062435d6b744",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/telecommunication-technician-trainee-b527062435d6b744"
+"apply": "http://www.indeed.com/job/ai-sales-executive-saas-remote-1099-commission-8c03f583e53b8bc4"
 },
 {
 "title": "Spécialiste en soutien TI / IT Support Specialist",
@@ -135,26 +36,125 @@
 "french": true
 },
 {
-"title": "AI Sales Executive: SaaS (Remote, 1099, Commission)",
+"title": "Telecommunication technician trainee",
 "company": "",
-"location": "Remote · United States",
+"location": "Takla Landing, BC, CA",
 "posted": "2026-12-07",
-"link": "https://www.indeed.com/viewjob?jk=8c03f583e53b8bc4",
+"link": "https://ca.indeed.com/viewjob?jk=b527062435d6b744",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/ai-sales-executive-saas-remote-1099-commission-8c03f583e53b8bc4"
+"apply": "http://ca.indeed.com/job/telecommunication-technician-trainee-b527062435d6b744"
 },
 {
-"title": "AI Video Evaluator",
-"company": "",
-"location": "Remote · United States",
+"title": "Mobile Application Developer",
+"company": "egridSMART",
+"location": "Brampton, ON, CA (remote)",
 "posted": "2026-12-07",
-"link": "https://www.indeed.com/viewjob?jk=0bf5b62ad4e17bef",
+"link": "https://ca.indeed.com/viewjob?jk=5ba274c66e271c4d",
 "source": "Indeed",
-"country": "US",
-"years": 1,
-"apply": "http://www.indeed.com/job/ai-video-evaluator-0bf5b62ad4e17bef"
+"country": "CA",
+"years": 4,
+"apply": "http://ca.indeed.com/job/mobile-application-developer-5ba274c66e271c4d"
+},
+{
+"title": "Full-Stack Software Developer",
+"company": "egridSMART",
+"location": "Brampton, ON, CA (remote)",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=ec904f0973eedeee",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "http://ca.indeed.com/job/full-stack-software-developer-ec904f0973eedeee"
+},
+{
+"title": "Data Scientist",
+"company": "",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=6af9bc95a7c1deeb",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/data-scientist-6af9bc95a7c1deeb"
+},
+{
+"title": "Family Support Aide and Clinic Assistant",
+"company": "",
+"location": "Airdrie, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=e51a5f33c00b5082",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/family-support-aide-and-clinic-assistant-e51a5f33c00b5082"
+},
+{
+"title": "C++ / C# Developer — GMD Pricing Services Core",
+"company": "CGI",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=58e54569c2bdade7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://cgi-5.betterteam.com/c-c-developer-gmd-pricing-services-core?utm_source=indeed&utm_medium=web_xmlfeed&utm_campaign=indeed_organic"
+},
+{
+"title": "Architecte de solution infonuagique AWS et sécurité",
+"company": "Liary solutions",
+"location": "Remote, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=5ed1df7f32b97fa6",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/architecte-de-solution-infonuagique-aws-et-s%C3%A9curit%C3%A9-5ed1df7f32b97fa6"
+},
+{
+"title": "Spécialiste en IA générative (LLM et RAG)",
+"company": "Liary solutions",
+"location": "Remote, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=708aabf8e776fa22",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sp%C3%A9cialiste-en-ia-g%C3%A9n%C3%A9rative-llm-et-rag-708aabf8e776fa22"
+},
+{
+"title": "Graphic & UX/UI Designer",
+"company": "",
+"location": "Waterloo, ON, CA (remote)",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=d5756687351b1cd8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/graphic-uxui-designer-d5756687351b1cd8"
+},
+{
+"title": "Low Voltage data Technician-Travel Required",
+"company": "Skyline Networks Inc.",
+"location": "Greater Toronto Area, ON, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=47f2f5bbff68c8a4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/low-voltage-data-technician-travel-required-47f2f5bbff68c8a4"
+},
+{
+"title": "Electronic Engineer (Contract)",
+"company": "",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=129c29b38047e978",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/electronic-engineer-contract-129c29b38047e978"
 },
 {
 "title": "Technologist, Manufacturing Engineering, Production Support, Natural Team",
