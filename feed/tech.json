@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T16:39:03+00:00",
+"updated": "2026-12-08T16:49:04+00:00",
 "jobs": [
 {
 "title": "Software Engineer",
@@ -19,7 +19,7 @@
 "link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Agent-ou-agente--Soutien-aux-oprations_R2614872-1",
 "source": "Desjardins careers",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Production Technician",
@@ -1345,7 +1345,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881344",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 4,
+"french": true
 },
 {
 "title": "Data Engineer",
@@ -1924,6 +1925,270 @@
 "apply": "https://www.usajobs.gov:443/job/895604400"
 },
 {
+"title": "Professional, Engineering - Aerospace CFD Software Developer - Advanced Aerodynamics & HPC",
+"company": "Bombardier",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=510567a721facadc",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.bombardier.com/job/Dorval-Professional%2C-Engineering-Aerospace-CFD-Software-Developer-Advanced-Aerodynamics-&-HPC-Qu%C3%A9b-H4S-1Y9/1424833233/?feedId=383233&utm_source=Indeed"
+},
+{
+"title": "Test Specialist - Android, iOS",
+"company": "HCLTech",
+"location": "Cambridge, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=ee301619e85aaf82",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=199744&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Protection and Control (P&C) Engineer-in-Training (EIT)",
+"company": "Gridwise Engineering Ltd.",
+"location": "Burnaby, BC, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=c186d273003762c0",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/protection-and-control-pc-engineer-training-eit-c186d273003762c0"
+},
+{
+"title": "Quality, Compliance & Digital Business Support Specialist",
+"company": "DHL",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=218048f0923fa000",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV395920ENGLOBALEXTERNAL/Quality-Compliance-Digital-Business-Support-Specialist?utm_source=indeed&utm_medium=phenom-feeds&utm_campaign=organic_indeed"
+},
+{
+"title": "Sales Engineer",
+"company": "Edgecom Energy Inc.",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=9f3228a007152503",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/edgecom/858d235a-c2de-428c-95fa-c0392cb66843?utm_source=rBoqd8Oemj"
+},
+{
+"title": "Access Control Technician (Installation & Programming)",
+"company": "Trackcess",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=882e4c503f046cbd",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/access-control-technician-installation-programming-882e4c503f046cbd"
+},
+{
+"title": "Techniciens(nes) informatique - Niveau 1 et 2",
+"company": "FleetInfo",
+"location": "Joliette, QC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=2b4cf13e3f54a749",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/techniciensnes-informatique-niveau-1-et-2-2b4cf13e3f54a749"
+},
+{
+"title": "Ingénieur ventes, Sales Engineer",
+"company": "Global Payments",
+"location": "Sherbrooke, QC, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=9507e6b08121e43d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/MONTREAL-QUEBEC-CANADA/Consultant-Solutions-Technique--Ingnieur-ventes----Technical-Solutions-Consultant--Sales-Engineer-_R0077095-1"
+},
+{
+"title": "Professionel.e Ingénierie - Développeur logiciel CFD aérospatial - Aérodynamique avancée et HPC",
+"company": "Bombardier",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=c1404f809c6ef3a0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.bombardier.com/job/Dorval-Professionel_e-Ing%C3%A9nierie-D%C3%A9veloppeur-logiciel-CFD-a%C3%A9rospatial-A%C3%A9rodynamique-avanc%C3%A9e-et-HPC-Qu%C3%A9b-H4S-1Y9/1424833133/?feedId=383233&utm_source=Indeed"
+},
+{
+"title": "LNG Highway Trailer Engineer (NOC 21301)",
+"company": "Cryopeak Energy Solutions Corporation",
+"location": "Richmond, BC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=450258c4d349f595",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/lng-highway-trailer-engineer-noc-21301-450258c4d349f595"
+},
+{
+"title": "IT Hardware Refurbisher",
+"company": "Supertech Wholesale",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=3c3f1b3739816948",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/it-hardware-refurbisher-3c3f1b3739816948",
+"part_time": true
+},
+{
+"title": "Commercial Administrator",
+"company": "Dick's Lumber",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=e0b26e41bce1e757",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://recruiting.ultipro.ca/ALL5001ALFB/JobBoard/7338930f-005f-4b76-a9d9-9940b3d7bbc9/OpportunityDetail?opportunityId=4b44fbb3-b209-4590-9ff7-fbdc9e03313d&postingId=3c3237bb-1a1b-43c2-9708-ea7c59e8bb39"
+},
+{
+"title": "Business Analyst-Fraud",
+"company": "NTT DATA",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=f903887b50caaa21",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=vtjdnw5v1z1v2psgylbu76nbkkhb0y080epfxtsjq71b065808wxj6cim4ud5upr&SearchString=&StatesString=&source=indeed.com&id=33716146&compid=1,"
+},
+{
+"title": "Software Automation Tester",
+"company": "Everforth ECS",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=dc9508d492a0fcc8",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001241496106&c=2201039&d=ExternalCareerSite&rb=INDEED&idUnique=5001241496106"
+},
+{
+"title": "Software Developer in Test (Azure SQL)",
+"company": "USA Infotech",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=01a12dc3f548b154",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://workforcenow.cloud.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0ab83711-e8b5-47a4-baef-a41c4880bed6&ccId=19000101_000001&jobId=98162&source=IN&lang=en_US"
+},
+{
+"title": "Data Engineer (Azure Data Factory)",
+"company": "USA Infotech",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=b87f8b797bbdae1b",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://workforcenow.cloud.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0ab83711-e8b5-47a4-baef-a41c4880bed6&ccId=19000101_000001&jobId=98161&source=IN&lang=en_US"
+},
+{
+"title": "Research Associate (Mid) – Running Protein Generation and AI Pipeline Dev.",
+"company": "",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=ad8a71e8c5e74800",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.glowinthecloud.com/kisoji-biotechnology/20261127001?l=fr&source=Indeed"
+},
+{
+"title": "Biological Scientist",
+"company": "United States Forest Service",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=1ff8a521a6c444a0",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895564800"
+},
+{
+"title": "Biological Science Technician (Plants)",
+"company": "United States Forest Service",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=22d0ce6bd8340f3e",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895415300"
+},
+{
+"title": "Biological Scientist/Horticulturist",
+"company": "United States Forest Service",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=287dfc4663d664c0",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895556200"
+},
+{
+"title": "Ingénieur ventes, Sales Engineer",
+"company": "Global Payments",
+"location": "Quebec City, QC, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=d642666d809fae91",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/MONTREAL-QUEBEC-CANADA/Consultant-Solutions-Technique--Ingnieur-ventes----Technical-Solutions-Consultant--Sales-Engineer-_R0077095-1"
+},
+{
+"title": "Technical Data Controller - Stocks - Temporary",
+"company": "Air Canada",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=1776fb6de5fd9977",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.aircanada.com/ca/en/job/AIPACICA40691EXTERNALENCA/Technical-Data-Controller-Stocks-Temporary?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Ingénieur ventes, Sales Engineer",
+"company": "Global Payments",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=7e64f30b4395821b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://tsys.wd1.myworkdayjobs.com/TSYS/job/MONTREAL-QUEBEC-CANADA/Consultant-Solutions-Technique--Ingnieur-ventes----Technical-Solutions-Consultant--Sales-Engineer-_R0077095-1"
+},
+{
+"title": "Software developer",
+"company": "Astra North Infoteck Inc.",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-12-08",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881376",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
 "title": "2026 Data Center OpenHouse, Eastland, Texas",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -2054,6 +2319,16 @@
 "source": "Deloitte careers",
 "country": "CA",
 "years": 2
+},
+{
+"title": "Software Engineer (Mid-Level)",
+"company": "Deloitte",
+"location": "Toronto, ON, CA, M5H 0A9",
+"posted": "2026-12-08T00:00:00+00:00",
+"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Software-Engineer-%28Mid-Level%29-ON-M5H-0A9/1456819600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Deloitte careers",
+"country": "CA",
+"years": 5
 },
 {
 "title": "GTM Engineer",
@@ -6292,7 +6567,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/HhS3tQnZue0X3z_Dc4CYSa7UzTxsX3Wp-658oQUG_RI#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/Nv29Fx-X7pW-3_GHJxb3zDof5aENCqnuYG5fhSYJLT4#.job_boards.Indeed"
 },
 {
 "title": "Data Engineer",
@@ -8296,7 +8571,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/fETgNRPlXc6VF5bzLMJG2bMXVIlLmfB3DYBf47xtpuw#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/cg7iZacoIs1usnIcjIKFNh8f5WiCR4lYHmENn8RJ1-8#.job_boards.Indeed"
 },
 {
 "title": "Information Systems Specialist",
@@ -10010,6 +10285,301 @@
 "location": "(remote)",
 "posted": "2026-12-07",
 "link": "https://www.linkedin.com/jobs/view/4499271204",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information Security Analyst",
+"company": "CAA Club Group",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496483438",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en cybersécurité",
+"company": "Revenu Québec",
+"location": "Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4499273510",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "L3 SOC Analyst - Calgary",
+"company": "Integrity360",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4453592265",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Engineer, Project",
+"company": "AVI-SPL",
+"location": "Saint-Laurent, QC, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=abd6a5864488639e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.avispl.com/jobs/13175/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Analyst, Business Systems",
+"company": "Bombardier",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4438534925",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ERP Functional Analyst (D365 F&O)",
+"company": "Leavitt Industrial Group",
+"location": "Langley, British Columbia, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4499278147",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "HR Information Systems Analyst",
+"company": "Davie",
+"location": "Lévis, Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4416872159",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst II - Treasury Management",
+"company": "First Citizens Bank",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=8e857fbd78fcfcc5",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.firstcitizens.com/jobs/40815/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Analyste- Gestion des prix de vente et analyse de données",
+"company": "Quincaillerie Richelieu Ltée/Richelieu Hardware Ltd",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4498485817",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analytics Intern",
+"company": "Talent Place Consultancy",
+"location": "",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496476303",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Performance Analytics Analyst",
+"company": "Government of Alberta",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4498602166",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Coordinateur données/Coordinatrice données SAP",
+"company": "Mondou",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4499283295",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Analyst",
+"company": "CAA Club Group",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496483436",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Revenue Support Coordinator",
+"company": "McDougall Energy Inc.",
+"location": "Sault Ste. Marie, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4499272673",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur Support Full Stack .NET (intermédiaire)",
+"company": "SII Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4499279311",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur(euse) Full Stack – Angular, C#/.NET et Azure (DevOps)",
+"company": "LGS, an IBM Company",
+"location": "",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496475815",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Power Platform Engineer",
+"company": "Aptino, Inc.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496493136",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Analyst",
+"company": "Keysight Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=3d7e35baabf10297",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://jobs.keysight.com/jobs/60930/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "IT System Administrator",
+"company": "Arcfield",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=80bc551e017c9af1",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.arcfield.com/jobs/9125/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Data Analyst I (ERIB)",
+"company": "Goldbelt",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=7ded770809f541f6",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://talent.goldbelt.com/jobs/22853/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Python Full-Stack Developer",
+"company": "Genpact",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4464222665",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Engineer",
+"company": "Talenzaa",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4484853173",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "CAA Club Group",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496468863",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Systems Analyst - Guidewire (Policy Center)",
+"company": "CAA Club Group",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496475731",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste fonctionnel(le) - Solution de paie",
+"company": "Sigmia",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4499270489",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Backend Developer | Hybrid | Montreal, Canada",
+"company": "Blutic",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4499272416",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Stagiaire, Solutions d'information d'affaires en ingénierie (Hiver 2027)",
+"company": "Bombardier",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4475068353",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Software Developer, DevOps",
+"company": "Coveo",
+"location": "",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496471961",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Development & Operations Analyst",
+"company": "CAA Club Group",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496476715",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
