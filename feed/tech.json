@@ -1,150 +1,224 @@
 {
-"updated": "2026-12-08T08:34:19+00:00",
+"updated": "2026-12-08T08:44:19+00:00",
 "jobs": [
 {
-"title": "Full Stack Software Developer",
-"company": "",
-"location": "Vancouver, BC, CA (remote)",
+"title": "Opératrice ou opérateur en informatique, classe I",
+"company": "Commission Scolaire de Portneuf",
+"location": "Donnacona, QC, CA",
 "posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=fb7febab7afd4fe8",
+"link": "https://ca.indeed.com/viewjob?jk=a2bed3613b4c0436",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://cssportneuf.gouv.qc.ca/carrieres/operatrice-ou-operateur-en-informatique-classe-i-etablissements-de-la-region-de-portneuf"
+},
+{
+"title": "Microsoft Cloud Analyst",
+"company": "Vantix Systems Inc",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=3260580896e982d1",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.vantixsystems.com/2769/bh-286762-microsoft-cloud-analyst/"
+},
+{
+"title": "Intermediate Transportation Technologist",
+"company": "Egis Group",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=74555b981a7e56d6",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/EgisGroup/744000165914648-intermediate-transportation-technologist"
+},
+{
+"title": "Intermediate Transportation Technologist",
+"company": "Egis Group",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=d4c103efcd38b751",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/EgisGroup/744000165914698-intermediate-transportation-technologist"
+},
+{
+"title": "Controls Service Technician",
+"company": "Johnson Controls",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=e954cdd679b2bd0c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://click.appcast.io/t/AEBC7eN5QVIrzwhAJdayVWprMx8ucZNlQgszoyxcwJo="
+},
+{
+"title": "Controls Service Technician",
+"company": "Johnson Controls",
+"location": "Dartmouth, NS, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=4ab08905721e3afb",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://click.appcast.io/t/YtLUqyei2TTR4X9ahKcIUEI67uP_BhC0fdyS2JM8agU="
+},
+{
+"title": "Conseillère ou conseiller en intelligence artificielle",
+"company": "Ministère de l'Emploi et de la Solidarité sociale",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=3e38350ec327f440",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://emplois.carrieres.gouv.qc.ca/plateforme-emploi/poste/28427"
+},
+{
+"title": "ÉTUDIANT - Une ou un technicien(ne) informatique",
+"company": "Sûreté du Québec",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=2f61339706029ffe",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://emplois.carrieres.gouv.qc.ca/plateforme-emploi/poste/28270"
+},
+{
+"title": "Technicienne ou technicien en informatique – OFFRE DE STAGE",
+"company": "Curateur public",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=1c169fbc0cfa4629",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://emplois.carrieres.gouv.qc.ca/plateforme-emploi/poste/28413"
+},
+{
+"title": "SME Product Engineer",
+"company": "Ciena",
+"location": "2 Locations, Canada",
+"posted": "2026-12-08",
+"link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/SME-Product-Engineer_R031961-1",
+"source": "Ciena careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Training Specialist - Learning Design",
+"company": "St. Joseph's Healthcare Hamilton",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=53ed1effc949ac30",
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "http://ca.indeed.com/job/full-stack-software-developer-fb7febab7afd4fe8"
+"apply": "https://stjoes.wd10.myworkdayjobs.com/en-US/STJOESHAM/job/Charlton-Campus-Hamilton-Downtown/Digital-Training-Specialist---Learning-Design_JR03004"
 },
 {
-"title": "IT Network Technician, Junior",
-"company": "RBBS Telecom",
-"location": "Cranbrook, BC, CA",
+"title": "IT Technician / Desk Side Support",
+"company": "PC Mechanix Inc.",
+"location": "Toronto, ON, CA (remote)",
 "posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=a4f6c3633cfd3eac",
+"link": "https://ca.indeed.com/viewjob?jk=7d987eac0ec8a8e7",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/it-network-technician-junior-a4f6c3633cfd3eac"
+"apply": "http://ca.indeed.com/job/it-technician-desk-side-support-7d987eac0ec8a8e7"
 },
 {
-"title": "Front End Engineer",
-"company": "KNOTCH, INC.",
-"location": "Remote, CA",
+"title": "Machine Engineer",
+"company": "Rapol Inc",
+"location": "Woodstock, ON, CA",
 "posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=c5c7c160a330da3a",
+"link": "https://ca.indeed.com/viewjob?jk=7a7204bb7fca0820",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "https://ats.rippling.com/knotch-inc/jobs/185321ba-a1f7-41dd-8a88-194a37030851?jobSite=Indeed"
+"years": 3,
+"apply": "http://ca.indeed.com/job/machine-engineer-7a7204bb7fca0820"
 },
 {
 "title": "Technicien en informatique spécialisé en infrastructure sénior",
 "company": "Groupe Tehora",
-"location": "Lévis, QC, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=72752e954959838e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://apply.workable.com/j/0124AB49D9"
-},
-{
-"title": "ECE/IT",
-"company": "",
-"location": "Nanaimo, BC, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=a31748958d1c2180",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/eceit-a31748958d1c2180"
-},
-{
-"title": "ECE / IT Educator",
-"company": "Kids Town Childcare",
-"location": "Mission, BC, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=37c56da93b3726ab",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/ece-it-educator-37c56da93b3726ab"
-},
-{
-"title": "Technical Specialist (Technical Pilot)",
-"company": "Air Transat",
 "location": "Montréal, QC, CA",
 "posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=671ca0a06ab7e17f",
+"link": "https://ca.indeed.com/viewjob?jk=d1b377049bd1b0d1",
 "source": "Indeed",
 "country": "CA",
-"years": 5,
-"apply": "https://jobs.smartrecruiters.com/TransatAT1/744000165862988-technical-specialist-technical-pilot-",
-"french": true
+"years": null,
+"apply": "https://apply.workable.com/j/A0E19C2D2A"
 },
 {
-"title": "Studio Administrator at WEWELL",
-"company": "Le Physique Personal Training",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=db46c18d1cfdf76d",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/studio-administrator-wewell-db46c18d1cfdf76d",
-"part_time": true
-},
-{
-"title": "ETL Developer",
-"company": "Knowledge Relay, Inc.",
+"title": "IT ANALYST",
+"company": "TWS Acquisition Corporation",
 "location": "Remote · United States",
 "posted": "2026-12-08",
-"link": "https://www.indeed.com/viewjob?jk=0be5572bc8a736d5",
+"link": "https://www.indeed.com/viewjob?jk=ff454e7053994a55",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "http://www.indeed.com/job/etl-developer-0be5572bc8a736d5"
-},
-{
-"title": "Technicien en informatique - Soutien bureautique junior",
-"company": "Groupe Tehora",
-"location": "Lévis, QC, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=57ef9b9ef949e57e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://apply.workable.com/j/F3274D07CD"
-},
-{
-"title": "Technicien en informatique - Soutien bureautique intermédiaire",
-"company": "Groupe Tehora",
-"location": "Quebec City, QC, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=afa32e5a65b31421",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://apply.workable.com/j/A033A8E980"
+"years": 2,
+"apply": "https://recruiting2.ultipro.com/STR1015STRA/JobBoard/8e1c0878-0754-4d33-90ce-ba2d77429b55/OpportunityDetail?opportunityId=2b4e131c-82f5-4cd5-b837-4d66af1048a5&postingId=6027bc82-f4a9-40e3-91fe-fb48bb17b5f1"
 },
 {
 "title": "Technicien en informatique - Soutien bureautique sénior",
 "company": "Groupe Tehora",
-"location": "Quebec City, QC, CA",
+"location": "Lévis, QC, CA",
 "posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=f51cb0f4ef3fcd8f",
+"link": "https://ca.indeed.com/viewjob?jk=5948eb883ded8fe3",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://apply.workable.com/j/16D588D1E5"
+"apply": "https://apply.workable.com/j/1B3CF8B873"
+},
+{
+"title": "Technicien en informatique - Soutien bureautique sénior",
+"company": "Groupe Tehora",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=e7c76719ad814cac",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://apply.workable.com/j/31F9E0D78C"
+},
+{
+"title": "Technicien en informatique - Soutien bureautique intermédiaire",
+"company": "Groupe Tehora",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=35d05c8ff4d1dd27",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://apply.workable.com/j/433D82F6A2"
+},
+{
+"title": "Technicien en informatique - Soutien bureautique intermédiaire",
+"company": "Groupe Tehora",
+"location": "Lévis, QC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=243078d55c3693a7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://apply.workable.com/j/8F45221C36"
 },
 {
 "title": "Technicien en informatique - Soutien bureautique junior",
 "company": "Groupe Tehora",
-"location": "Quebec City, QC, CA",
+"location": "Montréal, QC, CA",
 "posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=90c7afebd5f5ed95",
+"link": "https://ca.indeed.com/viewjob?jk=2c06bbc27a997d9c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://apply.workable.com/j/6F031B2794"
+"apply": "https://apply.workable.com/j/017DFF4978"
 },
 {
 "title": "Technicien en informatique spécialisé en infrastructure sénior",
@@ -160,199 +234,147 @@
 {
 "title": "Technicien en informatique - Soutien bureautique junior",
 "company": "Groupe Tehora",
-"location": "Montréal, QC, CA",
+"location": "Quebec City, QC, CA",
 "posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=2c06bbc27a997d9c",
+"link": "https://ca.indeed.com/viewjob?jk=90c7afebd5f5ed95",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://apply.workable.com/j/017DFF4978"
-},
-{
-"title": "Technicien en informatique - Soutien bureautique intermédiaire",
-"company": "Groupe Tehora",
-"location": "Lévis, QC, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=243078d55c3693a7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://apply.workable.com/j/8F45221C36"
-},
-{
-"title": "Technicien en informatique - Soutien bureautique intermédiaire",
-"company": "Groupe Tehora",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=35d05c8ff4d1dd27",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://apply.workable.com/j/433D82F6A2"
+"apply": "https://apply.workable.com/j/6F031B2794"
 },
 {
 "title": "Technicien en informatique - Soutien bureautique sénior",
 "company": "Groupe Tehora",
-"location": "Montréal, QC, CA",
+"location": "Quebec City, QC, CA",
 "posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=e7c76719ad814cac",
+"link": "https://ca.indeed.com/viewjob?jk=f51cb0f4ef3fcd8f",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://apply.workable.com/j/31F9E0D78C"
+"apply": "https://apply.workable.com/j/16D588D1E5"
 },
 {
-"title": "Technicien en informatique - Soutien bureautique sénior",
+"title": "Technicien en informatique - Soutien bureautique intermédiaire",
+"company": "Groupe Tehora",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=afa32e5a65b31421",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://apply.workable.com/j/A033A8E980"
+},
+{
+"title": "Technicien en informatique - Soutien bureautique junior",
 "company": "Groupe Tehora",
 "location": "Lévis, QC, CA",
 "posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=5948eb883ded8fe3",
+"link": "https://ca.indeed.com/viewjob?jk=57ef9b9ef949e57e",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://apply.workable.com/j/1B3CF8B873"
+"apply": "https://apply.workable.com/j/F3274D07CD"
 },
 {
-"title": "IT ANALYST",
-"company": "TWS Acquisition Corporation",
+"title": "ETL Developer",
+"company": "Knowledge Relay, Inc.",
 "location": "Remote · United States",
 "posted": "2026-12-08",
-"link": "https://www.indeed.com/viewjob?jk=ff454e7053994a55",
+"link": "https://www.indeed.com/viewjob?jk=0be5572bc8a736d5",
 "source": "Indeed",
 "country": "US",
-"years": 2,
-"apply": "https://recruiting2.ultipro.com/STR1015STRA/JobBoard/8e1c0878-0754-4d33-90ce-ba2d77429b55/OpportunityDetail?opportunityId=2b4e131c-82f5-4cd5-b837-4d66af1048a5&postingId=6027bc82-f4a9-40e3-91fe-fb48bb17b5f1"
+"years": 3,
+"apply": "http://www.indeed.com/job/etl-developer-0be5572bc8a736d5"
+},
+{
+"title": "Studio Administrator at WEWELL",
+"company": "Le Physique Personal Training",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=db46c18d1cfdf76d",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/studio-administrator-wewell-db46c18d1cfdf76d",
+"part_time": true
+},
+{
+"title": "Technical Specialist (Technical Pilot)",
+"company": "Air Transat",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=671ca0a06ab7e17f",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/TransatAT1/744000165862988-technical-specialist-technical-pilot-",
+"french": true
+},
+{
+"title": "ECE / IT Educator",
+"company": "Kids Town Childcare",
+"location": "Mission, BC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=37c56da93b3726ab",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/ece-it-educator-37c56da93b3726ab"
+},
+{
+"title": "ECE/IT",
+"company": "",
+"location": "Nanaimo, BC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=a31748958d1c2180",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/eceit-a31748958d1c2180"
 },
 {
 "title": "Technicien en informatique spécialisé en infrastructure sénior",
 "company": "Groupe Tehora",
-"location": "Montréal, QC, CA",
+"location": "Lévis, QC, CA",
 "posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=d1b377049bd1b0d1",
+"link": "https://ca.indeed.com/viewjob?jk=72752e954959838e",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://apply.workable.com/j/A0E19C2D2A"
+"apply": "https://apply.workable.com/j/0124AB49D9"
 },
 {
-"title": "Machine Engineer",
-"company": "Rapol Inc",
-"location": "Woodstock, ON, CA",
+"title": "Front End Engineer",
+"company": "KNOTCH, INC.",
+"location": "Remote, CA",
 "posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=7a7204bb7fca0820",
+"link": "https://ca.indeed.com/viewjob?jk=c5c7c160a330da3a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ats.rippling.com/knotch-inc/jobs/185321ba-a1f7-41dd-8a88-194a37030851?jobSite=Indeed"
+},
+{
+"title": "IT Network Technician, Junior",
+"company": "RBBS Telecom",
+"location": "Cranbrook, BC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=a4f6c3633cfd3eac",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/it-network-technician-junior-a4f6c3633cfd3eac"
+},
+{
+"title": "Full Stack Software Developer",
+"company": "",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=fb7febab7afd4fe8",
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "http://ca.indeed.com/job/machine-engineer-7a7204bb7fca0820"
-},
-{
-"title": "IT Technician / Desk Side Support",
-"company": "PC Mechanix Inc.",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=7d987eac0ec8a8e7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/it-technician-desk-side-support-7d987eac0ec8a8e7"
-},
-{
-"title": "Digital Training Specialist - Learning Design",
-"company": "St. Joseph's Healthcare Hamilton",
-"location": "Hamilton, ON, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=53ed1effc949ac30",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://stjoes.wd10.myworkdayjobs.com/en-US/STJOESHAM/job/Charlton-Campus-Hamilton-Downtown/Digital-Training-Specialist---Learning-Design_JR03004"
-},
-{
-"title": "SME Product Engineer",
-"company": "Ciena",
-"location": "2 Locations, Canada",
-"posted": "2026-12-08",
-"link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/SME-Product-Engineer_R031961-1",
-"source": "Ciena careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Technicienne ou technicien en informatique – OFFRE DE STAGE",
-"company": "Curateur public",
-"location": "Montréal, QC, CA (remote)",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=1c169fbc0cfa4629",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://emplois.carrieres.gouv.qc.ca/plateforme-emploi/poste/28413"
-},
-{
-"title": "ÉTUDIANT - Une ou un technicien(ne) informatique",
-"company": "Sûreté du Québec",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=2f61339706029ffe",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://emplois.carrieres.gouv.qc.ca/plateforme-emploi/poste/28270"
-},
-{
-"title": "Conseillère ou conseiller en intelligence artificielle",
-"company": "Ministère de l'Emploi et de la Solidarité sociale",
-"location": "Quebec City, QC, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=3e38350ec327f440",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://emplois.carrieres.gouv.qc.ca/plateforme-emploi/poste/28427"
-},
-{
-"title": "Controls Service Technician",
-"company": "Johnson Controls",
-"location": "Dartmouth, NS, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=4ab08905721e3afb",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://click.appcast.io/t/YtLUqyei2TTR4X9ahKcIUEI67uP_BhC0fdyS2JM8agU="
-},
-{
-"title": "Controls Service Technician",
-"company": "Johnson Controls",
-"location": "Winnipeg, MB, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=e954cdd679b2bd0c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://click.appcast.io/t/AEBC7eN5QVIrzwhAJdayVWprMx8ucZNlQgszoyxcwJo="
-},
-{
-"title": "Intermediate Transportation Technologist",
-"company": "Egis Group",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=d4c103efcd38b751",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://jobs.smartrecruiters.com/EgisGroup/744000165914698-intermediate-transportation-technologist"
-},
-{
-"title": "Intermediate Transportation Technologist",
-"company": "Egis Group",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=74555b981a7e56d6",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://jobs.smartrecruiters.com/EgisGroup/744000165914648-intermediate-transportation-technologist"
+"apply": "http://ca.indeed.com/job/full-stack-software-developer-fb7febab7afd4fe8"
 },
 {
 "title": "Security Technology Consultant",
@@ -3346,7 +3368,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0345&BRID=1356087&sbdid=936&lang=2",
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0345&BRID=1356095&sbdid=936&lang=2",
 "french": true
 },
 {
@@ -3381,7 +3403,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0336&BRID=1356317&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0336&BRID=1356325&sbdid=936&lang=2"
 },
 {
 "title": "Python and Cloud Developer",
@@ -3481,7 +3503,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0322&BRID=1356178&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0322&BRID=1356171&sbdid=936&lang=2"
 },
 {
 "title": "Conseiller en gouvernance de la cybersécurité",
@@ -3492,7 +3514,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0321&BRID=1356257&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0321&BRID=1356263&sbdid=936&lang=2"
 },
 {
 "title": "QA Associate",
@@ -3536,7 +3558,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0235&BRID=1356074&sbdid=936&lang=2",
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0235&BRID=1356066&sbdid=936&lang=2",
 "french": true
 },
 {
@@ -3548,7 +3570,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2710&BRID=1356212&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-2710&BRID=1356201&sbdid=936&lang=2"
 },
 {
 "title": "Sales Support Coordinator",
@@ -6265,7 +6287,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0509&BRID=1356383&sbdid=936"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0509&BRID=1356381&sbdid=936"
 },
 {
 "title": "Implementation & Service Specialist",
@@ -7146,6 +7168,29 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Facilities Operations Support Specialist (Temporary Relief Part-Time)",
+"company": "University of Calgary",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=b8d4477bdddb5785",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.ucalgary.ca/jobs/18553879-facilities-operations-support-specialist-temporary-relief-part-time?tm_job=39336-1A&tm_event=view&tm_company=1828",
+"part_time": true
+},
+{
+"title": "Research and Education Support Specialist, Libin Cardiovascular Institute",
+"company": "University of Calgary",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=2811c3843d72b8f7",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.ucalgary.ca/jobs/18554064-research-and-education-support-specialist-libin-cardiovascular-institute?tm_job=39341-1A&tm_event=view&tm_company=1828"
 },
 {
 "title": "Geotechnical Engineer, Data Center Development",
