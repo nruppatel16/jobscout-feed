@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08T17:09:03+00:00",
+"updated": "2026-12-08T17:19:04+00:00",
 "jobs": [
 {
 "title": "AI Solutions Strategist",
@@ -1355,8 +1355,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881344",
 "source": "Job Bank",
 "country": "CA",
-"years": 4,
-"french": true
+"years": 4
 },
 {
 "title": "Data Engineer",
@@ -2194,6 +2193,143 @@
 "location": "Regina, Saskatchewan, Canada",
 "posted": "2026-12-08",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881376",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Computer technician",
+"company": "Titan Microsystems",
+"location": "St. Catharines, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881574",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Workday HRIS Analyst",
+"company": "LKQ Corporation",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=0a1fa301def5781b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://lkqcorp.wd5.myworkdayjobs.com/ExternalCareerSite-LKQ/job/HMON-Home-Ontario-Canada/Workday-Operations-Analyst_R73920"
+},
+{
+"title": "OPSSUP91-2026-12-08 Clerical/Support 1",
+"company": "DEEP RIVER AND DISTRICT HOSPITAL",
+"location": "Deep River, ON, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=7018b9b36c815050",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://www.drdh.org/join-our-team/career-opportunities/#"
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "ADECCO",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881374",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Thermon",
+"location": "Oakville, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881352",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicienne ou technicien en informatique - Poste - Centre administratif - Service des technologies de l'information ⇒ Concours CSSÉ27-269",
+"company": "Québec Govt",
+"location": "Shawinigan, QC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=888366eb5d00edc6",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://atlas.workland.com/work/97937/technicienne-ou-technicien-en-informatique-poste-centre-administratif-service-des-technologies-de-linformation-concours-csse27-269?source=Indeed&lang=en"
+},
+{
+"title": "Quality Assurance Specialist, Utilities",
+"company": "KTI (Canada)",
+"location": "Remote, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=0974b716e88ba78d",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/quality-assurance-specialist-utilities-0974b716e88ba78d"
+},
+{
+"title": "Information Technology Instructional Support Specialist",
+"company": "Virginia Community College System",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=0ff33c311e230e39",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.vccs.edu/postings/103549"
+},
+{
+"title": "Software Development Engineer",
+"company": "Natural Resources Canada - CanmetENERGY in Varennes",
+"location": "Varennes, Quebec, Canada",
+"posted": "2026-12-08",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881513",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "ADECCO",
+"location": "Bowmanville, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881345",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst",
+"company": "REDIANT",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=72cb61fec9724843",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-analyst-72cb61fec9724843"
+},
+{
+"title": "Junior Data Analyst",
+"company": "GuruSchools",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=03158dfac36f4e61",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://guruschools.oorwin.ai/#/careers/index.html/job/details/c515feb26bfc5cbb33b8d8d2c4f46f5c90a2dab9?source=indeed&postedby=11"
+},
+{
+"title": "Software developer",
+"company": "Tech Talent International",
+"location": "Montréal, Quebec, Canada",
+"posted": "2026-12-08",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881348",
 "source": "Job Bank",
 "country": "CA",
 "years": null
@@ -7816,8 +7952,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50879775",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"part_time": true
+"years": null
 },
 {
 "title": "Level I & II Technician Opportunities",
@@ -10595,6 +10730,158 @@
 "years": null
 },
 {
+"title": "Solution Specialist II, Infrastructure",
+"company": "Insight Global",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496481443",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data & AI Governance Engineer",
+"company": "Shermco Industries",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=f379fa269a20df83",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers-us-shermco.icims.com/jobs/3697/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Reimagined Parking",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881350",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Material Handling Field Technician",
+"company": "Wajax",
+"location": "Stoney Creek, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4411651766",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "transport refrigeration technician",
+"company": "Pathfinder Freightlines Inc.",
+"location": "Dartmouth, Nova Scotia, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4499247490",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Powerline Technician - Line",
+"company": "ATCO Electric",
+"location": "Grande Prairie, Alberta, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4498492616",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Powerline Technician - Line",
+"company": "ATCO",
+"location": "Grande Prairie, Alberta, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4499274572",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Functional Business Analyst (Journeyman)",
+"company": "ITC Federal",
+"location": "Remote · United States",
+"posted": "2026-12-07",
+"link": "https://www.indeed.com/viewjob?jk=f77ad7fd7132de7a",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://careers-itcfederal.icims.com/jobs/1809/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Junior Data Analyst",
+"company": "Kids Help Phone",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4495970949",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Intelligence Analyst",
+"company": "CAA Club Group",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496489247",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Reporting Analyst",
+"company": "CAA Club Group",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4496486313",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network & Fleet Analyst",
+"company": "Superior Propane",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4491974409",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analytics Coordinator",
+"company": "Prince Rupert Port Authority",
+"location": "Prince Rupert, British Columbia, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4438306805",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "WorkBC Data Quality & Reporting Coordinator (Talent Pool)",
+"company": "ISSofBC - Immigrant Services Society of BC",
+"location": "British Columbia, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4497590684",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer Intern, Fullstack (Summer 2027 - Toronto)",
+"company": "Lyft",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4466347400",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Geotechnical Engineer, Data Center Development",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -12991,8 +13278,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881137",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"part_time": true
+"years": null
 },
 {
 "title": "Cloud engineer",
@@ -13012,8 +13298,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881099",
 "source": "Job Bank",
 "country": "CA",
-"years": 5,
-"part_time": true
+"years": 5
 },
 {
 "title": "Ingénieur·e / Concepteur·trice de solutions",
@@ -13062,6 +13347,99 @@
 "posted": "2026-12-06",
 "link": "https://www.linkedin.com/jobs/view/4475060581",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50873763",
+"source": "Job Bank",
+"country": "CA",
+"years": null,
+"french": true,
+"part_time": true
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Tech Talent International",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50873775",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Gestalt Communications",
+"location": "Oakville, Ontario, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881101",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data engineer",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50873750",
+"source": "Job Bank",
+"country": "CA",
+"years": 2,
+"part_time": true
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Top Talent Hiring",
+"location": "Elmira, Ontario, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50873765",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "HRS Talent Solutions",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50873745",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical sales representative",
+"company": "LeafHome",
+"location": "Peterborough, Ontario, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881436",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical sales representative",
+"company": "LeafHome",
+"location": "Coquitlam, British Columbia, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881439",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "Source Code",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50873751",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
