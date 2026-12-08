@@ -1,28 +1,16 @@
 {
-"updated": "2026-12-08T01:25:06+00:00",
+"updated": "2026-12-08T01:35:06+00:00",
 "jobs": [
 {
-"title": "ETL Developer",
-"company": "Knowledge Relay, Inc.",
-"location": "Remote · United States",
+"title": "ECE / IT Educator",
+"company": "Kids Town Childcare",
+"location": "Mission, BC, CA",
 "posted": "2026-12-08",
-"link": "https://www.indeed.com/viewjob?jk=0be5572bc8a736d5",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "http://www.indeed.com/job/etl-developer-0be5572bc8a736d5"
-},
-{
-"title": "Studio Administrator at WEWELL",
-"company": "Le Physique Personal Training",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=db46c18d1cfdf76d",
+"link": "https://ca.indeed.com/viewjob?jk=37c56da93b3726ab",
 "source": "Indeed",
 "country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/studio-administrator-wewell-db46c18d1cfdf76d",
-"part_time": true
+"years": null,
+"apply": "http://ca.indeed.com/job/ece-it-educator-37c56da93b3726ab"
 },
 {
 "title": "Technical Specialist (Technical Pilot)",
@@ -37,15 +25,27 @@
 "french": true
 },
 {
-"title": "ECE / IT Educator",
-"company": "Kids Town Childcare",
-"location": "Mission, BC, CA",
+"title": "Studio Administrator at WEWELL",
+"company": "Le Physique Personal Training",
+"location": "Vancouver, BC, CA",
 "posted": "2026-12-08",
-"link": "https://ca.indeed.com/viewjob?jk=37c56da93b3726ab",
+"link": "https://ca.indeed.com/viewjob?jk=db46c18d1cfdf76d",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/ece-it-educator-37c56da93b3726ab"
+"years": 1,
+"apply": "http://ca.indeed.com/job/studio-administrator-wewell-db46c18d1cfdf76d",
+"part_time": true
+},
+{
+"title": "ETL Developer",
+"company": "Knowledge Relay, Inc.",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=0be5572bc8a736d5",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/etl-developer-0be5572bc8a736d5"
 },
 {
 "title": "Consultant - Technology Risk - Assurance",
