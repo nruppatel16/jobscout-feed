@@ -1,28 +1,16 @@
 {
-"updated": "2026-12-09T02:28:16+00:00",
+"updated": "2026-12-09T02:38:17+00:00",
 "jobs": [
 {
-"title": "Zasper AI is Hiring Sales Representatives",
-"company": "",
-"location": "Remote · United States",
+"title": "Service & Billing Administrator (Fullbay)",
+"company": "LUBANA TRUCKING",
+"location": "Nisku, AB, CA",
 "posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=0f8a2cc6a06307ff",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/zasper-ai-hiring-sales-representatives-0f8a2cc6a06307ff",
-"part_time": true
-},
-{
-"title": "Field Technician",
-"company": "Connectra Technologies",
-"location": "Halifax, NS, CA",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=9e6b347e5bb214bd",
+"link": "https://ca.indeed.com/viewjob?jk=e5284f6749015dfd",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/field-technician-9e6b347e5bb214bd"
+"years": 1,
+"apply": "http://ca.indeed.com/job/service-billing-administrator-fullbay-e5284f6749015dfd"
 },
 {
 "title": "Now hiring: Sales Representative at Zasper AI",
@@ -37,15 +25,27 @@
 "part_time": true
 },
 {
-"title": "Service & Billing Administrator (Fullbay)",
-"company": "LUBANA TRUCKING",
-"location": "Nisku, AB, CA",
+"title": "Field Technician",
+"company": "Connectra Technologies",
+"location": "Halifax, NS, CA",
 "posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=e5284f6749015dfd",
+"link": "https://ca.indeed.com/viewjob?jk=9e6b347e5bb214bd",
 "source": "Indeed",
 "country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/service-billing-administrator-fullbay-e5284f6749015dfd"
+"years": null,
+"apply": "http://ca.indeed.com/job/field-technician-9e6b347e5bb214bd"
+},
+{
+"title": "Zasper AI is Hiring Sales Representatives",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=0f8a2cc6a06307ff",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/zasper-ai-hiring-sales-representatives-0f8a2cc6a06307ff",
+"part_time": true
 },
 {
 "title": "Virtualization Platform Specialist",
