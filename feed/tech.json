@@ -1,39 +1,71 @@
 {
-"updated": "2026-12-09T03:39:24+00:00",
+"updated": "2026-12-09T03:49:24+00:00",
 "jobs": [
 {
-"title": "Service & Billing Administrator (Fullbay)",
-"company": "LUBANA TRUCKING",
-"location": "Nisku, AB, CA",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=e5284f6749015dfd",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/service-billing-administrator-fullbay-e5284f6749015dfd"
-},
-{
-"title": "Now hiring: Sales Representative at Zasper AI",
-"company": "NetWeb, Inc.",
+"title": "Solution Engineer",
+"company": "Snowflake",
 "location": "Remote · United States",
 "posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=8207e5f5bedbbd23",
+"link": "https://www.indeed.com/viewjob?jk=277a385d228cb193",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.snowflake.com/us/en/job/SNCOUS3CE382EE006240F49F708D9C031B5B58EXTERNALENUS0FEAB5E16C734FE6818F22ABFC064C14"
+},
+{
+"title": "Manufacturing Technical Sales Engineer",
+"company": "Interstates Companies",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=89cc9dff1cba882c",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/now-hiring-sales-representative-zasper-ai-8207e5f5bedbbd23",
-"part_time": true
+"apply": "https://grnh.se/ph33dbcm9us"
 },
 {
-"title": "Field Technician",
-"company": "Connectra Technologies",
-"location": "Halifax, NS, CA",
+"title": "Security Engineer",
+"company": "The Fedcap Group",
+"location": "Remote · United States",
 "posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=9e6b347e5bb214bd",
+"link": "https://www.indeed.com/viewjob?jk=c9ee0ca9ef383d21",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/103826"
+},
+{
+"title": "Data Platform Engineer",
+"company": "Peace Hills Insurance",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=69a38368fb14482c",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/data-platform-engineer-69a38368fb14482c"
+},
+{
+"title": "Junior Software Engineer",
+"company": "Logic Tech Corporation",
+"location": "Markham, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=2312ea5c714f82dd",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/field-technician-9e6b347e5bb214bd"
+"apply": "http://ca.indeed.com/job/junior-software-engineer-2312ea5c714f82dd"
+},
+{
+"title": "Full-Stack Developer (PHP, Unity, gaming experience) - Game of Thrones Slots",
+"company": "Zynga",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=f2c8df6d96702fd3",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://grnh.se/0x44725r4us"
 },
 {
 "title": "Zasper AI is Hiring Sales Representatives",
@@ -48,59 +80,38 @@
 "part_time": true
 },
 {
-"title": "Full-Stack Developer (PHP, Unity, gaming experience) - Game of Thrones Slots",
-"company": "Zynga",
-"location": "Toronto, ON, CA",
+"title": "Field Technician",
+"company": "Connectra Technologies",
+"location": "Halifax, NS, CA",
 "posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=f2c8df6d96702fd3",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://grnh.se/0x44725r4us"
-},
-{
-"title": "Junior Software Engineer",
-"company": "Logic Tech Corporation",
-"location": "Markham, ON, CA",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=2312ea5c714f82dd",
+"link": "https://ca.indeed.com/viewjob?jk=9e6b347e5bb214bd",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/junior-software-engineer-2312ea5c714f82dd"
+"apply": "http://ca.indeed.com/job/field-technician-9e6b347e5bb214bd"
 },
 {
-"title": "Data Platform Engineer",
-"company": "Peace Hills Insurance",
-"location": "Edmonton, AB, CA (remote)",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=69a38368fb14482c",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/data-platform-engineer-69a38368fb14482c"
-},
-{
-"title": "Security Engineer",
-"company": "The Fedcap Group",
+"title": "Now hiring: Sales Representative at Zasper AI",
+"company": "NetWeb, Inc.",
 "location": "Remote · United States",
 "posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=c9ee0ca9ef383d21",
+"link": "https://www.indeed.com/viewjob?jk=8207e5f5bedbbd23",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/103826"
+"apply": "http://www.indeed.com/job/now-hiring-sales-representative-zasper-ai-8207e5f5bedbbd23",
+"part_time": true
 },
 {
-"title": "Manufacturing Technical Sales Engineer",
-"company": "Interstates Companies",
-"location": "Remote · United States",
+"title": "Service & Billing Administrator (Fullbay)",
+"company": "LUBANA TRUCKING",
+"location": "Nisku, AB, CA",
 "posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=89cc9dff1cba882c",
+"link": "https://ca.indeed.com/viewjob?jk=e5284f6749015dfd",
 "source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://grnh.se/ph33dbcm9us"
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/service-billing-administrator-fullbay-e5284f6749015dfd"
 },
 {
 "title": "Commercial Sales Engineer - SMB",
@@ -2528,8 +2539,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881376",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Computer technician",
@@ -2667,8 +2677,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881348",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Advanced Support Engineer, Diamond",
@@ -6733,7 +6742,7 @@
 },
 {
 "title": "Intern, Cabin Electrical Systems Integration (Winter 2027)",
-"company": "",
+"company": "Bombardier",
 "location": "Dorval, QC, CA",
 "posted": "2026-12-08",
 "link": "https://ca.indeed.com/viewjob?jk=9aae38a6c440ff03",
@@ -7132,6 +7141,104 @@
 "country": "CA",
 "years": null,
 "apply": "https://jobs.dayforcehcm.com/en-US/rmcgroup/CANDIDATEPORTAL/jobs/8093"
+},
+{
+"title": "Spécialiste digital cycle de vie produit / Digital product lifecycle specialist",
+"company": "Airbus",
+"location": "Mirabel, QC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=ffa4b74a4dbd2b56",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Mirabel/Spcialiste-digital-cycle-de-vie-produit---Digital-product-lifecycle-specialist_JR10460211"
+},
+{
+"title": "Autonomous Systems Engineer",
+"company": "Thales",
+"location": "Ottawa, ON, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=3f8a73ba5929c768",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0350724EXTERNALENGLOBAL/Autonomous-Systems-Engineer?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "IT Systems Administrator - Timmins, Ontario",
+"company": "Vista Radio",
+"location": "North Bay, ON, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=aac7926415b785d0",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.dayforcehcm.com/en-US/westerkirk/VISTARADIOCORPORATECAREERS/jobs/14666"
+},
+{
+"title": "Privacy Analyst",
+"company": "Health Sciences Centre",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=5f70db5893379d82",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.wrha.mb.ca/job/Winnipeg-Privacy-Analyst-MB/608800817/"
+},
+{
+"title": "Experienced Support Integration Specialist",
+"company": "Boeing",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=9e58d949f2c95419",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.boeing.com/job/newport-news/experienced-support-integration-specialist/185/104360338192"
+},
+{
+"title": "NBA Content AI/ML Engineer - Content Strategy & Innovation (Fixed-Term, Remote)",
+"company": "LDM Worldwide Productions",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=abf69b0c095c661c",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.teamworkonline.com/sports-technology-jobs/ldm/ldm-jobs/nba-content-ai-ml-engineer-content-strategy-innovation-fixed-term-remote-2202711?source=Indeed"
+},
+{
+"title": "Software Engineer 2 (Full Stack)",
+"company": "Jobgether",
+"location": "",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4498683274",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Trader – Treasury Management Systems",
+"company": "Corpay",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=198c1406593608a8",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "https://jobs.dayforcehcm.com/en-US/corpay/CANDIDATEPORTAL/jobs/57975"
+},
+{
+"title": "Data Center Controls Solutions Developer – PLC",
+"company": "Siemens",
+"location": "Remote · United States",
+"posted": "2026-12-08",
+"link": "https://www.indeed.com/viewjob?jk=66aa800e6678fdd5",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.siemens.com/externaljobs/JobDetail/531968?source=Indeed"
 },
 {
 "title": "2026 Data Center OpenHouse, Eastland, Texas",
@@ -8185,7 +8292,7 @@
 "apply": "http://ca.indeed.com/job/intermediate-database-it-systems-administrator-fae1d8589f7e0b69"
 },
 {
-"title": "Intern, Business Intelligence Analyst Finance & HR Solutions",
+"title": "Stagiaire, analyste en intelligence d’affaires – Solutions Finances et RH",
 "company": "Saputo",
 "location": "Montréal, QC, CA",
 "posted": "2026-12-07",
@@ -12791,8 +12898,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50879775",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"part_time": true
+"years": null
 },
 {
 "title": "Level I & II Technician Opportunities",
@@ -18731,6 +18837,47 @@
 "years": null
 },
 {
+"title": "Configuration Management Specialist",
+"company": "Thales",
+"location": "Dartmouth, NS, CA",
+"posted": "2026-12-07",
+"link": "https://ca.indeed.com/viewjob?jk=78acd5a5a323f5f1",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0350087EXTERNALENGLOBAL/Configuration-Management-Specialist?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Scrum Master",
+"company": "CGI",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4499290015",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scrum Master",
+"company": "Ateko, backed by Bell Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4498632800",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur Support Full Stack .NET (intermédiaire)",
+"company": "Groupe SII",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-07",
+"link": "https://www.linkedin.com/jobs/view/4499402186",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Geotechnical Engineer, Data Center Development",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -21127,8 +21274,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881137",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"part_time": true
+"years": null
 },
 {
 "title": "Cloud engineer",
@@ -21282,6 +21428,16 @@
 "country": "CA",
 "years": null,
 "part_time": true
+},
+{
+"title": "Software developer",
+"company": "Source Code",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-06",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50873751",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "Consultant, Actuarial Insurance Solutions (AIS) - Life & Health (Kitchener)",
