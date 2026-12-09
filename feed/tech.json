@@ -1,49 +1,71 @@
 {
-"updated": "2026-12-09T04:00:33+00:00",
+"updated": "2026-12-09T04:10:32+00:00",
 "jobs": [
 {
-"title": "Operations Support Agent",
-"company": "Desjardins",
-"location": "Montréal",
-"posted": "2026-12-09",
-"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Agent-ou-agente--Soutien-aux-oprations_R2614872-1",
-"source": "Desjardins careers",
-"country": "CA",
-"years": 2
-},
-{
-"title": "Service & Billing Administrator (Fullbay)",
-"company": "LUBANA TRUCKING",
-"location": "Nisku, AB, CA",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=e5284f6749015dfd",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/service-billing-administrator-fullbay-e5284f6749015dfd"
-},
-{
-"title": "Now hiring: Sales Representative at Zasper AI",
-"company": "NetWeb, Inc.",
+"title": "Solution Engineer",
+"company": "Snowflake",
 "location": "Remote · United States",
 "posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=8207e5f5bedbbd23",
+"link": "https://www.indeed.com/viewjob?jk=277a385d228cb193",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.snowflake.com/us/en/job/SNCOUS3CE382EE006240F49F708D9C031B5B58EXTERNALENUS0FEAB5E16C734FE6818F22ABFC064C14"
+},
+{
+"title": "Manufacturing Technical Sales Engineer",
+"company": "Interstates Companies",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=89cc9dff1cba882c",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/now-hiring-sales-representative-zasper-ai-8207e5f5bedbbd23",
-"part_time": true
+"apply": "https://grnh.se/ph33dbcm9us"
 },
 {
-"title": "Field Technician",
-"company": "Connectra Technologies",
-"location": "Halifax, NS, CA",
+"title": "Security Engineer",
+"company": "The Fedcap Group",
+"location": "Remote · United States",
 "posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=9e6b347e5bb214bd",
+"link": "https://www.indeed.com/viewjob?jk=c9ee0ca9ef383d21",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/103826"
+},
+{
+"title": "Data Platform Engineer",
+"company": "Peace Hills Insurance",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=69a38368fb14482c",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/data-platform-engineer-69a38368fb14482c"
+},
+{
+"title": "Junior Software Engineer",
+"company": "Logic Tech Corporation",
+"location": "Markham, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=2312ea5c714f82dd",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/field-technician-9e6b347e5bb214bd"
+"apply": "http://ca.indeed.com/job/junior-software-engineer-2312ea5c714f82dd"
+},
+{
+"title": "Full-Stack Developer (PHP, Unity, gaming experience) - Game of Thrones Slots",
+"company": "Zynga",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=f2c8df6d96702fd3",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://grnh.se/0x44725r4us"
 },
 {
 "title": "Zasper AI is Hiring Sales Representatives",
@@ -58,70 +80,48 @@
 "part_time": true
 },
 {
-"title": "Full-Stack Developer (PHP, Unity, gaming experience) - Game of Thrones Slots",
-"company": "Zynga",
-"location": "Toronto, ON, CA",
+"title": "Field Technician",
+"company": "Connectra Technologies",
+"location": "Halifax, NS, CA",
 "posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=f2c8df6d96702fd3",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://grnh.se/0x44725r4us"
-},
-{
-"title": "Junior Software Engineer",
-"company": "Logic Tech Corporation",
-"location": "Markham, ON, CA",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=2312ea5c714f82dd",
+"link": "https://ca.indeed.com/viewjob?jk=9e6b347e5bb214bd",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/junior-software-engineer-2312ea5c714f82dd"
+"apply": "http://ca.indeed.com/job/field-technician-9e6b347e5bb214bd"
 },
 {
-"title": "Data Platform Engineer",
-"company": "Peace Hills Insurance",
-"location": "Edmonton, AB, CA (remote)",
+"title": "Now hiring: Sales Representative at Zasper AI",
+"company": "NetWeb, Inc.",
+"location": "Remote · United States",
 "posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=69a38368fb14482c",
+"link": "https://www.indeed.com/viewjob?jk=8207e5f5bedbbd23",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/now-hiring-sales-representative-zasper-ai-8207e5f5bedbbd23",
+"part_time": true
+},
+{
+"title": "Service & Billing Administrator (Fullbay)",
+"company": "LUBANA TRUCKING",
+"location": "Nisku, AB, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=e5284f6749015dfd",
 "source": "Indeed",
 "country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/data-platform-engineer-69a38368fb14482c"
+"years": 1,
+"apply": "http://ca.indeed.com/job/service-billing-administrator-fullbay-e5284f6749015dfd"
 },
 {
-"title": "Security Engineer",
-"company": "The Fedcap Group",
-"location": "Remote · United States",
+"title": "Operations Support Agent",
+"company": "Desjardins",
+"location": "Montréal",
 "posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=c9ee0ca9ef383d21",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://eckb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/requisitions/preview/103826"
-},
-{
-"title": "Manufacturing Technical Sales Engineer",
-"company": "Interstates Companies",
-"location": "Remote · United States",
-"posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=89cc9dff1cba882c",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://grnh.se/ph33dbcm9us"
-},
-{
-"title": "Solution Engineer",
-"company": "Snowflake",
-"location": "Remote · United States",
-"posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=277a385d228cb193",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://careers.snowflake.com/us/en/job/SNCOUS3CE382EE006240F49F708D9C031B5B58EXTERNALENUS0FEAB5E16C734FE6818F22ABFC064C14"
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Agent-ou-agente--Soutien-aux-oprations_R2614872-1",
+"source": "Desjardins careers",
+"country": "CA",
+"years": 2
 },
 {
 "title": "Commercial Sales Engineer - SMB",
