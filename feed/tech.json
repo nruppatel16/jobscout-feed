@@ -1,27 +1,16 @@
 {
-"updated": "2026-12-09T02:17:49+00:00",
+"updated": "2026-12-09T02:28:16+00:00",
 "jobs": [
 {
-"title": "Service & Billing Administrator (Fullbay)",
-"company": "LUBANA TRUCKING",
-"location": "Nisku, AB, CA",
-"posted": "2026-12-09",
-"link": "https://ca.indeed.com/viewjob?jk=e5284f6749015dfd",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/service-billing-administrator-fullbay-e5284f6749015dfd"
-},
-{
-"title": "Now hiring: Sales Representative at Zasper AI",
-"company": "NetWeb, Inc.",
+"title": "Zasper AI is Hiring Sales Representatives",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=8207e5f5bedbbd23",
+"link": "https://www.indeed.com/viewjob?jk=0f8a2cc6a06307ff",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/now-hiring-sales-representative-zasper-ai-8207e5f5bedbbd23",
+"apply": "http://www.indeed.com/job/zasper-ai-hiring-sales-representatives-0f8a2cc6a06307ff",
 "part_time": true
 },
 {
@@ -36,16 +25,27 @@
 "apply": "http://ca.indeed.com/job/field-technician-9e6b347e5bb214bd"
 },
 {
-"title": "Zasper AI is Hiring Sales Representatives",
-"company": "",
+"title": "Now hiring: Sales Representative at Zasper AI",
+"company": "NetWeb, Inc.",
 "location": "Remote · United States",
 "posted": "2026-12-09",
-"link": "https://www.indeed.com/viewjob?jk=0f8a2cc6a06307ff",
+"link": "https://www.indeed.com/viewjob?jk=8207e5f5bedbbd23",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/zasper-ai-hiring-sales-representatives-0f8a2cc6a06307ff",
+"apply": "http://www.indeed.com/job/now-hiring-sales-representative-zasper-ai-8207e5f5bedbbd23",
 "part_time": true
+},
+{
+"title": "Service & Billing Administrator (Fullbay)",
+"company": "LUBANA TRUCKING",
+"location": "Nisku, AB, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=e5284f6749015dfd",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/service-billing-administrator-fullbay-e5284f6749015dfd"
 },
 {
 "title": "Virtualization Platform Specialist",
