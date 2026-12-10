@@ -1,61 +1,16 @@
 {
-"updated": "2026-12-10T02:16:24+00:00",
+"updated": "2026-12-10T02:25:28+00:00",
 "jobs": [
 {
-"title": "Computer Programing Instructor for Kids",
-"company": "",
-"location": "Ancaster, ON, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=4f636cd718e5a4de",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/computer-programing-instructor-kids-4f636cd718e5a4de",
-"part_time": true
-},
-{
-"title": "Infrastructure Engineer – IBM MQ / Linux / DevOps",
-"company": "Xideral",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=d4f71d3bf5c3c587",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://xideral.recruiterbox.com/jobs/fk0z4vy?fjb_hash=ezLpq610"
-},
-{
-"title": "Développeur en ingénierie de données – Snowflake / dbt / Earnix",
-"company": "Xideral",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=addafbb55f564a05",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://xideral.recruiterbox.com/jobs/fk0z4v5?fjb_hash=ezLpq610"
-},
-{
-"title": "Data Analyst",
-"company": "AWS",
+"title": "GitLab Site Reliability Engineer (SRE)",
+"company": "2Prod Technologies Corp.",
 "location": "Remote · United States",
 "posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
+"link": "https://www.indeed.com/viewjob?jk=cf57a8bf907ffd30",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5"
-},
-{
-"title": "Tech Intern",
-"company": "",
-"location": "North York, ON, CA (remote)",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d"
+"years": 5,
+"apply": "http://www.indeed.com/job/gitlab-site-reliability-engineer-sre-cf57a8bf907ffd30"
 },
 {
 "title": "Structural EIT - Infrastructure",
@@ -69,15 +24,60 @@
 "apply": "https://jobs.smartrecruiters.com/CIMA2/744000166326768-structural-eit-infrastructure"
 },
 {
-"title": "GitLab Site Reliability Engineer (SRE)",
-"company": "2Prod Technologies Corp.",
+"title": "Tech Intern",
+"company": "",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d"
+},
+{
+"title": "Data Analyst",
+"company": "AWS",
 "location": "Remote · United States",
 "posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=cf57a8bf907ffd30",
+"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/gitlab-site-reliability-engineer-sre-cf57a8bf907ffd30"
+"years": null,
+"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5"
+},
+{
+"title": "Développeur en ingénierie de données – Snowflake / dbt / Earnix",
+"company": "Xideral",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=addafbb55f564a05",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://xideral.recruiterbox.com/jobs/fk0z4v5?fjb_hash=ezLpq610"
+},
+{
+"title": "Infrastructure Engineer – IBM MQ / Linux / DevOps",
+"company": "Xideral",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=d4f71d3bf5c3c587",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://xideral.recruiterbox.com/jobs/fk0z4vy?fjb_hash=ezLpq610"
+},
+{
+"title": "Computer Programing Instructor for Kids",
+"company": "",
+"location": "Ancaster, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=4f636cd718e5a4de",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/computer-programing-instructor-kids-4f636cd718e5a4de",
+"part_time": true
 },
 {
 "title": "Leader, Quality - Quality Management System",
