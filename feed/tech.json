@@ -1,16 +1,27 @@
 {
-"updated": "2026-12-10T01:35:31+00:00",
+"updated": "2026-12-10T01:45:30+00:00",
 "jobs": [
 {
-"title": "Data Analyst",
-"company": "AWS",
+"title": "GitLab Site Reliability Engineer (SRE)",
+"company": "2Prod Technologies Corp.",
 "location": "Remote · United States",
 "posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
+"link": "https://www.indeed.com/viewjob?jk=cf57a8bf907ffd30",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5"
+"years": 5,
+"apply": "http://www.indeed.com/job/gitlab-site-reliability-engineer-sre-cf57a8bf907ffd30"
+},
+{
+"title": "Structural EIT - Infrastructure",
+"company": "CIMA+",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=34cb67445ee57c02",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.smartrecruiters.com/CIMA2/744000166326768-structural-eit-infrastructure"
 },
 {
 "title": "Tech Intern",
@@ -24,15 +35,15 @@
 "apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d"
 },
 {
-"title": "Structural EIT - Infrastructure",
-"company": "CIMA+",
-"location": "Vancouver, BC, CA",
+"title": "Data Analyst",
+"company": "AWS",
+"location": "Remote · United States",
 "posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=34cb67445ee57c02",
+"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
 "source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://jobs.smartrecruiters.com/CIMA2/744000166326768-structural-eit-infrastructure"
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5"
 },
 {
 "title": "GRC Engineer II",
@@ -1163,7 +1174,7 @@
 {
 "title": "Programmer/Analyst",
 "company": "Provincial Health Services Authority (PHSA)",
-"location": "Vancouver, BC, CA",
+"location": "Vancouver, BC, CA (remote)",
 "posted": "2026-12-09",
 "link": "https://ca.indeed.com/viewjob?jk=090a9a292e7b97f8",
 "source": "Indeed",
@@ -5304,6 +5315,148 @@
 "location": "British Columbia, Canada",
 "posted": "2026-12-09",
 "link": "https://www.linkedin.com/jobs/view/4478697917",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual Client Services Administrator (Spanish/English)",
+"company": "DEEL",
+"location": "Moncton, NB, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=aa9bbbfcd8a3afd3",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://jobs.deel.com/GLI/job-details/c0d2fd78-0cd6-4b0c-8e55-ac7c1fe62355/overview"
+},
+{
+"title": "Power Systems Consultant I",
+"company": "Aspen Technology",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=d26bcaf73b61b0df",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://aspentech.wd5.myworkdayjobs.com/en-US/aspentech/job/Montreal-Mansfield/Power-Systems-Consultant-I_R9876"
+},
+{
+"title": "Technicien(ne) - parc micro-informatique (34699)",
+"company": "Société de transport de Montréal (STM)",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=8415acef74455a80",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.stm.info/carrieres/domaines-emplois/technologies-de-l-information/operation-et-exploitation-ti/technicien-ne-parc-micro-informatique-34699-34699"
+},
+{
+"title": "Associate AI/ML Engineer",
+"company": "Optum",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=d4b382ad5b094887",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2394474&lang=en"
+},
+{
+"title": "Help Desk Support Specialist",
+"company": "Council for Logistics Research Inc",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=c68ae80bd0619747",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=05464496-2caa-4294-8f9d-7876f9788e6a&ccId=19000101_000001&jobId=461163&source=IN&lang=en_US"
+},
+{
+"title": "Technical Writer",
+"company": "Red Cat Propware",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=5079c91be9d4b511",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://www.paycomonline.net/v4/ats/web.php/portal/53E21BE9213BC5866F34EDD314022ACB/jobs/439345?source=Indeed"
+},
+{
+"title": "Security Analyst",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=6b7b71c4bc2b8d7e",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://careers-quanta.icims.com/jobs/20043/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Software Engineer, Reliability",
+"company": "Crate and Barrel",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=66b89403e602ec57",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://jobs.crateandbarrel.com/job/northbrook/software-engineer-reliability/351/104401853696"
+},
+{
+"title": "Data Engineering Internship – Summer 2027",
+"company": "Aireon",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=983dda4daf34e1a0",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers-aireon.icims.com/jobs/5353/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Learning Solutions Consultant - Work at Home - Ohio",
+"company": "Bon Secours Mercy Health",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=9a840d75a6c064fc",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://careers.bsmhealth.org/us/en/job/BSMBSMUSR293314EXTERNALENUS/Learning-Solutions-Consultant-Work-at-Home-Ohio?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Sales Engineer",
+"company": "Thing5 LLC",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=8bc491dec6c329e8",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://www.paycomonline.net/v4/ats/web.php/portal/C48219865FB9153A97E00AD3988F359B/jobs/392771?source=Indeed"
+},
+{
+"title": "Regional Administrator",
+"company": "Skilled Trades Ontario",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=4c8f3be8ca19a44e",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ca763c0a-275d-409e-95c5-2b5d98d0de89&ccId=9201975305870_2&jobId=619283&source=IN&lang=en_CA"
+},
+{
+"title": "Frontend Developer",
+"company": "HiredBuddy",
+"location": "Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499082406",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -17722,6 +17875,76 @@
 "location": "",
 "posted": "2026-12-08",
 "link": "https://www.linkedin.com/jobs/view/4499045859",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application Support Analyst",
+"company": "Soho Square Solutions",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4497487790",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevOps Engineer",
+"company": "Quantum World Technologies Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500034618",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur(e) DevOps",
+"company": "Gestion Zagora",
+"location": "Westmount, Quebec, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4498697510",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevOps Engineer AI",
+"company": "CACEIS",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499013418",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevOps Engineer – Production Support",
+"company": "HTD Resources, LLC",
+"location": "Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4497474232",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SSDLC Agentic Developer, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500005386",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SSDLC Agentic Developer, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500001709",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
