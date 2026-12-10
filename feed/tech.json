@@ -1,116 +1,16 @@
 {
-"updated": "2026-12-10T03:35:28+00:00",
+"updated": "2026-12-10T03:45:28+00:00",
 "jobs": [
 {
-"title": "Computer Programing Instructor for Kids",
-"company": "",
-"location": "Ancaster, ON, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=4f636cd718e5a4de",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/computer-programing-instructor-kids-4f636cd718e5a4de",
-"part_time": true
-},
-{
-"title": "Infrastructure Engineer – IBM MQ / Linux / DevOps",
-"company": "Xideral",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=d4f71d3bf5c3c587",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://xideral.recruiterbox.com/jobs/fk0z4vy?fjb_hash=ezLpq610"
-},
-{
-"title": "Développeur en ingénierie de données – Snowflake / dbt / Earnix",
-"company": "Xideral",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=addafbb55f564a05",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://xideral.recruiterbox.com/jobs/fk0z4v5?fjb_hash=ezLpq610"
-},
-{
-"title": "Data Analyst",
-"company": "AWS",
+"title": "Oracle EBS Systems Accountant",
+"company": "Index Systems Inc",
 "location": "Remote · United States",
 "posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
+"link": "https://www.indeed.com/viewjob?jk=d9b4fbb5f16f7c21",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5"
-},
-{
-"title": "Tech Intern",
-"company": "",
-"location": "North York, ON, CA (remote)",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d"
-},
-{
-"title": "Structural EIT - Infrastructure",
-"company": "CIMA+",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=34cb67445ee57c02",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://jobs.smartrecruiters.com/CIMA2/744000166326768-structural-eit-infrastructure"
-},
-{
-"title": "GitLab Site Reliability Engineer (SRE)",
-"company": "2Prod Technologies Corp.",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=cf57a8bf907ffd30",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/gitlab-site-reliability-engineer-sre-cf57a8bf907ffd30"
-},
-{
-"title": "OSP Engineer Waveguide",
-"company": "Centerline",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=cb0c32c59a0521d6",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://clinellc.rec.pro.ukg.net/CEN1508CENL/JobBoard/7c3de0b8-06a9-404d-a35e-9bec078817a6/OpportunityDetail?opportunityId=bb1fc900-d273-45c7-847b-46a2da2278da&postingId=8adf31e6-0d6e-407f-bc9b-c0eb664cfb63"
-},
-{
-"title": "Field Application Engineer",
-"company": "Eaton",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=d7393864e01d4eff",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79220&lang=en_US&jobPipeline=Indeed"
-},
-{
-"title": "Remote Onboarding Specialist (Professional + Platform‑Focused)",
-"company": "U Be Well Healthcare LLC",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=1c1638d2d8183d0e",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/remote-onboarding-specialist-professional-platformfocused-1c1638d2d8183d0e"
+"years": 1,
+"apply": "http://www.indeed.com/job/oracle-ebs-systems-accountant-d9b4fbb5f16f7c21"
 },
 {
 "title": "IAM Engineer",
@@ -124,15 +24,115 @@
 "apply": "https://grnh.se/95i6yskv1us"
 },
 {
-"title": "Oracle EBS Systems Accountant",
-"company": "Index Systems Inc",
+"title": "Remote Onboarding Specialist (Professional + Platform‑Focused)",
+"company": "U Be Well Healthcare LLC",
 "location": "Remote · United States",
 "posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=d9b4fbb5f16f7c21",
+"link": "https://www.indeed.com/viewjob?jk=1c1638d2d8183d0e",
 "source": "Indeed",
 "country": "US",
-"years": 1,
-"apply": "http://www.indeed.com/job/oracle-ebs-systems-accountant-d9b4fbb5f16f7c21"
+"years": null,
+"apply": "http://www.indeed.com/job/remote-onboarding-specialist-professional-platformfocused-1c1638d2d8183d0e"
+},
+{
+"title": "Field Application Engineer",
+"company": "Eaton",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=d7393864e01d4eff",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79220&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "OSP Engineer Waveguide",
+"company": "Centerline",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=cb0c32c59a0521d6",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://clinellc.rec.pro.ukg.net/CEN1508CENL/JobBoard/7c3de0b8-06a9-404d-a35e-9bec078817a6/OpportunityDetail?opportunityId=bb1fc900-d273-45c7-847b-46a2da2278da&postingId=8adf31e6-0d6e-407f-bc9b-c0eb664cfb63"
+},
+{
+"title": "GitLab Site Reliability Engineer (SRE)",
+"company": "2Prod Technologies Corp.",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=cf57a8bf907ffd30",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/gitlab-site-reliability-engineer-sre-cf57a8bf907ffd30"
+},
+{
+"title": "Structural EIT - Infrastructure",
+"company": "CIMA+",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=34cb67445ee57c02",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.smartrecruiters.com/CIMA2/744000166326768-structural-eit-infrastructure"
+},
+{
+"title": "Tech Intern",
+"company": "",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d"
+},
+{
+"title": "Data Analyst",
+"company": "AWS",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5"
+},
+{
+"title": "Développeur en ingénierie de données – Snowflake / dbt / Earnix",
+"company": "Xideral",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=addafbb55f564a05",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://xideral.recruiterbox.com/jobs/fk0z4v5?fjb_hash=ezLpq610"
+},
+{
+"title": "Infrastructure Engineer – IBM MQ / Linux / DevOps",
+"company": "Xideral",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=d4f71d3bf5c3c587",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://xideral.recruiterbox.com/jobs/fk0z4vy?fjb_hash=ezLpq610"
+},
+{
+"title": "Computer Programing Instructor for Kids",
+"company": "",
+"location": "Ancaster, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=4f636cd718e5a4de",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/computer-programing-instructor-kids-4f636cd718e5a4de",
+"part_time": true
 },
 {
 "title": "Leader, Quality - Quality Management System",
@@ -6117,6 +6117,116 @@
 "country": "CA",
 "years": 5,
 "apply": "https://careers.cognizant.com/global-en/jobs/00071581821/edw-etl-developer-hybrid/"
+},
+{
+"title": "AI Marketing & Search Intern",
+"company": "Bits In Glass",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=fe525edaec87eea8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://bitsinglassca.bamboohr.com/careers/553?source=indeed&src=indeed&postedDate=2026-12-09"
+},
+{
+"title": "Technician - Tech 2 (AESES)",
+"company": "University of Manitoba",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=dcaa5b8106377323",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://viprecprod.ad.umanitoba.ca/default.aspx?REQ_ID=52304&Language=1"
+},
+{
+"title": "Hardware Engineer",
+"company": "NETINT Technologies Inc.",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=6173d940cd3ac326",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://netint.bamboohr.com/careers/282?source=indeed&src=indeed&postedDate=2026-12-09"
+},
+{
+"title": "Program Specialist, Implementation",
+"company": "Mitacs",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=0dd2a3d85868af84",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://mitacs.bamboohr.com/careers/1831?source=indeed&src=indeed&postedDate=2026-12-09"
+},
+{
+"title": "Customer Service and Support Specialist",
+"company": "K&D Pratt",
+"location": "Mount Pearl, NL, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=f2317dd12a39d2a7",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://kdpratt.bamboohr.com/careers/213?source=indeed&src=indeed&postedDate=2026-12-09"
+},
+{
+"title": "Cybersecurity Analyst",
+"company": "Ilisagvik College",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=e0668da0479fdec5",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://ilisagvik.bamboohr.com/careers/364?source=indeed&src=indeed&postedDate=2026-12-09"
+},
+{
+"title": "Test Engineer",
+"company": "PULSARA",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=d101ed5f7540a872",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://pulsara.bamboohr.com/careers/100?source=indeed&src=indeed&postedDate=2026-12-09"
+},
+{
+"title": "Field Service Order Support - West Coast",
+"company": "Siemens",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=dce3c18f4dd41b1f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.siemens.com/externaljobs/JobDetail/532285?source=Indeed"
+},
+{
+"title": "Administrative Assistant to IT",
+"company": "Ilisagvik College",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=0e0adc95b9a97fe6",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://ilisagvik.bamboohr.com/careers/365?source=indeed&src=indeed&postedDate=2026-12-09"
+},
+{
+"title": "Quality Assurance Technician - Maternity Leave Coverage (12 Months)",
+"company": "Golden West Baking Co Inc",
+"location": "Delta, BC, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=1c81018165895c62",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://chg.wd5.myworkdayjobs.com/en-US/CAN_External_Career_Site/job/Delta-BC-Golden-West-Baking-Company/Quality-Assurance-Technician---Maternity-Leave-Coverage--12-Months-_R820643"
 },
 {
 "title": "Cloud Developer",
@@ -18815,6 +18925,46 @@
 "location": "Sainte-Anne-de-Bellevue, Quebec, Canada",
 "posted": "2026-12-08",
 "link": "https://www.linkedin.com/jobs/view/4497499448",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Chef·fe d’équipe Administration de réseaux et systèmes – TI",
+"company": "Behaviour Interactive",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4496854700",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SalesForsce Marketing Cloud Administrator (Full-Time/Permanent)",
+"company": "CoreFactor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500097063",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP MM Consultant",
+"company": "Spruce InfoTech Inc.",
+"location": "Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499051804",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information Technology - SAP Analyst - EWM, MM & QM (12-month contract)",
+"company": "Polytainers Inc.",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500088269",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
