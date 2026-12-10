@@ -1,127 +1,26 @@
 {
-"updated": "2026-12-10T04:35:29+00:00",
+"updated": "2026-12-10T04:45:28+00:00",
 "jobs": [
 {
-"title": "Computer Programing Instructor for Kids",
-"company": "",
-"location": "Ancaster, ON, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=4f636cd718e5a4de",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/computer-programing-instructor-kids-4f636cd718e5a4de",
-"part_time": true
-},
-{
-"title": "Infrastructure Engineer – IBM MQ / Linux / DevOps",
-"company": "Xideral",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=d4f71d3bf5c3c587",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://xideral.recruiterbox.com/jobs/fk0z4vy?fjb_hash=ezLpq610"
-},
-{
-"title": "Développeur en ingénierie de données – Snowflake / dbt / Earnix",
-"company": "Xideral",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=addafbb55f564a05",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://xideral.recruiterbox.com/jobs/fk0z4v5?fjb_hash=ezLpq610"
-},
-{
-"title": "Data Analyst",
-"company": "AWS",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5"
-},
-{
-"title": "Tech Intern",
-"company": "",
-"location": "North York, ON, CA (remote)",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d"
-},
-{
-"title": "Structural EIT - Infrastructure",
-"company": "CIMA+",
+"title": "R&D Engineer – Signal Processing & Machine Learning",
+"company": "Insporos Technologies Inc.",
 "location": "Vancouver, BC, CA",
 "posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=34cb67445ee57c02",
+"link": "https://ca.indeed.com/viewjob?jk=5d94583812b39235",
 "source": "Indeed",
 "country": "CA",
-"years": 2,
-"apply": "https://jobs.smartrecruiters.com/CIMA2/744000166326768-structural-eit-infrastructure"
-},
-{
-"title": "GitLab Site Reliability Engineer (SRE)",
-"company": "2Prod Technologies Corp.",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=cf57a8bf907ffd30",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/gitlab-site-reliability-engineer-sre-cf57a8bf907ffd30"
-},
-{
-"title": "OSP Engineer Waveguide",
-"company": "Centerline",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=cb0c32c59a0521d6",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://clinellc.rec.pro.ukg.net/CEN1508CENL/JobBoard/7c3de0b8-06a9-404d-a35e-9bec078817a6/OpportunityDetail?opportunityId=bb1fc900-d273-45c7-847b-46a2da2278da&postingId=8adf31e6-0d6e-407f-bc9b-c0eb664cfb63"
-},
-{
-"title": "Field Application Engineer",
-"company": "Eaton",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=d7393864e01d4eff",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79220&lang=en_US&jobPipeline=Indeed"
-},
-{
-"title": "Remote Onboarding Specialist (Professional + Platform‑Focused)",
-"company": "U Be Well Healthcare LLC",
-"location": "Remote · United States",
-"posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=1c1638d2d8183d0e",
-"source": "Indeed",
-"country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/remote-onboarding-specialist-professional-platformfocused-1c1638d2d8183d0e"
+"apply": "http://ca.indeed.com/job/rd-engineer-signal-processing-machine-learning-5d94583812b39235"
 },
 {
-"title": "IAM Engineer",
-"company": "YipitData",
-"location": "Remote · United States",
+"title": "Team leader, Management support and expertise support",
+"company": "Desjardins",
+"location": "Montréal",
 "posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=9e134bee137a6bfe",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://grnh.se/95i6yskv1us"
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Chef-ou-cheffe-d-quipe--quipe-Intgration-client-et-appui--la-force-de-vente_R2614816",
+"source": "Desjardins careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Oracle EBS Systems Accountant",
@@ -135,14 +34,126 @@
 "apply": "http://www.indeed.com/job/oracle-ebs-systems-accountant-d9b4fbb5f16f7c21"
 },
 {
-"title": "Team leader, Management support and expertise support",
-"company": "Desjardins",
-"location": "Montréal",
+"title": "IAM Engineer",
+"company": "YipitData",
+"location": "Remote · United States",
 "posted": "2026-12-10",
-"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Chef-ou-cheffe-d-quipe--quipe-Intgration-client-et-appui--la-force-de-vente_R2614816",
-"source": "Desjardins careers",
+"link": "https://www.indeed.com/viewjob?jk=9e134bee137a6bfe",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/95i6yskv1us"
+},
+{
+"title": "Remote Onboarding Specialist (Professional + Platform‑Focused)",
+"company": "U Be Well Healthcare LLC",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=1c1638d2d8183d0e",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/remote-onboarding-specialist-professional-platformfocused-1c1638d2d8183d0e"
+},
+{
+"title": "Field Application Engineer",
+"company": "Eaton",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=d7393864e01d4eff",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79220&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "OSP Engineer Waveguide",
+"company": "Centerline",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=cb0c32c59a0521d6",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://clinellc.rec.pro.ukg.net/CEN1508CENL/JobBoard/7c3de0b8-06a9-404d-a35e-9bec078817a6/OpportunityDetail?opportunityId=bb1fc900-d273-45c7-847b-46a2da2278da&postingId=8adf31e6-0d6e-407f-bc9b-c0eb664cfb63"
+},
+{
+"title": "GitLab Site Reliability Engineer (SRE)",
+"company": "2Prod Technologies Corp.",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=cf57a8bf907ffd30",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/gitlab-site-reliability-engineer-sre-cf57a8bf907ffd30"
+},
+{
+"title": "Structural EIT - Infrastructure",
+"company": "CIMA+",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=34cb67445ee57c02",
+"source": "Indeed",
 "country": "CA",
-"years": null
+"years": 2,
+"apply": "https://jobs.smartrecruiters.com/CIMA2/744000166326768-structural-eit-infrastructure"
+},
+{
+"title": "Tech Intern",
+"company": "",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d"
+},
+{
+"title": "Data Analyst",
+"company": "AWS",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5"
+},
+{
+"title": "Développeur en ingénierie de données – Snowflake / dbt / Earnix",
+"company": "Xideral",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=addafbb55f564a05",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://xideral.recruiterbox.com/jobs/fk0z4v5?fjb_hash=ezLpq610"
+},
+{
+"title": "Infrastructure Engineer – IBM MQ / Linux / DevOps",
+"company": "Xideral",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=d4f71d3bf5c3c587",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://xideral.recruiterbox.com/jobs/fk0z4vy?fjb_hash=ezLpq610"
+},
+{
+"title": "Computer Programing Instructor for Kids",
+"company": "",
+"location": "Ancaster, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=4f636cd718e5a4de",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/computer-programing-instructor-kids-4f636cd718e5a4de",
+"part_time": true
 },
 {
 "title": "Leader, Quality - Quality Management System",
@@ -6302,6 +6313,61 @@
 "country": "US",
 "years": null,
 "apply": "https://sehinc.wd12.myworkdayjobs.com/en-US/SEH/job/Remote-Minnesota/Cloud---Data-Platform-Engineer_JR100819"
+},
+{
+"title": "Software Developer Backend & Embedded Systems",
+"company": "ALSTOM",
+"location": "Saint-Bruno, QC, CA (remote)",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=ffcd1c4e2ee43c4a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobsearch.alstom.com/job/Saint-Bruno-Software-Developer-Backend-&-Embedded-Systems-QC/1379641033/",
+"french": true
+},
+{
+"title": "Junior IT Support Technician",
+"company": "Houston Metro Urology",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=c8cc4d733b709933",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4722409/Houston-Metro-Urology-PA/Junior-IT-Support-Technician?source=Indeed_Feed"
+},
+{
+"title": "Data Scientist, Data valorization",
+"company": "Desjardins",
+"location": "Lévis, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4497903546",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Training Consultant (Supply Chain Software)",
+"company": "Blue Yonder",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=39e1fb63d13d12f3",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jda.wd5.myworkdayjobs.com/en-US/JDA_Careers/job/Dallas/Technical-Training-Consultant--Supply-Chain-Software-_263393"
+},
+{
+"title": "Machine Learning Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=1dfdd5c6451d1b82",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/aevius/08d7b18d-b70c-4bfe-8f49-4e7670342f15?utm_source=xZAMKQQJy8"
 },
 {
 "title": "Cloud Developer",
@@ -13742,7 +13808,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/sryW4-GKoWOqZdh6C5W2ywJf8UOgiFVdGyDyJpGIDrY#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/qSOPXL9s4GzH6wxEmdHIfcLt7ymfdI-RqXgdAcM6V64#.job_boards.Indeed"
 },
 {
 "title": "Digital Product Designer",
@@ -14044,7 +14110,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/tDew-2GeauuJpe70S_kYixhwIUTFOg3tsr2jeFUFoFo#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/XBBg_gV2CHwoD77XyzY6P7KbfMONHXwrSwmsgA4l8x0#.job_boards.Indeed"
 },
 {
 "title": "Field Service Technician (Underground)",
@@ -19053,6 +19119,37 @@
 "source": "Desjardins careers",
 "country": "CA",
 "years": 3
+},
+{
+"title": "Salesforce System Administrator – 1-Year Contract",
+"company": "AdvantAge Ontario - Advancing Senior Care",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4497456272",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Swift Software Engineer - Productivity Apps",
+"company": "Apple",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-08",
+"link": "https://ca.indeed.com/viewjob?jk=5a64c3b1f183f7db",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200698818-3350-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-ca%2Fdetails%2F200698818-3350%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3D1ac123b4-f410-11f1-b577-7368579e119c%26rx_job%3D200698818-3350-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261210T040422Z%26rx_vp%3Dcpc"
+},
+{
+"title": "Coordinator, Proposal Support",
+"company": "WSP in Canada",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4497487512",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "2026 Data Center OpenHouse, Eastland, Texas",
