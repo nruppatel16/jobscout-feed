@@ -1,6 +1,16 @@
 {
-"updated": "2026-12-10T22:38:46+00:00",
+"updated": "2026-12-10T22:48:47+00:00",
 "jobs": [
+{
+"title": "Sales Engineer II (East)",
+"company": "Dataiku",
+"location": "Remote · United States",
+"posted": "2026-12-10T17:46:27-05:00",
+"link": "https://job-boards.greenhouse.io/dataiku/jobs/6275321004",
+"source": "Dataiku careers",
+"country": "US",
+"years": null
+},
 {
 "title": "Software Engineer (L3)",
 "company": "Twilio",
@@ -28018,16 +28028,6 @@
 "posted": "2026-12-07T18:34:05-05:00",
 "link": "https://job-boards.greenhouse.io/tailscale/jobs/4761509005",
 "source": "Tailscale careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software Engineer I, Backend (Edge Traffic)",
-"company": "Affirm",
-"location": "Remote Canada",
-"posted": "2026-12-07T17:43:18-05:00",
-"link": "https://job-boards.greenhouse.io/affirm/jobs/8208526003",
-"source": "Affirm careers",
 "country": "CA",
 "years": null
 }
