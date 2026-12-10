@@ -1,6 +1,28 @@
 {
-"updated": "2026-12-10T01:05:07+00:00",
+"updated": "2026-12-10T01:15:08+00:00",
 "jobs": [
+{
+"title": "Data Analyst",
+"company": "AWS",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5"
+},
+{
+"title": "Tech Intern",
+"company": "",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=303eeaa81db72b4d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d"
+},
 {
 "title": "Structural EIT - Infrastructure",
 "company": "CIMA+",
@@ -50,7 +72,7 @@
 "link": "https://www.okta.com/company/careers/opportunity/8458119?gh_jid=8458119",
 "source": "Okta careers",
 "country": "CA",
-"years": null
+"years": 5
 },
 {
 "title": "Research Engineer, Notion Labs",
@@ -4804,7 +4826,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://bestbuycanadaorganic.broadbeanapply.com/Job/605224518?etd=MUVP6CXQ22IN5PWMCHACISFJFOOEWVOJY45POEXP2XEH7DJN7VSGHEHSYZ3DDRWGIAQ5NN6ARKPGKZK4BJCQCVEPVCS647MKXABPN2FVKGYIDJY7YLWA%3d%3d%3d%3d"
+"apply": "https://bestbuycanadaorganic.broadbeanapply.com/Job/605224518?etd=MUVP6CXQ22IN5PWMCHACISFJFOOEWVOJY45POEXP2XEH7DJN7VSGHEHSYZ3DDRWGIAQ5NN6ARKPGKZK4BJCQCVEPVCS647MKXABPN2GZ6CEHTGEBZ6UA%3d%3d%3d%3d"
 },
 {
 "title": "Site Administrator",
@@ -5131,6 +5153,157 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-09",
 "link": "https://www.linkedin.com/jobs/view/4497998039",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ERP & Data Analyst",
+"company": "WELDCO",
+"location": "Langley, BC, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=d8da1d55ae9e4d84",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=414053bb-9258-46ea-9a43-aa4297af42ec&ccId=9200068035370_2&jobId=564540&source=IN&lang=en_CA"
+},
+{
+"title": "Assistant Controller - External Reporting",
+"company": "Leon's Furniture",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=885a2506c6262ce0",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1f61ac33-4f1e-45b1-8ea9-8376227e765a&ccId=19000101_000001&jobId=601718&source=IN&lang=en_CA"
+},
+{
+"title": "Measurement Technical SME - Training & Competency",
+"company": "TC Energy",
+"location": "Airdrie, AB, CA",
+"posted": "2026-12-09",
+"link": "https://ca.indeed.com/viewjob?jk=52f6ead1a75097f4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://tcenergy.wd3.myworkdayjobs.com/en-US/CAREER_SITE_TC/job/Airdrie-Alberta/Measurement-Technical-SME---Training---Competency_JR-11466"
+},
+{
+"title": "Gestionnaire de la livraison des services TI",
+"company": "Infotel Corp",
+"location": "St-Jérôme, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4497905296",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Support Engineer",
+"company": "RapidSOS",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=779d1c5aec2fef76",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://grnh.se/68lf2hbs7us"
+},
+{
+"title": "Software Engineer II",
+"company": "Akamai",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=f5f8bc1e75a804d7",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/4617"
+},
+{
+"title": "Software QA Engineer II",
+"company": "CareDx",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=84a65a4f8df2bd2c",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://grnh.se/gzwd7rkf9us"
+},
+{
+"title": "Solutions Engineer - SLED - Denver CO",
+"company": "Cisco",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=8d35c70e2abe84a5",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2032539"
+},
+{
+"title": "Telecommunications Engineer 1 - New College Grad 2026 - 2027 (Memphis, TN)",
+"company": "M.C. Dean, Inc.",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=367c4c65d08b17e2",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://careers.mcdean.com/jobs/35225/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Client Data Operations Analyst",
+"company": "Datavant",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=14e41552f40d2a0a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/7obhzunp8us"
+},
+{
+"title": "Systems Engineer – IT Operations & Engineering",
+"company": "Arcfield",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=d98ab2a9be116cf4",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://careers.arcfield.com/jobs/9093/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Systems Engineer – Mission Systems Support",
+"company": "Arcfield",
+"location": "Remote · United States",
+"posted": "2026-12-09",
+"link": "https://www.indeed.com/viewjob?jk=28dbe8b45ca77041",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://careers.arcfield.com/jobs/9094/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "QA Developer (Firmware)",
+"company": "Tantalus Systems",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4497900657",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Server Engineer",
+"company": "Lightfox Games",
+"location": "British Columbia, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4478697917",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -17459,6 +17632,96 @@
 "location": "",
 "posted": "2026-12-08",
 "link": "https://www.linkedin.com/jobs/view/4497330579",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application production support",
+"company": "HireTalent",
+"location": "",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500060034",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ERP Administrator (Sage Intacct)",
+"company": "Litco LSO",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499001690",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste TI – Intelligence artificielle, automatisation et technologies innovantes",
+"company": "Volts Energies",
+"location": "Laval, Quebec, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500021402",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Engineer",
+"company": "Optimize Financial Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499054127",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Coordinateur de projet informatique/Coordinatrice de projet informatique",
+"company": "Procom",
+"location": "",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499024547",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scrum Master",
+"company": "Campus4Tech",
+"location": "",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4500066755",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Designer, Unreal (Gameplay / Level)",
+"company": "Devoted Studios",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4497488569",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Designer, Unreal (Gameplay / Level)",
+"company": "Devoted Studios",
+"location": "",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4497495275",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Platform Automation Engineer",
+"company": "HCLTech",
+"location": "",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499045859",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
