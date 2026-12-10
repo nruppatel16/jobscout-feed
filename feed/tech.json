@@ -1,27 +1,16 @@
 {
-"updated": "2026-12-10T01:45:30+00:00",
+"updated": "2026-12-10T01:56:24+00:00",
 "jobs": [
 {
-"title": "GitLab Site Reliability Engineer (SRE)",
-"company": "2Prod Technologies Corp.",
+"title": "Data Analyst",
+"company": "AWS",
 "location": "Remote · United States",
 "posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=cf57a8bf907ffd30",
+"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/gitlab-site-reliability-engineer-sre-cf57a8bf907ffd30"
-},
-{
-"title": "Structural EIT - Infrastructure",
-"company": "CIMA+",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-10",
-"link": "https://ca.indeed.com/viewjob?jk=34cb67445ee57c02",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://jobs.smartrecruiters.com/CIMA2/744000166326768-structural-eit-infrastructure"
+"years": null,
+"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5"
 },
 {
 "title": "Tech Intern",
@@ -35,15 +24,26 @@
 "apply": "http://ca.indeed.com/job/tech-intern-303eeaa81db72b4d"
 },
 {
-"title": "Data Analyst",
-"company": "AWS",
+"title": "Structural EIT - Infrastructure",
+"company": "CIMA+",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=34cb67445ee57c02",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.smartrecruiters.com/CIMA2/744000166326768-structural-eit-infrastructure"
+},
+{
+"title": "GitLab Site Reliability Engineer (SRE)",
+"company": "2Prod Technologies Corp.",
 "location": "Remote · United States",
 "posted": "2026-12-10",
-"link": "https://www.indeed.com/viewjob?jk=c40318b58c6298c5",
+"link": "https://www.indeed.com/viewjob?jk=cf57a8bf907ffd30",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-analyst-c40318b58c6298c5"
+"years": 5,
+"apply": "http://www.indeed.com/job/gitlab-site-reliability-engineer-sre-cf57a8bf907ffd30"
 },
 {
 "title": "GRC Engineer II",
