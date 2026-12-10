@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T16:39:35+00:00",
+"updated": "2026-12-10T16:49:36+00:00",
 "jobs": [
 {
 "title": "Applied Scientist, Life Sciences - Microbiology",
@@ -966,6 +966,129 @@
 "country": "US",
 "years": 5,
 "apply": "https://jobs.smartrecruiters.com/Equus/744000166470008-security-engineer-930867-"
+},
+{
+"title": "Experienced Cabling & Security Technician",
+"company": "Tridon Communications",
+"location": "Lethbridge, AB, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=9d442e8e8a2578f3",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://recruiting.ultipro.ca/TRI5003TRIDO/JobBoard/dc1a2c3e-abcc-43e6-b043-c36310c08cdb/OpportunityDetail?opportunityId=2feecba2-0d23-44d4-9c33-979b1a53133f&postingId=1ef59fca-8fc6-4237-9a4b-3bcff25cd680"
+},
+{
+"title": "UPS Field Service Technician",
+"company": "CBRE",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=91649dfe47227ebe",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://cbreglobal.avature.net/careers/JobDetail?jobId=308173&source=Indeed"
+},
+{
+"title": "Administrator - Desk Side Services, AMT Asset Management Software",
+"company": "HCLTech",
+"location": "Queensville, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=9c89d407c5f0fe43",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=204764&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Clinical Informatics Specialist (2026-1434)",
+"company": "Carewest - Innovative Health Care",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=4520194d4fa6e3f3",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://jobs.lever.co/carewest/9c2d0024-0844-4c8b-825d-cc54c9aa18ec",
+"part_time": true
+},
+{
+"title": "IT Implementation Specialist",
+"company": "TRIPLE EIGHT TRANSPORT INC.",
+"location": "Abbotsford, BC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=8ade08657e731429",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://ats.rippling.com/triple-eight-transport-inc/jobs/eaa89f1b-7fe4-4872-b17f-902bea27d339?jobSite=Indeed"
+},
+{
+"title": "SUPPLY CHAIN SOLUTIONS COORDINATOR (INTERNATIONAL FREIGHT FORWARDING)",
+"company": "Yusen Logistics",
+"location": "Brampton, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=63dbaf724f91df6b",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/supply-chain-solutions-coordinator-international-freight-forwarding-63dbaf724f91df6b"
+},
+{
+"title": "Cybersecurity specialist",
+"company": "Hamilton Rising Transportation Ltd.",
+"location": "Stoney Creek, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50896387",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste Assurance Qualité,Agent de liaison qualité fournisseur",
+"company": "Bombardier",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=771644f096441abf",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.bombardier.com/job/Dorval-Analyste-Assurance-Qualit%C3%A9%2CAgent-de-liaison-qualit%C3%A9-fournisseur-Qu%C3%A9b-H4S-2A3/1425756733/?feedId=383233&utm_source=Indeed",
+"french": true
+},
+{
+"title": "Spécialiste des données maîtres, non-périssables",
+"company": "Metro",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=9a1854eafec03a09",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://api17.sapsf.com/career?company=metro&career_ns=job_listing&career_job_req_id=50665&lang=fr_CA&jobPipeline=Indeed"
+},
+{
+"title": "Membership Service Administrator",
+"company": "Prosserman Jewish Community Centre",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=3c45b182573abdf0",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://www.prossermanjcc.com/jobs/membership-service-administrator",
+"part_time": true
+},
+{
+"title": "Scrum Master",
+"company": "MANTECH",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=ef29244bb1688c89",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://careers.mantech.com/en_US/careers/JobDetail/Scrum-Master/67484"
 },
 {
 "title": "Associate General Counsel, Tech Transactions",
@@ -6547,7 +6670,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jobs.crateandbarrel.com/job/northbrook/software-engineer-reliability/351/104401853696"
+"apply": "https://jobs.crateandbarrel.com/job/-/-/351/104401853696"
 },
 {
 "title": "Data Engineering Internship – Summer 2027",
@@ -9210,6 +9333,246 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-09",
 "link": "https://www.linkedin.com/jobs/view/4487550944",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Web Developer(Frontend)",
+"company": "Iris Software Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499353823",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Dev Engineer, AWS Marketplace Storefront",
+"company": "Amazon Web Services (AWS)",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4490771488",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur Fullstack confirmé Node.js / React - Digital Factory",
+"company": "LeGratin",
+"location": "Laval, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4491596631",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur(euse) Oracle APEX, intermédiaire",
+"company": "Talan",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4491430129",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Engineer (TS/NodeJS/React)",
+"company": "Huxley",
+"location": "",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499305870",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Fit4Less IT Support Technician",
+"company": "Fit4Less Canada",
+"location": "London, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4497997184",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste sénior du support informatique",
+"company": "ERMCO-ECI",
+"location": "Granby, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4491175965",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Ops Specialist",
+"company": "Flexspring",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4492102227",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Elite Specialist",
+"company": "Motorola Solutions",
+"location": "British Columbia, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4491758416",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "InfraOps Support Engineer, Operations Management Center (OMC)",
+"company": "Amazon",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4480522774",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Laboratory Technician",
+"company": "Ontario Tech University",
+"location": "Oshawa, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4495734663",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Support Specialist",
+"company": "Pontosense",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499308563",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Full Stack Developer (.NET/Angular)",
+"company": "STACK IT Recruitment",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500415114",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development Engineer II, Campaign Management",
+"company": "Amazon",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4485259749",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste, soutien aux applications de prépresse / Prepress Applications Support Specialist",
+"company": "TC Transcontinental",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4495760009",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Production Support Analyst",
+"company": "Mindlance",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500296730",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development Engineer, Amazon Tax Engine",
+"company": "Amazon",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4495224920",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en sécurité SAP",
+"company": "Commission de la construction du Québec",
+"location": "",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4360879640",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Linux Security Engineer",
+"company": "K&K Global Talent Solutions INC.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500407817",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Project Coordinator - NETE",
+"company": "Weir",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4465245259",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Coordonnateur(trice), processus des opérations TI",
+"company": "Staples Canada",
+"location": "Richmond Hill, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4484233229",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP HCM Time/Payroll Analyst",
+"company": "Addmore Group",
+"location": "Surrey, British Columbia, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4490829632",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Analyst (H/F)",
+"company": "Advens",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500291903",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SOC Analyst",
+"company": "ValueMomentum",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499359709",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -16702,7 +17065,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/bwlxmFlFNylekwDrpaj_J3jKt7vCXMz3MbxlpYPYre0#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/yDx5ApSLXJvwiqmV11sbQijbNG5JhiBo-IBjDD9AMfI#.job_boards.Indeed"
 },
 {
 "title": "Digital Product Designer",
@@ -17004,7 +17367,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/WGMm2PwTVaKMtFkvxk0jyTZ-czWy8LpJLq96_y6IbGI#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/HFDWH8ZDcEehkDtwVH24I0oU7VKSTZyvxXWuaVUNmbQ#.job_boards.Indeed"
 },
 {
 "title": "Field Service Technician (Underground)",
@@ -22581,6 +22944,16 @@
 "years": null,
 "apply": "http://www.indeed.com/job/data-analyst-96ddc62af69fe85b",
 "part_time": true
+},
+{
+"title": "Directeur ou directrice SAP/4HANA en gestion de transport",
+"company": "Deloitte",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-08",
+"link": "https://www.linkedin.com/jobs/view/4499018351",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "2026 Data Center OpenHouse, Eastland, Texas",
