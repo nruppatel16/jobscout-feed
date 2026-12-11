@@ -1,6 +1,16 @@
 {
-"updated": "2026-12-11T16:37:57+00:00",
+"updated": "2026-12-11T16:47:57+00:00",
 "jobs": [
+{
+"title": "Tax Technician, Enterprise Tax/Family Office – Asia Pacific Network",
+"company": "KPMG",
+"location": "Vancouver, Canada; Langley, Canada",
+"posted": "2026-12-11T16:45:00+00:00",
+"link": "https://careers.kpmg.ca/jobs/42966?lang=en-us",
+"source": "KPMG careers",
+"country": "CA",
+"years": 1
+},
 {
 "title": "Software Engineer, Detection and Response Platform",
 "company": "Robinhood",
@@ -1201,6 +1211,117 @@
 "years": null
 },
 {
+"title": "Intern - Fullstack Developer (Python - Summer 2027)",
+"company": "AlayaCare",
+"location": "Greater Montreal Area, QC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=f29e79b84a0535bd",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/h585fc8u2us"
+},
+{
+"title": "Stage - Développeur(se) fullstack (Python - Été 2027)",
+"company": "AlayaCare, logiciel de soins à domicile",
+"location": "Greater Montreal Area, QC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=adc7e93347db98c5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/7q2mmf0x2us"
+},
+{
+"title": "Junior IT Support Analyst",
+"company": "Matrix Infologics Inc.",
+"location": "Halifax, NS, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=d4464b35ce03ad54",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/junior-it-support-analyst-d4464b35ce03ad54"
+},
+{
+"title": "Microsoft Dynamics 365 & Power Platform Consultant",
+"company": "Capgemini",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=7eff39669ecaae2c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.capgemini.com/jobs/611313-en_US_SAPBTP/"
+},
+{
+"title": "Bilingual Customer Support Associate",
+"company": "Hypercharge Networks Corp.",
+"location": "North Vancouver, BC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=b14d15beba80b000",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/bilingual-customer-support-associate-b14d15beba80b000",
+"french": true
+},
+{
+"title": "Customer Support Process Management Advisor",
+"company": "Air Canada",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=7056d4cc2ffbde53",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.aircanada.com/ca/en/job/AIPACICA40703EXTERNALENCA/Customer-Support-Process-Management-Advisor?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Health Technician (Medication Technician)",
+"company": "Federal Bureau of Prisons",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=a7fbfe4061095150",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.usajobs.gov:443/job/896287900"
+},
+{
+"title": "ServiceNow Developer",
+"company": "MANTECH",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=1d4c29e7cec1af85",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.mantech.com/en_US/careers/JobDetail/ServiceNow-Developer/67514"
+},
+{
+"title": "DATA ENGINEER",
+"company": "Missouri S&T",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=74489fc2a8bbef78",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://erecruit.umsystem.edu/psc/tamext/ROLLA/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&SiteId=2&FOCUS=Applicant&SiteId=2&JobOpeningId=61975&PostingSeq=1"
+},
+{
+"title": "Oracle Financials",
+"company": "Capgemini",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=ef5ec1a675edabb8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.capgemini.com/jobs/613834-en_US_SAPBTP/"
+},
+{
 "title": "Applied Scientist 2",
 "company": "Microsoft",
 "location": "Vancouver, BC, CA",
@@ -1470,6 +1591,16 @@
 "source": "Scotiabank careers",
 "country": "CA",
 "years": 2
+},
+{
+"title": "Trust Associate, Indigenous Wealth Solutions",
+"company": "Scotiabank",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-11T00:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Vancouver-Trust-Associate%2C-Indigenous-Wealth-Solutions-BC/608898917/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Network Engineer",
@@ -4969,7 +5100,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/v_5UiyOLhEM93_KbXv3Y0I-yu66KBrhK306D49zzdjE#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/Qn0d865dews-uhhm8qjmWYuTZhTqViJWOTcKVdJuplw#.job_boards.Indeed"
 },
 {
 "title": "Digital Acquisition, SEO & AI Search Specialist",
@@ -5005,7 +5136,7 @@
 "apply": "https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17163"
 },
 {
-"title": "Software Engineer",
+"title": "Software Engineer - Full-Stack (TTB)",
 "company": "Pluribus Digital",
 "location": "Remote · United States",
 "posted": "2026-12-10",
@@ -8606,6 +8737,196 @@
 "location": "Greater Toronto Area, Canada",
 "posted": "2026-12-10",
 "link": "https://www.linkedin.com/jobs/view/4474609595",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Production Reliability Engineer, AI Platform",
+"company": "Equinix",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4498743915",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development Engineer in Test - Agentic Automation (Remote, CAN)",
+"company": "CrowdStrike",
+"location": "(remote)",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4484361210",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Leader, Software Development",
+"company": "Cisco",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4484493853",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems Engineer, MAPS",
+"company": "Cloudflare",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4491328855",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Project Coordinator - NETE",
+"company": "Weir",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4465251205",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "EPM Implementation Consultant",
+"company": "Vena Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4431137349",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur front-end / UX intermédiaire / Intermediate Front-End / UX Developer",
+"company": "Quantum Management Services Ltd.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4500828915",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development Engineer in Test II (Kubernetes)",
+"company": "Akamai Technologies",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4484407472",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer in Test",
+"company": "Tamanna Technology",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4499428550",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer (DevOps)",
+"company": "SOTI",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4492272557",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Python Developer",
+"company": "ScreenTal",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4500851393",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Agentic AI Software Backend & Platform Engineer",
+"company": "Siemens",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4474982433",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI/ML Software Engineer-Localization Engineering",
+"company": "Applicantz",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4500851496",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Engineer",
+"company": "Vantage",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4461525228",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Forward Deployed Engineer (TypeScript / Node.js / React)",
+"company": "Affinity",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4491899855",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full-stack Software Engineer - Canada",
+"company": "McAfee",
+"location": "Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4491844981",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeure full stack .NET / React",
+"company": "CGI",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4484484930",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien(ne) de service sur le terrain - Équipements industriels / Field Service Technician",
+"company": "Elopak",
+"location": "Boisbriand, Quebec, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4475043257",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual Associate / Entry level (QA)",
+"company": "VDart",
+"location": "",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4499697599",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -21963,26 +22284,6 @@
 "source": "KPMG careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "Stagiaire en opérations critiques Centre de données / Critical Environment Ops INTERN Data Center",
-"company": "Microsoft",
-"location": "Québec City, QC, CA",
-"posted": "2026-12-08T16:55:48+00:00",
-"link": "https://apply.careers.microsoft.com/careers/job/1970393557021518",
-"source": "Microsoft careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "AI Solutions Strategist",
-"company": "Ramp",
-"location": "Remote · United States",
-"posted": "2026-12-08T16:53:52.968+00:00",
-"link": "https://jobs.ashbyhq.com/ramp/cbdf2857-1675-4b68-8cb5-2f92a20faa75",
-"source": "Ramp careers",
-"country": "US",
-"years": 4
 }
 ]
 }
