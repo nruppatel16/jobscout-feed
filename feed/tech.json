@@ -1,82 +1,16 @@
 {
-"updated": "2026-12-11T03:46:08+00:00",
+"updated": "2026-12-11T03:56:07+00:00",
 "jobs": [
 {
-"title": "Ignition SCADA Engineer",
-"company": "",
-"location": "Remote · United States",
+"title": "Clinical Support Clerk",
+"company": "Tabor Village",
+"location": "Abbotsford, BC, CA",
 "posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=0ca98f15881f94b3",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/ignition-scada-engineer-0ca98f15881f94b3"
-},
-{
-"title": "Sales Engineer - US Enterprise, West",
-"company": "GreyNoise Intelligence",
-"location": "Remote · United States",
-"posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=524d2564f4a71391",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://grnh.se/6p6b3y1a5us"
-},
-{
-"title": "Quality Assurance Manual Tester (contract)",
-"company": "Mindgrub",
-"location": "Remote · United States",
-"posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=5186a6ed25b4f748",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://grnh.se/1c825gf13us"
-},
-{
-"title": "PLC Programmer",
-"company": "Mechatronic Design Solutions",
-"location": "Ottawa, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=ec4afa6a2de5d024",
+"link": "https://ca.indeed.com/viewjob?jk=528dfd8a0b5b5062",
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "http://ca.indeed.com/job/plc-programmer-ec4afa6a2de5d024"
-},
-{
-"title": "Dealer Academy Coordinator & eLearning Developer",
-"company": "Yamaha Motor",
-"location": "North York, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=e20f15279fb9194b",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d1fd138-fb0b-46aa-b669-db6417492038&lang=en_CA&ccId=9202782332691_2&locale=en_C&jobId=953410"
-},
-{
-"title": "Junior Solar Field Technician",
-"company": "",
-"location": "Guelph, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=3f9f6c14fff8abb5",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/junior-solar-field-technician-3f9f6c14fff8abb5"
-},
-{
-"title": "Solar technician",
-"company": "",
-"location": "Guelph, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=dd721e1fe6a313b7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/solar-technician-dd721e1fe6a313b7"
+"apply": "http://ca.indeed.com/job/clinical-support-clerk-528dfd8a0b5b5062"
 },
 {
 "title": "Billing system sales rep",
@@ -90,15 +24,81 @@
 "apply": "http://www.indeed.com/job/billing-system-sales-rep-ab27eeee9580f4c6"
 },
 {
-"title": "Clinical Support Clerk",
-"company": "Tabor Village",
-"location": "Abbotsford, BC, CA",
+"title": "Solar technician",
+"company": "",
+"location": "Guelph, ON, CA",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=528dfd8a0b5b5062",
+"link": "https://ca.indeed.com/viewjob?jk=dd721e1fe6a313b7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/solar-technician-dd721e1fe6a313b7"
+},
+{
+"title": "Junior Solar Field Technician",
+"company": "",
+"location": "Guelph, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=3f9f6c14fff8abb5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/junior-solar-field-technician-3f9f6c14fff8abb5"
+},
+{
+"title": "Dealer Academy Coordinator & eLearning Developer",
+"company": "Yamaha Motor",
+"location": "North York, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=e20f15279fb9194b",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d1fd138-fb0b-46aa-b669-db6417492038&lang=en_CA&ccId=9202782332691_2&locale=en_C&jobId=953410"
+},
+{
+"title": "PLC Programmer",
+"company": "Mechatronic Design Solutions",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=ec4afa6a2de5d024",
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "http://ca.indeed.com/job/clinical-support-clerk-528dfd8a0b5b5062"
+"apply": "http://ca.indeed.com/job/plc-programmer-ec4afa6a2de5d024"
+},
+{
+"title": "Quality Assurance Manual Tester (contract)",
+"company": "Mindgrub",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=5186a6ed25b4f748",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://grnh.se/1c825gf13us"
+},
+{
+"title": "Sales Engineer - US Enterprise, West",
+"company": "GreyNoise Intelligence",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=524d2564f4a71391",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/6p6b3y1a5us"
+},
+{
+"title": "Ignition SCADA Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=0ca98f15881f94b3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/ignition-scada-engineer-0ca98f15881f94b3"
 },
 {
 "title": "Marketing Technology Systems",
