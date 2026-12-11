@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:27:23+00:00",
+ "updated": "2026-12-11T13:37:22+00:00",
  "mode": "quick",
  "last_full": "2026-12-11T13:17:22+00:00",
  "searches_run": {
@@ -10,9 +10,9 @@
  "found_this_run": {
   "Tech company boards": 100,
   "Employer career sites": 140,
-  "Employer boards": 91
+  "Employer boards": 123
  },
- "in_feed": 3139,
+ "in_feed": 3141,
  "us_remote_in_feed": 729,
  "quebec_in_feed": 542,
  "french_in_feed": 98,
@@ -28,5 +28,5 @@
   "Employer boards": 0,
   "Tech company boards": 0
  },
- "seconds": 29
+ "seconds": 24
 }
