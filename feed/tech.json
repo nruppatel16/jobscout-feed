@@ -1,16 +1,27 @@
 {
-"updated": "2026-12-11T00:51:03+00:00",
+"updated": "2026-12-11T01:01:04+00:00",
 "jobs": [
 {
-"title": "Solar technician",
-"company": "",
-"location": "Guelph, ON, CA",
+"title": "PLC Programmer",
+"company": "Mechatronic Design Solutions",
+"location": "Ottawa, ON, CA",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=dd721e1fe6a313b7",
+"link": "https://ca.indeed.com/viewjob?jk=ec4afa6a2de5d024",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/solar-technician-dd721e1fe6a313b7"
+"years": 3,
+"apply": "http://ca.indeed.com/job/plc-programmer-ec4afa6a2de5d024"
+},
+{
+"title": "Dealer Academy Coordinator & eLearning Developer",
+"company": "Yamaha Motor",
+"location": "North York, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=e20f15279fb9194b",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d1fd138-fb0b-46aa-b669-db6417492038&lang=en_CA&ccId=9202782332691_2&locale=en_C&jobId=953410"
 },
 {
 "title": "Junior Solar Field Technician",
@@ -24,15 +35,15 @@
 "apply": "http://ca.indeed.com/job/junior-solar-field-technician-3f9f6c14fff8abb5"
 },
 {
-"title": "Dealer Academy Coordinator & eLearning Developer",
-"company": "Yamaha Motor",
-"location": "North York, ON, CA",
+"title": "Solar technician",
+"company": "",
+"location": "Guelph, ON, CA",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=e20f15279fb9194b",
+"link": "https://ca.indeed.com/viewjob?jk=dd721e1fe6a313b7",
 "source": "Indeed",
 "country": "CA",
-"years": 1,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d1fd138-fb0b-46aa-b669-db6417492038&lang=en_CA&ccId=9202782332691_2&locale=en_C&jobId=953410"
+"years": null,
+"apply": "http://ca.indeed.com/job/solar-technician-dd721e1fe6a313b7"
 },
 {
 "title": "Network Engineer",
@@ -2314,7 +2325,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jobs.iqvia.com/en/jobs/R1578346-0"
+"apply": "https://tnl2.jometer.com/v2/job?jx=5v7ym9fc42da7b0f3fed5fdfc6d34a68791c0C4AJUBIAAABQ&jz=561wkd238f3c07793356b75983cffb1bc64e0C4AMABTEAAAQAAAAABSA&source=APPLICANT_SOURCE-3-2017"
 },
 {
 "title": "Associate Solutions Consultant",
@@ -4090,7 +4101,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50898199",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 1
 },
 {
 "title": "User support technician",
@@ -4121,6 +4132,336 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Développeur I",
+"company": "Hydro Québec",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4498072938",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur(euse) I - BackEnd Java",
+"company": "Hydro Québec",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4498081477",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Systems Engineer",
+"company": "League",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=994d25dc0578174c",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://grnh.se/97u1z0hb4us"
+},
+{
+"title": "May 2027 Desktop Support Co-op",
+"company": "Elk Valley Resources",
+"location": "Elkford, BC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=d5c4f7121a193040",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.lever.co/evr/303e50c4-a186-4eeb-9a02-841b85972c01?lever-source=Indeed"
+},
+{
+"title": "May 2027 Operational Technology Co-op",
+"company": "Elk Valley Resources",
+"location": "Sparwood, BC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=9d52df9e59179590",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.lever.co/evr/361fab0a-5009-4b13-a274-f9941b2b5514?lever-source=Indeed"
+},
+{
+"title": "System Engineer",
+"company": "Financial Services Regulatory Authority of Ontario (FSRA)",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=71b327a46e3775e0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://fsra.wd3.myworkdayjobs.com/en-US/FSRA_Careers/job/Toronto-ON/System-Engineer_R002364"
+},
+{
+"title": "QA Analyst",
+"company": "Maya HTT",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=c870e08d56d71c3c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/maya-htt/ebfc8319-67fa-49af-a17f-3790e11fe199?utm_source=24ROJlM7jq"
+},
+{
+"title": "Inclusion/Integration Specialist - March Break 2027",
+"company": "City of Brampton",
+"location": "Brampton, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=a8c3e1306db1b306",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.brampton.ca/job/InclusionIntegration-Specialist-March-Break-2027/686-en_US",
+"part_time": true
+},
+{
+"title": "Product Specialist (Contract)",
+"company": "Sterling Rivers Inc",
+"location": "North York, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=dc77223dc10c8dbb",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://secure.collage.co/jobs/sterlingrivers/67756?origin=indeed"
+},
+{
+"title": "May 2027 Operational Technology Co-op",
+"company": "Elk Valley Resources",
+"location": "Elkford, BC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=db962bba04c20af7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.lever.co/evr/361fab0a-5009-4b13-a274-f9941b2b5514?lever-source=Indeed"
+},
+{
+"title": "Credit Product & Data Management – Data Governance, Analyst – Toronto",
+"company": "Morningstar",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=3d31325e17d867bf",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://morningstar.wd5.myworkdayjobs.com/morningstar/job/Toronto/Data-Research-Analyst_AP-24150125-3"
+},
+{
+"title": "Technician Field Services 1",
+"company": "Cubic Corporation",
+"location": "Cold Lake, AB, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=37bea99d35a7ff7a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://cubic.wd1.myworkdayjobs.com/en-US/cubic_global_careers/job/Cold-Lake-Alberta/Technician-Field-Services-1_REQ_50738"
+},
+{
+"title": "Consultant, Systems Engineering",
+"company": "IMAX Corporation",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=a443c7f722f30834",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://imax.wd10.myworkdayjobs.com/en-US/IMAX-Careers/job/Mississauga-Ontario/Consultant--Systems-Engineering_JR101154",
+"part_time": true
+},
+{
+"title": "Software Engineer Internship",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=ad6e6a8bb6b83920",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://layer5.io/careers/software-engineer-internship"
+},
+{
+"title": "UI Visual Designer Internship",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=49d1f0f4311883c8",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://layer5.io/careers/ui-visual-designer-internship"
+},
+{
+"title": "IT/ERP Coordinator",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=38df66b02bed1625",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a78879ea2397f4701a26127392309b3&source=Indeed+Free"
+},
+{
+"title": "Therapy Support Specialist",
+"company": "Noctrix Health",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=62b956f83b706fe9",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/cm9yb7mc8us"
+},
+{
+"title": "AVP Tech, Software Development (Req# 000057)",
+"company": "LPL Financial",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=c5bdb2ca345efb38",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://lplfinancial.wd1.myworkdayjobs.com/External/job/Fort-MillCharlotte/AVP-Tech--Software-Development--Req--000057-_R-055441"
+},
+{
+"title": "Software Engineer II, SDK (Language Runtime)",
+"company": "Temporal Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=8f161d2357502068",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/temporal/91660191-6142-4910-82f0-3ec16dc40519?utm_source=2dWNn1o1Ra"
+},
+{
+"title": "Support Analyst",
+"company": "Structure Health",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=66a19e1e8998a839",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://careers-cotiviti.icims.com/jobs/26955/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Software Developer I for Information Services",
+"company": "Liberty University",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=1bc2251b847351db",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://liberty.wd5.myworkdayjobs.com/en-US/lu_job_board_staff/job/Remote-Location/Software-Developer-I-for-Information-Services_R0013531"
+},
+{
+"title": "Mobile Application Developer",
+"company": "Khan Labs Inc",
+"location": "",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4499613302",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Undercoat and Spray-in Bed Liner Technician",
+"company": "Birchwood Automotive Group",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=d1abc88144076c9e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://birchwood.hr4.ca/careers/view/1805?source=indeed"
+},
+{
+"title": "Customer Success Associate",
+"company": "GoGuardian",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=f188ba67d53b2725",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/03gzf5o26us"
+},
+{
+"title": "Product & Technology Operations Analyst",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=422e861997946dea",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/y0ebc1wp8us"
+},
+{
+"title": "Technicien (ne), Opérations de Centre de Données",
+"company": "Cologix, Inc",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=95ab68601f8d83cc",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.lever.co/cologix/debf1cbd-dec0-4889-9fe5-2452232cfd87?lever-source=Indeed"
+},
+{
+"title": "Autism Support Facilitator",
+"company": "Kerry's Place Autism Services",
+"location": "Brampton, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=79097e6d6597a2fa",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7e680810-90b3-483a-bc7f-ab0bb57f7d5c&ccId=19000101_000001&jobId=605893&source=IN&lang=en_CA",
+"part_time": true
+},
+{
+"title": "Software Analyst Intern (Winter 2027, 8months)",
+"company": "Hitachi Energy",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=771d42c929a40ded",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861"
+},
+{
+"title": "Technical Support Analyst L2",
+"company": "Panasonic Automotive",
+"location": "Niagara-on-the-Lake, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=82bc260e129fc2a3",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://careers.na.panasonic.com/jobs/55645/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Technical Support Analyst L2",
+"company": "Panasonic",
+"location": "Niagara-on-the-Lake, ON, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=379c79593d5b9717",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://careers.na.panasonic.com/jobs/55645/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
 },
 {
 "title": "Associate General Counsel, Tech Transactions",
@@ -15833,6 +16174,96 @@
 "years": null
 },
 {
+"title": "Bilingual IVR Automation Tester",
+"company": "HRConnects",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500489492",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Unreal Engine Developer (Remote)",
+"company": "Crewlia",
+"location": "(remote)",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500409404",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Godot Engine Developer (Remote)",
+"company": "Crewlia",
+"location": "(remote)",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500416076",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Video Streaming Engineer",
+"company": "Xsolla",
+"location": "",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4353956885",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GPU Compiler Engineer - Multiple Levels",
+"company": "Qualcomm",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4326311279",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual C++ Software Engineer",
+"company": "Insight Global",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4495974446",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer",
+"company": "Actalent",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500487128",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Engineer, Agentic Development",
+"company": "Clariti",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500477875",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Confluent - Software Engineer (Full-Stack, UX-Focused) — Observability",
+"company": "IBM",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4490888090",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Cloud Developer",
 "company": "Ubisoft",
 "location": "Montreal, QC, Canada",
@@ -23919,16 +24350,6 @@
 "apply": "https://aeolusgroup.careers-page.com/jobs/ca08bd0b-7b12-4acb-895a-2254872713c7?utm_medium=free_job_board&utm_source=indeed"
 },
 {
-"title": "Développeur I",
-"company": "Hydro Québec",
-"location": "Montreal, Quebec, Canada",
-"posted": "2026-12-08",
-"link": "https://www.linkedin.com/jobs/view/4498072938",
-"source": "LinkedIn",
-"country": "CA",
-"years": null
-},
-{
 "title": "Cloud Solution Specialist",
 "company": "Providence Health Care",
 "location": "Vancouver, BC, CA",
@@ -24430,16 +24851,6 @@
 "country": "US",
 "years": null,
 "apply": "https://careers.hcsc.com/job/remote/business-systems-specialist-remote/43046/104353161504"
-},
-{
-"title": "Développeur(euse) I - BackEnd Java",
-"company": "Hydro Québec",
-"location": "Montreal, Quebec, Canada",
-"posted": "2026-12-08",
-"link": "https://www.linkedin.com/jobs/view/4498081477",
-"source": "LinkedIn",
-"country": "CA",
-"years": null
 },
 {
 "title": "Systems Analyst/Analyste de systèmes",
@@ -28652,7 +29063,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619834&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18557142-data-visualization-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Dc2cb739d-f356-11f1-b773-43acb2689470%26rx_job%3D2619834%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261210T060402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619834"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619834&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18557142-data-visualization-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Dc2cb739d-f356-11f1-b773-43acb2689470%26rx_job%3D2619834%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261211T000415Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619834"
 },
 {
 "title": "Developer Experience Engineer-AI Infrastructure Operations",
