@@ -1,61 +1,370 @@
 {
-"updated": "2026-12-11T10:37:22+00:00",
+"updated": "2026-12-11T10:47:23+00:00",
 "jobs": [
 {
-"title": "Inside Technical Sales Representative (Maple Ridge BC)",
-"company": "Orica",
-"location": "Maple Ridge, BC, CA",
+"title": "Computer analyst",
+"company": "FortNine Group",
+"location": "Montréal, Quebec, Canada",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=2eec7204e4ca5d5e",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900599",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Social rehabilitation technician",
+"company": "Department of Social Development",
+"location": "Various locations, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900587",
+"source": "Job Bank",
+"country": "CA",
+"years": null,
+"french": true
+},
+{
+"title": "Magnetic resonance imaging (MRI) technologist",
+"company": "Horizon Health Network",
+"location": "Various locations, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900560",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Medical radiation technologist (MRT)",
+"company": "Horizon Health Network",
+"location": "Various locations, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900557",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technologist, nuclear medicine",
+"company": "Horizon Health Network",
+"location": "Various locations, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900553",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "neurohire.ai",
+"location": "Montréal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900603",
+"source": "Job Bank",
+"country": "CA",
+"years": 1
+},
+{
+"title": "Software developer",
+"company": "neurohire.ai",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900600",
+"source": "Job Bank",
+"country": "CA",
+"years": 1
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Maarut",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900581",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Maarut",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900574",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "ADECCO",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900606",
+"source": "Job Bank",
+"country": "CA",
+"years": 5,
+"part_time": true
+},
+{
+"title": "Data Scientist - Data & AI Strategy",
+"company": "Capgemini",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=667e6af85d472bd1",
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "https://careers.orica.com/job/Maple-Ridge-Inside-Technical-Sales-Representative-%28Maple-Ridge-BC%29-Brit-V2X-0Z5/1457840400/"
+"apply": "https://www.capgemini.com/jobs/614210-en_US_SAPBTP/"
 },
 {
-"title": "Engineer Co-Op (Maple Ridge BC)",
-"company": "Orica",
-"location": "Maple Ridge, BC, CA",
+"title": "Administrator, therapeutic services",
+"company": "Horizon Health Network",
+"location": "Various locations, Canada",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=59af76b8cf983276",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900545",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior/Intermediate Revit-Trained Architectural Technologist",
+"company": "ADAMSON ASSOCIATES ARCHITECTS",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=a801fe16be48c596",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/juniorintermediate-revit-trained-architectural-technologist-a801fe16be48c596"
+},
+{
+"title": "Portfolio Pre-Sales Engineer, Actimize",
+"company": "NiCE",
+"location": "Remote, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=6508b4ecf2b0af69",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://boards.eu.greenhouse.io/nice/jobs/5058579101?gh_jid=5058579101"
+},
+{
+"title": "Quality Assurance Analyst, TripSpark",
+"company": "TripSpark Technologies",
+"location": "AB, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=9c8f715d583a6a1e",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://wd3.myworkdaysite.com/en-US/recruiting/modaxo/TripSpark/job/Remote-Canada-Alberta/Quality-Assurance-Analyst--TripSpark_R60745"
+},
+{
+"title": "Helpdesk Administrator",
+"company": "Gore Mutual Insurance Co",
+"location": "Cambridge, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=460068282fcffa1f",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://careers.orica.com/job/Maple-Ridge-Engineer-Co-Op-%28Maple-Ridge-BC%29-Brit-V2X-0Z5/1457843100/"
+"apply": "http://ca.indeed.com/job/helpdesk-administrator-460068282fcffa1f"
 },
 {
-"title": "Technical Product Support Specialist",
-"company": "Patsnap",
-"location": "Toronto, ON, CA (remote)",
+"title": "DATA MANAGEMENT ASSISTANT (II) (ENG-SEPT)",
+"company": "McMaster University",
+"location": "Hamilton, ON, CA",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=7ca2824926062cb5",
+"link": "https://ca.indeed.com/viewjob?jk=de772b08154ac6cf",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://careers.mcmaster.ca/psp/prcsprd/EMPLOYEE/HRMS/c/HRS_HRAM.HRS_APP_SCHJOB.GBL?Page=HRS_APP_JBPST&Action=U&FOCUS=Applicant&SiteId=1001&JobOpeningId=80155&PostingSeq=1"
+},
+{
+"title": "Fibre Optic Technician Helper",
+"company": "Prema Group",
+"location": "London, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=126017fc8f1bb754",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://careers.patsnap.com/l/en/o/technical-product-support-specialist-1?source=Indeed"
+"apply": "http://ca.indeed.com/job/fibre-optic-technician-helper-126017fc8f1bb754"
 },
 {
-"title": "HubSpot CRM Specialist",
-"company": "OUTDOOR NORWAY",
+"title": "Technical Support Specialist",
+"company": "Evoke HR & Immigration",
+"location": "Chilliwack, BC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=5217405249e88f72",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://www.evokehr.ca/career-opportunities/technical-support-specialist"
+},
+{
+"title": "Software Developer 1, TurboTax Canada",
+"company": "Intuit",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=26a8460fefdfdc6d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://dsp.prng.co/z66g2nb"
+},
+{
+"title": "Operations Support Officer",
+"company": "RBC",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=c89a686f5c2fd038",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194722&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194722%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Db26afe42-f4d8-11f1-ab08-0da01816bdda%26rx_job%3DR-0000194722%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261211T100425Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "Capacity Management Engineer",
+"company": "Mewar Info Tech Limited",
+"location": "Remote, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=e296aac8da256f4a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/capacity-management-engineer-e296aac8da256f4a"
+},
+{
+"title": "AI Quality Engineer",
+"company": "RBC",
+"location": "Halifax, NS, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=4d19db13711414b2",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194276&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194276%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D95772597-f4fa-11f1-b35c-b3d35a39dff1%26rx_job%3DR-0000194276%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261211T100425Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "Clinical Support Clerk",
+"company": "Tabor Village",
+"location": "Abbotsford, BC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=528dfd8a0b5b5062",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/clinical-support-clerk-528dfd8a0b5b5062"
+},
+{
+"title": "Billing system sales rep",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=8da3b184f43d9249",
+"link": "https://www.indeed.com/viewjob?jk=ab27eeee9580f4c6",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "https://outdoornorway.keka.com/careers/jobdetails/98535"
+"years": null,
+"apply": "http://www.indeed.com/job/billing-system-sales-rep-ab27eeee9580f4c6"
 },
 {
-"title": "Purdue Global Data Scientist, Predictive Modeling - Temporary Support | Remote, Grant-Funded Positio",
-"company": "Purdue University",
+"title": "Solar technician",
+"company": "",
+"location": "Guelph, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=dd721e1fe6a313b7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/solar-technician-dd721e1fe6a313b7"
+},
+{
+"title": "Junior Solar Field Technician",
+"company": "",
+"location": "Guelph, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=3f9f6c14fff8abb5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/junior-solar-field-technician-3f9f6c14fff8abb5"
+},
+{
+"title": "Dealer Academy Coordinator & eLearning Developer",
+"company": "Yamaha Motor",
+"location": "North York, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=e20f15279fb9194b",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d1fd138-fb0b-46aa-b669-db6417492038&lang=en_CA&ccId=9202782332691_2&locale=en_C&jobId=953410"
+},
+{
+"title": "PLC Programmer",
+"company": "Mechatronic Design Solutions",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=ec4afa6a2de5d024",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/plc-programmer-ec4afa6a2de5d024"
+},
+{
+"title": "Quality Assurance Manual Tester (contract)",
+"company": "Mindgrub",
 "location": "Remote · United States",
 "posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=a2f2664be33fec1f",
+"link": "https://www.indeed.com/viewjob?jk=5186a6ed25b4f748",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://grnh.se/1c825gf13us"
+},
+{
+"title": "Sales Engineer - US Enterprise, West",
+"company": "GreyNoise Intelligence",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=524d2564f4a71391",
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://careers.purdue.edu/PurdueUniversityGlobal/job/Purdue-Global-Data-Scientist%2C-Predictive-Modeling-Temporary-Support-Remote%2C-Grant-Funded-Positio/45348-en_US",
-"part_time": true
+"apply": "https://grnh.se/6p6b3y1a5us"
+},
+{
+"title": "Ignition SCADA Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=0ca98f15881f94b3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/ignition-scada-engineer-0ca98f15881f94b3"
+},
+{
+"title": "Hydrotechnical Engineer- EIT",
+"company": "Stantec",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=c1049b2f75421c52",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://rr.jobsyn.org/A6248017F80B476A9056773A2C288D1A1554"
+},
+{
+"title": "Total Rewards, Systems & Operations Leader",
+"company": "Ignite Human Capital",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=ff8ed544fdd273d7",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://ignitehumancapital.applytojob.com/apply/737uEdwzmT/Total-Rewards-Systems-Operations-Leader?source=INDE&~"
 },
 {
 "title": "Purdue Global Machine Learning and Software Engineer - Temporary Support | Remote, Grant-Funded",
@@ -70,256 +379,60 @@
 "part_time": true
 },
 {
-"title": "Total Rewards, Systems & Operations Leader",
-"company": "Ignite Human Capital",
+"title": "Purdue Global Data Scientist, Predictive Modeling - Temporary Support | Remote, Grant-Funded Positio",
+"company": "Purdue University",
 "location": "Remote · United States",
 "posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=ff8ed544fdd273d7",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://ignitehumancapital.applytojob.com/apply/737uEdwzmT/Total-Rewards-Systems-Operations-Leader?source=INDE&~"
-},
-{
-"title": "Hydrotechnical Engineer- EIT",
-"company": "Stantec",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=c1049b2f75421c52",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://rr.jobsyn.org/A6248017F80B476A9056773A2C288D1A1554"
-},
-{
-"title": "Ignition SCADA Engineer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=0ca98f15881f94b3",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/ignition-scada-engineer-0ca98f15881f94b3"
-},
-{
-"title": "Sales Engineer - US Enterprise, West",
-"company": "GreyNoise Intelligence",
-"location": "Remote · United States",
-"posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=524d2564f4a71391",
+"link": "https://www.indeed.com/viewjob?jk=a2f2664be33fec1f",
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://grnh.se/6p6b3y1a5us"
+"apply": "https://careers.purdue.edu/PurdueUniversityGlobal/job/Purdue-Global-Data-Scientist%2C-Predictive-Modeling-Temporary-Support-Remote%2C-Grant-Funded-Positio/45348-en_US",
+"part_time": true
 },
 {
-"title": "Quality Assurance Manual Tester (contract)",
-"company": "Mindgrub",
+"title": "HubSpot CRM Specialist",
+"company": "OUTDOOR NORWAY",
 "location": "Remote · United States",
 "posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=5186a6ed25b4f748",
+"link": "https://www.indeed.com/viewjob?jk=8da3b184f43d9249",
 "source": "Indeed",
 "country": "US",
-"years": 2,
-"apply": "https://grnh.se/1c825gf13us"
-},
-{
-"title": "PLC Programmer",
-"company": "Mechatronic Design Solutions",
-"location": "Ottawa, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=ec4afa6a2de5d024",
-"source": "Indeed",
-"country": "CA",
 "years": 3,
-"apply": "http://ca.indeed.com/job/plc-programmer-ec4afa6a2de5d024"
+"apply": "https://outdoornorway.keka.com/careers/jobdetails/98535"
 },
 {
-"title": "Dealer Academy Coordinator & eLearning Developer",
-"company": "Yamaha Motor",
-"location": "North York, ON, CA",
+"title": "Technical Product Support Specialist",
+"company": "Patsnap",
+"location": "Toronto, ON, CA (remote)",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=e20f15279fb9194b",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d1fd138-fb0b-46aa-b669-db6417492038&lang=en_CA&ccId=9202782332691_2&locale=en_C&jobId=953410"
-},
-{
-"title": "Junior Solar Field Technician",
-"company": "",
-"location": "Guelph, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=3f9f6c14fff8abb5",
+"link": "https://ca.indeed.com/viewjob?jk=7ca2824926062cb5",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/junior-solar-field-technician-3f9f6c14fff8abb5"
+"apply": "https://careers.patsnap.com/l/en/o/technical-product-support-specialist-1?source=Indeed"
 },
 {
-"title": "Solar technician",
-"company": "",
-"location": "Guelph, ON, CA",
+"title": "Engineer Co-Op (Maple Ridge BC)",
+"company": "Orica",
+"location": "Maple Ridge, BC, CA",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=dd721e1fe6a313b7",
+"link": "https://ca.indeed.com/viewjob?jk=59af76b8cf983276",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/solar-technician-dd721e1fe6a313b7"
+"apply": "https://careers.orica.com/job/Maple-Ridge-Engineer-Co-Op-%28Maple-Ridge-BC%29-Brit-V2X-0Z5/1457843100/"
 },
 {
-"title": "Billing system sales rep",
-"company": "",
-"location": "Remote · United States",
+"title": "Inside Technical Sales Representative (Maple Ridge BC)",
+"company": "Orica",
+"location": "Maple Ridge, BC, CA",
 "posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=ab27eeee9580f4c6",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/billing-system-sales-rep-ab27eeee9580f4c6"
-},
-{
-"title": "Clinical Support Clerk",
-"company": "Tabor Village",
-"location": "Abbotsford, BC, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=528dfd8a0b5b5062",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/clinical-support-clerk-528dfd8a0b5b5062"
-},
-{
-"title": "AI Quality Engineer",
-"company": "RBC",
-"location": "Halifax, NS, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=4d19db13711414b2",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194276&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194276%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D95772597-f4fa-11f1-b35c-b3d35a39dff1%26rx_job%3DR-0000194276%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261211T100425Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
-},
-{
-"title": "Capacity Management Engineer",
-"company": "Mewar Info Tech Limited",
-"location": "Remote, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=e296aac8da256f4a",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/capacity-management-engineer-e296aac8da256f4a"
-},
-{
-"title": "Operations Support Officer",
-"company": "RBC",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=c89a686f5c2fd038",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194722&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194722%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Db26afe42-f4d8-11f1-ab08-0da01816bdda%26rx_job%3DR-0000194722%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261211T100425Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
-},
-{
-"title": "Software Developer 1, TurboTax Canada",
-"company": "Intuit",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=26a8460fefdfdc6d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://dsp.prng.co/z66g2nb"
-},
-{
-"title": "Technical Support Specialist",
-"company": "Evoke HR & Immigration",
-"location": "Chilliwack, BC, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=5217405249e88f72",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://www.evokehr.ca/career-opportunities/technical-support-specialist"
-},
-{
-"title": "Fibre Optic Technician Helper",
-"company": "Prema Group",
-"location": "London, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=126017fc8f1bb754",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/fibre-optic-technician-helper-126017fc8f1bb754"
-},
-{
-"title": "DATA MANAGEMENT ASSISTANT (II) (ENG-SEPT)",
-"company": "McMaster University",
-"location": "Hamilton, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=de772b08154ac6cf",
+"link": "https://ca.indeed.com/viewjob?jk=2eec7204e4ca5d5e",
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "https://careers.mcmaster.ca/psp/prcsprd/EMPLOYEE/HRMS/c/HRS_HRAM.HRS_APP_SCHJOB.GBL?Page=HRS_APP_JBPST&Action=U&FOCUS=Applicant&SiteId=1001&JobOpeningId=80155&PostingSeq=1"
-},
-{
-"title": "Helpdesk Administrator",
-"company": "Gore Mutual Insurance Co",
-"location": "Cambridge, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=460068282fcffa1f",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/helpdesk-administrator-460068282fcffa1f"
-},
-{
-"title": "Quality Assurance Analyst, TripSpark",
-"company": "TripSpark Technologies",
-"location": "AB, CA (remote)",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=9c8f715d583a6a1e",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://wd3.myworkdaysite.com/en-US/recruiting/modaxo/TripSpark/job/Remote-Canada-Alberta/Quality-Assurance-Analyst--TripSpark_R60745"
-},
-{
-"title": "Portfolio Pre-Sales Engineer, Actimize",
-"company": "NiCE",
-"location": "Remote, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=6508b4ecf2b0af69",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://boards.eu.greenhouse.io/nice/jobs/5058579101?gh_jid=5058579101"
-},
-{
-"title": "Junior/Intermediate Revit-Trained Architectural Technologist",
-"company": "ADAMSON ASSOCIATES ARCHITECTS",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=a801fe16be48c596",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/juniorintermediate-revit-trained-architectural-technologist-a801fe16be48c596"
-},
-{
-"title": "Administrator, therapeutic services",
-"company": "Horizon Health Network",
-"location": "Various locations, Canada",
-"posted": "2026-12-11",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900545",
-"source": "Job Bank",
-"country": "CA",
-"years": null
+"apply": "https://careers.orica.com/job/Maple-Ridge-Inside-Technical-Sales-Representative-%28Maple-Ridge-BC%29-Brit-V2X-0Z5/1457840400/"
 },
 {
 "title": "Consultant - Supply Chain & Network Operation - Sourcing & Procurement",
@@ -3930,7 +4043,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/r0GyN4KBHzW3aXup9fenGOHcruovM5ESjejq7BK5txk#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/v_5UiyOLhEM93_KbXv3Y0I-yu66KBrhK306D49zzdjE#.job_boards.Indeed"
 },
 {
 "title": "Digital Acquisition, SEO & AI Search Specialist",
@@ -6222,6 +6335,76 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-10",
 "link": "https://www.linkedin.com/jobs/view/4484182113",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Solution Intelligence (SI) Specialist -Python/SQL- data analytics",
+"company": "Essex Lake Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4496996940",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "TEKsystems",
+"location": "Canada",
+"posted": "2026-12-10",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900563",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Tech & Transformation - Human Capital - Summer Co-op/Intern 2027 - Multiple Locations",
+"company": "Deloitte",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4498707802",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Validus Risk Management",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50900602",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "IT Technician",
+"company": "University of Niagara Falls Canada",
+"location": "Niagara Falls, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4472347597",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant(e), Crimes financiers – Analytique des données",
+"company": "KPMG Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4431117628",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Client Service Administrator - Winnipeg (Parkview) MB",
+"company": "HearingLife Canada",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4500665321",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -18964,6 +19147,36 @@
 "years": null
 },
 {
+"title": "Fund Finance Infrastructure Intern - December 2026 | MTL",
+"company": "Ardian",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500457619",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AVP for Credit Risk Analytics",
+"company": "MUFG",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499436620",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Post-Training Research Engineer (Remote)",
+"company": "Crewlia",
+"location": "(remote)",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500298424",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Cloud Developer",
 "company": "Ubisoft",
 "location": "Montreal, QC, Canada",
@@ -21590,7 +21803,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881376",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Computer technician",
@@ -21632,7 +21846,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881374",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"part_time": true
 },
 {
 "title": "Information technology (IT) analyst",
@@ -26898,16 +27113,6 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-08",
 "link": "https://www.linkedin.com/jobs/view/4496853722",
-"source": "LinkedIn",
-"country": "CA",
-"years": null
-},
-{
-"title": "Solution Intelligence (SI) Specialist -Python/SQL- data analytics",
-"company": "Essex Lake Group",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-08",
-"link": "https://www.linkedin.com/jobs/view/4496996940",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
