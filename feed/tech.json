@@ -1,27 +1,16 @@
 {
-"updated": "2026-12-11T01:12:02+00:00",
+"updated": "2026-12-11T01:22:01+00:00",
 "jobs": [
 {
-"title": "Solar technician",
-"company": "",
-"location": "Guelph, ON, CA",
+"title": "PLC Programmer",
+"company": "Mechatronic Design Solutions",
+"location": "Ottawa, ON, CA",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=dd721e1fe6a313b7",
+"link": "https://ca.indeed.com/viewjob?jk=ec4afa6a2de5d024",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/solar-technician-dd721e1fe6a313b7"
-},
-{
-"title": "Junior Solar Field Technician",
-"company": "",
-"location": "Guelph, ON, CA",
-"posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=3f9f6c14fff8abb5",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/junior-solar-field-technician-3f9f6c14fff8abb5"
+"years": 3,
+"apply": "http://ca.indeed.com/job/plc-programmer-ec4afa6a2de5d024"
 },
 {
 "title": "Dealer Academy Coordinator & eLearning Developer",
@@ -35,15 +24,26 @@
 "apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d1fd138-fb0b-46aa-b669-db6417492038&lang=en_CA&ccId=9202782332691_2&locale=en_C&jobId=953410"
 },
 {
-"title": "PLC Programmer",
-"company": "Mechatronic Design Solutions",
-"location": "Ottawa, ON, CA",
+"title": "Junior Solar Field Technician",
+"company": "",
+"location": "Guelph, ON, CA",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=ec4afa6a2de5d024",
+"link": "https://ca.indeed.com/viewjob?jk=3f9f6c14fff8abb5",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/plc-programmer-ec4afa6a2de5d024"
+"years": null,
+"apply": "http://ca.indeed.com/job/junior-solar-field-technician-3f9f6c14fff8abb5"
+},
+{
+"title": "Solar technician",
+"company": "",
+"location": "Guelph, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=dd721e1fe6a313b7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/solar-technician-dd721e1fe6a313b7"
 },
 {
 "title": "Network Engineer",
