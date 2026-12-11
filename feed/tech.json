@@ -1,38 +1,49 @@
 {
-"updated": "2026-12-11T02:54:34+00:00",
+"updated": "2026-12-11T03:04:33+00:00",
 "jobs": [
 {
-"title": "Billing system sales rep",
+"title": "Ignition SCADA Engineer",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-12-11",
-"link": "https://www.indeed.com/viewjob?jk=ab27eeee9580f4c6",
+"link": "https://www.indeed.com/viewjob?jk=0ca98f15881f94b3",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/billing-system-sales-rep-ab27eeee9580f4c6"
+"apply": "http://www.indeed.com/job/ignition-scada-engineer-0ca98f15881f94b3"
 },
 {
-"title": "Solar technician",
-"company": "",
-"location": "Guelph, ON, CA",
+"title": "Sales Engineer - US Enterprise, West",
+"company": "GreyNoise Intelligence",
+"location": "Remote · United States",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=dd721e1fe6a313b7",
+"link": "https://www.indeed.com/viewjob?jk=524d2564f4a71391",
 "source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/solar-technician-dd721e1fe6a313b7"
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/6p6b3y1a5us"
 },
 {
-"title": "Junior Solar Field Technician",
-"company": "",
-"location": "Guelph, ON, CA",
+"title": "Quality Assurance Manual Tester (contract)",
+"company": "Mindgrub",
+"location": "Remote · United States",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=3f9f6c14fff8abb5",
+"link": "https://www.indeed.com/viewjob?jk=5186a6ed25b4f748",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://grnh.se/1c825gf13us"
+},
+{
+"title": "PLC Programmer",
+"company": "Mechatronic Design Solutions",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=ec4afa6a2de5d024",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/junior-solar-field-technician-3f9f6c14fff8abb5"
+"years": 3,
+"apply": "http://ca.indeed.com/job/plc-programmer-ec4afa6a2de5d024"
 },
 {
 "title": "Dealer Academy Coordinator & eLearning Developer",
@@ -46,15 +57,37 @@
 "apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6d1fd138-fb0b-46aa-b669-db6417492038&lang=en_CA&ccId=9202782332691_2&locale=en_C&jobId=953410"
 },
 {
-"title": "PLC Programmer",
-"company": "Mechatronic Design Solutions",
-"location": "Ottawa, ON, CA",
+"title": "Junior Solar Field Technician",
+"company": "",
+"location": "Guelph, ON, CA",
 "posted": "2026-12-11",
-"link": "https://ca.indeed.com/viewjob?jk=ec4afa6a2de5d024",
+"link": "https://ca.indeed.com/viewjob?jk=3f9f6c14fff8abb5",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/plc-programmer-ec4afa6a2de5d024"
+"years": null,
+"apply": "http://ca.indeed.com/job/junior-solar-field-technician-3f9f6c14fff8abb5"
+},
+{
+"title": "Solar technician",
+"company": "",
+"location": "Guelph, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=dd721e1fe6a313b7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/solar-technician-dd721e1fe6a313b7"
+},
+{
+"title": "Billing system sales rep",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=ab27eeee9580f4c6",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/billing-system-sales-rep-ab27eeee9580f4c6"
 },
 {
 "title": "Architecte de solutions - Infrastructure",
@@ -145,6 +178,16 @@
 "source": "Scotiabank careers",
 "country": "CA",
 "years": 3
+},
+{
+"title": "Conseiller(ère), Solutions pour la clientèle - Contractuel 18 mois - Anjou",
+"company": "Scotiabank",
+"location": "Anjou, QC, CA",
+"posted": "2026-12-11T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Anjou-Conseiller%28%C3%A8re%29%2C-Solutions-pour-la-client%C3%A8le-Contractuel-18-mois-Anjou-QC/606144117/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Network Engineer",
@@ -4222,7 +4265,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50898050",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 1
 },
 {
 "title": "Administrator, Information Systems",
@@ -4958,6 +5001,124 @@
 "country": "CA",
 "years": null,
 "apply": "https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/SVT-PV-Automation-Framework-1---New-Grad_R032236"
+},
+{
+"title": "UX Market Researcher",
+"company": "Releady",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=cd7be47f0650fbf7",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://recruiterflow.com/releady/jobs/919?source=indeed&utm_channel=recruiterflow-posting&location=42"
+},
+{
+"title": "Customer Success Executive",
+"company": "Telus",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=6a74825f4352c7b3",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://lifeworks.wd3.myworkdayjobs.com/fr-CA/External/job/Toronto-Ontario-Canada/Customer-Success-Executive_R-23587"
+},
+{
+"title": "AWS Data Engineer",
+"company": "Cognizant",
+"location": "Halifax, NS, CA (remote)",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=312b002647a7a3e1",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.cognizant.com/global-en/jobs/00071641441/aws-data-engineer/"
+},
+{
+"title": "Solutions Consultant, Indiana North",
+"company": "Tobii Dynavox",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=7a2b42e5c449a705",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://us.wd103.myworkdayjobs.com/en-US/tobii_dynavox/job/Remote-US-IN/Solutions-Consultant--Indiana-North_JR101238"
+},
+{
+"title": "Analyste/conseiller ou conseillère, Tests de cybersécurité offensive",
+"company": "Deloitte",
+"location": "Brossard, Quebec, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4499630256",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems Engineer II - Azure Infrastructure SaaS (Remote USA)",
+"company": "Riskonnect",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=20db8521b52ca265",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8781b54c-a13e-4584-93c7-fc74cce40486&jobId=661229"
+},
+{
+"title": "Cyber Claims Examiner I",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=fd3ca5e2676e7232",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://www.paycomonline.net/v4/ats/web.php/portal/80A15FFE4FC8BF0D86C47AC3837F4B02/jobs/219841?source=Indeed"
+},
+{
+"title": "FullStack Developer",
+"company": "Stefanini",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=155fc60660a4a619",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://stefaninilatam.gupy.io/job/eyJqb2JJZCI6MTMwMDA1NTUsInNvdXJjZSI6ImluZGVlZCJ9?jobBoardSource=indeed"
+},
+{
+"title": "Mobile Data Center Solutions Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=176cbe8adc2764dc",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://SEFed.bamboohr.com/careers/173?source=indeed&src=indeed&postedDate=2026-12-10"
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Meridian Lightweight Technologies",
+"location": "Canada",
+"posted": "2026-12-10",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50898365",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Northern Lights College",
+"location": "Dawson Creek, British Columbia, Canada",
+"posted": "2026-12-10",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50898403",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
 },
 {
 "title": "Associate General Counsel, Tech Transactions",
@@ -17060,6 +17221,116 @@
 "years": null
 },
 {
+"title": "AI Solutions Engineer",
+"company": "Manulife",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499617845",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst/Consultant, Cyber Offensive Testing",
+"company": "Deloitte",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4500462955",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste Cybersécurité - Cloud (contrat 12+ mois)",
+"company": "DELAN - IT Talent Solutions",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499609361",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Consultant II (35731)",
+"company": "Myticas Consulting",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499628250",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer",
+"company": "Electronic Arts (EA)",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4498332130",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer II - Delphi",
+"company": "Entrust",
+"location": "",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4499633412",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien(ne) Support Production-Informatique",
+"company": "EXFO",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4498305220",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Desk Infrastructure Analyst - ITS2",
+"company": "Minnesota Direct Care and Treatment",
+"location": "St.-Paul, New Brunswick, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4497970337",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Project Coordinator, Communication/Messaging Systems - NETE",
+"company": "Weir",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4465234393",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Oracle Fusion HCM Techno functional Consultant",
+"company": "TechDoQuest",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4486298176",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Workday Financials Specialist",
+"company": "BDO Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.linkedin.com/jobs/view/4498553784",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Cloud Developer",
 "company": "Ubisoft",
 "location": "Montreal, QC, Canada",
@@ -19686,7 +19957,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881376",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Computer technician",
@@ -30471,6 +30743,16 @@
 "years": 2,
 "apply": "https://canadasmotorcycle.applytojob.com/apply/dW5xALmTwu/IT-Support-Analyst-Analyste-En-Soutien-Informatique?source=INDE&~",
 "french": true
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Recrute Action",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-08",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50881400",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
 },
 {
 "title": "2026 Data Center OpenHouse, Eastland, Texas",
