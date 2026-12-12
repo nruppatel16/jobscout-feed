@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T23:39:18+00:00",
+"updated": "2026-12-12T23:49:18+00:00",
 "jobs": [
 {
 "title": "Junior Data Engineer w/ AI/ML/Kafka Streaming",
@@ -642,6 +642,41 @@
 "source": "Job Bank",
 "country": "CA",
 "years": 1
+},
+{
+"title": "DevOps & Cloud Infrastructure Engineer (AWS)",
+"company": "mLAi Analytics Inc.",
+"location": "Mississauga, ON, CA (remote)",
+"posted": "2026-12-12",
+"link": "https://ca.indeed.com/viewjob?jk=208ca85cc9f3af52",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/devops-cloud-infrastructure-engineer-aws-208ca85cc9f3af52"
+},
+{
+"title": "Front End Clerk Part Time Evening",
+"company": "Real Canadian Superstore",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-12",
+"link": "https://ca.indeed.com/viewjob?jk=ddc52707bc980111",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/front-end-clerk-part-time-evening/job/R2000672266",
+"part_time": true
+},
+{
+"title": "Front End Clerk Part Time Day",
+"company": "Real Canadian Superstore",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-12",
+"link": "https://ca.indeed.com/viewjob?jk=41f47b916f8282e5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/front-end-clerk-part-time-day/job/R2000742905",
+"part_time": true
 },
 {
 "title": "Machine Learning Engineer L3",
@@ -11889,6 +11924,257 @@
 "location": "Dorval, Quebec, Canada",
 "posted": "2026-12-11",
 "link": "https://www.linkedin.com/jobs/view/4449011988",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst Data Reporting",
+"company": "Canada Life",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500533000",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst Data Reporting",
+"company": "Canada Life",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500525226",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Specialist",
+"company": "James River Home Health and Hospice",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=1359082743e39c9f",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://jamesriverhhh.bamboohr.com/careers/1196?source=indeed&src=indeed&postedDate=2026-12-11"
+},
+{
+"title": "Deskside Technician II",
+"company": "Stefanini North America and APAC",
+"location": "Fort Saskatchewan, Alberta, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501528833",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien (ne) support TI - Point de vente",
+"company": "Harnois Énergies",
+"location": "Saint-Thomas, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4496361893",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Engineer *PC 74",
+"company": "Miltenyi Biotec",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500523136",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Desk Analyst - Tier 1",
+"company": "Yardstick Technologies Inc.",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501542929",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Operations Analyst",
+"company": "First National Financial LP",
+"location": "East York, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499040993",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Operations Analyst",
+"company": "Alignerr",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501086839",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Vulnerability Management Specialist",
+"company": "Kinaxis",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4484724929",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Security Engineers – DLP & DSPM",
+"company": "Systematix",
+"location": "",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500161776",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Incident Response Analyst",
+"company": "Alignerr",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501094737",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Specialist",
+"company": "Ubisoft Montréal",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499514271",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Applied Scientist, Private Brands Discovery",
+"company": "Amazon Science",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499510371",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Applied Scientist II - Advertiser Optimization",
+"company": "Instacart",
+"location": "",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4492716766",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Applied Machine Learning Scientist II",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501548500",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ModiFace AI Researcher",
+"company": "L'Oréal",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4464152059",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Directeur(trice), Crimes financiers – Analyse de données",
+"company": "KPMG Canada",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4431136557",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "CIAM Business Systems Analyst",
+"company": "Epsilon Solutions Ltd.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501532973",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "CIAM Business Systems Analyst",
+"company": "Apptoza Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499518067",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "PingOne / ForgeRock IAM Developer",
+"company": "Tata Consultancy Services",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500136572",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IAM Business Analyst",
+"company": "Insight Global",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499774514",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "PingOne/ForgeRock IAM Developer",
+"company": "Apptoza Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499196983",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Production Support Analyst (Akamai / Web Platforms)",
+"company": "KTek Resourcing",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501551048",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital User Experience Strategist",
+"company": "City of Vancouver",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500122702",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
