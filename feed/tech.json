@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12T18:07:17+00:00",
+"updated": "2026-12-12T18:17:18+00:00",
 "jobs": [
 {
 "title": "Junior Data Engineer w/ AI/ML/Kafka Streaming",
@@ -525,6 +525,37 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/security-technician-3aa562e40ef31b83"
+},
+{
+"title": "Systems engineer - software",
+"company": "Nextologies Limited",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915929",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Cable Technician - Utility Worker Telecom",
+"company": "C & E Utility Services Ltd.",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-12",
+"link": "https://ca.indeed.com/viewjob?jk=35c9336177a52967",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/cable-technician-utility-worker-telecom-35c9336177a52967"
+},
+{
+"title": "Powerline technician",
+"company": "INTERNATIONAL BROTHERHOOD OF ELECTRICAL WORKERS - LOCAL 2067",
+"location": "Yorkton, Saskatchewan, Canada",
+"posted": "2026-12-12",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50915908",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "Machine Learning Engineer L3",
@@ -1424,7 +1455,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194276&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194276%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D95772597-f4fa-11f1-b35c-b3d35a39dff1%26rx_job%3DR-0000194276%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T160424Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194276&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194276%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D95772597-f4fa-11f1-b35c-b3d35a39dff1%26rx_job%3DR-0000194276%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T180411Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Capacity Management Engineer",
@@ -1446,7 +1477,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194722&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194722%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Db26afe42-f4d8-11f1-ab08-0da01816bdda%26rx_job%3DR-0000194722%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T160424Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194722&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194722%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Db26afe42-f4d8-11f1-ab08-0da01816bdda%26rx_job%3DR-0000194722%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T180411Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Software Developer 1, TurboTax Canada",
@@ -5803,7 +5834,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 4,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619970-OTHLOC-100000771109976&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18571066-business-solutions-engineer-sme%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0af983e3-f580-11f1-a2e6-f3cec66c0cea%26rx_job%3D2619970-OTHLOC-100000771109976%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T160408Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619970-OTHLOC-100000771109976"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619970-OTHLOC-100000771109976&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18571066-business-solutions-engineer-sme%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0af983e3-f580-11f1-a2e6-f3cec66c0cea%26rx_job%3D2619970-OTHLOC-100000771109976%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T180403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619970-OTHLOC-100000771109976"
 },
 {
 "title": "Systems Engineer SME",
@@ -6235,7 +6266,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193354&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193354%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b1459-f5c3-11f1-a423-7733268598c7%26rx_job%3DR-0000193354%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T160424Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193354&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193354%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b1459-f5c3-11f1-a423-7733268598c7%26rx_job%3DR-0000193354%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T180411Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Full Stack Developer",
@@ -6246,7 +6277,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194162&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194162%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b327d-f5c3-11f1-a9ea-7733268598c7%26rx_job%3DR-0000194162%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T160424Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194162&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194162%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b327d-f5c3-11f1-a9ea-7733268598c7%26rx_job%3DR-0000194162%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T180411Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "IT Program Coordinator",
@@ -6268,7 +6299,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193337&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193337%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Da0c11922-f5a1-11f1-8e07-b789d7c07bcf%26rx_job%3DR-0000193337%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T160424Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193337&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193337%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Da0c11922-f5a1-11f1-8e07-b789d7c07bcf%26rx_job%3DR-0000193337%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261212T180411Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "french": true
 },
 {
@@ -9371,6 +9402,387 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-11",
 "link": "https://www.linkedin.com/jobs/view/4475456685",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior Python Engineer - Montreal - Up to $145,000 CAD + Exceptional Bonuses/Benefits",
+"company": "Hunter Bond",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499173338",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer in Algorithms & Optimization",
+"company": "RideCo On-Demand Transit",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500173578",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Integrations Developer",
+"company": "StackAdapt",
+"location": "",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4451550205",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Global Transaction Banking (GTB), Engineer I",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501503077",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur logiciel infonuagique / DevOps",
+"company": "LGS, an IBM Company",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4492747945",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Vulnerability Engineer",
+"company": "Thales",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4448634677",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste TI spécialisé réseautique (remote)",
+"company": "Ateko, backed by Bell Canada",
+"location": "(remote)",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500147890",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste en infrastructure/Infrastructure Specialist -VHF/VDL",
+"company": "SITA",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4484910232",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrateur.trice Système Linux DevOps",
+"company": "Ubisoft Montréal",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499170767",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Support Specialist",
+"company": "DBM Global",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=aa6df7596b81e649",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers-dbmglobal.icims.com/jobs/5541/job"
+},
+{
+"title": "Mobile Developer Analyst (React Native)",
+"company": "Maarut Inc",
+"location": "Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501357800",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Programmeur.euse UI",
+"company": "Frima",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4492714472",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur(se) Mobile / React Native Developper",
+"company": "TEKsystems",
+"location": "Longueuil, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501351546",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur(se) Full Stack - Core",
+"company": "MaintainX",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4475714164",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer | Remote",
+"company": "Crossing Hurdles",
+"location": "(remote)",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4492148441",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "UI Programmer",
+"company": "Frima",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4492710529",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Developer Advisory",
+"company": "Scotiabank",
+"location": "Scarborough, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4465913909",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Product (Fullstack)",
+"company": "Badge",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4449681804",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual IS Help Desk Specialist",
+"company": "Giant Tiger",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4491943210",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien·ne Support Informatique",
+"company": "ALTEN Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4498756731",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien·ne informatique (niveau 2)",
+"company": "LG2",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4482003513",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Support Specialist - Bilingual ( Mandarin/English)",
+"company": "SANY Canada",
+"location": "Hamilton, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499398835",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Agent de support - Régimes de retraite",
+"company": "TELUS Health",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4449084041",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "React Engineer - Montreal - Up to $200,000 CAD + Exceptional Bonuses/Benefits",
+"company": "Hunter Bond",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499162822",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist – IT Apps Dev",
+"company": "Parkland Corporation",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4491659407",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur(se) Full Stack - Core",
+"company": "MaintainX",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4475718062",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full stack developer",
+"company": "Tata Consultancy Services",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500173905",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur(se) Full Stack – Plateforme et infrastructure",
+"company": "MaintainX",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4475719012",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Engineer",
+"company": "StackAdapt",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4492725229",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Developer",
+"company": "Lambert Nemec Group",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4490354844",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full stack Developer with NextJs",
+"company": "Tekshapers",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499179379",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Full Stack Developer",
+"company": "Strive Capital Corporation",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501377960",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer",
+"company": "Salt XC",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4456503494",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Agents [REMOTE - Canada]",
+"company": "11x",
+"location": "(remote)",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4468359356",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II, Backend",
+"company": "Brex",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4467182038",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller en architecture Salesforce",
+"company": "COFOMO",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501385927",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Guidewire ClaimCenter Business Systems Analys (ACE certified)",
+"company": "Cognizant",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4492512660",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "Ampstek",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500177478",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -21308,6 +21720,16 @@
 "country": "CA",
 "years": null,
 "apply": "https://sandvik.wd3.myworkdayjobs.com/en-US/sandvik-jobs/job/Canada-AB-Edmonton/Rock-Tools-Technician_R0099792-1"
+},
+{
+"title": "Quality Assurance (QA) Release Coordinator",
+"company": "kdc/one, Knowlton",
+"location": "Knowlton, Quebec, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4499751774",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Associate General Counsel, Tech Transactions",
