@@ -1,38 +1,39 @@
 {
-"updated": "2026-12-12T03:10:27+00:00",
+"updated": "2026-12-12T03:20:27+00:00",
 "jobs": [
 {
-"title": "Help Desk Representative",
-"company": "",
+"title": "AI Assisted Software Engineer",
+"company": "Zone 5 Technologies",
 "location": "Remote · United States",
 "posted": "2026-12-12",
-"link": "https://www.indeed.com/viewjob?jk=5351489969a2e5e9",
+"link": "https://www.indeed.com/viewjob?jk=05c09c6a65566572",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "https://b-good-group.careerplug.com/j/038bvgn"
+"years": 5,
+"apply": "https://grnh.se/jiexrs5r8us"
 },
 {
-"title": "Help Desk Representative",
-"company": "Berry Global",
-"location": "Remote · United States",
+"title": "Field Service Engineer I",
+"company": "Honeywell",
+"location": "Ottawa, ON, CA",
 "posted": "2026-12-12",
-"link": "https://www.indeed.com/viewjob?jk=680053446369eb2b",
-"source": "Indeed",
-"country": "US",
-"years": 1,
-"apply": "https://berry-global.factorial.com/job_posting/help-desk-representative-338780"
-},
-{
-"title": "Service Desk Technician (Level 1)",
-"company": "NUMENTIS",
-"location": "Oakville, ON, CA (remote)",
-"posted": "2026-12-12",
-"link": "https://ca.indeed.com/viewjob?jk=f3dc9352e464a52e",
+"link": "https://ca.indeed.com/viewjob?jk=da12a9a075911450",
 "source": "Indeed",
 "country": "CA",
-"years": 0,
-"apply": "http://ca.indeed.com/job/service-desk-technician-level-1-f3dc9352e464a52e"
+"years": 4,
+"apply": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/163905",
+"french": true
+},
+{
+"title": "GTM Engineer",
+"company": "Treewalk Consulting Inc.",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-12",
+"link": "https://ca.indeed.com/viewjob?jk=380c1f391ef65ead",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://apply.workable.com/j/EC791B33C7"
 },
 {
 "title": "Electrical Engineer (PE Required) Data Center Load Management",
@@ -46,15 +47,37 @@
 "apply": "https://grnh.se/n97hg6a49us"
 },
 {
-"title": "GTM Engineer",
-"company": "Treewalk Consulting Inc.",
-"location": "Vancouver, BC, CA",
+"title": "Service Desk Technician (Level 1)",
+"company": "NUMENTIS",
+"location": "Oakville, ON, CA (remote)",
 "posted": "2026-12-12",
-"link": "https://ca.indeed.com/viewjob?jk=380c1f391ef65ead",
+"link": "https://ca.indeed.com/viewjob?jk=f3dc9352e464a52e",
 "source": "Indeed",
 "country": "CA",
-"years": 2,
-"apply": "https://apply.workable.com/j/EC791B33C7"
+"years": 0,
+"apply": "http://ca.indeed.com/job/service-desk-technician-level-1-f3dc9352e464a52e"
+},
+{
+"title": "Help Desk Representative",
+"company": "Berry Global",
+"location": "Remote · United States",
+"posted": "2026-12-12",
+"link": "https://www.indeed.com/viewjob?jk=680053446369eb2b",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://berry-global.factorial.com/job_posting/help-desk-representative-338780"
+},
+{
+"title": "Help Desk Representative",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-12",
+"link": "https://www.indeed.com/viewjob?jk=5351489969a2e5e9",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://b-good-group.careerplug.com/j/038bvgn"
 },
 {
 "title": "Spécialiste de l'infrastructure réseau",
@@ -5350,6 +5373,204 @@
 "country": "CA",
 "years": 3,
 "apply": "https://indeed.njoyn.com/cl2/xweb/XWeb.asp?page=jobdetails&clid=51330&JobID=J1226-0091&BRID=384546&sbdid=936"
+},
+{
+"title": "Implementation Project Management",
+"company": "Marsh",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=82286983be30aeba",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.marsh.com/global/en/job/R_373651/implementationprojectmanagement",
+"french": true
+},
+{
+"title": "IT Assistant C (Web Development Intern)",
+"company": "McGill University",
+"location": "Stewart, BC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=3fb2192aafd8f2d8",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://mcgill.wd3.myworkdayjobs.com/en-US/mcgill_careers/job/Stewart-Biology-Bldg/IT-Assistant-C--Web-Development-Intern-_JR0000083960",
+"french": true,
+"part_time": true
+},
+{
+"title": "SAP SD Functional Consultant - 00071571941",
+"company": "Cognizant",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=e41e5fbcc1c8070c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.cognizant.com/global-en/jobs/00071571941/sap-sd-functional-consultant-00071571941/"
+},
+{
+"title": "Administrative Professional, Financial Reporting & Insights",
+"company": "BDO",
+"location": "Vernon, BC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=eca6437a72496ddf",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://bdo.wd3.myworkdayjobs.com/en-US/BDO/job/Vernon/Administrative-Professional--Financial-Reporting---Insights_JR7513"
+},
+{
+"title": "BUSINESS SYSTEMS ANALYST 3 FOR WCO - REMOTE POSITION",
+"company": "University of California Office of the President",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=5f4aba66723d9e98",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://apptrkr.com/10038081"
+},
+{
+"title": "Sales Operations Administrator",
+"company": "Savvas Learning Company",
+"location": "Oakville, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=53c25dda7dcc54ef",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.dayforcehcm.com/en-US/k12l/CANDIDATEPORTAL/jobs/11027",
+"part_time": true
+},
+{
+"title": "IT Security Specialist",
+"company": "Voya Financial",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=1549fc756a4e9df9",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://godirect.wd5.myworkdayjobs.com/en-US/voya_jobs/job/Atlanta-GA/IT-Security-Specialist_JR0033629"
+},
+{
+"title": "Technical Support / Product Consultant (Pre-Sales Product Demos) - Enterprise SaaS (Sofia, BG)",
+"company": "Jolly Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=587a1bb84b2f9943",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.jollytech.com/company/jobs/positions/jol-sle-bg-121526.php"
+},
+{
+"title": "IT Specialist- Infrastructure and Security",
+"company": "",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=9cb3c3fe988f7d6a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://fpac.bamboohr.com/careers/66?source=indeed&src=indeed&postedDate=2026-12-11"
+},
+{
+"title": "Développeur·euse Guidewire (Candidats Internationaux)",
+"company": "Maplr",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=c68fa209a4c54452",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://maplr.bamboohr.com/careers/179?source=indeed&src=indeed&postedDate=2026-12-11"
+},
+{
+"title": "Solutions Engineer/ Consultant",
+"company": "B3 Systems",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=1a48b9de158942a6",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://b3systems.bamboohr.com/careers/50?source=indeed&src=indeed&postedDate=2026-12-11"
+},
+{
+"title": "Analyste de l'informatique",
+"company": "Université du Québec à Rimouski",
+"location": "Lévis, QC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=7ee1fd8809754aac",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.uqar.ca/luniversite/carrieres/#offres&source=indeed"
+},
+{
+"title": "Quality Control Technologist",
+"company": "Svante",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=13c743efc828914d",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://svante.bamboohr.com/careers/483?source=indeed&src=indeed&postedDate=2026-12-11"
+},
+{
+"title": "Tier 2 Technical Analyst",
+"company": "Accurate Network Services",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=7c03707eb3a1e10a",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://accuratenetworks.bamboohr.com/careers/59?source=indeed&src=indeed&postedDate=2026-12-11"
+},
+{
+"title": "May 2027 Operational Technology Co-op",
+"company": "Glencore Canada",
+"location": "Sparwood, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501098295",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Infrastructure Support Analyst 3 - End User",
+"company": "Shared Health-Soins Communs",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501077029",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Fullstack Java Developer (w/Angular & Postgres) - Cambridge, ON",
+"company": "VectorVue",
+"location": "Cambridge, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499775908",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Product Engineer",
+"company": "Jobgether",
+"location": "",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499783897",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Applied Scientist 2",
@@ -16229,6 +16450,56 @@
 "location": "Victoria, British Columbia, Canada",
 "posted": "2026-12-10",
 "link": "https://www.linkedin.com/jobs/view/4465237366",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller auprès des scientifiques de données",
+"company": "Canada Mortgage and Housing Corporation (CMHC) Société canadienne d'hypothèques et de logement(SCHL)",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4498794188",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Configuration Specialist",
+"company": "Dexian",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4499712110",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Transformation Analyst",
+"company": "Johnson & Johnson MedTech",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4501067213",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Specialist",
+"company": "J&M Group",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4500824601",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Microsoft Purview Cyber Security Consultant",
+"company": "isgSearch",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4498778647",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
