@@ -1,26 +1,103 @@
 {
-"updated": "2026-12-12T05:39:17+00:00",
+"updated": "2026-12-12T05:49:18+00:00",
 "jobs": [
 {
-"title": "Systems Analyst, Information Technology (3) - Full Time - Markham Stouffville Hospital",
-"company": "Oak Valley Health",
-"location": "Markham, Ontario",
+"title": "Client Service Administrator",
+"company": "Open Door Group",
+"location": "Calgary, AB, CA",
 "posted": "2026-12-12",
-"link": "https://oakvalleyhealth.wd10.myworkdayjobs.com/OakValleyHealth/job/Markham-Ontario/Systems-Analyst--Information-Technology--3-----Full-Time---Markham-Stouffville-Hospital_JR104567",
-"source": "Oak Valley Health careers",
+"link": "https://ca.indeed.com/viewjob?jk=525a9716323ed1a3",
+"source": "Indeed",
 "country": "CA",
-"years": null
+"years": 1,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=8a05bff8-f803-4009-82a3-cc9b5f9639c6&ccId=19000101_000001&jobId=585776&source=IN&lang=en_CA"
 },
 {
-"title": "AI Assisted Software Engineer",
-"company": "Zone 5 Technologies",
+"title": "Systems security analyst",
+"company": "Space Ops Inc.",
+"location": "Hamilton, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914294",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Founding Software Engineering Interns",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-12",
-"link": "https://www.indeed.com/viewjob?jk=05c09c6a65566572",
+"link": "https://www.indeed.com/viewjob?jk=937d25007557f496",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://grnh.se/jiexrs5r8us"
+"years": null,
+"apply": "http://www.indeed.com/job/founding-software-engineering-interns-937d25007557f496"
+},
+{
+"title": "Business Implementation Analyst",
+"company": "ICW Group",
+"location": "Remote · United States",
+"posted": "2026-12-12",
+"link": "https://www.indeed.com/viewjob?jk=ebb7b0e2b66cc1f0",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://rr.jobsyn.org/2BCCA5F8BA2C47689A2ED843C1BD9C731554"
+},
+{
+"title": "Help Desk Representative",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-12",
+"link": "https://www.indeed.com/viewjob?jk=5351489969a2e5e9",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://b-good-group.careerplug.com/j/038bvgn"
+},
+{
+"title": "Help Desk Representative",
+"company": "Berry Global",
+"location": "Remote · United States",
+"posted": "2026-12-12",
+"link": "https://www.indeed.com/viewjob?jk=680053446369eb2b",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://berry-global.factorial.com/job_posting/help-desk-representative-338780"
+},
+{
+"title": "Service Desk Technician (Level 1)",
+"company": "NUMENTIS",
+"location": "Oakville, ON, CA (remote)",
+"posted": "2026-12-12",
+"link": "https://ca.indeed.com/viewjob?jk=f3dc9352e464a52e",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "http://ca.indeed.com/job/service-desk-technician-level-1-f3dc9352e464a52e"
+},
+{
+"title": "Electrical Engineer (PE Required) Data Center Load Management",
+"company": "MEADE ENGINEERING",
+"location": "Remote · United States",
+"posted": "2026-12-12",
+"link": "https://www.indeed.com/viewjob?jk=c42896ffce1102d5",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://grnh.se/n97hg6a49us"
+},
+{
+"title": "GTM Engineer",
+"company": "Treewalk Consulting Inc.",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-12",
+"link": "https://ca.indeed.com/viewjob?jk=380c1f391ef65ead",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://apply.workable.com/j/EC791B33C7"
 },
 {
 "title": "Field Service Engineer I",
@@ -35,81 +112,25 @@
 "french": true
 },
 {
-"title": "GTM Engineer",
-"company": "Treewalk Consulting Inc.",
-"location": "Vancouver, BC, CA",
+"title": "AI Assisted Software Engineer",
+"company": "Zone 5 Technologies",
+"location": "Remote · United States",
 "posted": "2026-12-12",
-"link": "https://ca.indeed.com/viewjob?jk=380c1f391ef65ead",
+"link": "https://www.indeed.com/viewjob?jk=05c09c6a65566572",
 "source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/jiexrs5r8us"
+},
+{
+"title": "Systems Analyst, Information Technology (3) - Full Time - Markham Stouffville Hospital",
+"company": "Oak Valley Health",
+"location": "Markham, Ontario",
+"posted": "2026-12-12",
+"link": "https://oakvalleyhealth.wd10.myworkdayjobs.com/OakValleyHealth/job/Markham-Ontario/Systems-Analyst--Information-Technology--3-----Full-Time---Markham-Stouffville-Hospital_JR104567",
+"source": "Oak Valley Health careers",
 "country": "CA",
-"years": 2,
-"apply": "https://apply.workable.com/j/EC791B33C7"
-},
-{
-"title": "Electrical Engineer (PE Required) Data Center Load Management",
-"company": "MEADE ENGINEERING",
-"location": "Remote · United States",
-"posted": "2026-12-12",
-"link": "https://www.indeed.com/viewjob?jk=c42896ffce1102d5",
-"source": "Indeed",
-"country": "US",
-"years": 4,
-"apply": "https://grnh.se/n97hg6a49us"
-},
-{
-"title": "Service Desk Technician (Level 1)",
-"company": "NUMENTIS",
-"location": "Oakville, ON, CA (remote)",
-"posted": "2026-12-12",
-"link": "https://ca.indeed.com/viewjob?jk=f3dc9352e464a52e",
-"source": "Indeed",
-"country": "CA",
-"years": 0,
-"apply": "http://ca.indeed.com/job/service-desk-technician-level-1-f3dc9352e464a52e"
-},
-{
-"title": "Help Desk Representative",
-"company": "Berry Global",
-"location": "Remote · United States",
-"posted": "2026-12-12",
-"link": "https://www.indeed.com/viewjob?jk=680053446369eb2b",
-"source": "Indeed",
-"country": "US",
-"years": 1,
-"apply": "https://berry-global.factorial.com/job_posting/help-desk-representative-338780"
-},
-{
-"title": "Help Desk Representative",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-12",
-"link": "https://www.indeed.com/viewjob?jk=5351489969a2e5e9",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://b-good-group.careerplug.com/j/038bvgn"
-},
-{
-"title": "Business Implementation Analyst",
-"company": "ICW Group",
-"location": "Remote · United States",
-"posted": "2026-12-12",
-"link": "https://www.indeed.com/viewjob?jk=ebb7b0e2b66cc1f0",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://rr.jobsyn.org/2BCCA5F8BA2C47689A2ED843C1BD9C731554"
-},
-{
-"title": "Founding Software Engineering Interns",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-12",
-"link": "https://www.indeed.com/viewjob?jk=937d25007557f496",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/founding-software-engineering-interns-937d25007557f496"
+"years": null
 },
 {
 "title": "Spécialiste de l'infrastructure réseau",
@@ -6014,6 +6035,132 @@
 "location": "Stratford, Ontario, Canada",
 "posted": "2026-12-11",
 "link": "https://www.linkedin.com/jobs/view/4501306228",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems Analyst",
+"company": "geoLOGIC Systems",
+"location": "Calgary, AB, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=ada38edf02937698",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=46a1322f-ebed-4331-a3d7-885b7bf32451&ccId=19000101_000001&jobId=956703&source=IN&lang=en_CA"
+},
+{
+"title": "Desktop Support Analyst - Tier 3",
+"company": "Western Forest Products",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=d1b706cba54d4a9e",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=03e232f7-4ad2-44ca-9e5d-fa35c31b335a&ccId=19000101_000001&jobId=524005&source=IN&lang=en_CA"
+},
+{
+"title": "Web Migration Specialist - 12-month contract",
+"company": "Heart & Stroke",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=a7c5f0bcd32cae67",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://heartandstroke.applytojob.com/apply/CFnYlW5UyJ/Web-Migration-Specialist-12month-Contract?source=INDE&~"
+},
+{
+"title": "Enablement and Reporting Summer Student",
+"company": "ARC Resources Ltd.",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4469203368",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Campus Undergraduate Summer Internship Program 2027 – International Card Services & Global Merchant Network Services – Toronto, Canada",
+"company": "American Express",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499777504",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Integration Developer, IBM ACE",
+"company": "RedCloud Consulting",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=d1c7aa5350c0fa4b",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careerportal.redcloudconsulting.com/.#/jobs/2182"
+},
+{
+"title": "Systems Analyst (Junior)",
+"company": "Joblinxsapp",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500196699",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Warranty Administrator - Northwest Lexus",
+"company": "Policaro Group",
+"location": "Brampton, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=317eb375d6eb4465",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7006117a-3a2d-42ec-84b9-7b86497b1edb&ccId=19000101_000001&jobId=553892&source=IN&lang=en_CA"
+},
+{
+"title": "Exploration engineer, mines",
+"company": "GROUPE CONSEIL UDA INC.",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50913982",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Nido (ages 1-3) Co-Directress – ECE-IT",
+"company": "Boundary Bay Montessori School",
+"location": "Delta, BC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=ed74c5ec4e6daf44",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://bbms-makeafuture.simplication.com/Applicant/jobposting/jobdetails.aspx?JOB_POSTING_ID=826ccf03-7dd9-4372-bd82-6236dc6d6b46&PAGE=1&locale=en&maf=0&sReferer=ATEINDEEDFEEDSIMP"
+},
+{
+"title": "Safe and vault technician",
+"company": "Ville de Québec",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914000",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Stagiaire en Développement Cloud/ Intern, Cloud Developer",
+"company": "Autodesk",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4489510163",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -17227,6 +17374,167 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-10",
 "link": "https://www.linkedin.com/jobs/view/4500883670",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sales Engineer",
+"company": "Contrôles Laurentide / Laurentide Controls",
+"location": "Kirkland, Quebec, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4498750739",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur Électrique Application Clients - Customer Application Engineer",
+"company": "GE Vernova",
+"location": "Saint-Tite-des-Caps, Quebec, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4489808209",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual Advisor, Software Engineering",
+"company": "Canada Mortgage and Housing Corporation (CMHC) Société canadienne d'hypothèques et de logement(SCHL)",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4476502234",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Presales Solutions Consultant (US)",
+"company": "iProov",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=91c1b3c5726bcb73",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.gohire.io/FzOa1LIW/309860"
+},
+{
+"title": "Hardware Intern - AI HW & SoC (Canada)",
+"company": "Tenstorrent",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4476187403",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "TetT - Ingénierie IA et données - Solutions liées aux opérations, secteurs et domaines - Stagiaires",
+"company": "Deloitte",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4498718767",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "T&T - Cyber - Co-op/Intern 2027 - Multiple Locations",
+"company": "Deloitte",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4501040846",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "T&T - ETP (Finance Trans, SCNO, ServiceNow, Tech Strategy) - Co-op/Intern 2027",
+"company": "Deloitte",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4501059430",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "T&T - ETP (Finance Trans, SCNO, ServiceNow, Tech Strategy) - Co-op/Intern 2027",
+"company": "Deloitte",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4501050578",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce & nCino Technical Consultant",
+"company": "Deloitte",
+"location": "Fredericton, New Brunswick, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4501047671",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Animation and Rigging Artist - Brookhaven",
+"company": "Voldex",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4500860249",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Curriculum Developer and Corporate Trainer",
+"company": "Alexander Innovation Centre",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4499821432",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Microsoft Power Platform & Fabric Developer",
+"company": "CGI",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4484757174",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Finance Analytics Specialist (Hybrid)",
+"company": "Tru Cooperative Bank",
+"location": "Langley, British Columbia, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4495315662",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Finance Data Engineer",
+"company": "SICK Sensor Intelligence",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4500836434",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur de données bilingue",
+"company": "Canada Mortgage and Housing Corporation (CMHC) Société canadienne d'hypothèques et de logement(SCHL)",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-10",
+"link": "https://www.linkedin.com/jobs/view/4474410264",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -31842,7 +32150,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50911955",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -31852,7 +32160,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50911966",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -31862,7 +32170,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908416",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -31902,7 +32210,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908464",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -31912,7 +32220,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908465",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -31922,7 +32230,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908473",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -31932,7 +32240,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908478",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -31942,7 +32250,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908488",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -31952,7 +32260,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908490",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -31962,7 +32270,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908501",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -31972,7 +32280,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908502",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -31982,7 +32290,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908508",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -31992,7 +32300,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908513",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32002,7 +32310,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908514",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32012,7 +32320,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908516",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32022,7 +32330,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908526",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32032,7 +32340,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908553",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32042,7 +32350,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908567",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32052,7 +32360,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908569",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32062,7 +32370,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908591",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32072,7 +32380,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908604",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32082,7 +32390,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908609",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32092,7 +32400,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908674",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32102,7 +32410,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908704",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32112,7 +32420,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908705",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32122,7 +32430,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908710",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32132,7 +32440,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908733",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32142,7 +32450,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908753",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32152,7 +32460,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908769",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32162,7 +32470,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908772",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32172,7 +32480,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908777",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32182,7 +32490,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908780",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32192,7 +32500,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908786",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32202,7 +32510,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908795",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32212,7 +32520,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908801",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32222,7 +32530,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908806",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32232,7 +32540,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908812",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32242,7 +32550,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908819",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32252,7 +32560,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908821",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32262,7 +32570,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908825",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32272,7 +32580,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908834",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32282,7 +32590,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908847",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32292,7 +32600,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908864",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32302,7 +32610,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908865",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32312,7 +32620,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908896",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32322,7 +32630,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908902",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32332,7 +32640,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908910",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32352,7 +32660,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908943",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32362,7 +32670,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908946",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32372,7 +32680,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908956",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32382,7 +32690,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908962",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -32530,6 +32838,56 @@
 "location": "Kirkland, Quebec, Canada",
 "posted": "2026-12-09",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908356",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Thorold, Ontario, Canada",
+"posted": "2026-12-09",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908397",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Inverness, Nova Scotia, Canada",
+"posted": "2026-12-09",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50908415",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Saint-Jérôme, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50909054",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Deux-Montagnes, Quebec, Canada",
+"posted": "2026-12-09",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50909076",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Shediac, New Brunswick, Canada",
+"posted": "2026-12-09",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50909089",
 "source": "Job Bank",
 "country": "CA",
 "years": null
