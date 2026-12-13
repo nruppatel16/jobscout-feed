@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T21:39:16+00:00",
+"updated": "2026-12-13T21:49:16+00:00",
 "jobs": [
 {
 "title": "Scrum master",
@@ -4382,6 +4382,16 @@
 "link": "https://www.linkedin.com/jobs/view/4466928842",
 "source": "LinkedIn",
 "country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer (L2)",
+"company": "Twilio",
+"location": "Remote · United States",
+"posted": "2026-12-12T10:43:56-05:00",
+"link": "https://job-boards.greenhouse.io/twilio/jobs/8476924",
+"source": "Twilio careers",
+"country": "US",
 "years": null
 },
 {
@@ -18601,16 +18611,6 @@
 "posted": "2026-12-10T17:46:27-05:00",
 "link": "https://job-boards.greenhouse.io/dataiku/jobs/6275321004",
 "source": "Dataiku careers",
-"country": "US",
-"years": null
-},
-{
-"title": "Software Engineer (L3)",
-"company": "Twilio",
-"location": "Remote · United States",
-"posted": "2026-12-10T16:45:26-05:00",
-"link": "https://job-boards.greenhouse.io/twilio/jobs/8470849",
-"source": "Twilio careers",
 "country": "US",
 "years": null
 }
