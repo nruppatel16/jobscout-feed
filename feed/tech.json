@@ -1,17 +1,6 @@
 {
-"updated": "2026-12-13T02:44:45+00:00",
+"updated": "2026-12-13T02:54:45+00:00",
 "jobs": [
-{
-"title": "Mobile Application Developer - VAZA (Consumer Platform)",
-"company": "Vaza",
-"location": "Woodbridge, ON, CA (remote)",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e"
-},
 {
 "title": "Remote Ticket Support Agent",
 "company": "",
@@ -22,6 +11,17 @@
 "country": "US",
 "years": null,
 "apply": "https://b-good-group.careerplug.com/j/038cfbn"
+},
+{
+"title": "Mobile Application Developer - VAZA (Consumer Platform)",
+"company": "Vaza",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e"
 },
 {
 "title": "Stagiaire, Solutions d'information d'affaires en ingénierie - PLM (Hiver 2027)",
@@ -127,8 +127,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914949",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"part_time": true
+"years": null
 },
 {
 "title": "Information technology (IT) analyst",
@@ -972,6 +971,77 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4498581170",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analytics & Automation Engineer",
+"company": "Aon",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501502979",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analytics & Automation Engineer",
+"company": "Aon",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501511429",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant | Data Analytics",
+"company": "Interior Health Authority",
+"location": "Kelowna, British Columbia, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501561781",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst (Capital Market and Derivatives)",
+"company": "Publicis Sapient",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4500531804",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Leader, Quality - Quality Management System",
+"company": "Bombardier",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-12",
+"link": "https://ca.indeed.com/viewjob?jk=9f3a175105aa30ba",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.bombardier.com/job/Dorval-Leader%2C-Quality-Quality-Management-System-Qu%C3%A9b-H4S-1Y9/1447301133/?feedId=383233&utm_source=Indeed"
+},
+{
+"title": "Data Analytics & Automation Engineer",
+"company": "Aon",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501519144",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste spécialisé.e en informatique - Réseautique",
+"company": "Santé Québec Centre-Ouest-de-l'Île-de-Montréal - Universitaire",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501579123",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -3953,7 +4023,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1027&BRID=1357689&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1027&BRID=1357687&sbdid=936&lang=2"
 },
 {
 "title": "Network Administrator",
@@ -4207,7 +4277,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1007&BRID=1357668&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1007&BRID=1357660&sbdid=936&lang=2"
 },
 {
 "title": "Solution Consultant",
@@ -6253,7 +6323,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 4,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619970-OTHLOC-100000771109976&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18571066-business-solutions-engineer-sme%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0af983e3-f580-11f1-a2e6-f3cec66c0cea%26rx_job%3D2619970-OTHLOC-100000771109976%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T000409Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619970-OTHLOC-100000771109976"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619970-OTHLOC-100000771109976&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18571066-business-solutions-engineer-sme%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0af983e3-f580-11f1-a2e6-f3cec66c0cea%26rx_job%3D2619970-OTHLOC-100000771109976%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T020405Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619970-OTHLOC-100000771109976"
 },
 {
 "title": "Systems Engineer SME",
@@ -13144,6 +13214,56 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-11",
 "link": "https://www.linkedin.com/jobs/view/4499196169",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Coordinator, MarTech & Data Intelligence",
+"company": "Starcom Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500513766",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Advisor, Data Analytics Enablement",
+"company": "PSP Investments | Investissements PSP",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4484750874",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Implementation Project Management",
+"company": "Marsh",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501390777",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst Data Reporting",
+"company": "Canada Life",
+"location": "London, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500520324",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Administrator",
+"company": "Brunel",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500199918",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -25217,6 +25337,27 @@
 "country": "CA",
 "years": null,
 "apply": "https://careersen-mackenzieinvestments.icims.com/jobs/6751/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Electronic Security Engineer",
+"company": "Goldbelt",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=64874ce5725db42e",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://talent.goldbelt.com/jobs/23252/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Recrute Action",
+"location": "Montréal, Quebec, Canada",
+"posted": "2026-12-10",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50894882",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "Associate General Counsel, Tech Transactions",
