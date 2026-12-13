@@ -1,73 +1,38 @@
 {
-"updated": "2026-12-13T07:56:25+00:00",
+"updated": "2026-12-13T08:06:25+00:00",
 "jobs": [
 {
-"title": "ECE /IT Teacher",
-"company": "Busy Bee Montessori children's house",
-"location": "Burnaby, BC, CA",
+"title": "Security Engineer (Remote) 2032162",
+"company": "Cisco",
+"location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=e6278fe618bdc11d",
+"link": "https://www.indeed.com/viewjob?jk=cb2e6a61f0f0c2c3",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2032162"
+},
+{
+"title": "Engine Field Service Technician",
+"company": "Cummins",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=5c889eceba18e97c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/ece-it-teacher-e6278fe618bdc11d"
+"apply": "https://cummins.jobs/FCD55616F5DC41599190E22E5CDAE1E4/job/"
 },
 {
-"title": "Onboarding Specialist (Remote, Part-Time)",
-"company": "Lifeguard LI",
-"location": "Remote · United States",
-"posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=12e942083252e172",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/onboarding-specialist-remote-part-time-12e942083252e172",
-"part_time": true
-},
-{
-"title": "T&T - AI & Data -Data Modernization & Migration (DMM) - New Grad 2027 - Montreal",
-"company": "Deloitte",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=1e334a9b30b810b0",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-T&T-AI-&-Data-Data-Modernization-&-Migration-%28DMM%29-New-Grad-2027-Montreal-QC-H3B-4T9/1458190900/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed",
-"french": true
-},
-{
-"title": "Software and Systems Developer",
-"company": "Ink & Iron",
-"location": "Remote · United States",
-"posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=fe480259dcec7f19",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/software-and-systems-developer-fe480259dcec7f19"
-},
-{
-"title": "Remote Ticket Support Agent",
+"title": "Sales Representative, Web Design (Commission Only)",
 "company": "",
-"location": "Remote · United States",
+"location": "Barrie, ON, CA",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://b-good-group.careerplug.com/j/038cfbn"
-},
-{
-"title": "Mobile Application Developer - VAZA (Consumer Platform)",
-"company": "Vaza",
-"location": "Woodbridge, ON, CA (remote)",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
+"link": "https://ca.indeed.com/viewjob?jk=b68627066d60195a",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e"
+"apply": "http://ca.indeed.com/job/sales-representative-web-design-commission-only-b68627066d60195a"
 },
 {
 "title": "Fibre & Smart Home Alarm Technician – TELUS – Quebec (Bilingual)",
@@ -82,37 +47,72 @@
 "french": true
 },
 {
-"title": "Sales Representative, Web Design (Commission Only)",
+"title": "Mobile Application Developer - VAZA (Consumer Platform)",
+"company": "Vaza",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e"
+},
+{
+"title": "Remote Ticket Support Agent",
 "company": "",
-"location": "Barrie, ON, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=b68627066d60195a",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sales-representative-web-design-commission-only-b68627066d60195a"
-},
-{
-"title": "Engine Field Service Technician",
-"company": "Cummins",
-"location": "Winnipeg, MB, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=5c889eceba18e97c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://cummins.jobs/FCD55616F5DC41599190E22E5CDAE1E4/job/"
-},
-{
-"title": "Security Engineer (Remote) 2032162",
-"company": "Cisco",
 "location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=cb2e6a61f0f0c2c3",
+"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2032162"
+"years": null,
+"apply": "https://b-good-group.careerplug.com/j/038cfbn"
+},
+{
+"title": "Software and Systems Developer",
+"company": "Ink & Iron",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=fe480259dcec7f19",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/software-and-systems-developer-fe480259dcec7f19"
+},
+{
+"title": "T&T - AI & Data -Data Modernization & Migration (DMM) - New Grad 2027 - Montreal",
+"company": "Deloitte",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=1e334a9b30b810b0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-T&T-AI-&-Data-Data-Modernization-&-Migration-%28DMM%29-New-Grad-2027-Montreal-QC-H3B-4T9/1458190900/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed",
+"french": true
+},
+{
+"title": "Onboarding Specialist (Remote, Part-Time)",
+"company": "Lifeguard LI",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=12e942083252e172",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/onboarding-specialist-remote-part-time-12e942083252e172",
+"part_time": true
+},
+{
+"title": "ECE /IT Teacher",
+"company": "Busy Bee Montessori children's house",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=e6278fe618bdc11d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/ece-it-teacher-e6278fe618bdc11d"
 },
 {
 "title": "Stagiaire, Solutions d'information d'affaires en ingénierie - PLM (Hiver 2027)",
@@ -1245,16 +1245,6 @@
 "years": null
 },
 {
-"title": "Systems Analyst, Information Technology (3) - Full Time - Markham Stouffville Hospital",
-"company": "Oak Valley Health",
-"location": "Markham, Ontario",
-"posted": "2026-12-12",
-"link": "https://oakvalleyhealth.wd10.myworkdayjobs.com/OakValleyHealth/job/Markham-Ontario/Systems-Analyst--Information-Technology--3-----Full-Time---Markham-Stouffville-Hospital_JR104567",
-"source": "Oak Valley Health careers",
-"country": "CA",
-"years": null
-},
-{
 "title": "Robotics Engineer - AI Trainer",
 "company": "DataAnnotation",
 "location": "",
@@ -1893,6 +1883,16 @@
 "posted": "2026-12-11T16:00:02+00:00",
 "link": "https://careers.opentext.com/us/en/job/OPJOPEUS54602EXTERNALENUS",
 "source": "OpenText careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems Analyst, Information Technology (3) - Full Time - Markham Stouffville Hospital",
+"company": "Oak Valley Health",
+"location": "Markham, Ontario",
+"posted": "2026-12-11",
+"link": "https://oakvalleyhealth.wd10.myworkdayjobs.com/OakValleyHealth/job/Markham-Ontario/Systems-Analyst--Information-Technology--3-----Full-Time---Markham-Stouffville-Hospital_JR104567",
+"source": "Oak Valley Health careers",
 "country": "CA",
 "years": null
 },
@@ -13878,16 +13878,6 @@
 "years": null
 },
 {
-"title": "SMB Account Executive -Tableau Specialist AE (Toronto)",
-"company": "Salesforce",
-"location": "Canada - Toronto",
-"posted": "2026-12-11",
-"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/SMB-Account-Executive--Tableau-Specialist-AE--Toronto-_JR371634",
-"source": "Salesforce careers",
-"country": "CA",
-"years": null
-},
-{
 "title": "Analyste d’affaires sénior, GRC",
 "company": "Coveo",
 "location": "Montreal, Quebec, Canada",
@@ -14907,6 +14897,16 @@
 "link": "https://jobs.ashbyhq.com/openai/2ff4d4f2-2794-487c-ae9e-2e8119229a99",
 "source": "OpenAI careers",
 "country": "US",
+"years": null
+},
+{
+"title": "SMB Account Executive -Tableau Specialist AE (Toronto)",
+"company": "Salesforce",
+"location": "Canada - Toronto",
+"posted": "2026-12-10",
+"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Canada---Toronto/SMB-Account-Executive--Tableau-Specialist-AE--Toronto-_JR371634",
+"source": "Salesforce careers",
+"country": "CA",
 "years": null
 },
 {
