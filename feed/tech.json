@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T21:19:16+00:00",
+"updated": "2026-12-13T21:29:17+00:00",
 "jobs": [
 {
 "title": "Scrum master",
@@ -4309,6 +4309,77 @@
 "location": "Mississauga, Ontario, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4492895173",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist",
+"company": "Motion Recruitment",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4493203674",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scientifique de données",
+"company": "Autorité des marchés financiers (Québec)",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4492963009",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Robotics Software Engineer",
+"company": "Fresh Consulting",
+"location": "Remote · United States",
+"posted": "2026-12-12",
+"link": "https://www.indeed.com/viewjob?jk=b3269c60335f01c8",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://freshconsulting.applytojob.com/apply/SP0rSb9Bb4/Robotics-Software-Engineer?source=INDE&~"
+},
+{
+"title": "Intermediate Product Tester",
+"company": "Calian Group",
+"location": "",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4458310174",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Quality Engineer",
+"company": "Actalent",
+"location": "Oakville, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501548202",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Spring Boot Developer with GW",
+"company": "PeoplePilot",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4500591202",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application Support & Training Specialist – HVAC/R",
+"company": "Copeland",
+"location": "Brantford, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4466928842",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -18110,6 +18181,49 @@
 "years": null
 },
 {
+"title": "CHILD SUPPORT SPECIALIST",
+"company": "State of Arizona",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=b81bd688ec1707e4",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.azstatejobs.gov/jobs/child-support-specialist-remote-options-arizona-united-states-chandler-1ca9e42d-9f4b-4aee-8a9a-b5a63865bde3"
+},
+{
+"title": "Technical Support Specialist I",
+"company": "The Catholic University of America",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=b4ef206bb42c0c30",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://staff-cua.icims.com/jobs/18651/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Microelectronics Costing Engineer",
+"company": "Aquatech International",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=61940895e88e5b20",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://www.paycomonline.net/v4/ats/web.php/portal/B45C70C713207250801DE26150470097/jobs/294503?source=Indeed"
+},
+{
+"title": "QA Automation Engineer (CIAM)",
+"company": "Apptoza Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499501816",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Applied Scientist 2",
 "company": "Microsoft",
 "location": "Vancouver, BC, CA",
@@ -18499,16 +18613,6 @@
 "source": "Twilio careers",
 "country": "US",
 "years": null
-},
-{
-"title": "Forward Deployed Engineer, Partners",
-"company": "Webflow",
-"location": "Canada (BC & ON only",
-"posted": "2026-12-10T21:32:44.543+00:00",
-"link": "https://jobs.ashbyhq.com/webflow/b9d5ffc3-6a7a-4c0e-8506-7548c7397a71",
-"source": "Webflow careers",
-"country": "CA",
-"years": 3
 }
 ]
 }
