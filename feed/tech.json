@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T00:39:52+00:00",
+"updated": "2026-12-13T00:49:53+00:00",
 "jobs": [
 {
 "title": "Junior Data Engineer w/ AI/ML/Kafka Streaming",
@@ -75,7 +75,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914949",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"part_time": true
 },
 {
 "title": "Information technology (IT) analyst",
@@ -711,16 +712,6 @@
 "apply": "https://careers.bfg.ca/jobs/758587-field-service-technician-london"
 },
 {
-"title": "Software developer",
-"company": "Maarut",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-12",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914926",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Analyste en cyberdéfense TI",
 "company": "EBC Inc.",
 "location": "Québec, Quebec, Canada",
@@ -766,6 +757,46 @@
 "location": "Manitoba, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4501545879",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Representative / Représentant(e) du Soutien Technique",
+"company": "dormakaba",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4500522619",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Specialist",
+"company": "Hewlett Packard Enterprise",
+"location": "Kanata, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501320170",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur des services à distance / Support Engineer",
+"company": "Siemens Healthineers",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4500527644",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur des services à distance / Support Engineer",
+"company": "Siemens Healthineers",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4500530538",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -12477,6 +12508,117 @@
 "location": "Halifax, Nova Scotia, Canada",
 "posted": "2026-12-11",
 "link": "https://www.linkedin.com/jobs/view/4501372206",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller·ère Dynamics 365 Business Central",
+"company": "JOVACO Solutions Inc.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500193795",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Business Analyst",
+"company": "PineQ Lab Technology",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499197659",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Oracle Fusion Cloud Supply chain planning",
+"company": "Tekshapers",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499199115",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Electronics Engineer",
+"company": "US Western Area Power Administration",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=6af241b129ca797a",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/895709300"
+},
+{
+"title": "Forward Deployed Engineer, Industry Solutions",
+"company": "MongoDB",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4468328629",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Workday Integration Developer",
+"company": "Apptoza Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499501598",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Coordinator",
+"company": "Interac Corp.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4484147708",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Service Representative",
+"company": "Sames",
+"location": "Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500165131",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Developer",
+"company": "Apptoza Inc.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499503709",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Developer",
+"company": "Spait Infotech",
+"location": "",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500530057",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Business Analyst",
+"company": "Compugen Inc",
+"location": "",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4489291983",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -24533,22 +24675,23 @@
 {
 "title": "Information technology (IT) analyst",
 "company": "Recrute Action",
-"location": "Montréal, Quebec, Canada",
-"posted": "2026-12-10",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50894882",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Information technology (IT) analyst",
-"company": "Recrute Action",
 "location": "Laval, Quebec, Canada",
 "posted": "2026-12-10",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50895001",
 "source": "Job Bank",
 "country": "CA",
 "years": null
+},
+{
+"title": "Summer Intern 2027 - Fund Financial Reporting",
+"company": "Mackenzie Investments",
+"location": "Greater Toronto Area, ON, CA",
+"posted": "2026-12-10",
+"link": "https://ca.indeed.com/viewjob?jk=6306f41d7a802ad8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careersen-mackenzieinvestments.icims.com/jobs/6751/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
 },
 {
 "title": "Associate General Counsel, Tech Transactions",
