@@ -1,28 +1,72 @@
 {
-"updated": "2026-12-13T06:15:05+00:00",
+"updated": "2026-12-13T06:25:05+00:00",
 "jobs": [
 {
-"title": "ECE /IT Teacher",
-"company": "Busy Bee Montessori children's house",
-"location": "Burnaby, BC, CA",
+"title": "Engine Field Service Technician",
+"company": "Cummins",
+"location": "Winnipeg, MB, CA",
 "posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=e6278fe618bdc11d",
+"link": "https://ca.indeed.com/viewjob?jk=5c889eceba18e97c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/ece-it-teacher-e6278fe618bdc11d"
+"apply": "https://cummins.jobs/FCD55616F5DC41599190E22E5CDAE1E4/job/"
 },
 {
-"title": "Onboarding Specialist (Remote, Part-Time)",
-"company": "Lifeguard LI",
+"title": "Sales Representative, Web Design (Commission Only)",
+"company": "",
+"location": "Barrie, ON, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=b68627066d60195a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-representative-web-design-commission-only-b68627066d60195a"
+},
+{
+"title": "Fibre & Smart Home Alarm Technician – TELUS – Quebec (Bilingual)",
+"company": "Fusion Alarms",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=92ff6a36e72502ac",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/fibre-smart-home-alarm-technician-telus-quebec-bilingual-92ff6a36e72502ac",
+"french": true
+},
+{
+"title": "Mobile Application Developer - VAZA (Consumer Platform)",
+"company": "Vaza",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e"
+},
+{
+"title": "Remote Ticket Support Agent",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=12e942083252e172",
+"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/onboarding-specialist-remote-part-time-12e942083252e172",
-"part_time": true
+"apply": "https://b-good-group.careerplug.com/j/038cfbn"
+},
+{
+"title": "Software and Systems Developer",
+"company": "Ink & Iron",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=fe480259dcec7f19",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/software-and-systems-developer-fe480259dcec7f19"
 },
 {
 "title": "T&T - AI & Data -Data Modernization & Migration (DMM) - New Grad 2027 - Montreal",
@@ -37,49 +81,27 @@
 "french": true
 },
 {
-"title": "Software and Systems Developer",
-"company": "Ink & Iron",
+"title": "Onboarding Specialist (Remote, Part-Time)",
+"company": "Lifeguard LI",
 "location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=fe480259dcec7f19",
+"link": "https://www.indeed.com/viewjob?jk=12e942083252e172",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/software-and-systems-developer-fe480259dcec7f19"
+"apply": "http://www.indeed.com/job/onboarding-specialist-remote-part-time-12e942083252e172",
+"part_time": true
 },
 {
-"title": "Remote Ticket Support Agent",
-"company": "",
-"location": "Remote · United States",
+"title": "ECE /IT Teacher",
+"company": "Busy Bee Montessori children's house",
+"location": "Burnaby, BC, CA",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://b-good-group.careerplug.com/j/038cfbn"
-},
-{
-"title": "Mobile Application Developer - VAZA (Consumer Platform)",
-"company": "Vaza",
-"location": "Woodbridge, ON, CA (remote)",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
+"link": "https://ca.indeed.com/viewjob?jk=e6278fe618bdc11d",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e"
-},
-{
-"title": "Fibre & Smart Home Alarm Technician – TELUS – Quebec (Bilingual)",
-"company": "Fusion Alarms",
-"location": "Quebec City, QC, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=92ff6a36e72502ac",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/fibre-smart-home-alarm-technician-telus-quebec-bilingual-92ff6a36e72502ac",
-"french": true
+"apply": "http://ca.indeed.com/job/ece-it-teacher-e6278fe618bdc11d"
 },
 {
 "title": "Stagiaire, Solutions d'information d'affaires en ingénierie - PLM (Hiver 2027)",
@@ -299,7 +321,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50914878",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Digital Web Developer",
@@ -1395,6 +1418,66 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4501701129",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste fonctionnel Oracle EBS",
+"company": "CGI",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4490845361",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste fonctionnel Salesforce / nCino, secteur bancaire",
+"company": "CGI",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501575952",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist Data Quality",
+"company": "International Air Transport Association (IATA)",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501565020",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Applied AI/ML Scientist",
+"company": "lululemon",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4499529562",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Data Scientist, AVP",
+"company": "State Street",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501588609",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Game Developer – Mobile Football",
+"company": "Twine",
+"location": "",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4499512638",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -6665,7 +6748,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 4,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619970-OTHLOC-100000771109976&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18571066-business-solutions-engineer-sme%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0af983e3-f580-11f1-a2e6-f3cec66c0cea%26rx_job%3D2619970-OTHLOC-100000771109976%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T040406Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619970-OTHLOC-100000771109976"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619970-OTHLOC-100000771109976&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18571066-business-solutions-engineer-sme%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0af983e3-f580-11f1-a2e6-f3cec66c0cea%26rx_job%3D2619970-OTHLOC-100000771109976%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T060402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619970-OTHLOC-100000771109976"
 },
 {
 "title": "Systems Engineer SME",
@@ -7097,7 +7180,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193354&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193354%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b1459-f5c3-11f1-a423-7733268598c7%26rx_job%3DR-0000193354%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T040415Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193354&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193354%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b1459-f5c3-11f1-a423-7733268598c7%26rx_job%3DR-0000193354%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T060407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Full Stack Developer",
@@ -7108,7 +7191,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194162&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194162%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b327d-f5c3-11f1-a9ea-7733268598c7%26rx_job%3DR-0000194162%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T040415Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194162&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194162%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b327d-f5c3-11f1-a9ea-7733268598c7%26rx_job%3DR-0000194162%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T060407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "IT Program Coordinator",
@@ -7130,7 +7213,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193337&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193337%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Da0c11922-f5a1-11f1-8e07-b789d7c07bcf%26rx_job%3DR-0000193337%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T040415Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193337&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193337%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Da0c11922-f5a1-11f1-8e07-b789d7c07bcf%26rx_job%3DR-0000193337%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T060407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "french": true
 },
 {
@@ -14117,6 +14200,78 @@
 "years": null
 },
 {
+"title": "Administrator, Community Impact & Investment",
+"company": "United Way British Columbia",
+"location": "Kamloops, BC, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=1844a11eac35bcf1",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e394d57c-e44f-4cce-9a86-72d5801535d2&ccId=19000101_000001&jobId=618503&source=IN&lang=en_CA",
+"part_time": true
+},
+{
+"title": "Machine Learning Scientist",
+"company": "Swim Recruiting",
+"location": "Greater Vancouver, British Columbia, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500507328",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "Pantheon Inc",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500524405",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur ArcGIS",
+"company": "Fujitsu",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501521138",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI-Mobile Engineering Specialist",
+"company": "Apptoza Inc.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499516152",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "salesforce quality",
+"company": "VySystems",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501510232",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Developer",
+"company": "Quantum World Technologies Inc.",
+"location": "Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501528983",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Applied Scientist 2",
 "company": "Microsoft",
 "location": "Vancouver, BC, CA",
@@ -19903,7 +20058,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619964&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18569045-technical-exploitation-integration-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D120460%26rx_id%3D85b0a227-f4fa-11f1-8128-d73024586d06%26rx_job%3D2619964%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T040406Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619964"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619964&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18569045-technical-exploitation-integration-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D120460%26rx_id%3D85b0a227-f4fa-11f1-8128-d73024586d06%26rx_job%3D2619964%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T060402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619964"
 },
 {
 "title": "Intern Technical II",
@@ -26205,6 +26360,17 @@
 "source": "Job Bank",
 "country": "CA",
 "years": null
+},
+{
+"title": "TM Implementation Business Support Specialist I/II",
+"company": "First Citizens Bank",
+"location": "Remote · United States",
+"posted": "2026-12-10",
+"link": "https://www.indeed.com/viewjob?jk=5cb1c17bf0aa0ce9",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://jobs.firstcitizens.com/jobs/41474/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
 },
 {
 "title": "Associate General Counsel, Tech Transactions",
