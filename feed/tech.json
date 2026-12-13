@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T23:19:16+00:00",
+"updated": "2026-12-13T23:29:16+00:00",
 "jobs": [
 {
 "title": "Scrum master",
@@ -39,8 +39,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918232",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"part_time": true
+"years": null
 },
 {
 "title": "Embedded software engineer",
@@ -784,6 +783,27 @@
 "country": "CA",
 "years": null,
 "apply": "https://recruiting.ultipro.ca/TRI5003TRIDO/JobBoard/dc1a2c3e-abcc-43e6-b043-c36310c08cdb/OpportunityDetail?opportunityId=ccc05eec-88f7-43f0-ab7e-9f292df9d002&postingId=423b620d-81b0-4674-9334-d7a0387b3c21"
+},
+{
+"title": "Installation Technician",
+"company": "Tridon Communications",
+"location": "Fort McMurray, AB, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=c0df8bb2f85e7117",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://recruiting.ultipro.ca/TRI5003TRIDO/JobBoard/dc1a2c3e-abcc-43e6-b043-c36310c08cdb/OpportunityDetail?opportunityId=adc1c589-31b5-4947-bbab-8c9b2e84eb4c&postingId=96992eb7-afa4-4dd9-9f60-0d26b765b03d"
+},
+{
+"title": "Artificial intelligence designer",
+"company": "Source Code",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918096",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "Salesforce Consultant, GoC focus",
@@ -4567,6 +4587,96 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4483478725",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Site Reliability Engineer",
+"company": "Amii (Alberta Machine Intelligence Institute)",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4497707626",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer II",
+"company": "Blue J",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4464659858",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician",
+"company": "Atlas Copco Group",
+"location": "Richmond Hill, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4484585377",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur(e) systèmes et infrastructure ferroviaires",
+"company": "setec",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4492996869",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Applied Research Scientist",
+"company": "Amii (Alberta Machine Intelligence Institute)",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4484484687",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Time Product Care Specialist (Mobile Klinik) | Sevenoaks Shopping Centre",
+"company": "TELUS",
+"location": "Abbotsford, British Columbia, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4492826373",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Representative (Technologist / Technician)",
+"company": "Eaton",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4427353815",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Technician (Calgary)",
+"company": "Prevost",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4411808740",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyzer Technician",
+"company": "CDN",
+"location": "Kitimat, British Columbia, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4495267865",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -18430,6 +18540,16 @@
 "country": "US",
 "years": null,
 "apply": "https://www.usajobs.gov:443/job/896411800"
+},
+{
+"title": "Fireplace Technician",
+"company": "Enercare Inc.",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501560241",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Applied Scientist 2",
