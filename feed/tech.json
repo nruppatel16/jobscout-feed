@@ -1,16 +1,16 @@
 {
-"updated": "2026-12-13T04:25:53+00:00",
+"updated": "2026-12-13T04:35:52+00:00",
 "jobs": [
 {
-"title": "Mobile Application Developer - VAZA (Consumer Platform)",
-"company": "Vaza",
-"location": "Woodbridge, ON, CA (remote)",
+"title": "Software and Systems Developer",
+"company": "Ink & Iron",
+"location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
+"link": "https://www.indeed.com/viewjob?jk=fe480259dcec7f19",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e"
+"apply": "http://www.indeed.com/job/software-and-systems-developer-fe480259dcec7f19"
 },
 {
 "title": "Remote Ticket Support Agent",
@@ -24,15 +24,15 @@
 "apply": "https://b-good-group.careerplug.com/j/038cfbn"
 },
 {
-"title": "Software and Systems Developer",
-"company": "Ink & Iron",
-"location": "Remote · United States",
+"title": "Mobile Application Developer - VAZA (Consumer Platform)",
+"company": "Vaza",
+"location": "Woodbridge, ON, CA (remote)",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=fe480259dcec7f19",
+"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/software-and-systems-developer-fe480259dcec7f19"
+"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e"
 },
 {
 "title": "Stagiaire, Solutions d'information d'affaires en ingénierie - PLM (Hiver 2027)",
@@ -63,6 +63,28 @@
 "source": "Scotiabank careers",
 "country": "CA",
 "years": 5
+},
+{
+"title": "T&T - AI & Data -Data Modernization & Migration (DMM) - New Grad 2027 - Montreal",
+"company": "Deloitte",
+"location": "Montreal, QC, CA, H3B 4T9",
+"posted": "2026-12-13T00:00:00+00:00",
+"link": "https://careers.deloitte.ca/job/Montreal%2C-QC-T&T-AI-&-Data-Data-Modernization-&-Migration-%28DMM%29-New-Grad-2027-Montreal-QC-H3B-4T9/1458190900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Deloitte careers",
+"country": "CA",
+"years": null,
+"french": true
+},
+{
+"title": "T&T- IA et Données | Modernisation et migration des données - Nouveaux diplômés de 2027 - Montreal",
+"company": "Deloitte",
+"location": "Montréal, QC, CA, H3B 4T9",
+"posted": "2026-12-13T00:00:00+00:00",
+"link": "https://careers.deloitte.ca/job/Montr%C3%A9al%2C-QC-T&T-IA-et-Donn%C3%A9es-Modernisation-et-migration-des-donn%C3%A9es-Nouveaux-dipl%C3%B4m%C3%A9s-de-2027-Montreal-QC-H3B-4T9/1458191000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Deloitte careers",
+"country": "CA",
+"years": null,
+"french": true
 },
 {
 "title": "Junior Data Engineer w/ AI/ML/Kafka Streaming",
