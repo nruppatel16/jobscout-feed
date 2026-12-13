@@ -1,474 +1,93 @@
 {
-"updated": "2026-12-13T14:19:15+00:00",
+"updated": "2026-12-13T14:29:15+00:00",
 "jobs": [
 {
-"title": "Server administrator",
+"title": "Scrum master",
 "company": "Analyst Technical Solutions",
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917840",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918069",
 "source": "Job Bank",
 "country": "CA",
 "years": null
 },
 {
-"title": "MuleSoft Developer",
-"company": "Global KTech",
-"location": "Remote · United States",
-"posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=c7b79425f3cabb1c",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/mulesoft-developer-c7b79425f3cabb1c"
-},
-{
-"title": "Informatics security consultant",
-"company": "Mercor",
+"title": "Information technology (IT) analyst",
+"company": "CB Smart Recruit",
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917912",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918145",
 "source": "Job Bank",
 "country": "CA",
 "years": 5
 },
 {
-"title": "Salesforce Administrator",
-"company": "Fortellar",
-"location": "Remote · United States",
-"posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=66f86f1b00e3ea71",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://ats.rippling.com/fortellar/jobs/8746f38f-d26b-43dd-a71b-2e1514d7caf8?jobSite=Indeed"
-},
-{
-"title": "Cloud engineer",
-"company": "Spareminds Consulting Services Inc.",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917920",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Cloud engineer",
-"company": "Source Code",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918111",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Web developer",
-"company": "Mercor",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917884",
-"source": "Job Bank",
-"country": "CA",
-"years": null,
-"part_time": true
-},
-{
-"title": "Web developer",
-"company": "Assembler AI",
-"location": "Montréal, Quebec, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918152",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Tech & Transformation - AI & Data -Data Modernization & Migration- Internship 2027 Montreal",
-"company": "Deloitte",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=5697e232aad19afe",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed",
-"french": true
-},
-{
-"title": "Applied Managed Services & Cloud Managed Services - New Grad 2027 - Multiple Locations",
-"company": "Deloitte",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=8d1a70b1c325709f",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-Applied-Managed-Services-&-Cloud-Managed-Services-New-Grad-2027-Multiple-Locations-QC-H3B-4T9/1458192000/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed"
-},
-{
-"title": "ECE /IT Teacher",
-"company": "Busy Bee Montessori children's house",
-"location": "Burnaby, BC, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=e6278fe618bdc11d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/ece-it-teacher-e6278fe618bdc11d"
-},
-{
-"title": "Onboarding Specialist (Remote, Part-Time)",
-"company": "Lifeguard LI",
-"location": "Remote · United States",
-"posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=12e942083252e172",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/onboarding-specialist-remote-part-time-12e942083252e172",
-"part_time": true
-},
-{
-"title": "T&T - AI & Data -Data Modernization & Migration (DMM) - New Grad 2027 - Montreal",
-"company": "Deloitte",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=1e334a9b30b810b0",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-T&T-AI-&-Data-Data-Modernization-&-Migration-%28DMM%29-New-Grad-2027-Montreal-QC-H3B-4T9/1458190900/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed",
-"french": true
-},
-{
-"title": "Software and Systems Developer",
-"company": "Ink & Iron",
-"location": "Remote · United States",
-"posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=fe480259dcec7f19",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/software-and-systems-developer-fe480259dcec7f19"
-},
-{
-"title": "Remote Ticket Support Agent",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://b-good-group.careerplug.com/j/038cfbn"
-},
-{
-"title": "Mobile Application Developer - VAZA (Consumer Platform)",
-"company": "Vaza",
-"location": "Woodbridge, ON, CA (remote)",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e"
-},
-{
-"title": "Fibre & Smart Home Alarm Technician – TELUS – Quebec (Bilingual)",
-"company": "Fusion Alarms",
-"location": "Quebec City, QC, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=92ff6a36e72502ac",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/fibre-smart-home-alarm-technician-telus-quebec-bilingual-92ff6a36e72502ac",
-"french": true
-},
-{
-"title": "Sales Representative, Web Design (Commission Only)",
-"company": "",
-"location": "Barrie, ON, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=b68627066d60195a",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sales-representative-web-design-commission-only-b68627066d60195a"
-},
-{
-"title": "Engine Field Service Technician",
-"company": "Cummins",
-"location": "Winnipeg, MB, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=5c889eceba18e97c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://cummins.jobs/FCD55616F5DC41599190E22E5CDAE1E4/job/"
-},
-{
-"title": "Security Engineer (Remote) 2032162",
-"company": "Cisco",
-"location": "Remote · United States",
-"posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=cb2e6a61f0f0c2c3",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2032162"
-},
-{
 "title": "Information technology (IT) analyst",
-"company": "Source Code",
+"company": "Analyst Technical Solutions",
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918100",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918101",
 "source": "Job Bank",
 "country": "CA",
-"years": 4
+"years": null
 },
 {
-"title": "Information technology (IT) analyst",
+"title": "Production engineer",
 "company": "Mercor",
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917975",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918232",
 "source": "Job Bank",
 "country": "CA",
 "years": null,
 "part_time": true
 },
 {
-"title": "Business Analyst – Operations & Business Improvement",
-"company": "Smart Driving Academy",
-"location": "Remote, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=dbf70b9d392e6833",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/business-analyst-operations-business-improvement-dbf70b9d392e6833"
-},
-{
-"title": "Software developer",
-"company": "Assembler AI",
-"location": "Montréal, Quebec, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918109",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software developer",
-"company": "HRS Talent Solutions",
-"location": "Red Deer, Alberta, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917985",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software developer",
-"company": "Mercor",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917969",
-"source": "Job Bank",
-"country": "CA",
-"years": 2
-},
-{
-"title": "Software developer",
-"company": "Source Code",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917789",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software developer",
-"company": "Tech Talent International",
-"location": "Montréal, Quebec, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917786",
-"source": "Job Bank",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Data scientist",
-"company": "Mercor",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917850",
-"source": "Job Bank",
-"country": "CA",
-"years": null,
-"part_time": true
-},
-{
-"title": "Data engineer",
-"company": "Mercor",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917873",
-"source": "Job Bank",
-"country": "CA",
-"years": 2
-},
-{
-"title": "Server administrator",
-"company": "Mercor",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918013",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "Elevate Reach",
-"location": "Vancouver, British Columbia, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917926",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "Envol",
-"location": "Surrey, British Columbia, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917824",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "HRS Talent Solutions",
-"location": "Barrie, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917782",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "HRS Talent Solutions",
-"location": "Calgary, Alberta, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917825",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "HRS Talent Solutions",
-"location": "Edmonton, Alberta, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917839",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "HRS Talent Solutions",
-"location": "Mississauga, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917869",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "HRS Talent Solutions",
-"location": "Medicine Hat, Alberta, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917876",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "HRS Talent Solutions",
-"location": "Kitchener, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917907",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "HRS Talent Solutions",
-"location": "Victoria, British Columbia, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917910",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "HRS Talent Solutions",
-"location": "Hamilton, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917998",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "HRS Talent Solutions",
-"location": "St. John's, Newfoundland and Labrador, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918000",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "HRS Talent Solutions",
-"location": "Whitby, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918058",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "HRS Talent Solutions",
-"location": "Surrey, British Columbia, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918078",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "HRS Talent Solutions",
+"title": "Embedded software engineer",
+"company": "PVLabs",
 "location": "Burlington, Ontario, Canada",
 "posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918091",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918168",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Top Talent Hiring",
+"location": "Elmira, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918223",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Medical radiation technologist (MRT)",
+"company": "Prosperity Workforce Solutions",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917944",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918030",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "HRS Talent Solutions",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918228",
 "source": "Job Bank",
 "country": "CA",
 "years": null
@@ -486,59 +105,241 @@
 {
 "title": "Customer support representative - wholesale",
 "company": "HRS Talent Solutions",
-"location": "Waterloo, Ontario, Canada",
+"location": "Burlington, Ontario, Canada",
 "posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918228",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918091",
 "source": "Job Bank",
 "country": "CA",
 "years": null
 },
 {
 "title": "Customer support representative - wholesale",
+"company": "HRS Talent Solutions",
+"location": "Surrey, British Columbia, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918078",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "HRS Talent Solutions",
+"location": "Whitby, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918058",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "HRS Talent Solutions",
+"location": "St. John's, Newfoundland and Labrador, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918000",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "HRS Talent Solutions",
+"location": "Hamilton, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917998",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "HRS Talent Solutions",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917910",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "HRS Talent Solutions",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917907",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "HRS Talent Solutions",
+"location": "Medicine Hat, Alberta, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917876",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "HRS Talent Solutions",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917869",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "HRS Talent Solutions",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917839",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "HRS Talent Solutions",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917825",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "HRS Talent Solutions",
+"location": "Barrie, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917782",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Envol",
+"location": "Surrey, British Columbia, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917824",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Elevate Reach",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917926",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Server administrator",
 "company": "Mercor",
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918030",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918013",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data engineer",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917873",
 "source": "Job Bank",
 "country": "CA",
 "years": 2
 },
 {
-"title": "Medical radiation technologist (MRT)",
-"company": "Prosperity Workforce Solutions",
-"location": "Calgary, Alberta, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917944",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Customer support representative - wholesale",
-"company": "Top Talent Hiring",
-"location": "Elmira, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918223",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Embedded software engineer",
-"company": "PVLabs",
-"location": "Burlington, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918168",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Production engineer",
+"title": "Data scientist",
 "company": "Mercor",
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918232",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917850",
+"source": "Job Bank",
+"country": "CA",
+"years": null,
+"part_time": true
+},
+{
+"title": "Software developer",
+"company": "Tech Talent International",
+"location": "Montréal, Quebec, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917786",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Software developer",
+"company": "Source Code",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917789",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917969",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Software developer",
+"company": "HRS Talent Solutions",
+"location": "Red Deer, Alberta, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917985",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "Assembler AI",
+"location": "Montréal, Quebec, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918109",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst – Operations & Business Improvement",
+"company": "Smart Driving Academy",
+"location": "Remote, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=dbf70b9d392e6833",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/business-analyst-operations-business-improvement-dbf70b9d392e6833"
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917975",
 "source": "Job Bank",
 "country": "CA",
 "years": null,
@@ -546,33 +347,222 @@
 },
 {
 "title": "Information technology (IT) analyst",
-"company": "Analyst Technical Solutions",
+"company": "Source Code",
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918101",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918100",
+"source": "Job Bank",
+"country": "CA",
+"years": 4
+},
+{
+"title": "Security Engineer (Remote) 2032162",
+"company": "Cisco",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=cb2e6a61f0f0c2c3",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2032162"
+},
+{
+"title": "Engine Field Service Technician",
+"company": "Cummins",
+"location": "Winnipeg, MB, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=5c889eceba18e97c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://cummins.jobs/FCD55616F5DC41599190E22E5CDAE1E4/job/"
+},
+{
+"title": "Sales Representative, Web Design (Commission Only)",
+"company": "",
+"location": "Barrie, ON, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=b68627066d60195a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-representative-web-design-commission-only-b68627066d60195a"
+},
+{
+"title": "Fibre & Smart Home Alarm Technician – TELUS – Quebec (Bilingual)",
+"company": "Fusion Alarms",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=92ff6a36e72502ac",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/fibre-smart-home-alarm-technician-telus-quebec-bilingual-92ff6a36e72502ac",
+"french": true
+},
+{
+"title": "Mobile Application Developer - VAZA (Consumer Platform)",
+"company": "Vaza",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e"
+},
+{
+"title": "Remote Ticket Support Agent",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://b-good-group.careerplug.com/j/038cfbn"
+},
+{
+"title": "Software and Systems Developer",
+"company": "Ink & Iron",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=fe480259dcec7f19",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/software-and-systems-developer-fe480259dcec7f19"
+},
+{
+"title": "T&T - AI & Data -Data Modernization & Migration (DMM) - New Grad 2027 - Montreal",
+"company": "Deloitte",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=1e334a9b30b810b0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-T&T-AI-&-Data-Data-Modernization-&-Migration-%28DMM%29-New-Grad-2027-Montreal-QC-H3B-4T9/1458190900/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed",
+"french": true
+},
+{
+"title": "Onboarding Specialist (Remote, Part-Time)",
+"company": "Lifeguard LI",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=12e942083252e172",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/onboarding-specialist-remote-part-time-12e942083252e172",
+"part_time": true
+},
+{
+"title": "ECE /IT Teacher",
+"company": "Busy Bee Montessori children's house",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=e6278fe618bdc11d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/ece-it-teacher-e6278fe618bdc11d"
+},
+{
+"title": "Applied Managed Services & Cloud Managed Services - New Grad 2027 - Multiple Locations",
+"company": "Deloitte",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=8d1a70b1c325709f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-Applied-Managed-Services-&-Cloud-Managed-Services-New-Grad-2027-Multiple-Locations-QC-H3B-4T9/1458192000/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed"
+},
+{
+"title": "Tech & Transformation - AI & Data -Data Modernization & Migration- Internship 2027 Montreal",
+"company": "Deloitte",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=5697e232aad19afe",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed",
+"french": true
+},
+{
+"title": "Web developer",
+"company": "Assembler AI",
+"location": "Montréal, Quebec, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918152",
 "source": "Job Bank",
 "country": "CA",
 "years": null
 },
 {
-"title": "Information technology (IT) analyst",
-"company": "CB Smart Recruit",
+"title": "Web developer",
+"company": "Mercor",
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918145",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917884",
+"source": "Job Bank",
+"country": "CA",
+"years": null,
+"part_time": true
+},
+{
+"title": "Cloud engineer",
+"company": "Source Code",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918111",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud engineer",
+"company": "Spareminds Consulting Services Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917920",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Administrator",
+"company": "Fortellar",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=66f86f1b00e3ea71",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://ats.rippling.com/fortellar/jobs/8746f38f-d26b-43dd-a71b-2e1514d7caf8?jobSite=Indeed"
+},
+{
+"title": "Informatics security consultant",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917912",
 "source": "Job Bank",
 "country": "CA",
 "years": 5
 },
 {
-"title": "Scrum master",
-"company": "Analyst Technical Solutions",
-"location": "Toronto, Ontario, Canada",
+"title": "MuleSoft Developer",
+"company": "Global KTech",
+"location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918069",
-"source": "Job Bank",
-"country": "CA",
-"years": null
+"link": "https://www.indeed.com/viewjob?jk=c7b79425f3cabb1c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/mulesoft-developer-c7b79425f3cabb1c"
 },
 {
 "title": "Salesforce Consultant, GoC focus",
@@ -2602,6 +2592,127 @@
 "location": "Mississauga, Ontario, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4493218608",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Robotics Applications Engineer",
+"company": "ABB",
+"location": "Remote · United States",
+"posted": "2026-12-12",
+"link": "https://www.indeed.com/viewjob?jk=c7682afc71bada23",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/USA-OR-Clackamas/Computer-Applications-Engineer_JR00043436"
+},
+{
+"title": "Software Engineer - Magnet One (front-end, back-end, or full-stack opportunities)",
+"company": "Magnet Forensics",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4446358739",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer - AutoSync",
+"company": "AutoTrader.ca",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4430864705",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, IT Vendor Management – New Grad Opportunity",
+"company": "McKesson",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4476340103",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste fonctionnel(le) Workday – Finances",
+"company": "Fonds de solidarité FTQ",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4485260529",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Customer Support I – Service Desk",
+"company": "Alberta Health Services",
+"location": "",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4500555698",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician",
+"company": "Eaton",
+"location": "Fort McMurray, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4483438293",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician I - Grand Prairie, AB",
+"company": "NCR Voyix",
+"location": "Fairview, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4466201471",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician I - Brandon, MB",
+"company": "NCR Voyix",
+"location": "Manitoba, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4466219180",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Material Handling Field Technician",
+"company": "Wajax",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4468313160",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician",
+"company": "Toromont Cat",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4485379814",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien(ne) de service en chantier (sous terre)/Field Service Technician (Underground)",
+"company": "Sandvik",
+"location": "Val-d’Or, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4491946540",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -5539,7 +5650,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=investorsgP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=14414&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=35qsDCGiXKEkeCdioxFDwgo3L7KHkttxvEVD9XHugn4%3d"
+"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=investorsgP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=14414&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=c%2b45Y9967XGhNWNKK%2fqpeUAcWfTxsAvZvte8MJw5qz0%3d"
 },
 {
 "title": "Web Designer",
@@ -5561,7 +5672,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0993&BRID=1357651&sbdid=936"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0993&BRID=1357650&sbdid=936"
 },
 {
 "title": "Analyste fonctionnel Salesforce / nCino, secteur bancaire",
@@ -5572,7 +5683,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1006&BRID=1357790&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1006&BRID=1357802&sbdid=936&lang=2"
 },
 {
 "title": "Technicien(ne) en support informatique",
@@ -5583,7 +5694,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1027&BRID=1357689&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1027&BRID=1357687&sbdid=936&lang=2"
 },
 {
 "title": "Network Administrator",
@@ -5627,7 +5738,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1005&BRID=1357786&sbdid=936&lang=2",
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1005&BRID=1357776&sbdid=936&lang=2",
 "french": true
 },
 {
@@ -5760,7 +5871,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1037&BRID=1357729&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1037&BRID=1357720&sbdid=936&lang=2"
 },
 {
 "title": "Privacy and Compliance Coordinator",
@@ -5837,7 +5948,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1007&BRID=1357668&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1007&BRID=1357660&sbdid=936&lang=2"
 },
 {
 "title": "Solution Consultant",
@@ -7883,7 +7994,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 4,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619970-OTHLOC-100000771109976&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18571066-business-solutions-engineer-sme%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0af983e3-f580-11f1-a2e6-f3cec66c0cea%26rx_job%3D2619970-OTHLOC-100000771109976%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T120405Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619970-OTHLOC-100000771109976"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619970-OTHLOC-100000771109976&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18571066-business-solutions-engineer-sme%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0af983e3-f580-11f1-a2e6-f3cec66c0cea%26rx_job%3D2619970-OTHLOC-100000771109976%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T140402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619970-OTHLOC-100000771109976"
 },
 {
 "title": "Systems Engineer SME",
@@ -8315,7 +8426,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193354&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193354%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b1459-f5c3-11f1-a423-7733268598c7%26rx_job%3DR-0000193354%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T120431Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193354&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193354%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b1459-f5c3-11f1-a423-7733268598c7%26rx_job%3DR-0000193354%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T140406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Full Stack Developer",
@@ -8326,7 +8437,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194162&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194162%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b327d-f5c3-11f1-a9ea-7733268598c7%26rx_job%3DR-0000194162%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T120431Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194162&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194162%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D239b327d-f5c3-11f1-a9ea-7733268598c7%26rx_job%3DR-0000194162%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T140406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "IT Program Coordinator",
@@ -8348,7 +8459,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193337&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193337%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Da0c11922-f5a1-11f1-8e07-b789d7c07bcf%26rx_job%3DR-0000193337%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T120431Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000193337&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000193337%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Da0c11922-f5a1-11f1-8e07-b789d7c07bcf%26rx_job%3DR-0000193337%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T140406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "french": true
 },
 {
@@ -27941,16 +28052,6 @@
 "source": "Snowflake careers",
 "country": "US",
 "years": 3
-},
-{
-"title": "Développeur(se) logiciel sénior",
-"company": "Lightspeed",
-"location": "Montreal; Canada",
-"posted": "2026-12-10T14:24:41.678+00:00",
-"link": "https://jobs.ashbyhq.com/lightspeedhq/2dcf0f02-249a-4314-9be6-8bea5477fd50",
-"source": "Lightspeed careers",
-"country": "CA",
-"years": null
 }
 ]
 }
