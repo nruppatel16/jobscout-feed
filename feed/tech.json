@@ -1,96 +1,68 @@
 {
-"updated": "2026-12-13T11:16:20+00:00",
+"updated": "2026-12-13T11:26:20+00:00",
 "jobs": [
 {
-"title": "Tech & Transformation - AI & Data -Data Modernization & Migration- Internship 2027 Montreal",
-"company": "Deloitte",
-"location": "Montréal, QC, CA",
+"title": "Server administrator",
+"company": "Analyst Technical Solutions",
+"location": "Toronto, Ontario, Canada",
 "posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=5697e232aad19afe",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917840",
+"source": "Job Bank",
 "country": "CA",
-"years": null,
-"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed",
-"french": true
+"years": null
 },
 {
-"title": "Applied Managed Services & Cloud Managed Services - New Grad 2027 - Multiple Locations",
-"company": "Deloitte",
-"location": "Montréal, QC, CA",
+"title": "Information technology (IT) analyst",
+"company": "Mercor",
+"location": "Toronto, Ontario, Canada",
 "posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=8d1a70b1c325709f",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917975",
+"source": "Job Bank",
 "country": "CA",
-"years": null,
-"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-Applied-Managed-Services-&-Cloud-Managed-Services-New-Grad-2027-Multiple-Locations-QC-H3B-4T9/1458192000/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed"
+"years": null
 },
 {
-"title": "ECE /IT Teacher",
-"company": "Busy Bee Montessori children's house",
-"location": "Burnaby, BC, CA",
+"title": "Information technology (IT) analyst",
+"company": "Source Code",
+"location": "Toronto, Ontario, Canada",
 "posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=e6278fe618bdc11d",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918100",
+"source": "Job Bank",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/ece-it-teacher-e6278fe618bdc11d"
+"years": null
 },
 {
-"title": "Onboarding Specialist (Remote, Part-Time)",
-"company": "Lifeguard LI",
+"title": "Security Engineer (Remote) 2032162",
+"company": "Cisco",
 "location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=12e942083252e172",
+"link": "https://www.indeed.com/viewjob?jk=cb2e6a61f0f0c2c3",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/onboarding-specialist-remote-part-time-12e942083252e172",
-"part_time": true
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2032162"
 },
 {
-"title": "T&T - AI & Data -Data Modernization & Migration (DMM) - New Grad 2027 - Montreal",
-"company": "Deloitte",
-"location": "Montréal, QC, CA",
+"title": "Engine Field Service Technician",
+"company": "Cummins",
+"location": "Winnipeg, MB, CA",
 "posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=1e334a9b30b810b0",
+"link": "https://ca.indeed.com/viewjob?jk=5c889eceba18e97c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-T&T-AI-&-Data-Data-Modernization-&-Migration-%28DMM%29-New-Grad-2027-Montreal-QC-H3B-4T9/1458190900/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed",
-"french": true
+"apply": "https://cummins.jobs/FCD55616F5DC41599190E22E5CDAE1E4/job/"
 },
 {
-"title": "Software and Systems Developer",
-"company": "Ink & Iron",
-"location": "Remote · United States",
-"posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=fe480259dcec7f19",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/software-and-systems-developer-fe480259dcec7f19"
-},
-{
-"title": "Remote Ticket Support Agent",
+"title": "Sales Representative, Web Design (Commission Only)",
 "company": "",
-"location": "Remote · United States",
+"location": "Barrie, ON, CA",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://b-good-group.careerplug.com/j/038cfbn"
-},
-{
-"title": "Mobile Application Developer - VAZA (Consumer Platform)",
-"company": "Vaza",
-"location": "Woodbridge, ON, CA (remote)",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
+"link": "https://ca.indeed.com/viewjob?jk=b68627066d60195a",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e"
+"apply": "http://ca.indeed.com/job/sales-representative-web-design-commission-only-b68627066d60195a"
 },
 {
 "title": "Fibre & Smart Home Alarm Technician – TELUS – Quebec (Bilingual)",
@@ -105,37 +77,95 @@
 "french": true
 },
 {
-"title": "Sales Representative, Web Design (Commission Only)",
+"title": "Mobile Application Developer - VAZA (Consumer Platform)",
+"company": "Vaza",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=916baae145c5979e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/mobile-application-developer-vaza-consumer-platform-916baae145c5979e"
+},
+{
+"title": "Remote Ticket Support Agent",
 "company": "",
-"location": "Barrie, ON, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=b68627066d60195a",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sales-representative-web-design-commission-only-b68627066d60195a"
-},
-{
-"title": "Engine Field Service Technician",
-"company": "Cummins",
-"location": "Winnipeg, MB, CA",
-"posted": "2026-12-13",
-"link": "https://ca.indeed.com/viewjob?jk=5c889eceba18e97c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://cummins.jobs/FCD55616F5DC41599190E22E5CDAE1E4/job/"
-},
-{
-"title": "Security Engineer (Remote) 2032162",
-"company": "Cisco",
 "location": "Remote · United States",
 "posted": "2026-12-13",
-"link": "https://www.indeed.com/viewjob?jk=cb2e6a61f0f0c2c3",
+"link": "https://www.indeed.com/viewjob?jk=5758a02540045d17",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2032162"
+"years": null,
+"apply": "https://b-good-group.careerplug.com/j/038cfbn"
+},
+{
+"title": "Software and Systems Developer",
+"company": "Ink & Iron",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=fe480259dcec7f19",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/software-and-systems-developer-fe480259dcec7f19"
+},
+{
+"title": "T&T - AI & Data -Data Modernization & Migration (DMM) - New Grad 2027 - Montreal",
+"company": "Deloitte",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=1e334a9b30b810b0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-T&T-AI-&-Data-Data-Modernization-&-Migration-%28DMM%29-New-Grad-2027-Montreal-QC-H3B-4T9/1458190900/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed",
+"french": true
+},
+{
+"title": "Onboarding Specialist (Remote, Part-Time)",
+"company": "Lifeguard LI",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=12e942083252e172",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/onboarding-specialist-remote-part-time-12e942083252e172",
+"part_time": true
+},
+{
+"title": "ECE /IT Teacher",
+"company": "Busy Bee Montessori children's house",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=e6278fe618bdc11d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/ece-it-teacher-e6278fe618bdc11d"
+},
+{
+"title": "Applied Managed Services & Cloud Managed Services - New Grad 2027 - Multiple Locations",
+"company": "Deloitte",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=8d1a70b1c325709f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-Applied-Managed-Services-&-Cloud-Managed-Services-New-Grad-2027-Multiple-Locations-QC-H3B-4T9/1458192000/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed"
+},
+{
+"title": "Tech & Transformation - AI & Data -Data Modernization & Migration- Internship 2027 Montreal",
+"company": "Deloitte",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=5697e232aad19afe",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.deloitte.ca/job/Montreal%2C-QC-Tech-&-Transformation-AI-&-Data-Data-Modernization-&-Migration-Internship-2027-Montreal-QC-H3B-4T9/1458191300/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed",
+"french": true
 },
 {
 "title": "Salesforce Consultant, GoC focus",
@@ -1774,6 +1804,87 @@
 "location": "Vaughan, Ontario, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4493267034",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Machine Learning Engineer II (ROA + LTV ML)",
+"company": "Affirm",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4479679840",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Machine Learning Engineer II (ROA + LTV ML)",
+"company": "Affirm",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4479692377",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Forward Deployed Engineer",
+"company": "Nexaminds",
+"location": "",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501585501",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer - Games",
+"company": "Affinity",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4383213410",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Remote Real Estate Agent - AI Lease Platform",
+"company": "Padspin",
+"location": "Remote · United States",
+"posted": "2026-12-12",
+"link": "https://www.indeed.com/viewjob?jk=29fc0c5df6318658",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/remote-real-estate-agent-ai-lease-platform-29fc0c5df6318658"
+},
+{
+"title": "Intern: Customer Analytics & Digital Demand Generation",
+"company": "Medtronic",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4497238379",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Automation Engineer (Askuity division)",
+"company": "The Home Depot Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4466888569",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Verification Engineer",
+"company": "Generac",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4466687179",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -14829,6 +14940,46 @@
 "location": "",
 "posted": "2026-12-11",
 "link": "https://www.linkedin.com/jobs/view/4500514221",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Artificial Intelligence Researcher Engineer",
+"company": "Hire DigITalent Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500160803",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern-Stage Liability Data Management - Gestion des données sur la responsabilité civile",
+"company": "CN",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500519365",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IVR Automation Tester - Bilingual",
+"company": "Apptoza Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499195959",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Mogo Product Specialist",
+"company": "Orion Digital",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4501543203",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
