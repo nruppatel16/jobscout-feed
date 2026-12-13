@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-13T08:06:25+00:00",
+ "updated": "2026-12-13T08:16:26+00:00",
  "mode": "quick",
  "last_full": "2026-12-13T07:56:25+00:00",
  "searches_run": {
   "Tech company boards": 129,
-  "Employer career sites": 54,
-  "Employer boards": 77
+  "Employer boards": 77,
+  "Employer career sites": 54
  },
  "found_this_run": {
   "Tech company boards": 57,
-  "Employer career sites": 126,
-  "Employer boards": 73
+  "Employer boards": 71,
+  "Employer career sites": 115
  },
- "in_feed": 2534,
+ "in_feed": 2535,
  "us_remote_in_feed": 474,
  "quebec_in_feed": 489,
- "french_in_feed": 66,
+ "french_in_feed": 67,
  "part_time_in_feed": 65,
- "with_years": 662,
+ "with_years": 663,
  "jobbank_postings_opened": 0,
  "alerts_sent": 0,
  "zero_streak": {
@@ -28,5 +28,5 @@
   "Employer boards": 0,
   "Tech company boards": 0
  },
- "seconds": 22
+ "seconds": 20
 }
