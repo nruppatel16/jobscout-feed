@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T22:49:16+00:00",
+"updated": "2026-12-13T22:59:16+00:00",
 "jobs": [
 {
 "title": "Scrum master",
@@ -654,7 +654,7 @@
 "apply": "https://jobs.ea.com/en_US/careers/JobDetail/Specialist-CRM-Strategy-Battlefield/216854"
 },
 {
-"title": "Legacy Mainframe and Data Specialist: Unisys OS 2200, IBM and other platforms (Contract, Remote)",
+"title": "Data Specialist - COBOL, Mainframe, Unisys",
 "company": "Tropikia Group",
 "location": "Remote · United States",
 "posted": "2026-12-13",
@@ -662,7 +662,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/legacy-mainframe-and-data-specialist-unisys-os-2200-ibm-and-other-platforms-contract-remote-f14b3f5fe27c4b22"
+"apply": "http://www.indeed.com/job/data-specialist-cobol-mainframe-unisys-f14b3f5fe27c4b22"
 },
 {
 "title": "Data Analyst – Metadata, Data Dictionary and Lineage (Legacy Modernization, Remote Contract)",
@@ -750,6 +750,40 @@
 "country": "US",
 "years": null,
 "apply": "http://www.indeed.com/job/ai-workflow-automation-intern-f29c283f98616ab3"
+},
+{
+"title": "Installation Technician",
+"company": "Tridon Communications",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=dde52c6c182e6575",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://recruiting.ultipro.ca/TRI5003TRIDO/JobBoard/dc1a2c3e-abcc-43e6-b043-c36310c08cdb/OpportunityDetail?opportunityId=fc0b6fd4-dfd9-44c9-a10f-f1149146fe87&postingId=f6f2e849-b6e8-44f3-80c2-5bcf2944aaa7"
+},
+{
+"title": "Technologist, Manufacturing Engineering",
+"company": "Bombardier",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=a1cd0a9f8bf3291a",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.bombardier.com/job/Dorval-Technologist%2C-Manufacturing-Engineering-Qu%C3%A9b-H4S-1Y9/1415936633/?feedId=383233&utm_source=Indeed",
+"french": true
+},
+{
+"title": "Installation Technician",
+"company": "Tridon Communications",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=eda651ab8396ace3",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://recruiting.ultipro.ca/TRI5003TRIDO/JobBoard/dc1a2c3e-abcc-43e6-b043-c36310c08cdb/OpportunityDetail?opportunityId=ccc05eec-88f7-43f0-ab7e-9f292df9d002&postingId=423b620d-81b0-4674-9334-d7a0387b3c21"
 },
 {
 "title": "Salesforce Consultant, GoC focus",
@@ -4493,6 +4527,46 @@
 "location": "",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4410301295",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer 3, Agentic Integrations",
+"company": "MongoDB",
+"location": "Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4493239699",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Appian Platform Engineer L3",
+"company": "PeoplePilot",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4500584639",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur, OpenText",
+"company": "Dollarama",
+"location": "Mont-Royal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4484571894",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Governance Engineer",
+"company": "Moneris",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4483478725",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -10385,7 +10459,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/pGLvnni7NmtOa0ndA6pO6oBc7lb-Ag2XELzvw6G8_JA#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/YF4fXI974hrehRGYfmKxV1R-eMGyItd7nPNevQtDoL8#.job_boards.Indeed"
 },
 {
 "title": "Peoplesoft Techo-functional consultant",
@@ -10396,7 +10470,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/6VeMGBrPYlF3_oVQai4C5fo4jq2rDjQNf604l8nMBpU#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/N7TbEyGEfS2oDlHJ_4e64yroS413w2fZDK__Hmb74cc#.job_boards.Indeed"
 },
 {
 "title": "Help Desk Support Specialist Tier 1 After Hours Remote - NM, TX, OK, or LA Only",
@@ -18347,6 +18421,17 @@
 "years": null
 },
 {
+"title": "IT Specialist (APPSW/INFOSEC) - Direct Hire Authority",
+"company": "US Department of State Headquarters",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=20105f1b71bcc3e8",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.usajobs.gov:443/job/896411800"
+},
+{
 "title": "Applied Scientist 2",
 "company": "Microsoft",
 "location": "Vancouver, BC, CA",
@@ -18685,36 +18770,6 @@
 "link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Consultant%2C-SAP-Test-Automation-Operate-ON-M5H-0A9/1458100600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "source": "Deloitte careers",
 "country": "CA",
-"years": null
-},
-{
-"title": "Network Engineer",
-"company": "Coinbase",
-"location": "Remote · United States",
-"posted": "2026-12-10T18:05:32-05:00",
-"link": "https://www.coinbase.com/careers/positions/8474238?gh_jid=8474238",
-"source": "Coinbase careers",
-"country": "US",
-"years": null
-},
-{
-"title": "Sales Engineer (East)",
-"company": "Dataiku",
-"location": "Remote · United States",
-"posted": "2026-12-10T17:59:26-05:00",
-"link": "https://job-boards.greenhouse.io/dataiku/jobs/6275323004",
-"source": "Dataiku careers",
-"country": "US",
-"years": null
-},
-{
-"title": "Software Engineer II, SDK (Language Runtime)",
-"company": "Temporal",
-"location": "Remote · United States",
-"posted": "2026-12-10T22:59:24.956+00:00",
-"link": "https://jobs.ashbyhq.com/temporal/91660191-6142-4910-82f0-3ec16dc40519",
-"source": "Temporal careers",
-"country": "US",
 "years": null
 }
 ]
