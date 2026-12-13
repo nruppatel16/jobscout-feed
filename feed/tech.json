@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T19:20:20+00:00",
+"updated": "2026-12-13T19:30:20+00:00",
 "jobs": [
 {
 "title": "Scrum master",
@@ -674,6 +674,39 @@
 "country": "US",
 "years": 2,
 "apply": "http://www.indeed.com/job/data-analyst-metadata-data-dictionary-and-lineage-legacy-modernization-remote-contract-afb994cd20ce5951"
+},
+{
+"title": "Company Ambassador | Security & Communication Systems Sales",
+"company": "VDC Vandelta Communication Systems Limited",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=57006d94d9d9afb9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/company-ambassador-security-communication-systems-sales-57006d94d9d9afb9"
+},
+{
+"title": "Elixir Full Stack Dev",
+"company": "Patient Reach 360",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=d7a86ef689895d16",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/elixir-full-stack-dev-d7a86ef689895d16"
+},
+{
+"title": "Customer Specialist (MRO Support)",
+"company": "First Advantage",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=4bfbaacf5fde5c0a",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://firstadvantage.wd5.myworkdayjobs.com/FirstAdvantage/job/US_Remote/Customer-Specialist--MRO-Support-_R10717"
 },
 {
 "title": "Salesforce Consultant, GoC focus",
@@ -3825,6 +3858,156 @@
 "location": "L’Orignal, Ontario, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4474846323",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "HPC Engineer",
+"company": "AstraZeneca",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4500585391",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Intelligence Analyst – Finance, Corporate Solutions",
+"company": "BBA Consultants",
+"location": "Mont-St-Hilaire, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4477618211",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Platform & Enablement",
+"company": "McAfee",
+"location": "Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4439894963",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analytics & Reporting Intelligence Specialist",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4491537965",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist, Housing Analytics",
+"company": "Region of Peel",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4499566100",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Developer - Data, AI, Platform & Support",
+"company": "BMO",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4493224074",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Litigation Support Specialist",
+"company": "Gowling WLG",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4489837415",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Software Engineer",
+"company": "BMO",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4493218586",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer",
+"company": "Thales",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4485258686",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Gestionnaire, Ingénierie de la fiabilité des sites (SRE)",
+"company": "Lightspeed Commerce",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4467769762",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Support Specialist",
+"company": "Fidelity Canada",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4491946675",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist, Integrated Management System",
+"company": "WSP in Canada",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4438022372",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Configuration Management Specialist",
+"company": "Raytheon",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4392075121",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Full-Stack Software Developer - Remote/Hybrid (Canada)",
+"company": "Infotech",
+"location": "London, Ontario, Canada (remote)",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4493227593",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information Systems & Technical Support",
+"company": "Patterson Companies, Inc.",
+"location": "Cambridge, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4485339213",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -17510,6 +17693,37 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-12-11",
 "link": "https://www.linkedin.com/jobs/view/4501545107",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Procurement Analyst",
+"company": "Infoorigin Inc",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=2cfa3cf6eb78092d",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=579454&source=IN&lang=en_US"
+},
+{
+"title": "DevOps Engineer",
+"company": "Insight Global",
+"location": "St. Jacobs, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4500194777",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems & Distributed Filesystems Software Engineer",
+"company": "ITMC Systems, Inc",
+"location": "",
+"posted": "2026-12-11",
+"link": "https://www.linkedin.com/jobs/view/4499512211",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
