@@ -1,17 +1,6 @@
 {
-"updated": "2026-12-14T03:17:28+00:00",
+"updated": "2026-12-14T03:27:28+00:00",
 "jobs": [
-{
-"title": "Network & Security Administrator",
-"company": "Procase Consulting Inc",
-"location": "Woodbridge, ON, CA (remote)",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148"
-},
 {
 "title": "Computer Science & AI Research Mentor",
 "company": "",
@@ -23,6 +12,17 @@
 "years": null,
 "apply": "http://ca.indeed.com/job/computer-science-ai-research-mentor-a597b00fcc410083",
 "part_time": true
+},
+{
+"title": "Network & Security Administrator",
+"company": "Procase Consulting Inc",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148"
 },
 {
 "title": "Client Solutions Advisor - Millwoods Town Centre, Alberta",
@@ -19203,16 +19203,6 @@
 "country": "CA",
 "years": 2,
 "french": true
-},
-{
-"title": "Marketing Technology Systems",
-"company": "Hex",
-"location": "Remote · United States",
-"posted": "2026-12-11T03:25:14.919+00:00",
-"link": "https://jobs.ashbyhq.com/hex/874e9a93-d84f-41ed-8cc6-87ce0e3bb612",
-"source": "Hex careers",
-"country": "US",
-"years": 4
 }
 ]
 }
