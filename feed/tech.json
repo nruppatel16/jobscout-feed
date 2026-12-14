@@ -1,228 +1,38 @@
 {
-"updated": "2026-12-14T07:56:57+00:00",
+"updated": "2026-12-14T08:06:56+00:00",
 "jobs": [
 {
-"title": "Apprentice, System Controller (PWU)",
-"company": "Alectra Utilities",
-"location": "Vaughan, ON, CA",
+"title": "Data Scientist",
+"company": "Node App",
+"location": "Markham, ON, CA (remote)",
 "posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=4755831b09ae1f4b",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://jobs.dayforcehcm.com/en-US/alectra/CANDIDATEPORTAL/jobs/6231"
-},
-{
-"title": "Salesforce Admin",
-"company": "FedEx Freight",
-"location": "Remote · United States",
-"posted": "2026-12-14",
-"link": "https://www.indeed.com/viewjob?jk=6388736b315d6269",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://careers.fedexfreight.com/jobs/RC6961?lang=en-us"
-},
-{
-"title": "User Experience Designer",
-"company": "",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=d27377bb422514c1",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://forxpair.com/careers#"
-},
-{
-"title": "Software Developer",
-"company": "",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=69782f9993c21726",
+"link": "https://ca.indeed.com/viewjob?jk=6a735e24f1b7a431",
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "https://forxpair.com/careers#"
+"apply": "https://node-app.com/jobs#"
 },
 {
-"title": "ÉTUDIANT - Une ou un technicien(ne) en informatique",
-"company": "Sûreté du Québec",
+"title": "Développeur I",
+"company": "Hydro Québec",
 "location": "Montréal, QC, CA",
 "posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=fb0d360dfb94bdea",
+"link": "https://ca.indeed.com/viewjob?jk=abfc1d151c2d93f5",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://emplois.carrieres.gouv.qc.ca/plateforme-emploi/poste/28417"
+"apply": "https://emploi.hydroquebec.com/job/D%C3%A9veloppeur-I/190451-fr_FR"
 },
 {
-"title": "System Controller (PWU)",
-"company": "Alectra Utilities",
-"location": "Vaughan, ON, CA",
+"title": "Administrator, Pension",
+"company": "City of Brampton",
+"location": "Brampton, ON, CA",
 "posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=c1a71a64914093e0",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://jobs.dayforcehcm.com/en-US/alectra/CANDIDATEPORTAL/jobs/6235"
-},
-{
-"title": "Data Engineer",
-"company": "Blueprint Technologies",
-"location": "Remote · United States",
-"posted": "2026-12-14",
-"link": "https://www.indeed.com/viewjob?jk=d44844d87caf1082",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://grnh.se/sxew65k41us"
-},
-{
-"title": "Apprentice, System Controller (PWU)",
-"company": "Alectra Utilities",
-"location": "Hamilton, ON, CA",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=0d34c16470e00944",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://jobs.dayforcehcm.com/en-US/alectra/CANDIDATEPORTAL/jobs/6231"
-},
-{
-"title": "IT Administrator",
-"company": "",
-"location": "Surrey, BC, CA (remote)",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=b7caae52ccd44ede",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/it-administrator-b7caae52ccd44ede"
-},
-{
-"title": "System Controller (PWU) / Alectra Utilities",
-"company": "The MEARIE Group",
-"location": "Hamilton, ON, CA",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=df8e93975d5180c8",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://mearie.talentnest.com/en/posting/247316/location/295947?source=indeed"
-},
-{
-"title": "Apprentice, System Controller (PWU) / Alectra Utilities",
-"company": "The MEARIE Group",
-"location": "Hamilton, ON, CA",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=fc61e93f997346c9",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://mearie.talentnest.com/en/posting/247314/location/295945?source=indeed"
-},
-{
-"title": "Databricks Data Engineer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-14",
-"link": "https://www.indeed.com/viewjob?jk=f2eb886cdd0e0e6d",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/databricks-data-engineer-f2eb886cdd0e0e6d"
-},
-{
-"title": "B2B Sales Development Representative – Web Solutions",
-"company": "tB3",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=93af7853ed82599f",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/b2b-sales-development-representative-web-solutions-93af7853ed82599f"
-},
-{
-"title": "Network & Security Administrator",
-"company": "Procase Consulting Inc",
-"location": "Woodbridge, ON, CA (remote)",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148"
-},
-{
-"title": "Computer Science & AI Research Mentor",
-"company": "",
-"location": "Greater Vancouver A, BC, CA",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=a597b00fcc410083",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/computer-science-ai-research-mentor-a597b00fcc410083",
-"part_time": true
-},
-{
-"title": "Systems Testing Technician",
-"company": "Clubhouse Indoor Golf Canada Inc.",
-"location": "North York, ON, CA (remote)",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=983498698fbb79a4",
+"link": "https://ca.indeed.com/viewjob?jk=0cfade5fbfaf70e8",
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "http://ca.indeed.com/job/systems-testing-technician-983498698fbb79a4"
-},
-{
-"title": "Lash Technician",
-"company": "",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=5fd9d96c9e6820b0",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/lash-technician-5fd9d96c9e6820b0",
-"part_time": true
-},
-{
-"title": "Technical Support Representative",
-"company": "DCS Technologies Inc.",
-"location": "Surrey, BC, CA (remote)",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=a271351f58ab2e3c",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/technical-support-representative-a271351f58ab2e3c"
-},
-{
-"title": "Radio Systems Specialist",
-"company": "Ministry of the Solicitor General",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=84890ba37fa5b0fb",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://www.gojobs.gov.on.ca/Preview.aspx?Language=English&JobID=245286",
-"french": true
-},
-{
-"title": "Apprentice, System Controller (PWU) / Alectra Utilities",
-"company": "The MEARIE Group",
-"location": "Vaughan, ON, CA",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=567e179b5e387261",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://mearie.talentnest.com/en/posting/247314/location/295945?source=indeed"
+"apply": "https://careers.brampton.ca/job/Administrator%2C-Pension/687-en_US"
 },
 {
 "title": "Founding Cybersecurity & Cryptography Research Scientist",
@@ -237,15 +47,247 @@
 "part_time": true
 },
 {
-"title": "Administrator, Pension",
-"company": "City of Brampton",
-"location": "Brampton, ON, CA",
+"title": "Apprentice, System Controller (PWU) / Alectra Utilities",
+"company": "The MEARIE Group",
+"location": "Vaughan, ON, CA",
 "posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=0cfade5fbfaf70e8",
+"link": "https://ca.indeed.com/viewjob?jk=567e179b5e387261",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://mearie.talentnest.com/en/posting/247314/location/295945?source=indeed"
+},
+{
+"title": "Radio Systems Specialist",
+"company": "Ministry of the Solicitor General",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=84890ba37fa5b0fb",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.gojobs.gov.on.ca/Preview.aspx?Language=English&JobID=245286",
+"french": true
+},
+{
+"title": "Technical Support Representative",
+"company": "DCS Technologies Inc.",
+"location": "Surrey, BC, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=a271351f58ab2e3c",
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://careers.brampton.ca/job/Administrator%2C-Pension/687-en_US"
+"apply": "http://ca.indeed.com/job/technical-support-representative-a271351f58ab2e3c"
+},
+{
+"title": "Lash Technician",
+"company": "",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=5fd9d96c9e6820b0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/lash-technician-5fd9d96c9e6820b0",
+"part_time": true
+},
+{
+"title": "Systems Testing Technician",
+"company": "Clubhouse Indoor Golf Canada Inc.",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=983498698fbb79a4",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/systems-testing-technician-983498698fbb79a4"
+},
+{
+"title": "Computer Science & AI Research Mentor",
+"company": "",
+"location": "Greater Vancouver A, BC, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=a597b00fcc410083",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/computer-science-ai-research-mentor-a597b00fcc410083",
+"part_time": true
+},
+{
+"title": "Network & Security Administrator",
+"company": "Procase Consulting Inc",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148"
+},
+{
+"title": "B2B Sales Development Representative – Web Solutions",
+"company": "tB3",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=93af7853ed82599f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/b2b-sales-development-representative-web-solutions-93af7853ed82599f"
+},
+{
+"title": "Databricks Data Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=f2eb886cdd0e0e6d",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/databricks-data-engineer-f2eb886cdd0e0e6d"
+},
+{
+"title": "Apprentice, System Controller (PWU) / Alectra Utilities",
+"company": "The MEARIE Group",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=fc61e93f997346c9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://mearie.talentnest.com/en/posting/247314/location/295945?source=indeed"
+},
+{
+"title": "System Controller (PWU) / Alectra Utilities",
+"company": "The MEARIE Group",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=df8e93975d5180c8",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://mearie.talentnest.com/en/posting/247316/location/295947?source=indeed"
+},
+{
+"title": "IT Administrator",
+"company": "",
+"location": "Surrey, BC, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=b7caae52ccd44ede",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/it-administrator-b7caae52ccd44ede"
+},
+{
+"title": "Apprentice, System Controller (PWU)",
+"company": "Alectra Utilities",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=0d34c16470e00944",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/alectra/CANDIDATEPORTAL/jobs/6231"
+},
+{
+"title": "Data Engineer",
+"company": "Blueprint Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=d44844d87caf1082",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://grnh.se/sxew65k41us"
+},
+{
+"title": "System Controller (PWU)",
+"company": "Alectra Utilities",
+"location": "Vaughan, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=c1a71a64914093e0",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://jobs.dayforcehcm.com/en-US/alectra/CANDIDATEPORTAL/jobs/6235"
+},
+{
+"title": "ÉTUDIANT - Une ou un technicien(ne) en informatique",
+"company": "Sûreté du Québec",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=fb0d360dfb94bdea",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://emplois.carrieres.gouv.qc.ca/plateforme-emploi/poste/28417"
+},
+{
+"title": "Software Developer",
+"company": "",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=69782f9993c21726",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://forxpair.com/careers#"
+},
+{
+"title": "User Experience Designer",
+"company": "",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=d27377bb422514c1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://forxpair.com/careers#"
+},
+{
+"title": "Salesforce Admin",
+"company": "FedEx Freight",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=6388736b315d6269",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.fedexfreight.com/jobs/RC6961?lang=en-us"
+},
+{
+"title": "Apprentice, System Controller (PWU)",
+"company": "Alectra Utilities",
+"location": "Vaughan, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=4755831b09ae1f4b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/alectra/CANDIDATEPORTAL/jobs/6231"
+},
+{
+"title": "Directeur(trice), Dynamics 365 pour la Finance et les Opérations",
+"company": "Deloitte",
+"location": "Toronto, ON, CA, M5H 0A9",
+"posted": "2026-12-14T08:00:00+00:00",
+"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Directeur%28trice%29%2C-Dynamics-365-pour-la-Finance-et-les-Op%C3%A9rations-ON-M5H-0A9/1225544200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Deloitte careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Financial Systems Analyst",
+"company": "PCL Construction",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-14T08:00:00+00:00",
+"link": "https://careers.pcl.com/job/Edmonton-Financial-Systems-Analyst-AB/1421772600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "PCL Construction careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Client Solutions Advisor - Millwoods Town Centre, Alberta",
@@ -1324,6 +1366,46 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-13",
 "link": "https://www.linkedin.com/jobs/view/4499589461",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Partnerships Associate, AI Agents",
+"company": "Snaplii",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.linkedin.com/jobs/view/4501760142",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Appian Platform Engineer",
+"company": "Pacer Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.linkedin.com/jobs/view/4480274579",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur de tests optiques - Optical Components Test Engineer",
+"company": "Ciena",
+"location": "Quebec, Canada",
+"posted": "2026-12-13",
+"link": "https://www.linkedin.com/jobs/view/4474238564",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Mobile Application Developer - Consumer Social Platform",
+"company": "VAZA",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-13",
+"link": "https://www.linkedin.com/jobs/view/4500595501",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -5541,16 +5623,6 @@
 "years": null
 },
 {
-"title": "Systems Analyst, Information Technology (3) - Full Time - Markham Stouffville Hospital",
-"company": "Oak Valley Health",
-"location": "Markham, Ontario",
-"posted": "2026-12-12",
-"link": "https://oakvalleyhealth.wd10.myworkdayjobs.com/OakValleyHealth/job/Markham-Ontario/Systems-Analyst--Information-Technology--3-----Full-Time---Markham-Stouffville-Hospital_JR104567",
-"source": "Oak Valley Health careers",
-"country": "CA",
-"years": null
-},
-{
 "title": "Automation Specialist",
 "company": "Maple Leaf Foods Inc",
 "location": "Winnipeg, Manitoba, Canada",
@@ -5706,6 +5778,36 @@
 "location": "",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4501732764",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Commercial Account Executive, Data 360 (FRENCH SPEAKING)",
+"company": "Salesforce Partner Canada",
+"location": "",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501701544",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Trainer",
+"company": "Toromont Cat",
+"location": "",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4457010959",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Trainer",
+"company": "Toromont Cat",
+"location": "Bradford, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4475818860",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -6079,6 +6181,16 @@
 "posted": "2026-12-11T16:00:02+00:00",
 "link": "https://careers.opentext.com/us/en/job/OPJOPEUS54602EXTERNALENUS",
 "source": "OpenText careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems Analyst, Information Technology (3) - Full Time - Markham Stouffville Hospital",
+"company": "Oak Valley Health",
+"location": "Markham, Ontario",
+"posted": "2026-12-11",
+"link": "https://oakvalleyhealth.wd10.myworkdayjobs.com/OakValleyHealth/job/Markham-Ontario/Systems-Analyst--Information-Technology--3-----Full-Time---Markham-Stouffville-Hospital_JR104567",
+"source": "Oak Valley Health careers",
 "country": "CA",
 "years": null
 },
@@ -19810,17 +19922,6 @@
 "source": "Ubisoft careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "Consultant - Supply Chain & Network Operation - Sourcing & Procurement",
-"company": "Deloitte",
-"location": "Toronto, ON, CA, M5H 0A9",
-"posted": "2026-12-11T08:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Consultant-Supply-Chain-&-Network-Operation-Sourcing-&-Procurement-ON-M5H-0A9/1430245200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
-"country": "CA",
-"years": 2,
-"french": true
 }
 ]
 }
