@@ -1,28 +1,60 @@
 {
-"updated": "2026-12-14T05:27:28+00:00",
+"updated": "2026-12-14T05:37:28+00:00",
 "jobs": [
 {
-"title": "Lash Technician",
-"company": "",
-"location": "Montréal, QC, CA",
+"title": "System Controller (PWU) / Alectra Utilities",
+"company": "The MEARIE Group",
+"location": "Hamilton, ON, CA",
 "posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=5fd9d96c9e6820b0",
+"link": "https://ca.indeed.com/viewjob?jk=df8e93975d5180c8",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://mearie.talentnest.com/en/posting/247316/location/295947?source=indeed"
+},
+{
+"title": "Apprentice, System Controller (PWU) / Alectra Utilities",
+"company": "The MEARIE Group",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=fc61e93f997346c9",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/lash-technician-5fd9d96c9e6820b0",
-"part_time": true
+"apply": "https://mearie.talentnest.com/en/posting/247314/location/295945?source=indeed"
 },
 {
-"title": "Systems Testing Technician",
-"company": "Clubhouse Indoor Golf Canada Inc.",
-"location": "North York, ON, CA (remote)",
+"title": "Databricks Data Engineer",
+"company": "",
+"location": "Remote · United States",
 "posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=983498698fbb79a4",
+"link": "https://www.indeed.com/viewjob?jk=f2eb886cdd0e0e6d",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/databricks-data-engineer-f2eb886cdd0e0e6d"
+},
+{
+"title": "B2B Sales Development Representative – Web Solutions",
+"company": "tB3",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=93af7853ed82599f",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/systems-testing-technician-983498698fbb79a4"
+"years": null,
+"apply": "http://ca.indeed.com/job/b2b-sales-development-representative-web-solutions-93af7853ed82599f"
+},
+{
+"title": "Network & Security Administrator",
+"company": "Procase Consulting Inc",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148"
 },
 {
 "title": "Computer Science & AI Research Mentor",
@@ -37,37 +69,27 @@
 "part_time": true
 },
 {
-"title": "Network & Security Administrator",
-"company": "Procase Consulting Inc",
-"location": "Woodbridge, ON, CA (remote)",
+"title": "Systems Testing Technician",
+"company": "Clubhouse Indoor Golf Canada Inc.",
+"location": "North York, ON, CA (remote)",
 "posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
+"link": "https://ca.indeed.com/viewjob?jk=983498698fbb79a4",
 "source": "Indeed",
 "country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148"
+"years": 3,
+"apply": "http://ca.indeed.com/job/systems-testing-technician-983498698fbb79a4"
 },
 {
-"title": "B2B Sales Development Representative – Web Solutions",
-"company": "tB3",
-"location": "Toronto, ON, CA (remote)",
+"title": "Lash Technician",
+"company": "",
+"location": "Montréal, QC, CA",
 "posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=93af7853ed82599f",
+"link": "https://ca.indeed.com/viewjob?jk=5fd9d96c9e6820b0",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/b2b-sales-development-representative-web-solutions-93af7853ed82599f"
-},
-{
-"title": "Databricks Data Engineer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-14",
-"link": "https://www.indeed.com/viewjob?jk=f2eb886cdd0e0e6d",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/databricks-data-engineer-f2eb886cdd0e0e6d"
+"apply": "http://ca.indeed.com/job/lash-technician-5fd9d96c9e6820b0",
+"part_time": true
 },
 {
 "title": "Client Solutions Advisor - Millwoods Town Centre, Alberta",
@@ -1096,6 +1118,17 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Cyber Security Engineer",
+"company": "Telos Corporation",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=37fde70de825dded",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://telos.hua.hrsmart.com/pm_module/cgi-bin/click.cgi?job_id=3738&site_id=148"
 },
 {
 "title": "Salesforce Consultant, GoC focus",
@@ -5388,6 +5421,16 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Engineer in Training II, Project Planning Team",
+"company": "Enbridge",
+"location": "Stoney Creek, ON, CAN, Canada",
+"posted": "2026-12-12",
+"link": "https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Stoney-Creek-ON-CAN/Engineer-in-Training-II--Project-Planning-Team_73907-1",
+"source": "Enbridge careers",
+"country": "CA",
+"years": 2
 },
 {
 "title": "Software Engineer (L2)",
@@ -12209,16 +12252,6 @@
 "years": null
 },
 {
-"title": "Engineer in Training II, Project Planning Team",
-"company": "Enbridge",
-"location": "Stoney Creek, ON, CAN, Canada",
-"posted": "2026-12-11",
-"link": "https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Stoney-Creek-ON-CAN/Engineer-in-Training-II--Project-Planning-Team_73907-1",
-"source": "Enbridge careers",
-"country": "CA",
-"years": 2
-},
-{
 "title": "Desktop Support Technician",
 "company": "Flagler College",
 "location": "Remote · United States",
@@ -18806,7 +18839,7 @@
 "link": "https://www.linkedin.com/jobs/view/4499502330",
 "source": "LinkedIn",
 "country": "CA",
-"years": null
+"years": 1
 },
 {
 "title": "Field Service Representative II",
@@ -19010,7 +19043,7 @@
 "link": "https://www.linkedin.com/jobs/view/4499195616",
 "source": "LinkedIn",
 "country": "CA",
-"years": null
+"years": 1
 },
 {
 "title": "Analyst, Executive Office - Impact Reporting & Project Specialist - Summer 2027 Co-op/Intern",
@@ -19357,6 +19390,17 @@
 "country": "US",
 "years": 5,
 "apply": "https://americanredcross.wd1.myworkdayjobs.com/en-US/American_Red_Cross_Careers/job/APO-AE/SAF-Mobile-Specialist----Two-Year-Deployment_RC93011"
+},
+{
+"title": "Analyst, Data Integrity & Governance (Health Systems Pharmacy)",
+"company": "Navitus Health Solutions / Lumicera Health Services",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=96eff188d9b224f3",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers-navitus.icims.com/jobs/7561/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
 },
 {
 "title": "Applied Scientist 2",
