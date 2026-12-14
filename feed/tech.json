@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T23:51:39+00:00",
+"updated": "2026-12-14T00:01:40+00:00",
 "jobs": [
 {
 "title": "Scrum master",
@@ -270,8 +270,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917850",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"part_time": true
+"years": null
 },
 {
 "title": "Software developer",
@@ -802,6 +801,27 @@
 "posted": "2026-12-13",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918096",
 "source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Full-Stack (Mid-Level)",
+"company": "Skilldlabs",
+"location": "Remote · United States",
+"posted": "2026-12-13",
+"link": "https://www.indeed.com/viewjob?jk=c5c878fe060941b4",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://skilldlabs.com/jobs/software-engineer-full-stack-mid-level/"
+},
+{
+"title": "Freelance Web Developer – Nonprofit",
+"company": "Twine",
+"location": "",
+"posted": "2026-12-13",
+"link": "https://www.linkedin.com/jobs/view/4499578528",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
@@ -4677,6 +4697,66 @@
 "location": "Kitimat, British Columbia, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4495267865",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Animateur.trice technique avancé.e / Advanced Technical Animator",
+"company": "WB Games Montreal Inc.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4493222413",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Design Engineer",
+"company": "Actalent",
+"location": "Nepean, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501540424",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Support Participants /Clients",
+"company": "TELUS",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4449084771",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Robotics Software Engineer - AI Trainer",
+"company": "DataAnnotation",
+"location": "",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501584314",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst | Remote",
+"company": "Crossing Hurdles",
+"location": "(remote)",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4492879781",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Pipeline Integrity Engineer, Risk",
+"company": "NDT Global",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4478022273",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -18552,6 +18632,62 @@
 "years": null
 },
 {
+"title": "Crypto Platform Engineer",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=d43b3e0ae371777f",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.scotiabank.com/job/Toronto-Crypto-Platform-Engineer-ON-M5H-1H1/608910717/"
+},
+{
+"title": "Quality Trust Engineer",
+"company": "Scotiabank",
+"location": "Scarborough, ON, CA",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=59616f74e07ce5aa",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.scotiabank.com/job/Scarborough-Quality-Trust-Engineer-ON-M1L-4S2/608914217/"
+},
+{
+"title": "Academic Affairs Administrator/Administrateur(trice) des affaires académiques",
+"company": "McGill University",
+"location": "Hall, BC, CA (remote)",
+"posted": "2026-12-11",
+"link": "https://ca.indeed.com/viewjob?jk=c72cc2619339a527",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://mcgill.wd3.myworkdayjobs.com/en-US/mcgill_careers/job/Day-ChancellorHall/Academic-Affairs-Administrator-Administrateur-trice--des-affaires-acadmiques_JR0000084166",
+"part_time": true
+},
+{
+"title": "Configuration Analyst",
+"company": "SAIC",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=3bd24faa3b2c3254",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619971&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18570779-configuration-analyst%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D0af967ba-f580-11f1-83df-f3cec66c0cea%26rx_job%3D2619971%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261213T220403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619971"
+},
+{
+"title": "Utility Systems Repairer and Operator",
+"company": "US Department of Veterans Affairs",
+"location": "Remote · United States",
+"posted": "2026-12-11",
+"link": "https://www.indeed.com/viewjob?jk=3ad7a8526aa7d509",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.usajobs.gov:443/job/896453000"
+},
+{
 "title": "Applied Scientist 2",
 "company": "Microsoft",
 "location": "Vancouver, BC, CA",
@@ -18779,116 +18915,6 @@
 "posted": "2026-12-11T02:00:00+00:00",
 "link": "https://jobs.scotiabank.com/job/Anjou-Conseiller%28%C3%A8re%29%2C-Solutions-pour-la-client%C3%A8le-Contractuel-18-mois-Anjou-QC/606144117/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Data Business Analyst",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5H 1A1",
-"posted": "2026-12-11T00:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Data-Business-Analyst-ON-M5H-1A1/608890617/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Graduate Administrator & Academic Advisor",
-"company": "University of Toronto",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-11T00:00:00+00:00",
-"link": "https://jobs.utoronto.ca/job/Toronto-Graduate-Administrator-&-Academic-Advisor-ON/608892517/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "University of Toronto careers",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Scotia Jarislowsky Fraser Portfolio Administrator - 18 Month Contract - Calgary",
-"company": "Scotiabank",
-"location": "Calgary, AB, CA, T2P5E9",
-"posted": "2026-12-11T00:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Calgary-Scotia-Jarislowsky-Fraser-Portfolio-Administrator-18-Month-Contract-Calgary-AB-T2P5E9/608894717/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": 2
-},
-{
-"title": "Trust Associate, Indigenous Wealth Solutions",
-"company": "Scotiabank",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-11T00:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Vancouver-Trust-Associate%2C-Indigenous-Wealth-Solutions-BC/608898917/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Sessional Lecturer - ​​GGR472H1S - Developing Web Maps​ (0.50 FCE))",
-"company": "University of Toronto",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-11T00:00:00+00:00",
-"link": "https://jobs.utoronto.ca/job/Toronto-Sessional-Lecturer-%E2%80%8B%E2%80%8BGGR472H1S-Developing-Web-Maps%E2%80%8B-%280_50-FCE%29%29-ON/608902917/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "University of Toronto careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Sessional Lecturer - URB236H1S - Urban Challenges and Theoretical Application (0.50 FCE)",
-"company": "University of Toronto",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-11T00:00:00+00:00",
-"link": "https://jobs.utoronto.ca/job/Toronto-Sessional-Lecturer-URB236H1S-Urban-Challenges-and-Theoretical-Application-%280_50-FCE%29-ON/608903617/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "University of Toronto careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Analyst, Executive Office - Impact Reporting & Project Specialist - Summer 2027 Co-op/Intern",
-"company": "Deloitte",
-"location": "Toronto, ON, CA, M5H 0A9",
-"posted": "2026-12-11T00:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Analyst%2C-Executive-Office-Impact-Reporting-&-Project-Specialist-Summer-2027-Co-opIntern-ON-M5H-0A9/1458022200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Crypto Platform Engineer",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5H 1H1",
-"posted": "2026-12-11T00:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Crypto-Platform-Engineer-ON-M5H-1H1/608910717/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Technologist, Manufacturing Engineering (FTC) Evening Shift",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-11T00:00:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Technologist%2C-Manufacturing-Engineering-%28FTC%29-Evening-Shift-Qu%C3%A9b-H4S-1Y9/1465646733/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Quality Trust Engineer",
-"company": "Scotiabank",
-"location": "Scarborough, ON, CA, M1L 4S2",
-"posted": "2026-12-11T00:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Scarborough-Quality-Trust-Engineer-ON-M1L-4S2/608914217/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Consultant, SAP Test Automation - Operate",
-"company": "Deloitte",
-"location": "Toronto, ON, CA, M5H 0A9",
-"posted": "2026-12-11T00:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Consultant%2C-SAP-Test-Automation-Operate-ON-M5H-0A9/1458100600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
 "country": "CA",
 "years": null
 }
