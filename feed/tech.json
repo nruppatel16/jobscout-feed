@@ -1,6 +1,36 @@
 {
-"updated": "2026-12-14T19:22:21+00:00",
+"updated": "2026-12-14T19:32:21+00:00",
 "jobs": [
+{
+"title": "Customer Engineer",
+"company": "Hex",
+"location": "Remote · United States",
+"posted": "2026-12-14T19:31:30.996+00:00",
+"link": "https://jobs.ashbyhq.com/hex/977eca81-fdff-40f5-93df-8a0a1ffd56a8",
+"source": "Hex careers",
+"country": "US",
+"years": 3
+},
+{
+"title": "Security Operations Engineer",
+"company": "Tailscale",
+"location": "Remote · United States",
+"posted": "2026-12-14T14:25:16-05:00",
+"link": "https://job-boards.greenhouse.io/tailscale/jobs/4764384005",
+"source": "Tailscale careers",
+"country": "US",
+"years": null
+},
+{
+"title": "Security Operations Engineer",
+"company": "Tailscale",
+"location": "Remote (Canada",
+"posted": "2026-12-14T14:25:13-05:00",
+"link": "https://job-boards.greenhouse.io/tailscale/jobs/4764382005",
+"source": "Tailscale careers",
+"country": "CA",
+"years": null
+},
 {
 "title": "Site Reliability Engineering",
 "company": "Geotab",
@@ -10646,16 +10676,6 @@
 "source": "Microsoft careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "Technical Investigator, Misalignment",
-"company": "OpenAI",
-"location": "Remote · United States",
-"posted": "2026-12-11T19:27:49.425+00:00",
-"link": "https://jobs.ashbyhq.com/openai/e4d3b6d8-3db2-46aa-becf-0ca92f1a8799",
-"source": "OpenAI careers",
-"country": "US",
-"years": 2
 }
 ]
 }
