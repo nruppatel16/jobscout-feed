@@ -1,6 +1,17 @@
 {
-"updated": "2026-12-14T02:27:29+00:00",
+"updated": "2026-12-14T02:37:28+00:00",
 "jobs": [
+{
+"title": "Network & Security Administrator",
+"company": "Procase Consulting Inc",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148"
+},
 {
 "title": "Computer Science & AI Research Mentor",
 "company": "",
@@ -12,17 +23,6 @@
 "years": null,
 "apply": "http://ca.indeed.com/job/computer-science-ai-research-mentor-a597b00fcc410083",
 "part_time": true
-},
-{
-"title": "Network & Security Administrator",
-"company": "Procase Consulting Inc",
-"location": "Woodbridge, ON, CA (remote)",
-"posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=b8a631803347f148",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148"
 },
 {
 "title": "Client Solutions Advisor - Millwoods Town Centre, Alberta",
@@ -5061,6 +5061,26 @@
 "location": "Moncton, New Brunswick, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4492855066",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Tech 421A / 310T (Greater Sudbury, Ontario)",
+"company": "Custom Truck One Source",
+"location": "Ayr, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4484871922",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Heavy Duty Technician - $2,500 Sign on Bonus",
+"company": "First Student",
+"location": "Airdrie, Alberta, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501701170",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -19012,6 +19032,16 @@
 "country": "US",
 "years": 3,
 "apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4729998/Heartland-Business-Systems-LLC/IT-Support-Desk-Technician-II?source=Indeed_Feed"
+},
+{
+"title": "Data scientist",
+"company": "CarePartners",
+"location": "Brantford, Ontario, Canada",
+"posted": "2026-12-11",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50919609",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "Applied Scientist 2",
