@@ -1,17 +1,27 @@
 {
-"updated": "2026-12-14T03:27:28+00:00",
+"updated": "2026-12-14T03:37:28+00:00",
 "jobs": [
 {
-"title": "Computer Science & AI Research Mentor",
+"title": "Databricks Data Engineer",
 "company": "",
-"location": "Greater Vancouver A, BC, CA",
+"location": "Remote · United States",
 "posted": "2026-12-14",
-"link": "https://ca.indeed.com/viewjob?jk=a597b00fcc410083",
+"link": "https://www.indeed.com/viewjob?jk=f2eb886cdd0e0e6d",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/databricks-data-engineer-f2eb886cdd0e0e6d"
+},
+{
+"title": "B2B Sales Development Representative – Web Solutions",
+"company": "tB3",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=93af7853ed82599f",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/computer-science-ai-research-mentor-a597b00fcc410083",
-"part_time": true
+"apply": "http://ca.indeed.com/job/b2b-sales-development-representative-web-solutions-93af7853ed82599f"
 },
 {
 "title": "Network & Security Administrator",
@@ -23,6 +33,18 @@
 "country": "CA",
 "years": 5,
 "apply": "http://ca.indeed.com/job/network-security-administrator-b8a631803347f148"
+},
+{
+"title": "Computer Science & AI Research Mentor",
+"company": "",
+"location": "Greater Vancouver A, BC, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=a597b00fcc410083",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/computer-science-ai-research-mentor-a597b00fcc410083",
+"part_time": true
 },
 {
 "title": "Client Solutions Advisor - Millwoods Town Centre, Alberta",
@@ -933,6 +955,39 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Architecte de solutions IA – Consultant·e (mandats)",
+"company": "Mia Innovation",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=722e156211430bde",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://miainnovation.bamboohr.com/careers/161?source=indeed&src=indeed&postedDate=2026-12-13"
+},
+{
+"title": "Ingénieur·e de données – Consultant·e (mandats)",
+"company": "Mia Innovation",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=e2b50f7f1fa3d7e3",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://miainnovation.bamboohr.com/careers/164?source=indeed&src=indeed&postedDate=2026-12-13"
+},
+{
+"title": "Scientifique de données et ML – Consultant·e (mandats)",
+"company": "Mia Innovation",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=cdac79d024d11cc8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://miainnovation.bamboohr.com/careers/163?source=indeed&src=indeed&postedDate=2026-12-13"
 },
 {
 "title": "Salesforce Consultant, GoC focus",
@@ -5121,6 +5176,27 @@
 "location": "Guelph, Ontario, Canada",
 "posted": "2026-12-12",
 "link": "https://www.linkedin.com/jobs/view/4491192840",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Health System Specialist",
+"company": "US Defense Health Agency",
+"location": "Remote · United States",
+"posted": "2026-12-12",
+"link": "https://www.indeed.com/viewjob?jk=f402a6d19a0c5d7f",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/896114200"
+},
+{
+"title": "Controls Engineer",
+"company": "Toyota Automated Logistics",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-12",
+"link": "https://www.linkedin.com/jobs/view/4501712198",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
