@@ -1,72 +1,39 @@
 {
-"updated": "2026-12-15T01:45:12+00:00",
+"updated": "2026-12-15T01:55:11+00:00",
 "jobs": [
 {
-"title": "ISE Engineer",
-"company": "EOS IT Solutions",
+"title": "Web Developer- Remote-East & Central Time Zones only",
+"company": "Cal Vet Integrated Consulting Services",
 "location": "Remote · United States",
 "posted": "2026-12-15",
-"link": "https://www.indeed.com/viewjob?jk=860c1ad622a813c0",
+"link": "https://www.indeed.com/viewjob?jk=b5e7290a802124de",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://grnh.se/99ev56pu2us"
-},
-{
-"title": "Stagiaire en infrastructure TI, réseaux et technologies infonuagiques (IoT) - Hiver 2027",
-"company": "sentiom",
-"location": "Montréal, QC, CA (remote)",
-"posted": "2026-12-15",
-"link": "https://ca.indeed.com/viewjob?jk=eacfa43b11dcd9e1",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/stagiaire-en-infrastructure-ti-r%C3%A9seaux-et-technologies-infonuagiques-iot-hiver-2027-eacfa43b11dcd9e1"
-},
-{
-"title": "Onsite Wastewater Technician",
-"company": "ACE TANK SERVICES",
-"location": "Aldergrove, BC, CA",
-"posted": "2026-12-15",
-"link": "https://ca.indeed.com/viewjob?jk=d7703cdabbf243bf",
-"source": "Indeed",
-"country": "CA",
 "years": null,
-"apply": "https://jobs.employmenthero.com/application_jobs/ebefee2d-81d9-4d19-afd0-2919a90795ef/view?source=INDEED"
+"apply": "https://cal-vet-integrated-consulting-services.careerplug.com/j/038ejvp"
 },
 {
-"title": "STEM Instructor – Coding, LEGO, Robotics & Drones",
-"company": "Global Ivy Education",
-"location": "Richmond, BC, CA",
-"posted": "2026-12-15",
-"link": "https://ca.indeed.com/viewjob?jk=31ca571a021a4c63",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/stem-instructor-coding-lego-robotics-drones-31ca571a021a4c63",
-"part_time": true
-},
-{
-"title": "Jira Consultant - Remote",
-"company": "Creative Information Technology India",
-"location": "Remote · United States",
-"posted": "2026-12-15",
-"link": "https://www.indeed.com/viewjob?jk=d3fde76c54b4c2a9",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9a1f1d-ff7a-41e9-9b4a-aecb5ca84ec4&jobId=579533"
-},
-{
-"title": "Technical Support Specialist",
+"title": "Computer Engineer",
 "company": "",
-"location": "Surrey, BC, CA (remote)",
+"location": "Timmins, ON, CA",
 "posted": "2026-12-15",
-"link": "https://ca.indeed.com/viewjob?jk=ec4654d31e26b3e7",
+"link": "https://ca.indeed.com/viewjob?jk=20908cd261c4dfc0",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/technical-support-specialist-ec4654d31e26b3e7"
+"years": 5,
+"apply": "http://ca.indeed.com/job/computer-engineer-20908cd261c4dfc0",
+"french": true
+},
+{
+"title": "IT Education Analyst",
+"company": "LONDON ORATORY SCHOOL",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=6b1796f42782817d",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "http://www.indeed.com/job/it-education-analyst-6b1796f42782817d"
 },
 {
 "title": "AI Voice Agent Engineer (Part-Time)",
@@ -81,15 +48,71 @@
 "part_time": true
 },
 {
-"title": "IT Education Analyst",
-"company": "LONDON ORATORY SCHOOL",
+"title": "Technical Support Specialist",
+"company": "",
+"location": "Surrey, BC, CA (remote)",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=ec4654d31e26b3e7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/technical-support-specialist-ec4654d31e26b3e7"
+},
+{
+"title": "Jira Consultant - Remote",
+"company": "Creative Information Technology India",
 "location": "Remote · United States",
 "posted": "2026-12-15",
-"link": "https://www.indeed.com/viewjob?jk=6b1796f42782817d",
+"link": "https://www.indeed.com/viewjob?jk=d3fde76c54b4c2a9",
 "source": "Indeed",
 "country": "US",
-"years": 4,
-"apply": "http://www.indeed.com/job/it-education-analyst-6b1796f42782817d"
+"years": 5,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9a1f1d-ff7a-41e9-9b4a-aecb5ca84ec4&jobId=579533"
+},
+{
+"title": "STEM Instructor – Coding, LEGO, Robotics & Drones",
+"company": "Global Ivy Education",
+"location": "Richmond, BC, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=31ca571a021a4c63",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/stem-instructor-coding-lego-robotics-drones-31ca571a021a4c63",
+"part_time": true
+},
+{
+"title": "Onsite Wastewater Technician",
+"company": "ACE TANK SERVICES",
+"location": "Aldergrove, BC, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=d7703cdabbf243bf",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.employmenthero.com/application_jobs/ebefee2d-81d9-4d19-afd0-2919a90795ef/view?source=INDEED"
+},
+{
+"title": "Stagiaire en infrastructure TI, réseaux et technologies infonuagiques (IoT) - Hiver 2027",
+"company": "sentiom",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=eacfa43b11dcd9e1",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/stagiaire-en-infrastructure-ti-r%C3%A9seaux-et-technologies-infonuagiques-iot-hiver-2027-eacfa43b11dcd9e1"
+},
+{
+"title": "ISE Engineer",
+"company": "EOS IT Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=860c1ad622a813c0",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/99ev56pu2us"
 },
 {
 "title": "Solutions Consultant",
@@ -6830,6 +6853,105 @@
 "apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbce9f8a-eda6-490c-a9d2-d5eb40c08080&ccId=19000101_000001&jobId=676862&source=IN&lang=en_US"
 },
 {
+"title": "Programmer Analyst",
+"company": "Defence Construction Canada",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=745f3e0ad505c705",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://phh.tbe.taleo.net/phh04/ats/careers/v2/viewRequisition?org=DEFENCECONSTRUCTIONCANADA&cws=47&rid=8468"
+},
+{
+"title": "Protection and Control Engineer - Substation and FACTS",
+"company": "Omterra",
+"location": "Oakville, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=9c35325f7d8f9310",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Protection-and-Control-Engineer-Substation-and-FACTS/308763",
+"french": true
+},
+{
+"title": "Data Analytics Developer",
+"company": "IQVIA",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=78acd25cbe6603f3",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.iqvia.com/en/jobs/R1586158-0"
+},
+{
+"title": "Service Desk Analyst I",
+"company": "RxBenefits, Inc.",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=b080fd60c0890986",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5c500a2b-27a7-4828-9817-166ddd8fb76e&ccId=19000101_000001&jobId=956965&source=IN&lang=en_US"
+},
+{
+"title": "Technical Support- Intern",
+"company": "Gulf Winds Credit Union",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=d062deab574b78d4",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9946cffb-1c96-4eae-be59-9d7b15d53e25&ccId=19000101_000001&jobId=25479&source=IN&lang=en_US"
+},
+{
+"title": "Quality Assurance Specialist-URM",
+"company": "U.S. Committee for Refugees and Immigrants",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=a7fd5355e6d3fc56",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=95b1fb83-92bd-4515-841c-8cadfdb3dc44&ccId=19000101_000001&jobId=577346&source=IN&lang=en_US"
+},
+{
+"title": "Connected Devices Project Support Analyst",
+"company": "IQVIA",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=5cfee915ee85069b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.iqvia.com/en/jobs/R1583508-0"
+},
+{
+"title": "Industrial Engineer, AI & Digital Manufacturing",
+"company": "Hitachi Energy",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=822cff7e2fc28159",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Mount-Pleasant-Pennsylvania-United-States-of-America/Industrial-Engineer--AI---Digital-Manufacturing_R0155133"
+},
+{
+"title": "Spécialiste, stratégie de GRC — Battlefield / Specialist, CRM Strategy - Battlefield",
+"company": "Game Companies",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4500358578",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Systems Documentation Associate",
 "company": "Okta",
 "location": "Toronto, ON, Canada",
@@ -7249,8 +7371,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918013",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"part_time": true
+"years": null
 },
 {
 "title": "Data engineer",
@@ -10059,6 +10180,95 @@
 "posted": "2026-12-13",
 "link": "https://www.linkedin.com/jobs/view/4499592406",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Wintel and Active Directory Platform Specialist",
+"company": "Bombardier",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=2c8fcf9dd12a5eda",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.bombardier.com/job/Dorval-Wintel-and-Active-Directory-Platform-Specialist-Qu%C3%A9b-H4S-1Y9/1457354533/?feedId=383233&utm_source=Indeed"
+},
+{
+"title": "Spécialiste des plateformes Wintel et Active Directory",
+"company": "Bombardier",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=821465dbb225f86c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.bombardier.com/job/Dorval-Sp%C3%A9cialiste-des-plateformes-Wintel-et-Active-Directory-Qu%C3%A9b-H4S-1Y9/1457354633/?feedId=383233&utm_source=Indeed"
+},
+{
+"title": "Linux and Open Source Platform Specialist",
+"company": "Bombardier",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=ec033942c4bb76c0",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.bombardier.com/job/Dorval-Linux-and-Open-Source-Platform-Specialist-Qu%C3%A9b-H4S-1Y9/1457357733/?feedId=383233&utm_source=Indeed"
+},
+{
+"title": "Spécialiste des plateformes Linux et Open Source",
+"company": "Bombardier",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=aeccaa523b980c05",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.bombardier.com/job/Dorval-Sp%C3%A9cialiste-des-plateformes-Linux-et-Open-Source-Qu%C3%A9b-H4S-1Y9/1457357833/?feedId=383233&utm_source=Indeed",
+"french": true
+},
+{
+"title": "Infrastructure Security Specialist",
+"company": "Bombardier",
+"location": "Dorval, QC, CA (remote)",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=cccfa556e7e812cf",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.bombardier.com/job/Dorval-Infrastructure-Security-Specialist-Qu%C3%A9b-H4S-1Y9/1457350033/?feedId=383233&utm_source=Indeed"
+},
+{
+"title": "Network Infrastructure Specialist",
+"company": "Bombardier",
+"location": "Dorval, QC, CA (remote)",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=302a1be6e2daa89e",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.bombardier.com/job/Dorval-Network-Infrastructure-Specialist-Qu%C3%A9b-H4S-1Y9/1457316233/?feedId=383233&utm_source=Indeed"
+},
+{
+"title": "Spécialiste de l'infrastructure réseau",
+"company": "Bombardier",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-13",
+"link": "https://ca.indeed.com/viewjob?jk=858d4fc39de21751",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.bombardier.com/job/Dorval-Sp%C3%A9cialiste-de-l'infrastructure-r%C3%A9seau-Qu%C3%A9b-H4S-1Y9/1457316333/?feedId=383233&utm_source=Indeed",
+"french": true
+},
+{
+"title": "Server administrator",
+"company": "Analyst Technical Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917840",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
@@ -14622,88 +14832,6 @@
 "posted": "2026-12-12T08:00:00+00:00",
 "link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Directeur-ou-directrice%2C-S%C3%A9curit%C3%A9-des-applications-Oracle-ON-M5H-0A9/1440491200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "source": "Deloitte careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Spécialiste de l'infrastructure réseau",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-12T02:01:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Sp%C3%A9cialiste-de-l'infrastructure-r%C3%A9seau-Qu%C3%A9b-H4S-1Y9/1457316333/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": null,
-"french": true
-},
-{
-"title": "Network Infrastructure Specialist",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-12T02:01:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Network-Infrastructure-Specialist-Qu%C3%A9b-H4S-1Y9/1457316233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Infrastructure Security Specialist",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-12T02:01:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Infrastructure-Security-Specialist-Qu%C3%A9b-H4S-1Y9/1457350033/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Wintel and Active Directory Platform Specialist",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-12T02:01:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Wintel-and-Active-Directory-Platform-Specialist-Qu%C3%A9b-H4S-1Y9/1457354533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Linux and Open Source Platform Specialist",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-12T02:01:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Linux-and-Open-Source-Platform-Specialist-Qu%C3%A9b-H4S-1Y9/1457357733/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Spécialiste des plateformes Wintel et Active Directory",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-12T02:01:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Sp%C3%A9cialiste-des-plateformes-Wintel-et-Active-Directory-Qu%C3%A9b-H4S-1Y9/1457354633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Spécialiste des plateformes Linux et Open Source",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-12T02:01:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Sp%C3%A9cialiste-des-plateformes-Linux-et-Open-Source-Qu%C3%A9b-H4S-1Y9/1457357833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": null,
-"french": true
-},
-{
-"title": "Developer",
-"company": "Scotiabank",
-"location": "Scarborough, ON, CA, M1L4S2",
-"posted": "2026-12-12T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Scarborough-Developer-ON-M1L4S2/606157917/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
 "country": "CA",
 "years": null
 }
