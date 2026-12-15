@@ -1,50 +1,38 @@
 {
-"updated": "2026-12-15T01:13:45+00:00",
+"updated": "2026-12-15T01:23:45+00:00",
 "jobs": [
 {
-"title": "IT Education Analyst",
-"company": "LONDON ORATORY SCHOOL",
+"title": "ISE Engineer",
+"company": "EOS IT Solutions",
 "location": "Remote · United States",
 "posted": "2026-12-15",
-"link": "https://www.indeed.com/viewjob?jk=6b1796f42782817d",
-"source": "Indeed",
-"country": "US",
-"years": 4,
-"apply": "http://www.indeed.com/job/it-education-analyst-6b1796f42782817d"
-},
-{
-"title": "AI Voice Agent Engineer (Part-Time)",
-"company": "ATHES",
-"location": "Remote · United States",
-"posted": "2026-12-15",
-"link": "https://www.indeed.com/viewjob?jk=27f3c31d711e8f44",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/ai-voice-agent-engineer-part-time-27f3c31d711e8f44",
-"part_time": true
-},
-{
-"title": "Technical Support Specialist",
-"company": "",
-"location": "Surrey, BC, CA (remote)",
-"posted": "2026-12-15",
-"link": "https://ca.indeed.com/viewjob?jk=ec4654d31e26b3e7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/technical-support-specialist-ec4654d31e26b3e7"
-},
-{
-"title": "Jira Consultant - Remote",
-"company": "Creative Information Technology India",
-"location": "Remote · United States",
-"posted": "2026-12-15",
-"link": "https://www.indeed.com/viewjob?jk=d3fde76c54b4c2a9",
+"link": "https://www.indeed.com/viewjob?jk=860c1ad622a813c0",
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9a1f1d-ff7a-41e9-9b4a-aecb5ca84ec4&jobId=579533"
+"apply": "https://grnh.se/99ev56pu2us"
+},
+{
+"title": "Stagiaire en infrastructure TI, réseaux et technologies infonuagiques (IoT) - Hiver 2027",
+"company": "sentiom",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=eacfa43b11dcd9e1",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/stagiaire-en-infrastructure-ti-r%C3%A9seaux-et-technologies-infonuagiques-iot-hiver-2027-eacfa43b11dcd9e1"
+},
+{
+"title": "Onsite Wastewater Technician",
+"company": "ACE TANK SERVICES",
+"location": "Aldergrove, BC, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=d7703cdabbf243bf",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.employmenthero.com/application_jobs/ebefee2d-81d9-4d19-afd0-2919a90795ef/view?source=INDEED"
 },
 {
 "title": "STEM Instructor – Coding, LEGO, Robotics & Drones",
@@ -59,15 +47,49 @@
 "part_time": true
 },
 {
-"title": "Onsite Wastewater Technician",
-"company": "ACE TANK SERVICES",
-"location": "Aldergrove, BC, CA",
+"title": "Jira Consultant - Remote",
+"company": "Creative Information Technology India",
+"location": "Remote · United States",
 "posted": "2026-12-15",
-"link": "https://ca.indeed.com/viewjob?jk=d7703cdabbf243bf",
+"link": "https://www.indeed.com/viewjob?jk=d3fde76c54b4c2a9",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4c9a1f1d-ff7a-41e9-9b4a-aecb5ca84ec4&jobId=579533"
+},
+{
+"title": "Technical Support Specialist",
+"company": "",
+"location": "Surrey, BC, CA (remote)",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=ec4654d31e26b3e7",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jobs.employmenthero.com/application_jobs/ebefee2d-81d9-4d19-afd0-2919a90795ef/view?source=INDEED"
+"apply": "http://ca.indeed.com/job/technical-support-specialist-ec4654d31e26b3e7"
+},
+{
+"title": "AI Voice Agent Engineer (Part-Time)",
+"company": "ATHES",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=27f3c31d711e8f44",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/ai-voice-agent-engineer-part-time-27f3c31d711e8f44",
+"part_time": true
+},
+{
+"title": "IT Education Analyst",
+"company": "LONDON ORATORY SCHOOL",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=6b1796f42782817d",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "http://www.indeed.com/job/it-education-analyst-6b1796f42782817d"
 },
 {
 "title": "Solutions Consultant",
@@ -117,7 +139,7 @@
 "link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002",
 "source": "Databricks careers",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Software Engineer I, Session Replay - Infrastructure",
@@ -137,7 +159,7 @@
 "link": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002",
 "source": "Databricks careers",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Applied Scientist, Safety AI",
@@ -6643,6 +6665,161 @@
 "years": null
 },
 {
+"title": "Développeur·se Frontend / Frontend Developer",
+"company": "Cloud Imperium Games",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=939213f05e09284f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://cloudimperiumgames.com/jobs/montreal/developpeur-se-frontend-frontend-developer"
+},
+{
+"title": "Developer Analyst",
+"company": "Canadian Natural",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=a1ef72c4a5be3280",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://ehaa.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/2426052"
+},
+{
+"title": "Business Analyst",
+"company": "Arbor Memorial",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=8f0ed25bf7a1c766",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=58c07f40-553e-49ef-9f3c-a00d166286ae&ccId=19000101_000001&jobId=606641&source=IN&lang=en_CA"
+},
+{
+"title": "IT Support Specialist",
+"company": "RBR",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=e05d4f54ac764c54",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://rbr.recruitee.com/o/it-support-specialist?source=Indeed"
+},
+{
+"title": "Mid-level Bridge Engineer",
+"company": "LJB Canada Inc.",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=803f9b527480fefa",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://secure7.saashr.com/ta/6212228.careers?ShowJob=654815714"
+},
+{
+"title": "Pipeline Overpressure Protection Engineer",
+"company": "TC Energy",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=e10fc028f1b02b64",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://tcenergy.wd3.myworkdayjobs.com/en-US/CAREER_SITE_TC/job/Calgary-Alberta/Pipeline-Overpressure-Protection-Engineer_JR-11525"
+},
+{
+"title": "Network Design Intern (Winter 2027, 4months)",
+"company": "Hitachi Energy",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=d97f925ee3a7940c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Toronto-Ontario-Canada/Network-Design-Intern--Winter-2027--4months-_R0146650"
+},
+{
+"title": "Network Administrator",
+"company": "Intelcom | Dragonfly",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=ed50fed3f3c1cbef",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://intelcomgroup.wd3.myworkdayjobs.com/en-US/Intelcom/job/Canada-Quebec-Montreal/Network-Administrator_JR112277"
+},
+{
+"title": "Forward Deployed Engineer",
+"company": "",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=56d46990014bc470",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/mixtureofexperts/2c9c0948-5bec-4b7c-b395-afcd40c3a28a?utm_source=q3z80zdzgd"
+},
+{
+"title": "Digital Operations Specialist",
+"company": "Airgas",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=4f62bee5b7d99196",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Montreal-QC---Boul-Ren-Lvesque-O-ALC-HO---Support-functions---IM/Digital-Operations-Specialist_R10106906",
+"french": true
+},
+{
+"title": "Technician, Hydrology and Flood Risk Mapping",
+"company": "CREDIT VALLEY CONSERVATION AUTHORITY",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=d2f3aeaf856d5f60",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=628c6eb9-02b8-492d-b651-c4f1a4220344&ccId=19000101_000001&jobId=960451&source=IN&lang=en_CA"
+},
+{
+"title": "Frontend Developer – React, AWS & Generative AI",
+"company": "Nova Web Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=04dd334d7506a127",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.novasoft.ai/jobs/frontend-developer-react-aws-generative-ai/"
+},
+{
+"title": "GIS Technical Specialist - REMOTE [Must currently reside in NC]",
+"company": "NeoDym Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=6d146d0baeb70f5b",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://neodymtechnologies.applicantstack.com/x/detail/a2klasjnh5jc/aaac"
+},
+{
+"title": "ICT Systems Support Analyst",
+"company": "Northern Star Pogo",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=fb6875cb81db184b",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bbce9f8a-eda6-490c-a9d2-d5eb40c08080&ccId=19000101_000001&jobId=676862&source=IN&lang=en_US"
+},
+{
 "title": "Systems Documentation Associate",
 "company": "Okta",
 "location": "Toronto, ON, Canada",
@@ -7062,7 +7239,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50918013",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"part_time": true
 },
 {
 "title": "Data engineer",
@@ -9695,16 +9873,6 @@
 "years": null
 },
 {
-"title": "Server administrator",
-"company": "Analyst Technical Solutions",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-13",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50917840",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Bilingual Tax Analysis Programmer 2 (EN/FR), Canada Tax",
 "company": "Intuit",
 "location": "Toronto, Ontario, Canada",
@@ -9870,6 +10038,16 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-12-13",
 "link": "https://www.linkedin.com/jobs/view/4500916911",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automation Informatics Specialist",
+"company": "Siemens Healthineers",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-13",
+"link": "https://www.linkedin.com/jobs/view/4499592406",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
