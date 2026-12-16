@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-16T20:40:39+00:00",
+"updated": "2026-12-16T20:50:39+00:00",
 "jobs": [
 {
 "title": "Security Specialist - Applications & Platforms",
@@ -2431,6 +2431,16 @@
 "years": null
 },
 {
+"title": "Application Database Administrator-RDBMS",
+"company": "IBM",
+"location": "Multiple Cities, Canada",
+"posted": "2026-12-16",
+"link": "https://careers.ibm.com/careers/JobDetail?jobId=142057",
+"source": "IBM careers",
+"country": "CA",
+"years": null
+},
+{
 "title": "Implementation Engineer - Adaptive",
 "company": "Miovision",
 "location": "Canada Remote; Canada",
@@ -2631,6 +2641,26 @@
 "country": "CA",
 "years": 2,
 "french": true
+},
+{
+"title": "Specialist, Software Engineering",
+"company": "CMHC",
+"location": "Ottawa",
+"posted": "2026-12-16T00:00:00+00:00",
+"link": "https://careers.cmhc-schl.gc.ca/job/Ottawa-Specialist%2C-Software-Engineering/609055617/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "CMHC careers",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Spécialiste, Génie logiciel",
+"company": "CMHC",
+"location": "Ottawa",
+"posted": "2026-12-16T00:00:00+00:00",
+"link": "https://careers.cmhc-schl.gc.ca/job/Ottawa-Sp%C3%A9cialiste%2C-G%C3%A9nie-logiciel/609055717/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "CMHC careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Forward Deployed Engineer - Product Infra - Performance",
