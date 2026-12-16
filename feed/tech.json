@@ -1,38 +1,16 @@
 {
-"updated": "2026-12-16T01:31:00+00:00",
+"updated": "2026-12-16T01:41:01+00:00",
 "jobs": [
 {
-"title": "Technical Sales Rep - Water and Wastewater",
-"company": "Russell Resources",
+"title": "Customer Success Engineer",
+"company": "Appify Systems",
 "location": "Remote · United States",
 "posted": "2026-12-16",
-"link": "https://www.indeed.com/viewjob?jk=2e904b9bfe78c0d2",
+"link": "https://www.indeed.com/viewjob?jk=e146b9faf1371ff4",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/technical-sales-rep-water-and-wastewater-2e904b9bfe78c0d2"
-},
-{
-"title": "Field Decom Technician",
-"company": "IC8",
-"location": "Remote · United States",
-"posted": "2026-12-16",
-"link": "https://www.indeed.com/viewjob?jk=741fca35d12f36d7",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/field-decom-technician-741fca35d12f36d7"
-},
-{
-"title": "Gas Turbine Technician",
-"company": "Epic Engines Inc",
-"location": "Abbotsford, BC, CA",
-"posted": "2026-12-16",
-"link": "https://ca.indeed.com/viewjob?jk=48710b4380ccef18",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/gas-turbine-technician-48710b4380ccef18"
+"years": 3,
+"apply": "http://www.indeed.com/job/customer-success-engineer-e146b9faf1371ff4"
 },
 {
 "title": "Media Firmware Development Engineer",
@@ -46,15 +24,37 @@
 "apply": "https://jobs.smartrecruiters.com/Solidigm/744000167323358-media-firmware-development-engineer"
 },
 {
-"title": "Customer Success Engineer",
-"company": "Appify Systems",
+"title": "Gas Turbine Technician",
+"company": "Epic Engines Inc",
+"location": "Abbotsford, BC, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=48710b4380ccef18",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/gas-turbine-technician-48710b4380ccef18"
+},
+{
+"title": "Field Decom Technician",
+"company": "IC8",
 "location": "Remote · United States",
 "posted": "2026-12-16",
-"link": "https://www.indeed.com/viewjob?jk=e146b9faf1371ff4",
+"link": "https://www.indeed.com/viewjob?jk=741fca35d12f36d7",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "http://www.indeed.com/job/customer-success-engineer-e146b9faf1371ff4"
+"years": null,
+"apply": "http://www.indeed.com/job/field-decom-technician-741fca35d12f36d7"
+},
+{
+"title": "Technical Sales Rep - Water and Wastewater",
+"company": "Russell Resources",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=2e904b9bfe78c0d2",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/technical-sales-rep-water-and-wastewater-2e904b9bfe78c0d2"
 },
 {
 "title": "Software Engineer (Prime Spot)",
@@ -694,7 +694,7 @@
 "years": null
 },
 {
-"title": "Technical Support Specialist",
+"title": "Remote Diagnostic Center Technical Support Specialist",
 "company": "Johnson Controls",
 "location": "Remote · United States",
 "posted": "2026-12-15",
@@ -986,7 +986,7 @@
 "apply": "http://ca.indeed.com/job/it-help-desk-support-8b3aa29b8cf6bd39"
 },
 {
-"title": "Radiation Therapy Service Technologist",
+"title": "Radiation Therapy Service Technologist - BC Cancer Prince George",
 "company": "Provincial Health Services Authority (PHSA)",
 "location": "Prince George, BC, CA (remote)",
 "posted": "2026-12-15",
@@ -994,7 +994,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://jobs.phsa.ca/job/radiation-therapy-service-technologist"
+"apply": "https://jobs.phsa.ca/job/radiation-therapy-service-technologist-bc-cancer-prince-george"
 },
 {
 "title": "IT System Administrator",
@@ -5896,6 +5896,326 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-15",
 "link": "https://www.linkedin.com/jobs/view/4501295592",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SCM Support Desk Analyst",
+"company": "Cenovus Energy",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=be5308b4ae14d452",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://cenovus.wd3.myworkdayjobs.com/en-US/careers/job/CA-AB-Calgary/SCM-Support-Desk-Analyst_R-411424"
+},
+{
+"title": "Technical Sales Representative (Travel Required)",
+"company": "CENTRIX Control Solutions",
+"location": "Port Coquitlam, BC, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=da4ead07c8d7975a",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://centrixcs-iconixww.icims.com/jobs/5801/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Data Developer",
+"company": "Cisco",
+"location": "Mississauga, ON, CA (remote)",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=91ac14c1368ab809",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2034228"
+},
+{
+"title": "Data Developer",
+"company": "Cisco",
+"location": "Calgary, AB, CA (remote)",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=d9490d4de4ff59e6",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://careers.cisco.com/global/en/job/2034229"
+},
+{
+"title": "Software Developer (.NET/React), PWA",
+"company": "Survalent",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=4cca78e747be3da2",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://www.fitzii.com/job/101607?s=in"
+},
+{
+"title": "Développeur(se) de logiciels",
+"company": "Intelcom | Dragonfly",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=bda44ebdf2e6fbfd",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://intelcomgroup.wd3.myworkdayjobs.com/en-US/Intelcom/job/Canada-Quebec-Montreal/Dveloppeur-se--de-logiciels_JR112271"
+},
+{
+"title": "VIE – Commercial Data Analyst",
+"company": "Pernod Ricard",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=d95a88ea1a18d3c2",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://pernodricard.wd3.myworkdayjobs.com/en-US/pernod-ricard/job/Toronto-ON/VIE---Commercial-Data-Analyst_JR-055877"
+},
+{
+"title": "Business Analyst- Operations",
+"company": "Intelcom | Dragonfly",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=dca0a0ca72f62e65",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://intelcomgroup.wd3.myworkdayjobs.com/en-US/Intelcom/job/Canada-Quebec-Montreal/Business-Analyst--Operations_JR112245"
+},
+{
+"title": "AI Trainer (Mathematics & Statistics)",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=32b0cac5bdfe7866",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/ai-trainer-mathematics-statistics-32b0cac5bdfe7866"
+},
+{
+"title": "Customer Support Agent with English and Chinese",
+"company": "Game Companies",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4500738117",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Summer Intern 2027 – Investment Management – AI Fixed Income",
+"company": "Mackenzie Investments",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=c6e927c15239b658",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careersen-mackenzieinvestments.icims.com/jobs/6844/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+"french": true
+},
+{
+"title": "Front End Checkout Team Associate",
+"company": "Walmart",
+"location": "Orleans, ON, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=6777c3a1d4c5afcc",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/Orleans-ON/Front-End-Checkout-Team-Associate_R-2739776",
+"part_time": true
+},
+{
+"title": "Business Intelligence Developer (Power BI)",
+"company": "Hardwoods Specialty Products",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=068ad044a4c175b9",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://www.paycomonline.net/v4/ats/web.php/portal/B2688F9F366AB43B5D8E2900E33874F4/jobs/258263?source=Indeed"
+},
+{
+"title": "Help Desk Analyst 1.1",
+"company": "All Lines Technology",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=c7a2dd47f08eb5c6",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.paycomonline.net/v4/ats/web.php/portal/50BC14801D65C96B9C89006F7E34DBA3/jobs/362057?source=Indeed"
+},
+{
+"title": "Electronic Data Interchange Administrator/Programmer",
+"company": "MetroPlusHealth",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=5a0db0a42fe9a46a",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://www.metroplusjobs.org/job/3498/electronic-data-interchange-administrator-programmer-information-technology-new-york-ny-te0254/"
+},
+{
+"title": "Northeast VDC Solutions Specialist",
+"company": "Specified Technologies Inc",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=526babda041ca2a0",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://www.paycomonline.net/v4/ats/web.php/portal/1E588D2F3E4296C70627F34CC469E845/jobs/169513?source=Indeed"
+},
+{
+"title": "Solution Sales Specialist - Bluebeam",
+"company": "Graitec",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=d32f223260a23c52",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.graitec.com/jobs/2287/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Manual/Automation Tester",
+"company": "TISTA Science and Technology Corporation",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=d9f60586fd9345a1",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.tistatech.com/jobs/7572/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Product Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=21e771bc619bb5da",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc9b7e49-0cdc-4ced-a7cc-8e44339dba62&ccId=19000101_000001&jobId=579583&source=IN&lang=en_US"
+},
+{
+"title": "Technical Inside Sales Representative",
+"company": "Wainbee Limited",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=13215c0bad9de157",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6327ac0f-dbba-47d9-9bdc-8b25ab72a1c2&ccId=19000101_000001&jobId=580805&source=IN&lang=en_CA",
+"french": true
+},
+{
+"title": "PMO Business Analyst",
+"company": "TISTA Science and Technology Corporation",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=a0b35bcbe376c5d5",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://careers.tistatech.com/jobs/7639/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Operations Administrator II",
+"company": "FedEx",
+"location": "Nisku, AB, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=2abcf10cd3386c64",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://careers.fedex.com/operations-administrator-ii/job/P25-402840-1?utm_domicile=unspecified&utm_persona=unspecified&utm_trackedsource=srm_indeed_org&utm_subco=FECCN",
+"french": true,
+"part_time": true
+},
+{
+"title": "Software Engineer (SPECTR) - Clearance Preferred",
+"company": "LMI",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=621cdb6e49efbe3a",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://careers-lmi.icims.com/jobs/15645/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Network Relations Specialist",
+"company": "Enlyte",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=83760ca15bd6d36a",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://careers.enlyte.com/jobs/20043/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
+},
+{
+"title": "Rhapsody Integration Engineer / Healthcare Integration- Remote",
+"company": "Infoorigin Inc",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=5d68f60dd9f22d74",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=e9667f95-65a1-47e2-a3ef-53654bfa7b59&ccId=19000101_000001&jobId=579596&source=IN&lang=en_US"
+},
+{
+"title": "Help Desk Support Technician",
+"company": "Examinetics",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=c8cd1cb838f55478",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=5ac38df5-d1f7-4de6-a7ad-54ba83b7bb6d&ccId=19000101_000001&jobId=760398&source=IN&lang=en_US"
+},
+{
+"title": "Intern-Stage Software Engineering Developer - Développeur en génie logiciel",
+"company": "CN",
+"location": "Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4502273232",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analytics Engineer",
+"company": "Tantalus Systems",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4485514703",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Delivery & AI Solutions Analyst",
+"company": "Sunlife",
+"location": "North York, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4501411238",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -19067,6 +19387,67 @@
 "location": "Saint-Lambert-de-Lauzon, Quebec, Canada",
 "posted": "2026-12-14",
 "link": "https://www.linkedin.com/jobs/view/4502210433",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien(ne) Informatique",
+"company": "Groupe RDL",
+"location": "Trois-Rivières, QC, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=b83f55f5445fa0f6",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grouperdl.ca/solutions-comptables/carriere/technicienne-informatique-20261214002"
+},
+{
+"title": "(Été 2027) Stagiaire en données géologiques-FR",
+"company": "Agnico Eagle Mines Limited",
+"location": "Rouyn-Noranda, Quebec, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4502205638",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network security SME",
+"company": "Tata Consultancy Services",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4501267571",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "System Administrator",
+"company": "Robert Half",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4499697745",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en gestion administrative des solutions TI - GIA",
+"company": "Wepoint",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4501282839",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en gestion administrative des solutions TI - GIA",
+"company": "Onepoint",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4500350653",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
