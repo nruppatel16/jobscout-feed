@@ -1,16 +1,82 @@
 {
-"updated": "2026-12-16T02:38:06+00:00",
+"updated": "2026-12-16T02:48:05+00:00",
 "jobs": [
+{
+"title": "Software Engineer, II - Camera Model",
+"company": "TORC Robotics",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=7e27629d3524ed53",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://grnh.se/vp8zj9hl2us"
+},
+{
+"title": "Customer Success Engineer",
+"company": "Appify Systems",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=e146b9faf1371ff4",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/customer-success-engineer-e146b9faf1371ff4"
+},
+{
+"title": "Media Firmware Development Engineer",
+"company": "Solidigm",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=466c78cc43776b23",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.smartrecruiters.com/Solidigm/744000167323358-media-firmware-development-engineer"
+},
+{
+"title": "Gas Turbine Technician",
+"company": "Epic Engines Inc",
+"location": "Abbotsford, BC, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=48710b4380ccef18",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/gas-turbine-technician-48710b4380ccef18"
+},
+{
+"title": "Field Decom Technician",
+"company": "IC8",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=741fca35d12f36d7",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/field-decom-technician-741fca35d12f36d7"
+},
+{
+"title": "Technical Sales Rep - Water and Wastewater",
+"company": "Russell Resources",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=2e904b9bfe78c0d2",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/technical-sales-rep-water-and-wastewater-2e904b9bfe78c0d2"
+},
 {
 "title": "Window Cleaning Technician (Starts Spring 2027)",
 "company": "PEAR Window Cleaning",
-"location": "Guelph, ON, CA",
+"location": "Mississauga, ON, CA",
 "posted": "2026-12-16",
-"link": "https://ca.indeed.com/viewjob?jk=a8a24b299b93dae4",
+"link": "https://ca.indeed.com/viewjob?jk=cd9f94cc1d447ec2",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/window-cleaning-technician-starts-spring-2027-a8a24b299b93dae4"
+"apply": "http://ca.indeed.com/job/window-cleaning-technician-starts-spring-2027-cd9f94cc1d447ec2"
 },
 {
 "title": "Computer Support Assistant",
@@ -27,68 +93,13 @@
 {
 "title": "Window Cleaning Technician (Starts Spring 2027)",
 "company": "PEAR Window Cleaning",
-"location": "Mississauga, ON, CA",
+"location": "Guelph, ON, CA",
 "posted": "2026-12-16",
-"link": "https://ca.indeed.com/viewjob?jk=cd9f94cc1d447ec2",
+"link": "https://ca.indeed.com/viewjob?jk=a8a24b299b93dae4",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/window-cleaning-technician-starts-spring-2027-cd9f94cc1d447ec2"
-},
-{
-"title": "Technical Sales Rep - Water and Wastewater",
-"company": "Russell Resources",
-"location": "Remote · United States",
-"posted": "2026-12-16",
-"link": "https://www.indeed.com/viewjob?jk=2e904b9bfe78c0d2",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/technical-sales-rep-water-and-wastewater-2e904b9bfe78c0d2"
-},
-{
-"title": "Field Decom Technician",
-"company": "IC8",
-"location": "Remote · United States",
-"posted": "2026-12-16",
-"link": "https://www.indeed.com/viewjob?jk=741fca35d12f36d7",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/field-decom-technician-741fca35d12f36d7"
-},
-{
-"title": "Gas Turbine Technician",
-"company": "Epic Engines Inc",
-"location": "Abbotsford, BC, CA",
-"posted": "2026-12-16",
-"link": "https://ca.indeed.com/viewjob?jk=48710b4380ccef18",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/gas-turbine-technician-48710b4380ccef18"
-},
-{
-"title": "Media Firmware Development Engineer",
-"company": "Solidigm",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-16",
-"link": "https://ca.indeed.com/viewjob?jk=466c78cc43776b23",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://jobs.smartrecruiters.com/Solidigm/744000167323358-media-firmware-development-engineer"
-},
-{
-"title": "Customer Success Engineer",
-"company": "Appify Systems",
-"location": "Remote · United States",
-"posted": "2026-12-16",
-"link": "https://www.indeed.com/viewjob?jk=e146b9faf1371ff4",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "http://www.indeed.com/job/customer-success-engineer-e146b9faf1371ff4"
+"apply": "http://ca.indeed.com/job/window-cleaning-technician-starts-spring-2027-a8a24b299b93dae4"
 },
 {
 "title": "Student Intern, Salesforce Developer 1",
@@ -6394,6 +6405,229 @@
 "apply": "https://careers-realpagepms.icims.com/jobs/16454/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f"
 },
 {
+"title": "Remote Technical Support Representative (Contract)",
+"company": "Best Buy",
+"location": "Remote, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=2228af967128dde9",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://bestbuycanada.wd3.myworkdayjobs.com/en-US/BestBuyCA_Career/job/10050-Remote-Support/Remote-Technical-Support-Representative--Contract-_R-54934",
+"part_time": true
+},
+{
+"title": "IT Technician - Full Time",
+"company": "ALBRIGHT MANOR",
+"location": "Beamsville, ON, CA (remote)",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=cc7cbdd3f48d6c4d",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.dayforcehcm.com/en-US/albright/CANDIDATEPORTAL/jobs/135"
+},
+{
+"title": "ACI BASE24 Classic Developer",
+"company": "CGI",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=c2ceaa0e337e1e1e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1422&BRID=1358707&sbdid=936"
+},
+{
+"title": "WiSE Summer 2027: AI Transformation Analyst Co-op (4 months)",
+"company": "CGI",
+"location": "Markham, ON, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=467bf540bda22403",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1271&BRID=1358692&sbdid=936"
+},
+{
+"title": "Reliability Engineer",
+"company": "Sofina Foods",
+"location": "Brampton, ON, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=97ae456fa7756bc3",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.dayforcehcm.com/en-US/sofinafoods/CANDIDATEPORTAL/jobs/13044"
+},
+{
+"title": "Développeur logiciel natif d'IA",
+"company": "Ericsson",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=32b1314dd7cb12be",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.ericsson.com/careers/job/563121777794426?domain=ericsson.com",
+"french": true
+},
+{
+"title": "Graphic and Web Designer",
+"company": "McMaster University",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=36dc5fa3502fb814",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.mcmaster.ca/psp/prcsprd/EMPLOYEE/HRMS/c/HRS_HRAM.HRS_APP_SCHJOB.GBL?Page=HRS_APP_JBPST&Action=U&FOCUS=Applicant&SiteId=1001&JobOpeningId=79877&PostingSeq=1"
+},
+{
+"title": "Développeur logiciel natif d'IA",
+"company": "Ericsson",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=bef6e8032bff0fec",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.ericsson.com/careers/job/563121777794426?domain=ericsson.com",
+"french": true
+},
+{
+"title": "Technical Illustrator",
+"company": "Tigercat Industries",
+"location": "Brantford, ON, CA (remote)",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=f215c1bb51d9c4cc",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/tcii/TIND/jobs/11440"
+},
+{
+"title": "Data Engineer",
+"company": "Eli Lilly",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=ad27f82e634f1b51",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.lilly.com/us/en/job/R-116856"
+},
+{
+"title": "Customer Service Engineer/Field Service Technician (Copier/Printer Repair)",
+"company": "PEAK TECHNOLOGIES",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=3fb23975dd4cf4b0",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.dayforcehcm.com/en-US/peaktech/CANDIDATEPORTAL/jobs/4530"
+},
+{
+"title": "Field Service Tech (Printer/Copier Repair)",
+"company": "PEAK TECHNOLOGIES",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=e9eea6db8650ab56",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.dayforcehcm.com/en-US/peaktech/CANDIDATEPORTAL/jobs/4524"
+},
+{
+"title": "TOP DRIVE TECHNICIAN",
+"company": "Ensign Energy Services Inc.",
+"location": "Nisku, AB, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=1767bb5faeb95858",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/ensignenergy/CANDIDATEPORTAL/jobs/1483"
+},
+{
+"title": "Bilingual Sales Support Representative, Wealth",
+"company": "RBC",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-15",
+"link": "https://ca.indeed.com/viewjob?jk=e54f2d081ee50ea8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195235&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195235%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Ddb54e2ff-f8c6-11f1-80b5-4f1d2b7f39db%26rx_job%3DR-0000195235%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261216T020531Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"french": true
+},
+{
+"title": "Research Data Analyst - Research IT & Business Intelligence",
+"company": "The University of Texas at San Antonio",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=95bf807e54884ed6",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://apptrkr.com/10042522"
+},
+{
+"title": "AI Engineer (REMOTE)",
+"company": "Koniag Government Services",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=1d2c583ebb3ddb77",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17296"
+},
+{
+"title": "System Administrator",
+"company": "University of Oklahoma",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=2b282ef67a06883c",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.ou.edu/jobs/494707"
+},
+{
+"title": "Technician Fiber Installation",
+"company": "Prince Telecom",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=7ad360a028fc6014",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://career41.sapsf.com/career?company=dycomindus&career_ns=job_listing&career_job_req_id=17368&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Data Management Specialist (REMOTE)",
+"company": "Koniag Government Services",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=8e6e06638b2ce3a7",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/kgs/CANDIDATEPORTAL/jobs/17292"
+},
+{
+"title": "Business Analyst - Case Management",
+"company": "PLATO",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4497736952",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "AV & Event Engineer",
 "company": "Twilio",
 "location": "Remote · United States",
@@ -7431,7 +7665,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=investorsgP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=14425&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=I3LXOcjsE%2fROZZw%2bTIhIvSlSiEYtgCAKevCR62GU2nk%3d"
+"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=investorsgP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=14425&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=nq6VCkBVPOVtOcvejyuPFt4DbeRnZ6pF9ORlbM69UQw%3d"
 },
 {
 "title": "Apprentice, System Controller (PWU)",
@@ -10494,7 +10728,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1065&BRID=1358110&sbdid=936"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1065&BRID=1358106&sbdid=936"
 },
 {
 "title": "Développeur Backend Java – secteur bancaire",
@@ -10505,7 +10739,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1026&BRID=1358195&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1026&BRID=1358206&sbdid=936&lang=2"
 },
 {
 "title": "Engineer advanced planning Intern",
@@ -10550,7 +10784,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1008&BRID=1358162&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1008&BRID=1358151&sbdid=936&lang=2"
 },
 {
 "title": "Développeur .NET Full stack React",
@@ -10561,7 +10795,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1063&BRID=1358170&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1063&BRID=1358169&sbdid=936&lang=2"
 },
 {
 "title": "DevOps Engineering",
@@ -19672,6 +19906,66 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-14",
 "link": "https://www.linkedin.com/jobs/view/4500337932",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Platform & SRE Engineer",
+"company": "ZenithInfotek LLC",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4501270509",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Platform Engineer – Vulnerability Remediation",
+"company": "Dawn InfoTek",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4501267986",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Project Administrator (Future Opportunity)",
+"company": "BGIS",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4443892447",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Observability / DevOps Advisor",
+"company": "Intact",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4501265450",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Systems Analyst",
+"company": "Kumaran Systems",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4492151858",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Finance/Operations Analyst (ERP implementation)",
+"company": "SmartD Technologies",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4502237421",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
