@@ -1,6 +1,26 @@
 {
-"updated": "2026-12-16T16:49:42+00:00",
+"updated": "2026-12-16T16:59:41+00:00",
 "jobs": [
+{
+"title": "AI Developer",
+"company": "OpenText",
+"location": "Waterloo, Ontario, CAN",
+"posted": "2026-12-16T16:24:50+00:00",
+"link": "https://careers.opentext.com/us/en/job/OPJOPEUS54563EXTERNALENUS",
+"source": "OpenText careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Production Support Specialist",
+"company": "OpenText",
+"location": "Waterloo, Ontario, CAN",
+"posted": "2026-12-16T16:15:43+00:00",
+"link": "https://careers.opentext.com/us/en/job/OPJOPEUS54228EXTERNALENUS",
+"source": "OpenText careers",
+"country": "CA",
+"years": null
+},
 {
 "title": "System Administrator II",
 "company": "Northpointe Bank",
@@ -780,7 +800,7 @@
 "link": "https://ca.indeed.com/viewjob?jk=92741ecbf09215cd",
 "source": "Indeed",
 "country": "CA",
-"years": null,
+"years": 5,
 "apply": "http://ca.indeed.com/job/quality-assurance-inspector-92741ecbf09215cd"
 },
 {
@@ -892,6 +912,107 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/digital-print-operator-9adb09df58f5ba33"
+},
+{
+"title": "CFSIS Administrator",
+"company": "Makoose C. Gamik Inc.",
+"location": "Portage la Prairie, MB, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=a7d907d91a061759",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/cfsis-administrator-a7d907d91a061759"
+},
+{
+"title": "IT Specialist",
+"company": "South Essex Fabricating",
+"location": "Leamington, ON, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=9704fd8df7a401e1",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/it-specialist-9704fd8df7a401e1"
+},
+{
+"title": "Administrateur SAP-SQL / SAP-SQL Administrator",
+"company": "TOOTSI IMPEX INC",
+"location": "Saint-Laurent, QC, CA (remote)",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=73ca3c814905f7a5",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/administrateur-sap-sql-sap-sql-administrator-73ca3c814905f7a5",
+"french": true
+},
+{
+"title": "Help Desk Assistant",
+"company": "Firebird Business Consulting ltd",
+"location": "Saskatoon, SK, CA (remote)",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=2552012fc531f0c9",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/help-desk-assistant-2552012fc531f0c9",
+"french": true
+},
+{
+"title": "IT Analyst II",
+"company": "Alberta Health Services",
+"location": "Calgary, AB, CA (remote)",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=abadb59ed7a8f0ee",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://careers.albertahealthservices.ca/jobs/it-analyst-ii-609021"
+},
+{
+"title": "Project Engineer - All Levels",
+"company": "SUBSEA 7",
+"location": "St. John's, NL, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=0189f6ba7c74a1ca",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.subsea7.com/job/St_-John%E2%80%99s-Project-Engineer-All-Levels/1381231055/"
+},
+{
+"title": "Field Product Specialist",
+"company": "Makita",
+"location": "Richmond, BC, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=a22cb7b47b1220c5",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/field-product-specialist-a22cb7b47b1220c5"
+},
+{
+"title": "Entry Level Business Analyst",
+"company": "GlobalSoftSolution",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=b863d3a08a42843f",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "http://www.indeed.com/job/entry-level-business-analyst-b863d3a08a42843f"
+},
+{
+"title": "Office Services Administrator",
+"company": "Canaccord Genuity Corp.",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=f9097780223daefd",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://cgf.wd10.myworkdayjobs.com/en-US/CG/job/Vancouver-BC/Office-Services-Administrator_JR100663"
 },
 {
 "title": "Implementation Engineer - Adaptive",
@@ -10260,6 +10381,177 @@
 "years": null
 },
 {
+"title": "[2027] Software Engineer, Rendering - Early Career",
+"company": "Game Companies",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4501189570",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Developer / Analyst – ABAP, Fiori, S/4HANA & BTP",
+"company": "Amaris Consulting | Part of Mantu",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4493960845",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AWS Developer",
+"company": "CGI",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4493982303",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ServiceNow Developer",
+"company": "NTT DATA",
+"location": "Remote · United States",
+"posted": "2026-12-15",
+"link": "https://www.indeed.com/viewjob?jk=8b651e556f05ac96",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=vtjdnw5v1z1v2psgylbu76nbkkhb0y080epfxtsjq71b065808wxj6cim4ud5upr&SearchString=&StatesString=&source=indeed.com&id=33746291&compid=1,"
+},
+{
+"title": "Analyste fontionnel TI - ERP",
+"company": "FARO CREAFORM Carrières | Careers",
+"location": "Laval, Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4501803300",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information Technology Support Technician",
+"company": "Woodward & Co. Lawyers LLP",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4502708662",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Professional Services Specialist - Dedicated Account",
+"company": "Motorola Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4493981246",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Astra North Infoteck Inc.",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50929472",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Support Specialist",
+"company": "Stripe",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4493928742",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste d'Affaires - Plateforme Web",
+"company": "Fidelio by Commsoft Technologies",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4500720681",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Client Support Specialist / Coordonnateur(trice) du soutien clients",
+"company": "Cubeler Business Development Platform",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4502700678",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Automation Engineer – Python & AWS",
+"company": "Quantum World Technologies Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4502713255",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Test Automation QE-AI",
+"company": "Tata Consultancy Services",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4501482947",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Automation Engineer – D365 / Power Platform",
+"company": "Experis Canada",
+"location": "",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4501488716",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer in Test",
+"company": "Iris Software Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4499366115",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Analyst",
+"company": "Spait Infotech",
+"location": "",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4501801499",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste des données RH",
+"company": "Bombardier",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4493975494",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "AV & Event Engineer",
 "company": "Twilio",
 "location": "Remote · United States",
@@ -17483,7 +17775,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194778&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194778%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Da5a07ba4-f7df-11f1-819f-1519c035b4d4%26rx_job%3DR-0000194778%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261216T140753Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194778&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194778%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Da5a07ba4-f7df-11f1-819f-1519c035b4d4%26rx_job%3DR-0000194778%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261216T160408Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Technical Support and Sales Engineer - Electric Trucks",
@@ -21764,9 +22056,9 @@
 "years": null
 },
 {
-"title": "Technical Support Specialist",
+"title": "Desktop Support Specialist",
 "company": "SPECTRAFORCE Canada",
-"location": "Montreal, Quebec, Canada",
+"location": "",
 "posted": "2026-12-14",
 "link": "https://www.linkedin.com/jobs/view/4502234421",
 "source": "LinkedIn",
@@ -23991,6 +24283,27 @@
 "location": "Edmonton, Alberta, Canada",
 "posted": "2026-12-14",
 "link": "https://www.linkedin.com/jobs/view/4502283188",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ERP Business Analyst",
+"company": "Grainger",
+"location": "London, ON, CA",
+"posted": "2026-12-14",
+"link": "https://ca.indeed.com/viewjob?jk=db6de1261779092b",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://career8.successfactors.com/career?company=Grainger&career_ns=job_listing&career_job_req_id=337550&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Customer Service Rep & Sales Support",
+"company": "Just Quality International Inc.",
+"location": "North York, Ontario, Canada",
+"posted": "2026-12-14",
+"link": "https://www.linkedin.com/jobs/view/4500311691",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
