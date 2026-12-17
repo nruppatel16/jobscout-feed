@@ -1,38 +1,39 @@
 {
-"updated": "2026-12-17T03:20:12+00:00",
+"updated": "2026-12-17T03:30:13+00:00",
 "jobs": [
 {
-"title": "Front End Accessibility Engineer",
-"company": "Oddball",
+"title": "Outpatient Coder - Coding PB",
+"company": "CHRISTUS Health",
 "location": "Remote · United States",
 "posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=5c47f31245d2d8d3",
+"link": "https://www.indeed.com/viewjob?jk=2d4954150a684dc3",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://careers.christushealth.org/opportunity/outpatient-coder-coding-pb-405529?utm_campaign=Indeed"
+},
+{
+"title": "Data center procurement specialist",
+"company": "Spend experts",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=6cb727d795a0db6a",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://grnh.se/az3tsj523us"
+"apply": "http://www.indeed.com/job/data-center-procurement-specialist-6cb727d795a0db6a"
 },
 {
-"title": "Data Support Engineer",
-"company": "Freestar",
-"location": "Kitchener, ON, CA (remote)",
+"title": "Coordonnateur·trice, Support à l’équipe & à l’administration",
+"company": "",
+"location": "Montréal, QC, CA",
 "posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=ea77ac23ccd2e0ef",
+"link": "https://ca.indeed.com/viewjob?jk=7534163c4f841ce2",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "https://grnh.se/64hgh82u2us"
-},
-{
-"title": "QA Technician",
-"company": "Homefield Brewing",
-"location": "Surrey, BC, CA",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=c28f00c96e97b576",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://recruiting2.ultipro.com/MAR5000MAG/JobBoard/27b45f0d-c622-42cd-b871-538af60c2131/OpportunityDetail?opportunityId=94d2a387-be4e-4000-8055-b23f439aebf2&postingId=35501bc1-7cef-44bc-bbd7-a5d285f7b204"
+"years": 3,
+"apply": "http://ca.indeed.com/job/coordonnateurtrice-support-%C3%A0-l%C3%A9quipe-%C3%A0-ladministration-7534163c4f841ce2",
+"french": true
 },
 {
 "title": "Support Engineer",
@@ -46,16 +47,37 @@
 "apply": "http://www.indeed.com/job/support-engineer-2e62dffa65b7491b"
 },
 {
-"title": "Coordonnateur·trice, Support à l’équipe & à l’administration",
-"company": "",
-"location": "Montréal, QC, CA",
+"title": "QA Technician",
+"company": "Homefield Brewing",
+"location": "Surrey, BC, CA",
 "posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=7534163c4f841ce2",
+"link": "https://ca.indeed.com/viewjob?jk=c28f00c96e97b576",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/coordonnateurtrice-support-%C3%A0-l%C3%A9quipe-%C3%A0-ladministration-7534163c4f841ce2",
-"french": true
+"years": 2,
+"apply": "https://recruiting2.ultipro.com/MAR5000MAG/JobBoard/27b45f0d-c622-42cd-b871-538af60c2131/OpportunityDetail?opportunityId=94d2a387-be4e-4000-8055-b23f439aebf2&postingId=35501bc1-7cef-44bc-bbd7-a5d285f7b204"
+},
+{
+"title": "Data Support Engineer",
+"company": "Freestar",
+"location": "Kitchener, ON, CA (remote)",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=ea77ac23ccd2e0ef",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/64hgh82u2us"
+},
+{
+"title": "Front End Accessibility Engineer",
+"company": "Oddball",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=5c47f31245d2d8d3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/az3tsj523us"
 },
 {
 "title": "Software Developer",
@@ -6903,6 +6925,104 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Appliance service technician",
+"company": "B & C Appliance Service",
+"location": "Medicine Hat, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940251",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Appliance service technician apprentice",
+"company": "B & C Appliance Service",
+"location": "Medicine Hat, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940250",
+"source": "Job Bank",
+"country": "CA",
+"years": 0
+},
+{
+"title": "Data Analyst – Data Management, SQL & Databricks",
+"company": "Cognizant",
+"location": "Mississauga, ON, CA (remote)",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=139bfd7a7fff8e6f",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.cognizant.com/global-en/jobs/00071703951/data-analyst-data-management-sql-databricks/"
+},
+{
+"title": "Cloud System Administrator Skill Level 1",
+"company": "Shield Consulting Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=b42e75f6b551caba",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://theapplicantmanager.com/jobs?pos=sh5526&src=Indeed"
+},
+{
+"title": "Solution Engineer",
+"company": "Lumen",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=85cac8910d68e339",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://careers.lumen.com/careers/job/1133916866746"
+},
+{
+"title": "Clinical Quality Assurance Specialist (Remote)",
+"company": "The START Center for Cancer Research",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=e974ed6759f18a22",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://startresearch.bamboohr.com/careers/469?source=indeed&src=indeed&postedDate=2026-12-16"
+},
+{
+"title": "Data Delivery Engineer",
+"company": "Loopback Analytics",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=34cf662225dcd711",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://loopbackanalytics.bamboohr.com/careers/134?source=indeed&src=indeed&postedDate=2026-12-16"
+},
+{
+"title": "Procurement Specialist - Space & Defense Systems",
+"company": "ABB",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=ccce62f377625955",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://abb.wd3.myworkdayjobs.com/en-CA/External_Career_Page/job/Quebec-Quebec-Canada/Procurement-Specialist---Space---Defense-Systems_JR00055753?source=Indeed",
+"french": true
+},
+{
+"title": "Vertical AI Transformation",
+"company": "JLL",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=017ab3432f7459f9",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://click.appcast.io/t/coekJcFZmuvgo619C8V3iUN9K6akCCPzdhuiBfxNf9A="
 },
 {
 "title": "Implementation Engineer - Adaptive",
