@@ -1,6 +1,16 @@
 {
-"updated": "2026-12-17T16:24:11+00:00",
+"updated": "2026-12-17T16:34:11+00:00",
 "jobs": [
+{
+"title": "Software Developer, Compute",
+"company": "Robinhood",
+"location": "Toronto, Canada",
+"posted": "2026-12-17T11:26:17-05:00",
+"link": "https://boards.greenhouse.io/robinhood/jobs/8496628?t=gh_src=&gh_jid=8496628",
+"source": "Robinhood careers",
+"country": "CA",
+"years": null
+},
 {
 "title": "Retail Sales Engineer",
 "company": "NCR Voyix",
@@ -1237,6 +1247,139 @@
 "country": "US",
 "years": 1,
 "apply": "https://www.usajobs.gov:443/job/896881600"
+},
+{
+"title": "Full-Stack Developer",
+"company": "",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=ad19ff3544131363",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "http://ca.indeed.com/job/full-stack-developer-ad19ff3544131363"
+},
+{
+"title": "SME - IT General Controls (ITGC), SAP S/4HANA Security",
+"company": "HCLTech",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=58c6e7347a075ae2",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207621&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Product Specialist",
+"company": "Capital Automotive Group",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=e00664da1a0e3425",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://capitalauto.wd3.myworkdayjobs.com/capitalgmcareersite/job/Calgary-AB/Product-Specialist_R2984-1"
+},
+{
+"title": "Stagiaire Analyste BI",
+"company": "Les entreprises du Groupe Geloso",
+"location": "Laval, QC, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=b33ba3e2722c507e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/stagiaire-analyste-bi-b33ba3e2722c507e",
+"french": true
+},
+{
+"title": "Artificial Intelligence Analyst",
+"company": "PCL Construction",
+"location": "Nisku, AB, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=36d3974cf8c1293d",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://career4.successfactors.com/career?company=PCLcompanies&career_ns=job_listing&career_job_req_id=15293&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Fiber Optic Technician",
+"company": "Ben-H Securité Solution Inc",
+"location": "Kitchener, ON, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=9bf06bdf04b66a49",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/fiber-optic-technician-9bf06bdf04b66a49"
+},
+{
+"title": "Advisory Services Consultant - Digital Product Analyst - Remote",
+"company": "Optum",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=55888dc5d6af4532",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2403697&lang=en"
+},
+{
+"title": "Analyst I, IT Service Center (Per Diem)",
+"company": "Cape Cod Healthcare",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=6a8665fba9797778",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://capecodhc.taleo.net/careersection/ex/jobdetail.ftl?job=87225"
+},
+{
+"title": "Sales Operations Analyst",
+"company": "VLCM",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=92b7e484863ecab5",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.applicantpro.com/openings/vlcmtech/jobs/4310347-1902"
+},
+{
+"title": "Production Engineer - Remote",
+"company": "Dragonfly Health",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=f6cd82a5fd465ed8",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://recruiting2.ultipro.com/STA1026SSERV/JobBoard/88f6bf58-d226-4c6f-8429-70fb7f1dc30d/OpportunityDetail?opportunityId=af1368d2-95fd-4297-ac97-de4e732cecfa&postingId=cd9a5f1d-535d-47f5-87d2-7eee4f88081b"
+},
+{
+"title": "System Integration Analyst II, EPIC PB, Full-time, Days (Remote - Must Reside in IL, IN, IA, MO, or WI)",
+"company": "Northwestern Medicine",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=341212a8f257da4c",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/NorthwesternMedicine/744000167713938-system-integration-analyst-ii-epic-pb-full-time-days-remote-must-reside-in-il-in-ia-mo-or-wi-"
+},
+{
+"title": "Software Engineer II, Backend",
+"company": "Pinterest",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=069ccdd6cd69e1a5",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://grnh.se/574b10ef1us"
 },
 {
 "title": "Commercial Operations Analyst",
@@ -4180,7 +4323,7 @@
 "apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=0b7d4960-e60e-4b56-8c5f-2172b8e37164&ccId=19000101_000001&jobId=556071&source=IN&lang=en_CA"
 },
 {
-"title": "Systems & Technology Coordinator",
+"title": "IT Support and Technology Coordinator",
 "company": "Today's Family Early Learning and Child",
 "location": "Hamilton, ON, CA",
 "posted": "2026-12-16",
@@ -7125,7 +7268,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/zunLb9Sz2HbgGIdZ1m-TmX0zX47sJ5POmp7jVEJapgI#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/xqrEgtYpPd6eaGYmHgque-wGDNzGOjQRsgRzDO0WeMA#.job_boards.Indeed"
 },
 {
 "title": "eCommerce Customer Experience & Sales Coordinator",
@@ -7401,7 +7544,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619910&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18585346-multi-client-service-desk-instructor%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D514afff0-f980-11f1-8d84-9322dccbe3b4%26rx_job%3D2619910%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T140403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619910"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619910&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18585346-multi-client-service-desk-instructor%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D514afff0-f980-11f1-8d84-9322dccbe3b4%26rx_job%3D2619910%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T160415Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619910"
 },
 {
 "title": "Vulnerability Researcher (Blue Team)",
@@ -11001,6 +11144,86 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-16",
 "link": "https://www.linkedin.com/jobs/view/4468693238",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Oracle Cloud ERP - Order-to-Cash (O2C) Consultant",
+"company": "Deloitte",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4487202729",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Success Associate",
+"company": "SWTCH",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4503217398",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst - Banking Domain",
+"company": "Viva Tech Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4503208218",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrateur Linux",
+"company": "DELAN - IT Talent Solutions",
+"location": "Longueuil, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4502123797",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems and Distributed Filesystems Software (HSDE) Engineer",
+"company": "Synechron",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4502137947",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI/ML Engineer — Agentic AI Systems",
+"company": "Kaseya",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4494361881",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur/Développeuse GenAI / IA Générative | GenAI / Generative AI Developer",
+"company": "Cossette",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4494442346",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Finance Business Systems Analyst, C3 (Contract)",
+"company": "Conestoga College",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4502734229",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -15735,7 +15958,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/KgvbPDcSh7D6SYYaGkgNAHm7dJ5Dt6R60d93uukaVKc#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/zwt4HYh3EMvIrjqTjTCYhePqzdXCKL0ZKDsdem05ezE#.job_boards.Indeed"
 },
 {
 "title": "Scientifique de données, Recherche quantitative",
@@ -17623,7 +17846,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195235&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195235%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Ddb54e2ff-f8c6-11f1-80b5-4f1d2b7f39db%26rx_job%3DR-0000195235%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T140408Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195235&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195235%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Ddb54e2ff-f8c6-11f1-80b5-4f1d2b7f39db%26rx_job%3DR-0000195235%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T160443Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "french": true
 },
 {
@@ -18306,7 +18529,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/3mwRN97JQFyOKJmurzK3IiYx1REcvVKwPSJv6kGXATE#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/Nxql73k7McPmU0CvzOJb2JGXASOKQaCGtvtue7sq6sg#.job_boards.Indeed"
 },
 {
 "title": "Quality Control Technician",
@@ -19837,7 +20060,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3292&rx_jobId=2026-514635&rx_url=https%3A%2F%2Fwww.commonspirit.careers%2Fjob%2F-%2F-%2F35300%2F104651154496%3Fiis%3DJob_Board%26iisn%3DIndeed%26mode%3Djob%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D117213%26rx_id%3Ddda73591-f91a-11f1-9dc5-9d61c3e0b4d3%26rx_job%3D2026-514635%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T140435Z%26rx_vp%3Dcpc%26utm_medium%3Dorganic%26utm_source%3DIndeed"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3292&rx_jobId=2026-514635&rx_url=https%3A%2F%2Fwww.commonspirit.careers%2Fjob%2F-%2F-%2F35300%2F104651154496%3Fiis%3DJob_Board%26iisn%3DIndeed%26mode%3Djob%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D117213%26rx_id%3Ddda73591-f91a-11f1-9dc5-9d61c3e0b4d3%26rx_job%3D2026-514635%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T160515Z%26rx_vp%3Dcpc%26utm_medium%3Dorganic%26utm_source%3DIndeed"
 },
 {
 "title": "IT Help Desk Support – Bilingual",
@@ -23356,7 +23579,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200699590-2550-fr-CA&rx_url=https%3A%2F%2Fjobs.apple.com%2Ffr-ca%2Fdetails%2F200699590-2550%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Db36599dd-f9b3-11f1-9979-7942ab1c9d2a%26rx_job%3D200699590-2550-fr-CA%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T140408Z%26rx_vp%3Dcpc"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200699590-2550-fr-CA&rx_url=https%3A%2F%2Fjobs.apple.com%2Ffr-ca%2Fdetails%2F200699590-2550%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Db36599dd-f9b3-11f1-9979-7942ab1c9d2a%26rx_job%3D200699590-2550-fr-CA%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T160447Z%26rx_vp%3Dcpc"
 },
 {
 "title": "Software Security Engineer",
@@ -23683,6 +23906,26 @@
 "country": "CA",
 "years": 5,
 "apply": "https://click.appcast.io/t/43k7UDbUKX-4ZCKWWfPCg_8j5wpMiwFhQmLmobO38KM="
+},
+{
+"title": "Développeur logiciel natif d'IA",
+"company": "Ericsson",
+"location": "Bas-Saint-Laurent, Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4501849658",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller en solutions technologiques, solutions en gestion administrative",
+"company": "GRICS",
+"location": "Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4501839324",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "AV & Event Engineer",
@@ -24146,36 +24389,6 @@
 "link": "https://apply.careers.microsoft.com/careers/job/1970393557073051",
 "source": "Microsoft careers",
 "country": "CA",
-"years": null
-},
-{
-"title": "Forward Deployed Engineer (FDE), Physical Engineering - SF",
-"company": "OpenAI",
-"location": "Remote · United States",
-"posted": "2026-12-14T16:42:04.222+00:00",
-"link": "https://jobs.ashbyhq.com/openai/e0064896-6918-4b6c-8e85-13f13fecbde8",
-"source": "OpenAI careers",
-"country": "US",
-"years": null
-},
-{
-"title": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
-"company": "OpenAI",
-"location": "Remote · United States",
-"posted": "2026-12-14T16:41:49.336+00:00",
-"link": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149",
-"source": "OpenAI careers",
-"country": "US",
-"years": null
-},
-{
-"title": "Data Engineer, People Innovation Labs",
-"company": "OpenAI",
-"location": "Remote · United States",
-"posted": "2026-12-14T16:37:11.386+00:00",
-"link": "https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62",
-"source": "OpenAI careers",
-"country": "US",
 "years": null
 }
 ]
