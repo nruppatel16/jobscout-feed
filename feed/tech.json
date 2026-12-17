@@ -1,16 +1,17 @@
 {
-"updated": "2026-12-17T02:00:13+00:00",
+"updated": "2026-12-17T02:10:12+00:00",
 "jobs": [
 {
-"title": "QA Technician",
-"company": "Homefield Brewing",
-"location": "Surrey, BC, CA",
+"title": "Coordonnateur·trice, Support à l’équipe & à l’administration",
+"company": "",
+"location": "Montréal, QC, CA",
 "posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=c28f00c96e97b576",
+"link": "https://ca.indeed.com/viewjob?jk=7534163c4f841ce2",
 "source": "Indeed",
 "country": "CA",
-"years": 2,
-"apply": "https://recruiting2.ultipro.com/MAR5000MAG/JobBoard/27b45f0d-c622-42cd-b871-538af60c2131/OpportunityDetail?opportunityId=94d2a387-be4e-4000-8055-b23f439aebf2&postingId=35501bc1-7cef-44bc-bbd7-a5d285f7b204"
+"years": 3,
+"apply": "http://ca.indeed.com/job/coordonnateurtrice-support-%C3%A0-l%C3%A9quipe-%C3%A0-ladministration-7534163c4f841ce2",
+"french": true
 },
 {
 "title": "Support Engineer",
@@ -24,16 +25,15 @@
 "apply": "http://www.indeed.com/job/support-engineer-2e62dffa65b7491b"
 },
 {
-"title": "Coordonnateur·trice, Support à l’équipe & à l’administration",
-"company": "",
-"location": "Montréal, QC, CA",
+"title": "QA Technician",
+"company": "Homefield Brewing",
+"location": "Surrey, BC, CA",
 "posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=7534163c4f841ce2",
+"link": "https://ca.indeed.com/viewjob?jk=c28f00c96e97b576",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/coordonnateurtrice-support-%C3%A0-l%C3%A9quipe-%C3%A0-ladministration-7534163c4f841ce2",
-"french": true
+"years": 2,
+"apply": "https://recruiting2.ultipro.com/MAR5000MAG/JobBoard/27b45f0d-c622-42cd-b871-538af60c2131/OpportunityDetail?opportunityId=94d2a387-be4e-4000-8055-b23f439aebf2&postingId=35501bc1-7cef-44bc-bbd7-a5d285f7b204"
 },
 {
 "title": "Software Developer",
@@ -104,6 +104,26 @@
 "source": "Scotiabank careers",
 "country": "CA",
 "years": 3
+},
+{
+"title": "Intern, Customer Services - Technical Services (Winter 2027)",
+"company": "Bombardier",
+"location": "Dorval, Québec, CA, H4S 1Y9",
+"posted": "2026-12-17T02:00:00+00:00",
+"link": "https://jobs.bombardier.com/job/Dorval-Intern%2C-Customer-Services-Technical-Services-%28Winter-2027%29-Qu%C3%A9b-H4S-1Y9/1449627833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Professional Sales Engineer",
+"company": "Bombardier",
+"location": "Dorval, Québec, CA, H4S 1Y9",
+"posted": "2026-12-17T02:00:00+00:00",
+"link": "https://jobs.bombardier.com/job/Dorval-Professional-Sales-Engineer-Qu%C3%A9b-H4S-1Y9/1458524533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": 5
 },
 {
 "title": "IT Support Engineer",
@@ -6495,6 +6515,16 @@
 "posted": "2026-12-16",
 "link": "https://www.linkedin.com/jobs/view/4502796514",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QNX Everywhere Embedded Software Developer",
+"company": "BlackBerry QNX",
+"location": "Ottawa, Ontario",
+"posted": "2026-12-16",
+"link": "https://bb.wd3.myworkdayjobs.com/QNX/job/Ottawa-Ontario/QNX-Everywhere-Embedded-Software-Developer-II_20260307-1",
+"source": "BlackBerry QNX careers",
 "country": "CA",
 "years": null
 },
