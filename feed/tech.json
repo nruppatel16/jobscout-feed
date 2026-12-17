@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T18:39:12+00:00",
+"updated": "2026-12-17T18:50:29+00:00",
 "jobs": [
 {
 "title": "Engineer, Product",
@@ -2087,6 +2087,16 @@
 "years": null,
 "apply": "http://www.indeed.com/job/digital-campaign-specialist-2a88481abed9504e",
 "part_time": true
+},
+{
+"title": "Release Train Engineer (RTE)",
+"company": "Desjardins",
+"location": "Montréal",
+"posted": "2026-12-17",
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-train-de-livraison-agile--RTE-_R2615057",
+"source": "Desjardins careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Commercial Operations Analyst",
@@ -25805,16 +25815,6 @@
 "source": "Geotab careers",
 "country": "CA",
 "years": 3
-},
-{
-"title": "Customer Onboarding Specialist",
-"company": "Jobber",
-"location": "Vancouver; Edmonton; Canada",
-"posted": "2026-12-14T18:48:38.263+00:00",
-"link": "https://jobs.ashbyhq.com/jobber/320245aa-78b1-45df-bbd8-3367797bae12",
-"source": "Jobber careers",
-"country": "CA",
-"years": null
 }
 ]
 }
