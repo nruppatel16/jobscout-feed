@@ -1,73 +1,38 @@
 {
-"updated": "2026-12-17T04:20:12+00:00",
+"updated": "2026-12-17T04:30:12+00:00",
 "jobs": [
 {
-"title": "Mainframe Reverse Engineer with PySpark/Data Science experience.",
-"company": "",
+"title": "Associate Technical Support Engineer",
+"company": "SPS Commerce",
 "location": "Remote · United States",
 "posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=382865dc0cb16aeb",
+"link": "https://www.indeed.com/viewjob?jk=58c14d38b82eb436",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/mainframe-reverse-engineer-pysparkdata-science-experience-382865dc0cb16aeb",
-"part_time": true
+"apply": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/Philippines-Remote/Associate-Technical-Support-Engineer_R-001431"
 },
 {
-"title": "Junior Web and Graphic Designer",
-"company": "NexusV Inc",
-"location": "Calgary, AB, CA (remote)",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=6c92d425e2e06011",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/junior-web-and-graphic-designer-6c92d425e2e06011",
-"part_time": true
-},
-{
-"title": "Front End Accessibility Engineer",
-"company": "Oddball",
+"title": "Outpatient Coder - Coding PB",
+"company": "CHRISTUS Health",
 "location": "Remote · United States",
 "posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=5c47f31245d2d8d3",
+"link": "https://www.indeed.com/viewjob?jk=2d4954150a684dc3",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "https://grnh.se/az3tsj523us"
-},
-{
-"title": "Data Support Engineer",
-"company": "Freestar",
-"location": "Kitchener, ON, CA (remote)",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=ea77ac23ccd2e0ef",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://grnh.se/64hgh82u2us"
-},
-{
-"title": "QA Technician",
-"company": "Homefield Brewing",
-"location": "Surrey, BC, CA",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=c28f00c96e97b576",
-"source": "Indeed",
-"country": "CA",
 "years": 2,
-"apply": "https://recruiting2.ultipro.com/MAR5000MAG/JobBoard/27b45f0d-c622-42cd-b871-538af60c2131/OpportunityDetail?opportunityId=94d2a387-be4e-4000-8055-b23f439aebf2&postingId=35501bc1-7cef-44bc-bbd7-a5d285f7b204"
+"apply": "https://careers.christushealth.org/opportunity/outpatient-coder-coding-pb-405529?utm_campaign=Indeed"
 },
 {
-"title": "Support Engineer",
-"company": "Validated Cloud",
+"title": "Data center procurement specialist",
+"company": "Spend experts",
 "location": "Remote · United States",
 "posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=2e62dffa65b7491b",
+"link": "https://www.indeed.com/viewjob?jk=6cb727d795a0db6a",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/support-engineer-2e62dffa65b7491b"
+"apply": "http://www.indeed.com/job/data-center-procurement-specialist-6cb727d795a0db6a"
 },
 {
 "title": "Coordonnateur·trice, Support à l’équipe & à l’administration",
@@ -82,26 +47,72 @@
 "french": true
 },
 {
-"title": "Data center procurement specialist",
-"company": "Spend experts",
+"title": "Support Engineer",
+"company": "Validated Cloud",
 "location": "Remote · United States",
 "posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=6cb727d795a0db6a",
+"link": "https://www.indeed.com/viewjob?jk=2e62dffa65b7491b",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/data-center-procurement-specialist-6cb727d795a0db6a"
+"apply": "http://www.indeed.com/job/support-engineer-2e62dffa65b7491b"
 },
 {
-"title": "Outpatient Coder - Coding PB",
-"company": "CHRISTUS Health",
+"title": "QA Technician",
+"company": "Homefield Brewing",
+"location": "Surrey, BC, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=c28f00c96e97b576",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://recruiting2.ultipro.com/MAR5000MAG/JobBoard/27b45f0d-c622-42cd-b871-538af60c2131/OpportunityDetail?opportunityId=94d2a387-be4e-4000-8055-b23f439aebf2&postingId=35501bc1-7cef-44bc-bbd7-a5d285f7b204"
+},
+{
+"title": "Data Support Engineer",
+"company": "Freestar",
+"location": "Kitchener, ON, CA (remote)",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=ea77ac23ccd2e0ef",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/64hgh82u2us"
+},
+{
+"title": "Front End Accessibility Engineer",
+"company": "Oddball",
 "location": "Remote · United States",
 "posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=2d4954150a684dc3",
+"link": "https://www.indeed.com/viewjob?jk=5c47f31245d2d8d3",
 "source": "Indeed",
 "country": "US",
-"years": 2,
-"apply": "https://careers.christushealth.org/opportunity/outpatient-coder-coding-pb-405529?utm_campaign=Indeed"
+"years": null,
+"apply": "https://grnh.se/az3tsj523us"
+},
+{
+"title": "Junior Web and Graphic Designer",
+"company": "NexusV Inc",
+"location": "Calgary, AB, CA (remote)",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=6c92d425e2e06011",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/junior-web-and-graphic-designer-6c92d425e2e06011",
+"part_time": true
+},
+{
+"title": "Mainframe Reverse Engineer with PySpark/Data Science experience.",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=382865dc0cb16aeb",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/mainframe-reverse-engineer-pysparkdata-science-experience-382865dc0cb16aeb",
+"part_time": true
 },
 {
 "title": "Software Developer",
@@ -6195,7 +6206,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619910&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18585346-multi-client-service-desk-instructor%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D514afff0-f980-11f1-8d84-9322dccbe3b4%26rx_job%3D2619910%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020410Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619910"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619910&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18585346-multi-client-service-desk-instructor%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D514afff0-f980-11f1-8d84-9322dccbe3b4%26rx_job%3D2619910%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040409Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619910"
 },
 {
 "title": "Vulnerability Researcher (Blue Team)",
@@ -7253,6 +7264,801 @@
 "years": null
 },
 {
+"title": "Student, Junior Strategy Analyst (AI Strategy) (Summer 2027)",
+"company": "Sun Life",
+"location": "3 Locations, Canada",
+"posted": "2026-12-16",
+"link": "https://sunlife.wd3.myworkdayjobs.com/Campus/job/Toronto-Ontario/Student--Junior-Strategy-Analyst--AI-Strategy---Summer-2027-_JR00130654",
+"source": "Sun Life careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Help desk analyst",
+"company": "City of Edmonton",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940501",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Data Analyst",
+"company": "Capgemini",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=60c81cb13b875e79",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.capgemini.com/jobs/613810-en_US_SAPBTP/"
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Morden, Manitoba, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940297",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Beloeil, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940314",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Magog, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940319",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Qualicum Beach, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940323",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Stratford, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940327",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Deer Lake, Newfoundland and Labrador, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940331",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Springfield Heights, Manitoba, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940335",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Rothesay, New Brunswick, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940341",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Sooke, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940348",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Shefford, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940354",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Drummond, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940358",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "East St. Paul, Manitoba, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940362",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Queensville, Nova Scotia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940379",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Steinbach, Manitoba, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940390",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Brazeau County, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940398",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Clearwater County, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940408",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Rocky Mountain House, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940421",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Dauphin, Manitoba, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940428",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Arnprior, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940437",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Rivière-du-Loup, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940442",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Chilliwack, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940448",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Owen Sound, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940452",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Happy Valley-Goose Bay, Newfoundland and Labrador, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940455",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Kitimat, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940459",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Taber, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940468",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Sturgeon County, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940474",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "L'Épiphanie, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940479",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Shelburne, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940483",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Annapolis Royal, Nova Scotia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940487",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Greenstone, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940488",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Airdrie, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940491",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940494",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Blainville, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940497",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Saint-Basile-le-Grand, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940499",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Squamish, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940503",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Mercier, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940506",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Bécancour, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940507",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "London, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940510",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Sainte-Anne-des-Monts, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940512",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Brooks, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940514",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Victoriaville, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940517",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Red Deer, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940519",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Pembroke, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940520",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Cold Lake, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940521",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Meadow Lake, Saskatchewan, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940528",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Saint-Lin-Laurentides, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940530",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Kamloops, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940531",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "L'Islet, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940532",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Temiskaming Shores, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940534",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "La Pocatière, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940536",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Sainte-Catherine-de-la-Jacques-Cartier, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940537",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Vermilion, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940539",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Erin, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940543",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Hudson, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940545",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Saint-Colomban, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940547",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Thurso, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940548",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Saint-Prosper, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940549",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Thunder Bay, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940550",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Grand Bay-Westfield, New Brunswick, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940553",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Martensville, Saskatchewan, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940554",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Elliot Lake, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940555",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Halton Hills, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940560",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Saint-Constant, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940563",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Tracadie-Sheila, New Brunswick, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940564",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Nipawin, Saskatchewan, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940566",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Okotoks, Alberta, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940567",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Lanoraie, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940568",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Plympton-Wyoming, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940572",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Aylmer, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940574",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Workada",
+"location": "Chester, Nova Scotia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940576",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "INFOYA",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50935564",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Success Consultant, CO (Remote)",
+"company": "Cengage",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=d45f229052bc1a2f",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://cengage.wd5.myworkdayjobs.com/en-US/CengageNorthAmericaCareers/job/Colorado-USA/Customer-Success-Consultant--CO--Remote-_R2026-1433"
+},
+{
+"title": "Network Administrator",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=db548d7d5721b94c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739342/CompQsoft-Inc-ACTIVE/Network-Administrator?source=Indeed_Feed"
+},
+{
+"title": "Support Analyst",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=6db509adc8a3d849",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4738790/Veil-AI-LLC/Support-Analyst?source=Indeed_Feed"
+},
+{
+"title": "FUL - Biological Science Tech (Wildlife)",
+"company": "U.S. Fish & Wildlife Service",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=1e2c9c4ed327f53b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.usajobs.gov:443/job/897013800"
+},
+{
+"title": "Applied Scientist, Ring AI",
+"company": "Ring",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4503006258",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Implementation Engineer - Adaptive",
 "company": "Miovision",
 "location": "Canada Remote; Canada",
@@ -7880,7 +8686,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195050&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195050%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D55f5bc4e-f7fe-11f1-a960-3b1677e44085%26rx_job%3DR-0000195050%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195050&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195050%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D55f5bc4e-f7fe-11f1-a960-3b1677e44085%26rx_job%3DR-0000195050%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Summer Student Opportunities Technology & Operations - Data Specialists, 4-12 months",
@@ -7891,7 +8697,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194764_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194764%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad8da61-f7fe-11f1-9633-3b1677e44085%26rx_job%3DR-0000194764_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194764_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194764%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad8da61-f7fe-11f1-9633-3b1677e44085%26rx_job%3DR-0000194764_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Enterprise, Brand & Creative Analytics Summer Student (4 months)",
@@ -7902,7 +8708,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194888&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194888%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad96138-f7fe-11f1-81ae-3b1677e44085%26rx_job%3DR-0000194888%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194888&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194888%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad96138-f7fe-11f1-81ae-3b1677e44085%26rx_job%3DR-0000194888%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Summer Business Analyst (4 months)",
@@ -7913,7 +8719,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194926&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194926%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad9e4cb-f7fe-11f1-a933-3b1677e44085%26rx_job%3DR-0000194926%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194926&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194926%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad9e4cb-f7fe-11f1-a933-3b1677e44085%26rx_job%3DR-0000194926%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Summer - CDO, Reference Data Analyst Intern (4 Months)",
@@ -7924,7 +8730,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194994&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194994%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df4545592-f81e-11f1-8754-053ee6a6eeab%26rx_job%3DR-0000194994%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194994&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194994%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df4545592-f81e-11f1-8754-053ee6a6eeab%26rx_job%3DR-0000194994%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Corporate Treasury, Summer Risk Initiatives & Infrastructure, Intern (4 Months)",
@@ -7935,7 +8741,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194988&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194988%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adab14c-f7fe-11f1-b9b1-3b1677e44085%26rx_job%3DR-0000194988%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194988&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194988%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adab14c-f7fe-11f1-b9b1-3b1677e44085%26rx_job%3DR-0000194988%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Summer - CDO, Business Intelligence Developer/Engineer Intern (4 Months)",
@@ -7946,7 +8752,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194089&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194089%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad7686c-f7fe-11f1-bbc9-3b1677e44085%26rx_job%3DR-0000194089%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194089&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194089%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad7686c-f7fe-11f1-bbc9-3b1677e44085%26rx_job%3DR-0000194089%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Summer - ECCO, Resilience COE Business Analyst Intern (4 Months)",
@@ -7957,7 +8763,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194918&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194918%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad9b470-f7fe-11f1-9ea2-3b1677e44085%26rx_job%3DR-0000194918%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194918&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194918%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad9b470-f7fe-11f1-9ea2-3b1677e44085%26rx_job%3DR-0000194918%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Summer Student Opportunities Technology & Operations - Data Specialists, 4-12 months",
@@ -7968,7 +8774,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194764&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194764%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad8c07c-f7fe-11f1-a61e-3b1677e44085%26rx_job%3DR-0000194764%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194764&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194764%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad8c07c-f7fe-11f1-a61e-3b1677e44085%26rx_job%3DR-0000194764%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Summer 2027 Student – Researcher Design- Digital Design, Personal Banking",
@@ -7979,7 +8785,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194912&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194912%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad98a15-f7fe-11f1-b185-3b1677e44085%26rx_job%3DR-0000194912%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194912&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194912%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad98a15-f7fe-11f1-b185-3b1677e44085%26rx_job%3DR-0000194912%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Summer 2027 Student – Product Design (Interaction and Visual)- Digital Design, Personal Banking",
@@ -7990,7 +8796,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194914&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194914%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad99ef6-f7fe-11f1-89bf-3b1677e44085%26rx_job%3DR-0000194914%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194914&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194914%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad99ef6-f7fe-11f1-89bf-3b1677e44085%26rx_job%3DR-0000194914%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Software Developer - AI & Security Platform",
@@ -8012,7 +8818,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195011&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195011%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adad284-f7fe-11f1-9bc3-3b1677e44085%26rx_job%3DR-0000195011%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195011&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195011%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5adad284-f7fe-11f1-9bc3-3b1677e44085%26rx_job%3DR-0000195011%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Summer 2027 Student – Data Analyst, Personal Banking (4, 8, 12 Months)",
@@ -8023,7 +8829,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194713&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194713%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Ddda713e4-f8c6-11f1-aad2-4f1d2b7f39db%26rx_job%3DR-0000194713%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194713&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194713%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Ddda713e4-f8c6-11f1-aad2-4f1d2b7f39db%26rx_job%3DR-0000194713%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Summer - HR, AI Engineer Intern (4 Months)",
@@ -8034,7 +8840,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194607&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194607%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad81156-f7fe-11f1-8ef0-3b1677e44085%26rx_job%3DR-0000194607%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194607&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194607%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D5ad81156-f7fe-11f1-8ef0-3b1677e44085%26rx_job%3DR-0000194607%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Summer Student Opportunities Technology & Operations - Cyber Security Analyst, 8-12 Months",
@@ -8045,7 +8851,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194771&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194771%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df8bf7011-f81e-11f1-b682-053ee6a6eeab%26rx_job%3DR-0000194771%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194771&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194771%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Df8bf7011-f81e-11f1-b682-053ee6a6eeab%26rx_job%3DR-0000194771%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Data Engineer With AEP",
@@ -8066,8 +8872,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928453",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"part_time": true
+"years": null
 },
 {
 "title": "Solutions Support Engineer - BLOX",
@@ -11300,16 +12105,6 @@
 "years": 1
 },
 {
-"title": "Student, Junior Strategy Analyst (AI Strategy) (Summer 2027)",
-"company": "Sun Life",
-"location": "3 Locations, Canada",
-"posted": "2026-12-15",
-"link": "https://sunlife.wd3.myworkdayjobs.com/Campus/job/Toronto-Ontario/Student--Junior-Strategy-Analyst--AI-Strategy---Summer-2027-_JR00130654",
-"source": "Sun Life careers",
-"country": "CA",
-"years": null
-},
-{
 "title": "Security Agent",
 "company": "Techo-Bloc",
 "location": "Saint-Hubert, QC, CA",
@@ -11983,7 +12778,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/NUrmqwbSoN6Y8ezhd59X_4cWweKLE1xc2bSrDYQsKnE#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/hVx-dZMcPx8mG4agxRxB58p6dZ5V6_cWGkFBuyKQw3s#.job_boards.Indeed"
 },
 {
 "title": "Scientifique de données, Recherche quantitative",
@@ -13871,7 +14666,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195235&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195235%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Ddb54e2ff-f8c6-11f1-80b5-4f1d2b7f39db%26rx_job%3DR-0000195235%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195235&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195235%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Ddb54e2ff-f8c6-11f1-80b5-4f1d2b7f39db%26rx_job%3DR-0000195235%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040435Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic",
 "french": true
 },
 {
@@ -14554,7 +15349,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/g-PylgLefthvh32hV-Enksf5UNkiWbUJ2dn3ikA8fd4#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/Z6L4yzhb-V5Zrnf6tqzCKtTMm8CToWxXtJhoFc8XUiU#.job_boards.Indeed"
 },
 {
 "title": "Quality Control Technician",
@@ -16105,7 +16900,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3292&rx_jobId=2026-514635&rx_url=https%3A%2F%2Fwww.commonspirit.careers%2Fjob%2F-%2F-%2F35300%2F104651154496%3Fiis%3DJob_Board%26iisn%3DIndeed%26mode%3Djob%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D117213%26rx_id%3Ddda73591-f91a-11f1-9dc5-9d61c3e0b4d3%26rx_job%3D2026-514635%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020516Z%26rx_vp%3Dcpc%26utm_medium%3Dorganic%26utm_source%3DIndeed"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3292&rx_jobId=2026-514635&rx_url=https%3A%2F%2Fwww.commonspirit.careers%2Fjob%2F-%2F-%2F35300%2F104651154496%3Fiis%3DJob_Board%26iisn%3DIndeed%26mode%3Djob%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D117213%26rx_id%3Ddda73591-f91a-11f1-9dc5-9d61c3e0b4d3%26rx_job%3D2026-514635%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040507Z%26rx_vp%3Dcpc%26utm_medium%3Dorganic%26utm_source%3DIndeed"
 },
 {
 "title": "IT Help Desk Support – Bilingual",
@@ -19462,6 +20257,46 @@
 "posted": "2026-12-15",
 "link": "https://www.linkedin.com/jobs/view/4502763293",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network infrastructure engineer",
+"company": "Matrix Infologics Inc.",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50931855",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Implementation Analyst II - Records Management",
+"company": "Axon",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4493955125",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur·euse Full Stack Web (Episerver/Optimizely)",
+"company": "ALTEN Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4500766774",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Astra North Infoteck Inc.",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50929472",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
@@ -28742,7 +29577,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642402&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fassociate-data-scientist%2Fjob%2F2642402%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D645087c1-f830-11f1-8ab1-112a397d11c4%26rx_job%3D2642402%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020519Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642402&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fassociate-data-scientist%2Fjob%2F2642402%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D645087c1-f830-11f1-8ab1-112a397d11c4%26rx_job%3D2642402%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040509Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
 },
 {
 "title": "Java Backend Developer | Hybrid | Montreal, Canada",
@@ -33191,7 +34026,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200699891-3337-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200699891-3337%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Dd1a6be76-f8e9-11f1-8752-0352d00e6e5e%26rx_job%3D200699891-3337-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T020445Z%26rx_vp%3Dcpc"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200699891-3337-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200699891-3337%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Dd1a6be76-f8e9-11f1-8752-0352d00e6e5e%26rx_job%3D200699891-3337-en-US%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261217T040440Z%26rx_vp%3Dcpc"
 },
 {
 "title": "Artificial Intelligence Engineer",
