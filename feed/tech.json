@@ -1,6 +1,40 @@
 {
-"updated": "2026-12-17T01:20:12+00:00",
+"updated": "2026-12-17T01:30:12+00:00",
 "jobs": [
+{
+"title": "Coordonnateur·trice, Support à l’équipe & à l’administration",
+"company": "",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=7534163c4f841ce2",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/coordonnateurtrice-support-%C3%A0-l%C3%A9quipe-%C3%A0-ladministration-7534163c4f841ce2",
+"french": true
+},
+{
+"title": "Support Engineer",
+"company": "Validated Cloud",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=2e62dffa65b7491b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/support-engineer-2e62dffa65b7491b"
+},
+{
+"title": "QA Technician",
+"company": "Homefield Brewing",
+"location": "Surrey, BC, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=c28f00c96e97b576",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://recruiting2.ultipro.com/MAR5000MAG/JobBoard/27b45f0d-c622-42cd-b871-538af60c2131/OpportunityDetail?opportunityId=94d2a387-be4e-4000-8055-b23f439aebf2&postingId=35501bc1-7cef-44bc-bbd7-a5d285f7b204"
+},
 {
 "title": "IT Support Engineer",
 "company": "1Password",
@@ -770,7 +804,7 @@
 {
 "title": "Database Programmer",
 "company": "Provincial Health Services Authority (PHSA)",
-"location": "Vancouver, BC, CA",
+"location": "Vancouver, BC, CA (remote)",
 "posted": "2026-12-16",
 "link": "https://ca.indeed.com/viewjob?jk=635cec0eaa7283fd",
 "source": "Indeed",
@@ -6120,6 +6154,154 @@
 "location": "Richmond, British Columbia, Canada",
 "posted": "2026-12-16",
 "link": "https://www.linkedin.com/jobs/view/4500787865",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician",
+"company": "Wiseworth Canada Industries",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=7c1317e7bdedc4c1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://wiseworthcanadaindustries.recruitee.com/o/field-service-technician-38?source=Indeed"
+},
+{
+"title": "Asset Integrity Technologist (Fort St. John)",
+"company": "Canadian Natural",
+"location": "Fort St. John, BC, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=ad72373c427b6708",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://ehaa.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/2426064"
+},
+{
+"title": "AI Experience Engineer (Conversational AI)",
+"company": "Upgrade, Inc.",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4502797570",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Offensive Security Engineer",
+"company": "Delinea",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=ee9f52735f7c7e6f",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.ashbyhq.com/delinea/5f80003c-8338-4ec6-b35f-76b6ae5be4c0?utm_source=94QNbQ47m0"
+},
+{
+"title": "Business Data Analyst - Longwood, FL (Not Remote)",
+"company": "Trustco Bank",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=41ab5ccfe1f63d85",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4a63a361-7dad-4122-98c5-c5e948f6d913&ccId=9200116065606_2&jobId=640055&source=IN&lang=en_US"
+},
+{
+"title": "Technology Solutions Specialist",
+"company": "Southwestern Industries",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=93e02b5b9ec54ea1",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=efc0f5ac-5b91-4023-85b9-ff2d46ee70a1&ccId=19000101_000001&jobId=601552&source=IN&lang=en_US"
+},
+{
+"title": "IT Support Intern",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=bf7accb7ec0d0a48",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.paycomonline.net/v4/ats/web.php/portal/2D0071B0780FAED7A50861374C973087/jobs/464361?source=Indeed"
+},
+{
+"title": "GIS Database Administrator",
+"company": "Dillon Consulting Limited",
+"location": "Kingston, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4503007202",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GIS Database Administrator",
+"company": "Dillon Consulting Limited",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4502797772",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical advisor, Applications Development and Database Administration",
+"company": "National Research Council Canada / Conseil national de recherches Canada",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4502785945",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "OT Cybersecurity Engineer",
+"company": "Chevron",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=e24a5e1ce3e7bd03",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://chevron.wd5.myworkdayjobs.com/en-US/jobs/job/Houston-Texas-United-States-of-America/OT-Cybersecurity-Engineer_R000075175"
+},
+{
+"title": "IT Specialty Analyst – Clinical Informatics (Physician Systems)",
+"company": "Sentara",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=1bed366dfe275ac6",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://sentara.wd1.myworkdayjobs.com/SCS/job/Virginia-Beach-VA/IT-Specialty-Analyst---Clinical-Informatics--Physician-Systems-_JR-111043"
+},
+{
+"title": "Expression of Interest: IT",
+"company": "WildBrain Studios",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4503008097",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "telecommunications technician",
+"company": "Teson Solutions",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4503012035",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -17821,6 +18003,116 @@
 "location": "Greater Toronto Area, Canada",
 "posted": "2026-12-15",
 "link": "https://www.linkedin.com/jobs/view/4501412708",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Concepteur logiciel",
+"company": "Haemonetics",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4414616975",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ultrasonic Imaging & Reconstruction Engineer",
+"company": "NDT Global",
+"location": "Woodbridge, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4502705659",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur·euse 3DEXPERIENCE",
+"company": "Techso",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4502794249",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste fonctionnel QA / Tests",
+"company": "TEHORA inc.",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4502783858",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Oracle DB2 - Database Administrator",
+"company": "Apptoza Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4500792328",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Database Engineer",
+"company": "Coast Capital",
+"location": "Surrey, British Columbia, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4500782632",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Oracle Database Administrator (DBA)",
+"company": "Pacer Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4500772552",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur/spécialiste en applications – automatisation et réseautique industrielle",
+"company": "Siemens",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4494097995",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Forward Deployed Engineer - Product Infra - Reliability",
+"company": "Cohere",
+"location": "",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4501852581",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Low Voltage Service Technician - Access Control and Security",
+"company": "Onni Group of Companies",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4502780402",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician",
+"company": "Black Diamond Lodging & Accommodations",
+"location": "Grande Prairie, Alberta, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4500784679",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -31828,6 +32120,17 @@
 "country": "CA",
 "years": null,
 "apply": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-UXProduct-Design-InternshipCo-op-Summer-2027-ON/608959217/"
+},
+{
+"title": "Associate Financial Systems Analyst",
+"company": "Maximus",
+"location": "Remote · United States",
+"posted": "2026-12-14",
+"link": "https://www.indeed.com/viewjob?jk=f631131e48b44118",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://maximus.avature.net/careers/Job-Description?folderId=45571&source=Indeed"
 },
 {
 "title": "Systems Documentation Associate",
