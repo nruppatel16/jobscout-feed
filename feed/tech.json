@@ -1,94 +1,17 @@
 {
-"updated": "2026-12-17T04:50:12+00:00",
+"updated": "2026-12-17T05:00:12+00:00",
 "jobs": [
 {
-"title": "Associate Technical Support Engineer",
-"company": "SPS Commerce",
-"location": "Remote · United States",
-"posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=58c14d38b82eb436",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/Philippines-Remote/Associate-Technical-Support-Engineer_R-001431"
-},
-{
-"title": "Outpatient Coder - Coding PB",
-"company": "CHRISTUS Health",
-"location": "Remote · United States",
-"posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=2d4954150a684dc3",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://careers.christushealth.org/opportunity/outpatient-coder-coding-pb-405529?utm_campaign=Indeed"
-},
-{
-"title": "Data center procurement specialist",
-"company": "Spend experts",
-"location": "Remote · United States",
-"posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=6cb727d795a0db6a",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-center-procurement-specialist-6cb727d795a0db6a"
-},
-{
-"title": "Coordonnateur·trice, Support à l’équipe & à l’administration",
+"title": "Mainframe Reverse Engineer with PySpark/Data Science experience.",
 "company": "",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=7534163c4f841ce2",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/coordonnateurtrice-support-%C3%A0-l%C3%A9quipe-%C3%A0-ladministration-7534163c4f841ce2",
-"french": true
-},
-{
-"title": "Support Engineer",
-"company": "Validated Cloud",
 "location": "Remote · United States",
 "posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=2e62dffa65b7491b",
+"link": "https://www.indeed.com/viewjob?jk=382865dc0cb16aeb",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/support-engineer-2e62dffa65b7491b"
-},
-{
-"title": "QA Technician",
-"company": "Homefield Brewing",
-"location": "Surrey, BC, CA",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=c28f00c96e97b576",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://recruiting2.ultipro.com/MAR5000MAG/JobBoard/27b45f0d-c622-42cd-b871-538af60c2131/OpportunityDetail?opportunityId=94d2a387-be4e-4000-8055-b23f439aebf2&postingId=35501bc1-7cef-44bc-bbd7-a5d285f7b204"
-},
-{
-"title": "Data Support Engineer",
-"company": "Freestar",
-"location": "Kitchener, ON, CA (remote)",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=ea77ac23ccd2e0ef",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://grnh.se/64hgh82u2us"
-},
-{
-"title": "Front End Accessibility Engineer",
-"company": "Oddball",
-"location": "Remote · United States",
-"posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=5c47f31245d2d8d3",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://grnh.se/az3tsj523us"
+"apply": "http://www.indeed.com/job/mainframe-reverse-engineer-pysparkdata-science-experience-382865dc0cb16aeb",
+"part_time": true
 },
 {
 "title": "Junior Web and Graphic Designer",
@@ -103,16 +26,93 @@
 "part_time": true
 },
 {
-"title": "Mainframe Reverse Engineer with PySpark/Data Science experience.",
-"company": "",
+"title": "Front End Accessibility Engineer",
+"company": "Oddball",
 "location": "Remote · United States",
 "posted": "2026-12-17",
-"link": "https://www.indeed.com/viewjob?jk=382865dc0cb16aeb",
+"link": "https://www.indeed.com/viewjob?jk=5c47f31245d2d8d3",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/mainframe-reverse-engineer-pysparkdata-science-experience-382865dc0cb16aeb",
-"part_time": true
+"apply": "https://grnh.se/az3tsj523us"
+},
+{
+"title": "Data Support Engineer",
+"company": "Freestar",
+"location": "Kitchener, ON, CA (remote)",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=ea77ac23ccd2e0ef",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/64hgh82u2us"
+},
+{
+"title": "QA Technician",
+"company": "Homefield Brewing",
+"location": "Surrey, BC, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=c28f00c96e97b576",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://recruiting2.ultipro.com/MAR5000MAG/JobBoard/27b45f0d-c622-42cd-b871-538af60c2131/OpportunityDetail?opportunityId=94d2a387-be4e-4000-8055-b23f439aebf2&postingId=35501bc1-7cef-44bc-bbd7-a5d285f7b204"
+},
+{
+"title": "Support Engineer",
+"company": "Validated Cloud",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=2e62dffa65b7491b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/support-engineer-2e62dffa65b7491b"
+},
+{
+"title": "Coordonnateur·trice, Support à l’équipe & à l’administration",
+"company": "",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=7534163c4f841ce2",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/coordonnateurtrice-support-%C3%A0-l%C3%A9quipe-%C3%A0-ladministration-7534163c4f841ce2",
+"french": true
+},
+{
+"title": "Data center procurement specialist",
+"company": "Spend experts",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=6cb727d795a0db6a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-center-procurement-specialist-6cb727d795a0db6a"
+},
+{
+"title": "Outpatient Coder - Coding PB",
+"company": "CHRISTUS Health",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=2d4954150a684dc3",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://careers.christushealth.org/opportunity/outpatient-coder-coding-pb-405529?utm_campaign=Indeed"
+},
+{
+"title": "Associate Technical Support Engineer",
+"company": "SPS Commerce",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=58c14d38b82eb436",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/Philippines-Remote/Associate-Technical-Support-Engineer_R-001431"
 },
 {
 "title": "Software Developer",
@@ -5930,7 +5930,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/08kwJnOWdioHzWj3tGJCe1zT0P6hGTliX9m7BFdtDew#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/MDiShkVVpay4FH3zhqa7Hm0Mf47pRUiklfFNgbRwv8M#.job_boards.Indeed"
 },
 {
 "title": "eCommerce Customer Experience & Sales Coordinator",
@@ -7682,7 +7682,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940512",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7742,7 +7742,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940528",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7752,7 +7752,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940530",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7762,7 +7762,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940531",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7772,7 +7772,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940532",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7782,7 +7782,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940534",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7792,7 +7792,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940536",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7802,7 +7802,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940537",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7812,7 +7812,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940539",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7822,7 +7822,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940543",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7832,7 +7832,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940545",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7842,7 +7842,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940547",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7852,7 +7852,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940548",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7862,7 +7862,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940549",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7872,7 +7872,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940550",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7882,7 +7882,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940553",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7892,7 +7892,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940554",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7902,7 +7902,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940555",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7912,7 +7912,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940560",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7922,7 +7922,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940563",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7932,7 +7932,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940564",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7942,7 +7942,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940566",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7952,7 +7952,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940567",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7962,7 +7962,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940568",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7972,7 +7972,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940572",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7982,7 +7982,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940574",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -7992,17 +7992,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50940576",
 "source": "Job Bank",
 "country": "CA",
-"years": null
-},
-{
-"title": "Software developer",
-"company": "INFOYA",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-16",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50935564",
-"source": "Job Bank",
-"country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Customer Success Consultant, CO (Remote)",
@@ -8057,6 +8047,105 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Pipelines Asset Integrity Technologist (Red Deer)",
+"company": "Canadian Natural",
+"location": "Red Deer, AB, CA",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=cdf0c96c03f16a77",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://ehaa.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/2426065"
+},
+{
+"title": "Customer Service Representative – Digital Centre of Expertise (Bilingual)",
+"company": "Intact",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4501868164",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Support Engineer",
+"company": "1Password",
+"location": "CA (remote)",
+"posted": "2026-12-16",
+"link": "https://ca.indeed.com/viewjob?jk=16f3b2e7f59494a3",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/1password/18e4123e-3edf-4ee5-9b08-f05c9a20b278?utm_source=a4VydVxjQx"
+},
+{
+"title": "Solutions Consultant",
+"company": "within",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=0e7c7a2b53f2dd9d",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/within.ai/7b7523e2-ec2b-4566-bf0b-247c49e6b0ab?utm_source=pq16L7B1Aa"
+},
+{
+"title": "Développeur(se) junior IA",
+"company": "OS4 Techno - Services TI",
+"location": "",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4502149873",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Integration Engineer",
+"company": "ServBeyond Solutions LLC",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=ae6db168afdd22c4",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://servbeyond.bamboohr.com/careers/221?source=indeed&src=indeed&postedDate=2026-12-16"
+},
+{
+"title": "Customer Service & Support Specialist- South Florida",
+"company": "Auzo",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=f86e806dce334d29",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.ashbyhq.com/auzo/8296644a-6317-448b-8a9c-f2a9f5cb8a03?utm_source=RkdQNP8NEl",
+"french": true
+},
+{
+"title": "Customer Service & Support Specialist- Orange County CA",
+"company": "Auzo",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=2579b973c81ba1c0",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.ashbyhq.com/auzo/0a9951df-4a01-4fda-a8c9-02aefc4e9921?utm_source=RkdQNP8NEl",
+"french": true
+},
+{
+"title": "API Integration Analyst",
+"company": "Corelation Inc",
+"location": "Remote · United States",
+"posted": "2026-12-16",
+"link": "https://www.indeed.com/viewjob?jk=7a4910c44d4c71aa",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739359/Corelation-Inc/API-Integration-Analyst?source=Indeed_Feed"
 },
 {
 "title": "Implementation Engineer - Adaptive",
@@ -8872,7 +8961,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50928453",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"part_time": true
 },
 {
 "title": "Solutions Support Engineer - BLOX",
@@ -20291,12 +20381,32 @@
 "years": null
 },
 {
-"title": "Information technology (IT) analyst",
-"company": "Astra North Infoteck Inc.",
-"location": "Waterloo, Ontario, Canada",
+"title": "Messaging Infrastructure Engineer",
+"company": "VBeyond Corporation",
+"location": "Montreal, Quebec, Canada",
 "posted": "2026-12-15",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50929472",
-"source": "Job Bank",
+"link": "https://www.linkedin.com/jobs/view/4502749296",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeuse ou développeur Curam",
+"company": "Accenture",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4458944180",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur De Logiciels C++",
+"company": "Actalent",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-15",
+"link": "https://www.linkedin.com/jobs/view/4502762963",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
