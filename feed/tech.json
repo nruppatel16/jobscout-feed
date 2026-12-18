@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T16:21:29+00:00",
+"updated": "2026-12-18T16:31:29+00:00",
 "jobs": [
 {
 "title": "Spécialiste des ventes technologiques - Programme de ventes pour débutants 2027/ Technology Seller - Entry Level Sales Program",
@@ -1268,6 +1268,116 @@
 "country": "US",
 "years": 1,
 "apply": "https://www.usajobs.gov:443/job/897252300"
+},
+{
+"title": "IT Security Engineering Consultant",
+"company": "Maple Leaf Foods",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=0c7ce969bf1d09e8",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/MapleLeafFoodsInc/7000000000022172-it-security-engineering-consultant",
+"french": true
+},
+{
+"title": "Rogers Cable Technician",
+"company": "Worldwide",
+"location": "Penticton, BC, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=83f1e94e4e4b18fa",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/rogers-cable-technician-83f1e94e4e4b18fa"
+},
+{
+"title": "Développeur(se) Web (Full-Stack) – Portail du Réseau québécois de la télésanté – RQT",
+"company": "Centre hospitalier de l'Université de Montréal",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=39afe29d27554c48",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://chum.carrieresante.gouv.qc.ca/poste/?source=Indeed"
+},
+{
+"title": "Microsoft Strategic Business Developer",
+"company": "AppDirect",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=1da77d62e41cecea",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://job-boards.greenhouse.io/appdirect/jobs/8992775002"
+},
+{
+"title": "CAN - Engineer - Innovation",
+"company": "ProAmpac",
+"location": "Terrebonne, QC, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=272324ea90ade5f8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://proampac.rec.pro.ukg.net/PRO1065PROAM/JobBoard/27744923-fcd2-4f07-9507-b2da53f47388/OpportunityDetail?opportunityId=861ff355-dd26-453c-825f-51b69a1ca25d&postingId=e40b8bcc-f80d-47d8-ad06-fa9ebc5f60ab"
+},
+{
+"title": "Systems Analyst - DoD (2 positions)",
+"company": "INNOVIM DEFENSE SERVICES, LLC",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=0630ba3c8f73c792",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://recruiting.ultipro.com/INN1001INNV/JobBoard/0527fbb0-a492-46d7-8a6e-79430d1bc4e3/OpportunityDetail?opportunityId=44c20762-b47e-41e4-ab2d-7b74d7781ffa&postingId=d1b65095-7ae4-48b5-95fc-66078f403b28"
+},
+{
+"title": "Service Sales Engineer - West Region",
+"company": "Atlas Copco Group",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=52d582e8e627b5b0",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://www.jobs.atlascopcogroup.com/job/Service-Sales-Engineer-West-Region/179271-en_US"
+},
+{
+"title": "Enterprise Security Analyst II",
+"company": "Noridian Healthcare Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=dd36d8033b3a9bcb",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://recruiting2.ultipro.com/NOR1027NMINC/JobBoard/fc008c11-8b24-4834-af91-b281183a52a6/OpportunityDetail?opportunityId=098712e0-91f3-4d3c-8107-f29fdddaea7a&postingId=14809045-8071-4964-ace6-942ccf87851e"
+},
+{
+"title": "Computer systems analyst",
+"company": "Waterloo West Animal Hospital",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50957176",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
+},
+{
+"title": "Engineer, Data Science (Mid-Level)",
+"company": "IRTH SOLUTIONS",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=9dc293d95fe2076a",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://apply.workable.com/j/5802928837"
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -2554,18 +2664,6 @@
 "country": "CA",
 "years": 5,
 "apply": "http://ca.indeed.com/job/business-data-analyst-edd45ccea7af0d85"
-},
-{
-"title": "IT Security Consultant",
-"company": "Maple Leaf Foods",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-17",
-"link": "https://ca.indeed.com/viewjob?jk=0c7ce969bf1d09e8",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://jobs.smartrecruiters.com/MapleLeafFoodsInc/7000000000022055-it-security-consultant",
-"french": true
 },
 {
 "title": "Client Success Coordinator",
@@ -5784,7 +5882,7 @@
 "part_time": true
 },
 {
-"title": "Identity Security",
+"title": "(Remote) Identity Security",
 "company": "Geopaq Logic",
 "location": "Remote · United States",
 "posted": "2026-12-17",
@@ -5792,7 +5890,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 1,
-"apply": "http://www.indeed.com/job/identity-security-fee996195d9c939c"
+"apply": "http://www.indeed.com/job/remote-identity-security-fee996195d9c939c"
 },
 {
 "title": "Implementation Specialist",
@@ -6978,7 +7076,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194816_1002&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194816%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D695fb037-fa37-11f1-9493-45578c10adda%26rx_job%3DR-0000194816_1002%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T140408Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194816_1002&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194816%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D695fb037-fa37-11f1-9493-45578c10adda%26rx_job%3DR-0000194816_1002%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T160405Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Summer Student Opportunities Technology & Operations - Quality Engineering & Automation, 4-8 Months",
@@ -7878,7 +7976,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 4,
-"apply": "https://candidateportal.ceipal.com/job-details/O71cxodXjMSkvc0vM5ePwkolslJyrnCZ_Zf6VJBlMfk#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/0dXf9Y96Klu4tBzQaWI-1DidUnLhmaj3DWFKYkaD7gs#.job_boards.Indeed"
 },
 {
 "title": "Systems Analyst (Property Management)",
@@ -9762,6 +9860,116 @@
 "location": "",
 "posted": "2026-12-17",
 "link": "https://www.linkedin.com/jobs/view/4486540710",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur Backend",
+"company": "CGI",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4479087998",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Programmeur.euse Online (Rainbow Six)",
+"company": "Ubisoft Saguenay",
+"location": "Saguenay, Quebec, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4485008101",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Student Intern, Human Resources Information Systems (HRIS)",
+"company": "Celestica",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4486318251",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Operations Analyst",
+"company": "BRP",
+"location": "Valcourt, Quebec, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4485503489",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Workday Analyst",
+"company": "Campus4Tech",
+"location": "",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4503498908",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "HR Systems and Process Specialist",
+"company": "EY",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4494939907",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cyber Security Analyst",
+"company": "Hi5 Recruitment",
+"location": "",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4503732287",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Business Systems Analyst",
+"company": "JD Power",
+"location": "",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4494685425",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Intern",
+"company": "Gerdau North America",
+"location": "Whitby, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4493454249",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Help Desk Analyst Intern",
+"company": "Pet Valu",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4502439531",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "LMIS Assistant _ Eurofins Environment Testing Canada, Inc.",
+"company": "Eurofins",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4503475508",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -15652,7 +15860,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/_oySmzQ1X6Jzi1GhLKX8-H2z8xrvcpGAyCO9cU-5y_0#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/SEFhbMKGZHKnXF6A_uJpjC0XZGg-hVOy2uk3ZQi-kJc#.job_boards.Indeed"
 },
 {
 "title": "eCommerce Customer Experience & Sales Coordinator",
@@ -23416,16 +23624,6 @@
 "link": "https://job-boards.greenhouse.io/tailscale/jobs/4764781005",
 "source": "Tailscale careers",
 "country": "US",
-"years": null
-},
-{
-"title": "AI Applications Solution Engineer (SE)",
-"company": "Microsoft",
-"location": "ON,CA; Vancouver, BC, CA; Calgary, AB, CA",
-"posted": "2026-12-15T16:31:20+00:00",
-"link": "https://apply.careers.microsoft.com/careers/job/1970393557133727",
-"source": "Microsoft careers",
-"country": "CA",
 "years": null
 }
 ]
