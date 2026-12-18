@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T20:21:46+00:00",
+"updated": "2026-12-18T20:31:46+00:00",
 "jobs": [
 {
 "title": "Project Coordinator, IT Applications (up to 18 months)",
@@ -2831,7 +2831,7 @@
 "apply": "http://ca.indeed.com/job/casual-administrator-guelph-clinic-244f654ef3179bf7"
 },
 {
-"title": "Software Developer",
+"title": "Software Systems Developer",
 "company": "Rowan Williams Davies & Irwin",
 "location": "Guelph, ON, CA (remote)",
 "posted": "2026-12-18",
@@ -2960,6 +2960,151 @@
 "country": "CA",
 "years": 1,
 "apply": "http://ca.indeed.com/job/seasonal-turf-sales-support-a46873d0616344fb"
+},
+{
+"title": "Intern, Software Engineering (12-month) - Burlington, ON",
+"company": "Eaton",
+"location": "Burlington, ON, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=701d1407fe105b3b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=78422&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Data Scientist – Machine Learning & Fraud Analytics",
+"company": "Medavie",
+"location": "Moncton, NB, CA (remote)",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=c35db7371af6f556",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://medaviehs.wd10.myworkdayjobs.com/en-US/Medavie_External/job/MBC-NB-Head-Office-Moncton/Data-Scientist---Machine-Learning---Fraud-Analytics_R-2610120"
+},
+{
+"title": "Part-Time Help Desk Technician - Evenings and Weekends",
+"company": "Pitblado Law",
+"location": "Winnipeg, MB, CA (remote)",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=44229d5d096368e1",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/part-time-help-desk-technician-evenings-and-weekends-44229d5d096368e1",
+"part_time": true
+},
+{
+"title": "SME - Microsoft PowerBI,Windows Powershell, Python",
+"company": "HCLTech",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=23f06d8c23768bfe",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career55.sapsf.eu/career?company=HCLPRD&career_ns=job_listing&career_job_req_id=207566&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Customer Support Specialist",
+"company": "JD Power",
+"location": "Remote, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=43398934efcfac0f",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://jdpa.wd501.myworkdayjobs.com/en-US/JDPower/job/Remote-Canada/Customer-Support-Specialist_R-100626",
+"french": true
+},
+{
+"title": "Technical Sales Representative",
+"company": "Xylem",
+"location": "Saskatoon, SK, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=bee3d51c7d23fb8d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://xylem.wd5.myworkdayjobs.com/en-US/xylem-careers/job/Saskatoon/Technical-Sales-Representative_R52144-1"
+},
+{
+"title": "Project Administrator",
+"company": "Vancouver Based Contractor",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=bc30e1ef99a63360",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/project-administrator-bc30e1ef99a63360"
+},
+{
+"title": "Service Technician - Field",
+"company": "Brandt",
+"location": "Kamloops, BC, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=3bb09f12f14a0cdc",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://recruiting.ultipro.ca/BRA5100BRCS/JobBoard/c4b12519-25d7-498d-beef-f1ffb71c4d54/OpportunityDetail?opportunityId=34e20dfe-5b52-4b65-8121-1168a443c3e6&postingId=72548dbd-14c3-4569-873b-8020ebb1e268"
+},
+{
+"title": "Service Technician",
+"company": "Brandt",
+"location": "Williams Lake, BC, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=db3343092502cda5",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://recruiting.ultipro.ca/BRA5100BRCS/JobBoard/c4b12519-25d7-498d-beef-f1ffb71c4d54/OpportunityDetail?opportunityId=095ef793-4c4e-4f4a-a916-3e89c1fba4aa&postingId=8ca6b048-41e6-41ff-a0eb-55c59987e196"
+},
+{
+"title": "Operational Help Desk Specialist",
+"company": "Everforth ECS",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=58fd3deb1f630058",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001242458606&c=2201039&d=ExternalCareerSite&rb=INDEED&idUnique=5001242458606"
+},
+{
+"title": "Marketing Analyst & CRM Jr. Administrator",
+"company": "Revenue Storm",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=425a28f8d05b3bdd",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/marketing-analyst-crm-jr-administrator-425a28f8d05b3bdd"
+},
+{
+"title": "ECE/IT Teacher",
+"company": "Secret Heart Academy Langley",
+"location": "Aldergrove, BC, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=083ba1fe0968260a",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/eceit-teacher-083ba1fe0968260a"
+},
+{
+"title": "Data Platform Engineer",
+"company": "Renaissance Life & Health Insurance Co.",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=f2d5862f46085798",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://rhsc.wd5.myworkdayjobs.com/en-US/renaissancebenefits/job/Indianapolis-IN/Data-Platform-Engineer_JR101569"
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
@@ -5902,7 +6047,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0679&BRID=1359439&sbdid=936"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0679&BRID=1359454&sbdid=936"
 },
 {
 "title": "Field Service Technician – Low-Orbit Satellite Installations",
@@ -8742,7 +8887,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194814&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194814%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D695f7c13-fa37-11f1-b267-45578c10adda%26rx_job%3DR-0000194814%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T180405Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194814&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194814%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D695f7c13-fa37-11f1-b267-45578c10adda%26rx_job%3DR-0000194814%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T200413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Professional Solution Development Engineer",
@@ -8763,7 +8908,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195381&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195381%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D666105e5-fa37-11f1-b25d-45578c10adda%26rx_job%3DR-0000195381%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T180405Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195381&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195381%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D666105e5-fa37-11f1-b25d-45578c10adda%26rx_job%3DR-0000195381%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T200413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Clinician Scientist in Radiation Oncology, Department of Oncology, Cumming School of Medicine",
@@ -8818,7 +8963,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194816&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194816%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D695f8e3e-fa37-11f1-8d7f-45578c10adda%26rx_job%3DR-0000194816%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T180405Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194816&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194816%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D695f8e3e-fa37-11f1-8d7f-45578c10adda%26rx_job%3DR-0000194816%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T200413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Manufacturing System Engineer",
@@ -13086,6 +13231,156 @@
 "location": "Winnipeg, Manitoba, Canada",
 "posted": "2026-12-17",
 "link": "https://www.linkedin.com/jobs/view/4502312259",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Backend",
+"company": "WorkWhile",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4503759805",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Team Leader - Security Operations",
+"company": "Medavie",
+"location": "New Brunswick, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4502465046",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Business Systems Analyst",
+"company": "Nityo Infotech",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4503758887",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Sales Professional - Montreal, North Shore Quebec",
+"company": "Sandvik",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4494897811",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Inside Sales Technical Representative",
+"company": "Liquiteck",
+"location": "Valleyfield, Quebec, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4503780991",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur, Boissons et produis de nettoyage - InnoServ",
+"company": "Gordon Food Service - Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4503728279",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Service Representative",
+"company": "Sandvik",
+"location": "Greater Sudbury, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4500363204",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "CSIRT L3 Relay – Coordinateur·trice Opérationnel·le Cybersécurité",
+"company": "Sopra Steria",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4502362872",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant(e) technique en cybersécurité des technologies opérationnelles (OT)",
+"company": "Quality IT Resourcing",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4502428300",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en gestion administrative des solutions TI",
+"company": "Systematix",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4502435942",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Centre Facilities & Infrastructure Advisor",
+"company": "Enbridge",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4502015406",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Rail Operations Analyst (Train Simulation and Modelling)",
+"company": "Metrolinx",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4502462184",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Automation Developer",
+"company": "DSEL - David Schaeffer Engineering Ltd.",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4503775016",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Builder (Agentic Developer)",
+"company": "Viral Nation",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4494687162",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP SuccessFactors Functional Analyst",
+"company": "Pomerleau",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4469990214",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -26467,16 +26762,6 @@
 "posted": "2026-12-16",
 "link": "https://www.linkedin.com/jobs/view/4503293068",
 "source": "LinkedIn",
-"country": "CA",
-"years": null
-},
-{
-"title": "Data engineer",
-"company": "Fluid - Solutions de Talents/Workforce Solutions",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-16",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50935608",
-"source": "Job Bank",
 "country": "CA",
 "years": null
 },
