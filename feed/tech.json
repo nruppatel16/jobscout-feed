@@ -1,137 +1,16 @@
 {
-"updated": "2026-12-18T03:11:31+00:00",
+"updated": "2026-12-18T03:21:31+00:00",
 "jobs": [
 {
-"title": "Photonic Characterisation & Test Data Engineer",
-"company": "Photonic",
-"location": "Metro Vancouver Regional District, BC, CA",
-"posted": "2026-12-18",
-"link": "https://ca.indeed.com/viewjob?jk=991fb84b3c8bee62",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://careers.photonic.com/postings/bc673824-54d3-4fa7-9d57-ef43611aed0b?utm_medium=job_board&utm_source=indeed"
-},
-{
-"title": "Software Engineer - ThousandEyes (Remote)",
-"company": "Cisco",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=86be978e32f9de21",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2031818"
-},
-{
-"title": "Full Stack Developer (Vancouver)",
-"company": "",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-18",
-"link": "https://ca.indeed.com/viewjob?jk=03037677574b6f69",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/full-stack-developer-vancouver-03037677574b6f69"
-},
-{
-"title": "ABA Therapist / Instructor Therapist (IT) – In-Home Services",
-"company": "",
-"location": "Hamilton, ON, CA",
-"posted": "2026-12-18",
-"link": "https://ca.indeed.com/viewjob?jk=b48ea0ba1cfd0366",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/aba-therapist-instructor-therapist-it-home-services-b48ea0ba1cfd0366"
-},
-{
-"title": "Mid-Level Full Stack TypeScript Developer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=ef8f47737d20982d",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "http://www.indeed.com/job/mid-level-full-stack-typescript-developer-ef8f47737d20982d"
-},
-{
-"title": "IAM Security Analyst-REMOTE",
-"company": "Geopaq Logic",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=176dec77cbf6cba2",
-"source": "Indeed",
-"country": "US",
-"years": 1,
-"apply": "http://www.indeed.com/job/iam-security-analyst-remote-176dec77cbf6cba2"
-},
-{
-"title": "Software Developer",
-"company": "Brown and Caldwell",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=cfacbd9bfa8ca707",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/OpportunityDetail?opportunityId=bbaec4ef-cb2b-4490-8053-47eedd1caae8&postingId=1606c154-0f31-47d3-8008-77378f1ba63f"
-},
-{
-"title": "Data Engineer (Google BigQuery)",
-"company": "Northramp",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=2276bfb73517b239",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://apply.workable.com/j/5CB4B52806"
-},
-{
-"title": "Engineer II (Full Stack)",
-"company": "KOOTH",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=ac1ae7fcaafa2668",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://apply.workable.com/j/7F3139B506"
-},
-{
-"title": "Scaled Implementation Consultant, Canada",
-"company": "Samsara",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-18",
-"link": "https://ca.indeed.com/viewjob?jk=180a911e7e544fb2",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://grnh.se/i57gyp1d1us"
-},
-{
-"title": "Scaled Implementation Consultant, Canada",
-"company": "Samsara",
-"location": "Calgary, AB, CA (remote)",
-"posted": "2026-12-18",
-"link": "https://ca.indeed.com/viewjob?jk=95a40f738894912e",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://grnh.se/i57gyp1d1us"
-},
-{
-"title": "AI Tutor, Maltese - Temporary",
+"title": "AI Tutor, Icelandic - Temporary",
 "company": "SpaceX",
 "location": "Remote · United States",
 "posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=f2aed47060136e76",
+"link": "https://www.indeed.com/viewjob?jk=e4e809e60a4a7799",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://grnh.se/202a9v2w2us"
+"apply": "https://grnh.se/2sx2xdve2us"
 },
 {
 "title": "AI Tutor, Irish - Temporary",
@@ -145,15 +24,136 @@
 "apply": "https://grnh.se/ng7n2vsi2us"
 },
 {
-"title": "AI Tutor, Icelandic - Temporary",
+"title": "AI Tutor, Maltese - Temporary",
 "company": "SpaceX",
 "location": "Remote · United States",
 "posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=e4e809e60a4a7799",
+"link": "https://www.indeed.com/viewjob?jk=f2aed47060136e76",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://grnh.se/2sx2xdve2us"
+"apply": "https://grnh.se/202a9v2w2us"
+},
+{
+"title": "Scaled Implementation Consultant, Canada",
+"company": "Samsara",
+"location": "Calgary, AB, CA (remote)",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=95a40f738894912e",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://grnh.se/i57gyp1d1us"
+},
+{
+"title": "Scaled Implementation Consultant, Canada",
+"company": "Samsara",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=180a911e7e544fb2",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://grnh.se/i57gyp1d1us"
+},
+{
+"title": "Engineer II (Full Stack)",
+"company": "KOOTH",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=ac1ae7fcaafa2668",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://apply.workable.com/j/7F3139B506"
+},
+{
+"title": "Data Engineer (Google BigQuery)",
+"company": "Northramp",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=2276bfb73517b239",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://apply.workable.com/j/5CB4B52806"
+},
+{
+"title": "Software Developer",
+"company": "Brown and Caldwell",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=cfacbd9bfa8ca707",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/OpportunityDetail?opportunityId=bbaec4ef-cb2b-4490-8053-47eedd1caae8&postingId=1606c154-0f31-47d3-8008-77378f1ba63f"
+},
+{
+"title": "IAM Security Analyst-REMOTE",
+"company": "Geopaq Logic",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=176dec77cbf6cba2",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "http://www.indeed.com/job/iam-security-analyst-remote-176dec77cbf6cba2"
+},
+{
+"title": "Mid-Level Full Stack TypeScript Developer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=ef8f47737d20982d",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/mid-level-full-stack-typescript-developer-ef8f47737d20982d"
+},
+{
+"title": "ABA Therapist / Instructor Therapist (IT) – In-Home Services",
+"company": "",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=b48ea0ba1cfd0366",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/aba-therapist-instructor-therapist-it-home-services-b48ea0ba1cfd0366"
+},
+{
+"title": "Full Stack Developer (Vancouver)",
+"company": "",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=03037677574b6f69",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/full-stack-developer-vancouver-03037677574b6f69"
+},
+{
+"title": "Software Engineer - ThousandEyes (Remote)",
+"company": "Cisco",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=86be978e32f9de21",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2031818"
+},
+{
+"title": "Photonic Characterisation & Test Data Engineer",
+"company": "Photonic",
+"location": "Metro Vancouver Regional District, BC, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=991fb84b3c8bee62",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://careers.photonic.com/postings/bc673824-54d3-4fa7-9d57-ef43611aed0b?utm_medium=job_board&utm_source=indeed"
 },
 {
 "title": "Software Engineer, Product Infrastructure — Performance and Scalability",
