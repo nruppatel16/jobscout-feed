@@ -1,71 +1,16 @@
 {
-"updated": "2026-12-18T02:11:32+00:00",
+"updated": "2026-12-18T02:21:32+00:00",
 "jobs": [
 {
-"title": "Software Engineer - ThousandEyes (Remote)",
-"company": "Cisco",
+"title": "Engineer II (Full Stack)",
+"company": "KOOTH",
 "location": "Remote · United States",
 "posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=86be978e32f9de21",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2031818"
-},
-{
-"title": "Full Stack Developer (Vancouver)",
-"company": "",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-18",
-"link": "https://ca.indeed.com/viewjob?jk=03037677574b6f69",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/full-stack-developer-vancouver-03037677574b6f69"
-},
-{
-"title": "ABA Therapist / Instructor Therapist (IT) – In-Home Services",
-"company": "",
-"location": "Hamilton, ON, CA",
-"posted": "2026-12-18",
-"link": "https://ca.indeed.com/viewjob?jk=b48ea0ba1cfd0366",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/aba-therapist-instructor-therapist-it-home-services-b48ea0ba1cfd0366"
-},
-{
-"title": "Mid-Level Full Stack TypeScript Developer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=ef8f47737d20982d",
+"link": "https://www.indeed.com/viewjob?jk=ac1ae7fcaafa2668",
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "http://www.indeed.com/job/mid-level-full-stack-typescript-developer-ef8f47737d20982d"
-},
-{
-"title": "IAM Security Analyst-REMOTE",
-"company": "Geopaq Logic",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=176dec77cbf6cba2",
-"source": "Indeed",
-"country": "US",
-"years": 1,
-"apply": "http://www.indeed.com/job/iam-security-analyst-remote-176dec77cbf6cba2"
-},
-{
-"title": "Software Developer",
-"company": "Brown and Caldwell",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=cfacbd9bfa8ca707",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/OpportunityDetail?opportunityId=bbaec4ef-cb2b-4490-8053-47eedd1caae8&postingId=1606c154-0f31-47d3-8008-77378f1ba63f"
+"apply": "https://apply.workable.com/j/7F3139B506"
 },
 {
 "title": "Data Engineer (Google BigQuery)",
@@ -79,15 +24,90 @@
 "apply": "https://apply.workable.com/j/5CB4B52806"
 },
 {
-"title": "Engineer II (Full Stack)",
-"company": "KOOTH",
+"title": "Software Developer",
+"company": "Brown and Caldwell",
 "location": "Remote · United States",
 "posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=ac1ae7fcaafa2668",
+"link": "https://www.indeed.com/viewjob?jk=cfacbd9bfa8ca707",
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://apply.workable.com/j/7F3139B506"
+"apply": "https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/OpportunityDetail?opportunityId=bbaec4ef-cb2b-4490-8053-47eedd1caae8&postingId=1606c154-0f31-47d3-8008-77378f1ba63f"
+},
+{
+"title": "IAM Security Analyst-REMOTE",
+"company": "Geopaq Logic",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=176dec77cbf6cba2",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "http://www.indeed.com/job/iam-security-analyst-remote-176dec77cbf6cba2"
+},
+{
+"title": "Mid-Level Full Stack TypeScript Developer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=ef8f47737d20982d",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/mid-level-full-stack-typescript-developer-ef8f47737d20982d"
+},
+{
+"title": "ABA Therapist / Instructor Therapist (IT) – In-Home Services",
+"company": "",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=b48ea0ba1cfd0366",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/aba-therapist-instructor-therapist-it-home-services-b48ea0ba1cfd0366"
+},
+{
+"title": "Full Stack Developer (Vancouver)",
+"company": "",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=03037677574b6f69",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/full-stack-developer-vancouver-03037677574b6f69"
+},
+{
+"title": "Software Engineer - ThousandEyes (Remote)",
+"company": "Cisco",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=86be978e32f9de21",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2031818"
+},
+{
+"title": "Software Engineer, Product Infrastructure — Reliability & Observability",
+"company": "Cohere",
+"location": "Toronto; Canada",
+"posted": "2026-12-18T02:19:10.407+00:00",
+"link": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c",
+"source": "Cohere careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Product Infrastructure — Cloud Platform",
+"company": "Cohere",
+"location": "Canada; Ottawa; Toronto; Montreal",
+"posted": "2026-12-18T02:17:27.822+00:00",
+"link": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
+"source": "Cohere careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Client Solutions Advisor - Rochdale Station, Regina Saskatchewan",
@@ -5881,16 +5901,6 @@
 "posted": "2026-12-17T00:00:00+00:00",
 "link": "https://jobs.scotiabank.com/job/Toronto-Sp%C3%A9cialiste-des-applications-d'entreprise%2C-Gestion-de-patrimoine-ON-B4V2G9/609108817/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Forward Deployed Engineer - Product Infra",
-"company": "Cohere",
-"location": "Canada; Ottawa; Toronto; Montreal",
-"posted": "2026-12-16T23:59:34.231+00:00",
-"link": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8",
-"source": "Cohere careers",
 "country": "CA",
 "years": null
 },
@@ -18486,16 +18496,6 @@
 "location": "Canada; Toronto",
 "posted": "2026-12-15T23:44:17.883+00:00",
 "link": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
-"source": "Cohere careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Forward Deployed Engineer - Product Infra - Reliability",
-"company": "Cohere",
-"location": "Toronto; Canada",
-"posted": "2026-12-15T22:26:06.466+00:00",
-"link": "https://jobs.ashbyhq.com/cohere/c0643e5b-41e0-468d-bec9-62f93eae841c",
 "source": "Cohere careers",
 "country": "CA",
 "years": null
