@@ -1,71 +1,27 @@
 {
-"updated": "2026-12-18T02:21:32+00:00",
+"updated": "2026-12-18T02:31:31+00:00",
 "jobs": [
 {
-"title": "Engineer II (Full Stack)",
-"company": "KOOTH",
-"location": "Remote · United States",
+"title": "Photonic Characterisation & Test Data Engineer",
+"company": "Photonic",
+"location": "Metro Vancouver Regional District, BC, CA",
 "posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=ac1ae7fcaafa2668",
+"link": "https://ca.indeed.com/viewjob?jk=991fb84b3c8bee62",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": 2,
-"apply": "https://apply.workable.com/j/7F3139B506"
+"apply": "https://careers.photonic.com/postings/bc673824-54d3-4fa7-9d57-ef43611aed0b?utm_medium=job_board&utm_source=indeed"
 },
 {
-"title": "Data Engineer (Google BigQuery)",
-"company": "Northramp",
+"title": "Software Engineer - ThousandEyes (Remote)",
+"company": "Cisco",
 "location": "Remote · United States",
 "posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=2276bfb73517b239",
+"link": "https://www.indeed.com/viewjob?jk=86be978e32f9de21",
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://apply.workable.com/j/5CB4B52806"
-},
-{
-"title": "Software Developer",
-"company": "Brown and Caldwell",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=cfacbd9bfa8ca707",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/OpportunityDetail?opportunityId=bbaec4ef-cb2b-4490-8053-47eedd1caae8&postingId=1606c154-0f31-47d3-8008-77378f1ba63f"
-},
-{
-"title": "IAM Security Analyst-REMOTE",
-"company": "Geopaq Logic",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=176dec77cbf6cba2",
-"source": "Indeed",
-"country": "US",
-"years": 1,
-"apply": "http://www.indeed.com/job/iam-security-analyst-remote-176dec77cbf6cba2"
-},
-{
-"title": "Mid-Level Full Stack TypeScript Developer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=ef8f47737d20982d",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "http://www.indeed.com/job/mid-level-full-stack-typescript-developer-ef8f47737d20982d"
-},
-{
-"title": "ABA Therapist / Instructor Therapist (IT) – In-Home Services",
-"company": "",
-"location": "Hamilton, ON, CA",
-"posted": "2026-12-18",
-"link": "https://ca.indeed.com/viewjob?jk=b48ea0ba1cfd0366",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/aba-therapist-instructor-therapist-it-home-services-b48ea0ba1cfd0366"
+"apply": "https://careers.cisco.com/global/en/job/2031818"
 },
 {
 "title": "Full Stack Developer (Vancouver)",
@@ -79,15 +35,80 @@
 "apply": "http://ca.indeed.com/job/full-stack-developer-vancouver-03037677574b6f69"
 },
 {
-"title": "Software Engineer - ThousandEyes (Remote)",
-"company": "Cisco",
+"title": "ABA Therapist / Instructor Therapist (IT) – In-Home Services",
+"company": "",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=b48ea0ba1cfd0366",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/aba-therapist-instructor-therapist-it-home-services-b48ea0ba1cfd0366"
+},
+{
+"title": "Mid-Level Full Stack TypeScript Developer",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=86be978e32f9de21",
+"link": "https://www.indeed.com/viewjob?jk=ef8f47737d20982d",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/mid-level-full-stack-typescript-developer-ef8f47737d20982d"
+},
+{
+"title": "IAM Security Analyst-REMOTE",
+"company": "Geopaq Logic",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=176dec77cbf6cba2",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "http://www.indeed.com/job/iam-security-analyst-remote-176dec77cbf6cba2"
+},
+{
+"title": "Software Developer",
+"company": "Brown and Caldwell",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=cfacbd9bfa8ca707",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/OpportunityDetail?opportunityId=bbaec4ef-cb2b-4490-8053-47eedd1caae8&postingId=1606c154-0f31-47d3-8008-77378f1ba63f"
+},
+{
+"title": "Data Engineer (Google BigQuery)",
+"company": "Northramp",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=2276bfb73517b239",
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2031818"
+"apply": "https://apply.workable.com/j/5CB4B52806"
+},
+{
+"title": "Engineer II (Full Stack)",
+"company": "KOOTH",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=ac1ae7fcaafa2668",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://apply.workable.com/j/7F3139B506"
+},
+{
+"title": "Software Engineer, Product Infrastructure — Performance and Scalability",
+"company": "Cohere",
+"location": "Canada; Toronto",
+"posted": "2026-12-18T02:22:52.632+00:00",
+"link": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
+"source": "Cohere careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Software Engineer, Product Infrastructure — Reliability & Observability",
@@ -118,6 +139,17 @@
 "source": "Scotiabank careers",
 "country": "CA",
 "years": null
+},
+{
+"title": "Professional, Engineering - Engineering Digital Transformation Specialist",
+"company": "Bombardier",
+"location": "Dorval, Québec, CA, H4S 1Y9",
+"posted": "2026-12-18T02:00:00+00:00",
+"link": "https://jobs.bombardier.com/job/Dorval-Professional%2C-Engineering-Engineering-Digital-Transformation-Specialist-Qu%C3%A9b-H4S-1Y9/1380077633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": 5,
+"french": true
 },
 {
 "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
@@ -2961,7 +2993,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0679&BRID=1359454&sbdid=936"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0679&BRID=1359439&sbdid=936"
 },
 {
 "title": "Field Service Technician – Low-Orbit Satellite Installations",
@@ -5074,7 +5106,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620123&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18590114-multi-client-service-desk-ii%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D07ed87d0-fa48-11f1-9ab2-c14fdb2e6391%26rx_job%3D2620123%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T000403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620123"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620123&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18590114-multi-client-service-desk-ii%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D07ed87d0-fa48-11f1-9ab2-c14fdb2e6391%26rx_job%3D2620123%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020718Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620123"
 },
 {
 "title": "Contract Administrator, AirPlants Operations and Projects",
@@ -5689,6 +5721,255 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-12-17",
 "link": "https://www.linkedin.com/jobs/view/4469203368",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ERP Training Coordinator",
+"company": "Teck Resources Limited",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=1a9c8882c0bee0e2",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.teck.com/job/Vancouver-ERP-Training-Coordinator-Brit/1459674700/?feedId=223000&utm_source=Indeed&utm_campaign=Teck_Indeed"
+},
+{
+"title": "2027 CFO, Summer Markets Data Analyst (4 months)",
+"company": "RBC",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=012b6e7cf2897f20",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195326&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195326%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D6660b625-fa37-11f1-bf58-45578c10adda%26rx_job%3DR-0000195326%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020723Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "Technical Business Systems Analyst",
+"company": "RBC",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=0ea6bb51156bae7a",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194997&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194997%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D665fbf98-fa37-11f1-b276-45578c10adda%26rx_job%3DR-0000194997%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020723Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "2027 Capital Markets, COO Group, Summer Business Analyst (12 months)",
+"company": "RBC",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=9b285b9d4c2e679e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195555&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195555%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De7b4c776-fa58-11f1-b0b4-e9b1b5c55e5d%26rx_job%3DR-0000195555%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020723Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "2027 Summer Student Opportunities Capital Markets, QTS - Software Developer, 4 months, Halifax",
+"company": "RBC",
+"location": "Bedford, NS, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=e3310282a11e3a73",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195037&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195037%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D665ffdac-fa37-11f1-bd6c-45578c10adda%26rx_job%3DR-0000195037%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020723Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "2027 Summer Student Opportunities Technology & Operations - Quality Engineering & Automation, 4-8 Months",
+"company": "RBC",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=d7a0138673d4cb53",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194816_1002&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194816%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D695fb037-fa37-11f1-9493-45578c10adda%26rx_job%3DR-0000194816_1002%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020723Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "2027 Summer Student Opportunities Technology & Operations - Quality Engineering & Automation, 4-8 Months",
+"company": "RBC",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=12647b8b1493eb16",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194816_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194816%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D695f9fb0-fa37-11f1-b937-45578c10adda%26rx_job%3DR-0000194816_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020723Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "2027 Capital Markets, COO Group, Summer AI Engagement Analyst (12 months)",
+"company": "RBC",
+"location": "Bedford, NS, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=aca41ab41090a62b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195559&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195559%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3De7b4d25b-fa58-11f1-8e35-e9b1b5c55e5d%26rx_job%3DR-0000195559%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020723Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "Technical Scrum Master - Production Support",
+"company": "Infoya",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=2e0704a15ab6543c",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://infoya.zohorecruit.com/jobs/Careers/799240000006803293/Technical-Scrum-Master---Production-Support?source=CareerSite"
+},
+{
+"title": "2027 Summer Student Opportunities Technology & Operations - Technical Systems Analyst, 8-12 Months",
+"company": "RBC",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=5f2006df6e1a82f7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194814&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194814%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D695f7c13-fa37-11f1-b267-45578c10adda%26rx_job%3DR-0000194814%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020723Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "Professional Solution Development Engineer",
+"company": "Dematic",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4501617899",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst/ Associate, Global Investment Banking - Technology",
+"company": "RBC",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=992707509e921b6a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195381&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195381%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D666105e5-fa37-11f1-b25d-45578c10adda%26rx_job%3DR-0000195381%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020723Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "Clinician Scientist in Radiation Oncology, Department of Oncology, Cumming School of Medicine",
+"company": "University of Calgary",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=049878bbbf3efeee",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://careers.ucalgary.ca/jobs/18591436-clinician-scientist-in-radiation-oncology-department-of-oncology-cumming-school-of-medicine?tm_job=39422-1A&tm_event=view&tm_company=1828"
+},
+{
+"title": "Land Administrator, Pipeline",
+"company": "Wolf Midstream",
+"location": "Fort Saskatchewan, AB, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=374dfac5e3f4b6bc",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/wolfmidstream/CANDIDATEPORTAL/jobs/1542"
+},
+{
+"title": "Inside Sales Engineer",
+"company": "Rubrik",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=0fa54cd81cff7eab",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.rubrik.com/company/careers/departments/job.8407087.73920?reqId=11885"
+},
+{
+"title": "Inside Sales Engineer (Austin",
+"company": "Rubrik",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=01c8c4399fb58843",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.rubrik.com/company/careers/departments/job.8407077.73920?reqId=11884"
+},
+{
+"title": "2027 Summer Student Opportunities Technology & Operations - Quality Engineering & Automation, 4-8 Months",
+"company": "RBC",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=c4f2924daf91da69",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000194816&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000194816%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D695f8e3e-fa37-11f1-8d7f-45578c10adda%26rx_job%3DR-0000194816%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020723Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "Manufacturing System Engineer",
+"company": "Trioworld",
+"location": "Ajax, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4503408416",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual Systems Engineer",
+"company": "Securitas Technology",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=eb8cd2d5794ee001",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=dc06b8e7-58c0-4a04-bed7-f7fc807d3866&ccId=1983092355_1058&jobId=542385&source=IN&lang=en_US"
+},
+{
+"title": "College of Nursing - Project Data & Quality Improvement Coordinator",
+"company": "Sacred Heart University",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=16929c015eb627dd",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/shu/CANDIDATEPORTAL/jobs/8924"
+},
+{
+"title": "Knowledge Engineer (R37)",
+"company": "R1 RCM",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=5b6f23391e5af9ea",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://r1rcm.wd1.myworkdayjobs.com/en-US/R1RCM/job/Remote-USA/Knowledge-Engineer--R37-_R260000009051"
+},
+{
+"title": "Onboarding & Training Specialist",
+"company": "Dye & Durham Corporation",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4501634121",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cyber Specialist",
+"company": "Ecclesiastical Insurance",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4501615783",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -8297,7 +8578,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=investorsgP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=14437&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=i1uyBg2bL08l0pRqq7JaiR%2bDimpFSrIXAut1%2fmC53yo%3d"
+"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=investorsgP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=14437&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=8Jzvefl1zvExhWPlzYNjEAFGubRdo30bsGCw5hWV%2fuU%3d"
 },
 {
 "title": "Analyst, Financial Applications Development",
@@ -8411,7 +8692,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0943&BRID=1357539&sbdid=936"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0943&BRID=1357530&sbdid=936"
 },
 {
 "title": "Tableau Developer",
@@ -8455,7 +8736,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0945&BRID=1358888&sbdid=936"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0945&BRID=1358903&sbdid=936"
 },
 {
 "title": "Summer Technical Assistant – BMIT Beamlines",
@@ -8510,7 +8791,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0943&BRID=1357539&sbdid=936&lang=2"
+"apply": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-0943&BRID=1357530&sbdid=936&lang=2"
 },
 {
 "title": "Tax, Accounting & Auditing Specialist (SME) - AI Evaluator (Korean Language)",
@@ -11866,7 +12147,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 3,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619910&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18585346-multi-client-service-desk-instructor%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D514afff0-f980-11f1-8d84-9322dccbe3b4%26rx_job%3D2619910%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T000403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619910"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2619910&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18585346-multi-client-service-desk-instructor%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D514afff0-f980-11f1-8d84-9322dccbe3b4%26rx_job%3D2619910%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020718Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2619910"
 },
 {
 "title": "Vulnerability Researcher (Blue Team)",
@@ -18269,6 +18550,46 @@
 "years": null
 },
 {
+"title": "Recent Graduate Quality Assurance Inspector - Transportation",
+"company": "GHD",
+"location": "St Catharines, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4468503147",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information Security Analyst - FinTech - $100,000-$140,000 CAD",
+"company": "Hunter Bond",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4501623563",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Critical Environment Support Assistant",
+"company": "Microsoft",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4491578543",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Center Asset Management Warrenty Lifecycle Specialist",
+"company": "Bell",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4485656020",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Implementation Engineer - Adaptive",
 "company": "Miovision",
 "location": "Canada Remote; Canada",
@@ -18487,16 +18808,6 @@
 "posted": "2026-12-16T00:00:00+00:00",
 "link": "https://careers.cmhc-schl.gc.ca/job/Ottawa-Sp%C3%A9cialiste%2C-G%C3%A9nie-logiciel/609055717/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "source": "CMHC careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Forward Deployed Engineer - Product Infra - Performance",
-"company": "Cohere",
-"location": "Canada; Toronto",
-"posted": "2026-12-15T23:44:17.883+00:00",
-"link": "https://jobs.ashbyhq.com/cohere/35d85b09-5ba2-4855-87b0-eb195e2b6f91",
-"source": "Cohere careers",
 "country": "CA",
 "years": null
 },
@@ -27078,7 +27389,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3292&rx_jobId=2026-514635&rx_url=https%3A%2F%2Fwww.commonspirit.careers%2Fjob%2F-%2F-%2F35300%2F104651154496%3Fiis%3DJob_Board%26iisn%3DIndeed%26mode%3Djob%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D117213%26rx_id%3Ddda73591-f91a-11f1-9dc5-9d61c3e0b4d3%26rx_job%3D2026-514635%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T000415Z%26rx_vp%3Dcpc%26utm_medium%3Dorganic%26utm_source%3DIndeed"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3292&rx_jobId=2026-514635&rx_url=https%3A%2F%2Fwww.commonspirit.careers%2Fjob%2F-%2F-%2F35300%2F104651154496%3Fiis%3DJob_Board%26iisn%3DIndeed%26mode%3Djob%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D117213%26rx_id%3Ddda73591-f91a-11f1-9dc5-9d61c3e0b4d3%26rx_job%3D2026-514635%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020732Z%26rx_vp%3Dcpc%26utm_medium%3Dorganic%26utm_source%3DIndeed"
 },
 {
 "title": "IT Help Desk Support – Bilingual",
@@ -30587,7 +30898,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200699590-2550-fr-CA&rx_url=https%3A%2F%2Fjobs.apple.com%2Ffr-ca%2Fdetails%2F200699590-2550%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Db36599dd-f9b3-11f1-9979-7942ab1c9d2a%26rx_job%3D200699590-2550-fr-CA%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T000408Z%26rx_vp%3Dcpc"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200699590-2550-fr-CA&rx_url=https%3A%2F%2Fjobs.apple.com%2Ffr-ca%2Fdetails%2F200699590-2550%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Db36599dd-f9b3-11f1-9979-7942ab1c9d2a%26rx_job%3D200699590-2550-fr-CA%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261218T020729Z%26rx_vp%3Dcpc"
 },
 {
 "title": "Software Security Engineer",
@@ -31153,16 +31464,6 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-15",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50948836",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Information technology (IT) analyst",
-"company": "Astra North Infoteck Inc.",
-"location": "Waterloo, Ontario, Canada",
-"posted": "2026-12-15",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50929472",
 "source": "Job Bank",
 "country": "CA",
 "years": null
