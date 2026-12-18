@@ -1,60 +1,27 @@
 {
-"updated": "2026-12-18T01:51:31+00:00",
+"updated": "2026-12-18T02:01:31+00:00",
 "jobs": [
 {
-"title": "Software Engineer - ThousandEyes (Remote)",
-"company": "Cisco",
+"title": "Engineer II (Full Stack)",
+"company": "KOOTH",
 "location": "Remote · United States",
 "posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=86be978e32f9de21",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2031818"
-},
-{
-"title": "Full Stack Developer (Vancouver)",
-"company": "",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-18",
-"link": "https://ca.indeed.com/viewjob?jk=03037677574b6f69",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/full-stack-developer-vancouver-03037677574b6f69"
-},
-{
-"title": "ABA Therapist / Instructor Therapist (IT) – In-Home Services",
-"company": "",
-"location": "Hamilton, ON, CA",
-"posted": "2026-12-18",
-"link": "https://ca.indeed.com/viewjob?jk=b48ea0ba1cfd0366",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/aba-therapist-instructor-therapist-it-home-services-b48ea0ba1cfd0366"
-},
-{
-"title": "Mid-Level Full Stack TypeScript Developer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=ef8f47737d20982d",
+"link": "https://www.indeed.com/viewjob?jk=ac1ae7fcaafa2668",
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "http://www.indeed.com/job/mid-level-full-stack-typescript-developer-ef8f47737d20982d"
+"apply": "https://apply.workable.com/j/7F3139B506"
 },
 {
-"title": "IAM Security Analyst-REMOTE",
-"company": "Geopaq Logic",
+"title": "Data Engineer (Google BigQuery)",
+"company": "Northramp",
 "location": "Remote · United States",
 "posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=176dec77cbf6cba2",
+"link": "https://www.indeed.com/viewjob?jk=2276bfb73517b239",
 "source": "Indeed",
 "country": "US",
-"years": 1,
-"apply": "http://www.indeed.com/job/iam-security-analyst-remote-176dec77cbf6cba2"
+"years": 5,
+"apply": "https://apply.workable.com/j/5CB4B52806"
 },
 {
 "title": "Software Developer",
@@ -68,15 +35,69 @@
 "apply": "https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/OpportunityDetail?opportunityId=bbaec4ef-cb2b-4490-8053-47eedd1caae8&postingId=1606c154-0f31-47d3-8008-77378f1ba63f"
 },
 {
-"title": "Data Engineer (Google BigQuery)",
-"company": "Northramp",
+"title": "IAM Security Analyst-REMOTE",
+"company": "Geopaq Logic",
 "location": "Remote · United States",
 "posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=2276bfb73517b239",
+"link": "https://www.indeed.com/viewjob?jk=176dec77cbf6cba2",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "http://www.indeed.com/job/iam-security-analyst-remote-176dec77cbf6cba2"
+},
+{
+"title": "Mid-Level Full Stack TypeScript Developer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=ef8f47737d20982d",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/mid-level-full-stack-typescript-developer-ef8f47737d20982d"
+},
+{
+"title": "ABA Therapist / Instructor Therapist (IT) – In-Home Services",
+"company": "",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=b48ea0ba1cfd0366",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/aba-therapist-instructor-therapist-it-home-services-b48ea0ba1cfd0366"
+},
+{
+"title": "Full Stack Developer (Vancouver)",
+"company": "",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=03037677574b6f69",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/full-stack-developer-vancouver-03037677574b6f69"
+},
+{
+"title": "Software Engineer - ThousandEyes (Remote)",
+"company": "Cisco",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=86be978e32f9de21",
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://apply.workable.com/j/5CB4B52806"
+"apply": "https://careers.cisco.com/global/en/job/2031818"
+},
+{
+"title": "Client Solutions Advisor - Rochdale Station, Regina Saskatchewan",
+"company": "Scotiabank",
+"location": "Regina, SK, CA, S4X4N9",
+"posted": "2026-12-18T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Regina-Client-Solutions-Advisor-Rochdale-Station%2C-Regina-Saskatchewan-SK-S4X4N9/607229317/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Forward Deployed Engineer, Infrastructure Specialist (Public Sector)",
@@ -5443,8 +5464,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50947144",
 "source": "Job Bank",
 "country": "CA",
-"years": 5,
-"french": true
+"years": 5
 },
 {
 "title": "Information technology (IT) analyst",
@@ -5454,8 +5474,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50947014",
 "source": "Job Bank",
 "country": "CA",
-"years": 5,
-"french": true
+"years": 5
 },
 {
 "title": "Information technology (IT) analyst",
@@ -5465,8 +5484,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50947071",
 "source": "Job Bank",
 "country": "CA",
-"years": 5,
-"french": true
+"years": 5
 },
 {
 "title": "Systems specialist - computer systems",
@@ -5534,6 +5552,123 @@
 "location": "St Albert, Alberta, Canada",
 "posted": "2026-12-17",
 "link": "https://www.linkedin.com/jobs/view/4503234854",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Marketing Operations Data Analyst",
+"company": "Cenovus Energy",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=d73168016978daf0",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://cenovus.wd3.myworkdayjobs.com/en-US/careers/job/CA-AB-Calgary/Marketing-Operations-Data-Analyst_R-411429"
+},
+{
+"title": "Technical Advisor",
+"company": "KORE WIRELESS",
+"location": "CA (remote)",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=e016d63e7d8741e5",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=301679e9-5498-4a13-888f-043bd2691443&ccId=19000101_000001&jobId=610787&source=IN&lang=en_US"
+},
+{
+"title": "Applied Data Scientist",
+"company": "Sequencr | AI for Communications and Marketing Teams",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4502321087",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems Analyst-Police",
+"company": "City of Springfield, MA",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=92ac5cdd66f4690a",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://www.governmentjobs.com/careers/springfieldma/jobs/5584621/systems-analyst-police"
+},
+{
+"title": "IT Service Desk and Systems Administrator",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=08546681436ec07a",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=85eac128-3842-424a-9101-abceea210598&ccId=9201302659984_3&jobId=600545&jwId=9201302659984_1&source=IN&lang=en_US"
+},
+{
+"title": "UX/UI Designer",
+"company": "PixelSpoke",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=c3bf1ae2cf488763",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.fitzii.com/job/101655?s=in"
+},
+{
+"title": "HEALTH SYSTEM SPECIALIST",
+"company": "US Military Treatment Facilities under DHA",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=ffe1b920d8046252",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/896729200"
+},
+{
+"title": "Global Security Operations Center Analyst",
+"company": "Kellington Protection Services",
+"location": "Remote · United States",
+"posted": "2026-12-17",
+"link": "https://www.indeed.com/viewjob?jk=b28ef23dc4b3c97f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=de18c7fc-0f34-4c07-91bb-8703d00a96ae&ccId=19000101_000001&jobId=627486&source=IN&lang=en_US"
+},
+{
+"title": "Systems Analyst",
+"company": "BC Legal Management Association",
+"location": "West Vancouver, British Columbia, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4503770202",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en cybersécurité, opérations et gestion des vulnérabilités",
+"company": "Stingray",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4503403583",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Enablement and Reporting Summer Student",
+"company": "ARC Resources Ltd.",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4469203368",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -18059,6 +18194,66 @@
 "location": "Concord, Ontario, Canada",
 "posted": "2026-12-16",
 "link": "https://www.linkedin.com/jobs/view/4501627208",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist - Algorithms, Mapping",
+"company": "Lyft",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4461733051",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Machine Learning Engineer",
+"company": "Reddit, Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4503237386",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IAM Business Analyst - Healthcare",
+"company": "Mariner Innovations",
+"location": "New Brunswick, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4493908487",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur·euse full-stack et IA, projets spéciaux et innovation",
+"company": "Nukleo",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4502196409",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern: Customer Analytics & Digital Demand Generation",
+"company": "Medtronic",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4497238379",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst / Functional Analyst — Enterprise Transformation & Digital Programs",
+"company": "Raise",
+"location": "Ontario, Canada",
+"posted": "2026-12-16",
+"link": "https://www.linkedin.com/jobs/view/4447719984",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -30950,7 +31145,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50933290",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 5
 },
 {
 "title": "Software engineer",
@@ -31011,98 +31206,6 @@
 "source": "Reddit careers",
 "country": "US",
 "years": null
-},
-{
-"title": "Data Engineer, Capacity Analysis & Tooling",
-"company": "OpenAI",
-"location": "Remote · United States",
-"posted": "2026-12-15T02:09:26.891+00:00",
-"link": "https://jobs.ashbyhq.com/openai/e9551d67-d247-483f-8e5b-1d6002ce9f3a",
-"source": "OpenAI careers",
-"country": "US",
-"years": 5
-},
-{
-"title": "Business System Analyst, Payments",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-15T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Business-System-Analyst%2C-Payments-ON/604606817/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Business Systems Analyst Associate",
-"company": "Scotiabank",
-"location": "CA, M1L 4S2",
-"posted": "2026-12-15T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Business-Systems-Analyst-Associate-M1L-4S2/608058517/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": 1
-},
-{
-"title": "Ingénieur de données",
-"company": "EY",
-"location": "Montréal, Québec, CA, H3A 0A8",
-"posted": "2026-12-15T02:00:00+00:00",
-"link": "https://careers.ey.com/ey/job/Montr%C3%A9al-Ing%C3%A9nieur-de-donn%C3%A9es-Qu%C3%A9b-H3A-0A8/1457821933/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "EY careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Analyst, Product Support",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-15T02:00:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Analyst%2C-Product-Support-Qu%C3%A9b-H4S-1Y9/1393398333/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": 5,
-"french": true
-},
-{
-"title": "Spécialiste SAP - SCM/APO/SPP",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-15T02:00:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Sp%C3%A9cialiste-SAP-SCMAPOSPP-Qu%C3%A9b-H4S-1Y9/1428918433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Professional Engineering - Air Systems/Pneumatics - Pool Posting",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-15T02:00:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Professional-Engineering-Air-SystemsPneumatics-Pool-Posting-Qu%C3%A9b-H4S-1Y9/1408083633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": 5,
-"french": true
-},
-{
-"title": "Professional, Engineering - Electrical Systems Integration",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-15T02:00:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Professional%2C-Engineering-Electrical-Systems-Integration-Qu%C3%A9b-H4S-1Y9/1457768033/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Business Systems Analyst Associate",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M1L 4S2",
-"posted": "2026-12-15T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Business-Systems-Analyst-Associate-ON-M1L-4S2/608059217/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": 1
 }
 ]
 }
