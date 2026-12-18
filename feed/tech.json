@@ -1,38 +1,16 @@
 {
-"updated": "2026-12-18T00:59:38+00:00",
+"updated": "2026-12-18T01:11:32+00:00",
 "jobs": [
 {
-"title": "Data Engineer (Google BigQuery)",
-"company": "Northramp",
-"location": "Remote · United States",
+"title": "ABA Therapist / Instructor Therapist (IT) – In-Home Services",
+"company": "",
+"location": "Hamilton, ON, CA",
 "posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=2276bfb73517b239",
+"link": "https://ca.indeed.com/viewjob?jk=b48ea0ba1cfd0366",
 "source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://apply.workable.com/j/5CB4B52806"
-},
-{
-"title": "Software Developer",
-"company": "Brown and Caldwell",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=cfacbd9bfa8ca707",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/OpportunityDetail?opportunityId=bbaec4ef-cb2b-4490-8053-47eedd1caae8&postingId=1606c154-0f31-47d3-8008-77378f1ba63f"
-},
-{
-"title": "IAM Security Analyst-REMOTE",
-"company": "Geopaq Logic",
-"location": "Remote · United States",
-"posted": "2026-12-18",
-"link": "https://www.indeed.com/viewjob?jk=176dec77cbf6cba2",
-"source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": 1,
-"apply": "http://www.indeed.com/job/iam-security-analyst-remote-176dec77cbf6cba2"
+"apply": "http://ca.indeed.com/job/aba-therapist-instructor-therapist-it-home-services-b48ea0ba1cfd0366"
 },
 {
 "title": "Mid-Level Full Stack TypeScript Developer",
@@ -46,15 +24,37 @@
 "apply": "http://www.indeed.com/job/mid-level-full-stack-typescript-developer-ef8f47737d20982d"
 },
 {
-"title": "ABA Therapist / Instructor Therapist (IT) – In-Home Services",
-"company": "",
-"location": "Hamilton, ON, CA",
+"title": "IAM Security Analyst-REMOTE",
+"company": "Geopaq Logic",
+"location": "Remote · United States",
 "posted": "2026-12-18",
-"link": "https://ca.indeed.com/viewjob?jk=b48ea0ba1cfd0366",
+"link": "https://www.indeed.com/viewjob?jk=176dec77cbf6cba2",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": 1,
-"apply": "http://ca.indeed.com/job/aba-therapist-instructor-therapist-it-home-services-b48ea0ba1cfd0366"
+"apply": "http://www.indeed.com/job/iam-security-analyst-remote-176dec77cbf6cba2"
+},
+{
+"title": "Software Developer",
+"company": "Brown and Caldwell",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=cfacbd9bfa8ca707",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://recruiting2.ultipro.com/BRO1018BRACA/JobBoard/a06992cf-10e7-4e24-8932-26d607a3049e/OpportunityDetail?opportunityId=bbaec4ef-cb2b-4490-8053-47eedd1caae8&postingId=1606c154-0f31-47d3-8008-77378f1ba63f"
+},
+{
+"title": "Data Engineer (Google BigQuery)",
+"company": "Northramp",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=2276bfb73517b239",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://apply.workable.com/j/5CB4B52806"
 },
 {
 "title": "Scaled Implementation Consultant, Canada",
