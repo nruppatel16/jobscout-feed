@@ -1,16 +1,92 @@
 {
-"updated": "2026-12-19T03:50:21+00:00",
+"updated": "2026-12-19T04:00:22+00:00",
 "jobs": [
 {
-"title": "Lifecycle Marketing/CRM Specialist",
-"company": "Comfrt",
+"title": "Artificial Intelligence Strategy Practice Leader",
+"company": "Desjardins",
+"location": "Montréal",
+"posted": "2026-12-19",
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-pratique--Stratgie-de-l-intelligence-artificielle_R2615183-1",
+"source": "Desjardins careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "API Gateway Engineer",
+"company": "T-Rex Solutions",
 "location": "Remote · United States",
 "posted": "2026-12-19",
-"link": "https://www.indeed.com/viewjob?jk=103ee5571d54eb71",
+"link": "https://www.indeed.com/viewjob?jk=601d4dd0c5484b5d",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/0s9vjiz42us"
+},
+{
+"title": "Member Support Associate Temp",
+"company": "Twin Health",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=146ddd15c1e12b52",
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://grnh.se/30xitbt99us"
+"apply": "https://grnh.se/swwrzm7q4us"
+},
+{
+"title": "Java Developer",
+"company": "T-Rex Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=9e6ab15d7458b85d",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/pnu9a4112us"
+},
+{
+"title": "Mobile Application Developer",
+"company": "Humaura",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=8ca1bed1f416eba1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/mobile-application-developer-8ca1bed1f416eba1"
+},
+{
+"title": "Systems Support Specialist",
+"company": "Dilawri Group of Companies",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=2287ebae562f5487",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://dilawri.hr4.ca/careers/view/14981?source=indeed"
+},
+{
+"title": "Project Coordinator, IT Applications (up to 18 months)",
+"company": "MUNICIPALITY OF CLARINGTON",
+"location": "Bowmanville, ON, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=fcabf92bf5d45296",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09ed440f-e109-4f6f-ac03-075ea0a3a5e5&ccId=19000101_000001&lang=en_CA&ccId=19000101_000001&type=JS&lang=en_CA&jobId=590609"
+},
+{
+"title": "UI/UX Designer",
+"company": "",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=6235e5b92541f582",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/uiux-designer-6235e5b92541f582"
 },
 {
 "title": "Aesthetic Technician / Consultant",
@@ -25,81 +101,15 @@
 "french": true
 },
 {
-"title": "UI/UX Designer",
-"company": "",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=6235e5b92541f582",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/uiux-designer-6235e5b92541f582"
-},
-{
-"title": "Project Coordinator, IT Applications (up to 18 months)",
-"company": "MUNICIPALITY OF CLARINGTON",
-"location": "Bowmanville, ON, CA",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=fcabf92bf5d45296",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09ed440f-e109-4f6f-ac03-075ea0a3a5e5&ccId=19000101_000001&lang=en_CA&ccId=19000101_000001&type=JS&lang=en_CA&jobId=590609"
-},
-{
-"title": "Systems Support Specialist",
-"company": "Dilawri Group of Companies",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=2287ebae562f5487",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://dilawri.hr4.ca/careers/view/14981?source=indeed"
-},
-{
-"title": "Mobile Application Developer",
-"company": "Humaura",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=8ca1bed1f416eba1",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-8ca1bed1f416eba1"
-},
-{
-"title": "Java Developer",
-"company": "T-Rex Solutions",
+"title": "Lifecycle Marketing/CRM Specialist",
+"company": "Comfrt",
 "location": "Remote · United States",
 "posted": "2026-12-19",
-"link": "https://www.indeed.com/viewjob?jk=9e6ab15d7458b85d",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://grnh.se/pnu9a4112us"
-},
-{
-"title": "Member Support Associate Temp",
-"company": "Twin Health",
-"location": "Remote · United States",
-"posted": "2026-12-19",
-"link": "https://www.indeed.com/viewjob?jk=146ddd15c1e12b52",
+"link": "https://www.indeed.com/viewjob?jk=103ee5571d54eb71",
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://grnh.se/swwrzm7q4us"
-},
-{
-"title": "API Gateway Engineer",
-"company": "T-Rex Solutions",
-"location": "Remote · United States",
-"posted": "2026-12-19",
-"link": "https://www.indeed.com/viewjob?jk=601d4dd0c5484b5d",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://grnh.se/0s9vjiz42us"
+"apply": "https://grnh.se/30xitbt99us"
 },
 {
 "title": "Scrum Master-Global Payments Engineering",
@@ -2614,16 +2624,6 @@
 "country": "US",
 "years": 3,
 "apply": "https://career.luxoft.com/jobs/calypso-test-automation-regular-consultant-31014"
-},
-{
-"title": "Artificial Intelligence Strategy Practice Leader",
-"company": "Desjardins",
-"location": "Montréal",
-"posted": "2026-12-18",
-"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-pratique--Stratgie-de-l-intelligence-artificielle_R2615183-1",
-"source": "Desjardins careers",
-"country": "CA",
-"years": null
 },
 {
 "title": "Network system administrator",
@@ -6650,6 +6650,81 @@
 "years": null
 },
 {
+"title": "Release Train Engineer (RTE)",
+"company": "Desjardins",
+"location": "Montréal",
+"posted": "2026-12-18",
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-train-de-livraison-agile--RTE-_R2615057",
+"source": "Desjardins careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Core Banking System Coordinator",
+"company": "Provincial Credit Union",
+"location": "Charlottetown, PE, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=0d511cac380e336e",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://provincialcu.bamboohr.com/careers/380?source=indeed&src=indeed&postedDate=2026-12-18"
+},
+{
+"title": "Technical Information Specialist",
+"company": "US Air Combat Command",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=352c60f61d4ec496",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.usajobs.gov:443/job/897349700"
+},
+{
+"title": "Project Leader – AI & New Technologies",
+"company": "Siemens",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=27fbae85481aff0c",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.siemens.com/externaljobs/JobDetail/533611?source=Indeed"
+},
+{
+"title": "IT Specialist (Customer Support)",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=211d0db8d04b794a",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897359500"
+},
+{
+"title": "IT Specialist (System Administration)",
+"company": "US Geological Survey",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=d6c6d83f0776536a",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897383500"
+},
+{
+"title": "Full stack Engineer",
+"company": "Bayside Solutions",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502921273",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Analog Design Engineer, AI for Chip Design",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -6877,16 +6952,6 @@
 "posted": "2026-12-17",
 "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/SME-Product-Engineer_R031961-1",
 "source": "Ciena careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Release Train Engineer (RTE)",
-"company": "Desjardins",
-"location": "Montréal",
-"posted": "2026-12-17",
-"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-train-de-livraison-agile--RTE-_R2615057",
-"source": "Desjardins careers",
 "country": "CA",
 "years": null
 },
@@ -18472,6 +18537,46 @@
 "location": "Mississauga, Ontario, Canada",
 "posted": "2026-12-17",
 "link": "https://www.linkedin.com/jobs/view/4502461095",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist – DevOps",
+"company": "WestJet",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4503791224",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "M365 Admin",
+"company": "Dexian",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4502424977",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Inside Technical Sales - Pumps, Valves & Fluid Handling Systems",
+"company": "Mearl's Machine Works Ltd",
+"location": "Kelowna, British Columbia, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4502439220",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Production Technician-Summer",
+"company": "Prysmian",
+"location": "Oshawa, Ontario, Canada",
+"posted": "2026-12-17",
+"link": "https://www.linkedin.com/jobs/view/4414694317",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -31915,6 +32020,26 @@
 "posted": "2026-12-16",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50935608",
 "source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist, Quantitative Research",
+"company": "Desjardins",
+"location": "Montréal",
+"posted": "2026-12-16",
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Scientifique-de-donnes--Recherche-quantitative_R2614459-2",
+"source": "Desjardins careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Account Executive, Data – Canadian Federal Government",
+"company": "Salesforce",
+"location": "Ontario - Remote",
+"posted": "2026-12-16",
+"link": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ontario---Remote/Account-Executive--Data---Canadian-Federal-Government_JR361790",
+"source": "Salesforce careers",
 "country": "CA",
 "years": null
 },
