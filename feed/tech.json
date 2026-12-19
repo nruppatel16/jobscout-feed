@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T19:45:26+00:00",
+"updated": "2026-12-19T19:55:25+00:00",
 "jobs": [
 {
 "title": "Application Security Specialist",
@@ -839,6 +839,28 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/smart-home-systems-programmer-and-designer-7b1555ad4a4ebb1f"
+},
+{
+"title": "Analyste-développeur.se - Intelligence artificielle et solutions Microsoft",
+"company": "Duroking",
+"location": "Mirabel, QC, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=55786809f145cf77",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://carrieres.duroking.com/emplois/analyste-developpeur-se-intelligence-artificielle-et-solutions-microsoft/"
+},
+{
+"title": "Data Analyst - Junior",
+"company": "General Dynamics Information Technology",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=6a66048dc1f3e304",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://www.gdit.com/careers/job/33c3a0e27/data-analyst-junior/"
 },
 {
 "title": "Business Technology Analyst / Consultant (Technology Strategy and Transformation)",
@@ -3895,8 +3917,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://groupemustsociete.com/jobs/technicien-ne-reparateur-sur-la-route-field-repair-technician/",
-"part_time": true
+"apply": "https://groupemustsociete.com/jobs/technicien-ne-reparateur-sur-la-route-field-repair-technician/"
 },
 {
 "title": "Technical Analyst I - Network",
@@ -11133,6 +11154,178 @@
 "years": null
 },
 {
+"title": "Full Stack Developer FCC",
+"company": "Fidelity Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4354094258",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Sales & Training Specialist",
+"company": "Radionix",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504135873",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA/QC Coordinator, Mechanical – Industrial West",
+"company": "Bird Construction",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4487534759",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Accessibility Tester – ERP/CRM/Retail/Enterprise-level applications",
+"company": "PLATO",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4499787386",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Specialist",
+"company": "Alimentiv",
+"location": "London, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502429777",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Engineer Intern",
+"company": "Proofpoint",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504128864",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst Intern",
+"company": "Give and Go Prepared Foods",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4498250643",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst",
+"company": "Spait Infotech",
+"location": "",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502980647",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst",
+"company": "iA Financial Group (Industrial Alliance)",
+"location": "Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4495825474",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI-Delivery Life Cycle Product Enablement Engineer",
+"company": "RBC",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4495541986",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automation Control Specialist",
+"company": "Lassonde",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=bf1c6ea344955653",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://www.lassonde.com/en/emplois/20261218-automation-control-specialist/"
+},
+{
+"title": "Project Engineer, Product Development",
+"company": "Volant Products",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=c4cd5ef42f953288",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/project-engineer-product-development-c4cd5ef42f953288"
+},
+{
+"title": "Support Participants /Clients",
+"company": "TELUS",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4449084771",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior Product Support Specialist",
+"company": "Motion (Creative Analytics)",
+"location": "",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4495551606",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "React Full Stack Developer",
+"company": "Citi",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4486925373",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Web Software Engineer",
+"company": "Helcim",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4494164266",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer",
+"company": "DRW",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4488104369",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Analog Design Engineer, AI for Chip Design",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -18013,16 +18206,6 @@
 "country": "US",
 "years": 3,
 "apply": "https://www.ramtech-corp.com/wp-content/uploads/2026/12/RAMTeCH_AUD_Automated-Utility-Design_Solution-Consultant_12_16_2026_Rev1.0.pdf"
-},
-{
-"title": "Full Stack Developer FCC",
-"company": "Fidelity Canada",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-17",
-"link": "https://www.linkedin.com/jobs/view/4354094258",
-"source": "LinkedIn",
-"country": "CA",
-"years": null
 },
 {
 "title": "Technical Services Specialist",
