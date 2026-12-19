@@ -1,16 +1,92 @@
 {
-"updated": "2026-12-19T04:10:21+00:00",
+"updated": "2026-12-19T04:20:21+00:00",
 "jobs": [
 {
-"title": "Lifecycle Marketing/CRM Specialist",
-"company": "Comfrt",
+"title": "Artificial Intelligence Strategy Practice Leader",
+"company": "Desjardins",
+"location": "Montréal",
+"posted": "2026-12-19",
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-pratique--Stratgie-de-l-intelligence-artificielle_R2615183-1",
+"source": "Desjardins careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "API Gateway Engineer",
+"company": "T-Rex Solutions",
 "location": "Remote · United States",
 "posted": "2026-12-19",
-"link": "https://www.indeed.com/viewjob?jk=103ee5571d54eb71",
+"link": "https://www.indeed.com/viewjob?jk=601d4dd0c5484b5d",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/0s9vjiz42us"
+},
+{
+"title": "Member Support Associate Temp",
+"company": "Twin Health",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=146ddd15c1e12b52",
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://grnh.se/30xitbt99us"
+"apply": "https://grnh.se/swwrzm7q4us"
+},
+{
+"title": "Java Developer",
+"company": "T-Rex Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=9e6ab15d7458b85d",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/pnu9a4112us"
+},
+{
+"title": "Mobile Application Developer",
+"company": "Humaura",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=8ca1bed1f416eba1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/mobile-application-developer-8ca1bed1f416eba1"
+},
+{
+"title": "Systems Support Specialist",
+"company": "Dilawri Group of Companies",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=2287ebae562f5487",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://dilawri.hr4.ca/careers/view/14981?source=indeed"
+},
+{
+"title": "Project Coordinator, IT Applications (up to 18 months)",
+"company": "MUNICIPALITY OF CLARINGTON",
+"location": "Bowmanville, ON, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=fcabf92bf5d45296",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09ed440f-e109-4f6f-ac03-075ea0a3a5e5&ccId=19000101_000001&lang=en_CA&ccId=19000101_000001&type=JS&lang=en_CA&jobId=590609"
+},
+{
+"title": "UI/UX Designer",
+"company": "",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=6235e5b92541f582",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/uiux-designer-6235e5b92541f582"
 },
 {
 "title": "Aesthetic Technician / Consultant",
@@ -25,91 +101,15 @@
 "french": true
 },
 {
-"title": "UI/UX Designer",
-"company": "",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=6235e5b92541f582",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/uiux-designer-6235e5b92541f582"
-},
-{
-"title": "Project Coordinator, IT Applications (up to 18 months)",
-"company": "MUNICIPALITY OF CLARINGTON",
-"location": "Bowmanville, ON, CA",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=fcabf92bf5d45296",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=09ed440f-e109-4f6f-ac03-075ea0a3a5e5&ccId=19000101_000001&lang=en_CA&ccId=19000101_000001&type=JS&lang=en_CA&jobId=590609"
-},
-{
-"title": "Systems Support Specialist",
-"company": "Dilawri Group of Companies",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=2287ebae562f5487",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://dilawri.hr4.ca/careers/view/14981?source=indeed"
-},
-{
-"title": "Mobile Application Developer",
-"company": "Humaura",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-19",
-"link": "https://ca.indeed.com/viewjob?jk=8ca1bed1f416eba1",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/mobile-application-developer-8ca1bed1f416eba1"
-},
-{
-"title": "Java Developer",
-"company": "T-Rex Solutions",
+"title": "Lifecycle Marketing/CRM Specialist",
+"company": "Comfrt",
 "location": "Remote · United States",
 "posted": "2026-12-19",
-"link": "https://www.indeed.com/viewjob?jk=9e6ab15d7458b85d",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://grnh.se/pnu9a4112us"
-},
-{
-"title": "Member Support Associate Temp",
-"company": "Twin Health",
-"location": "Remote · United States",
-"posted": "2026-12-19",
-"link": "https://www.indeed.com/viewjob?jk=146ddd15c1e12b52",
+"link": "https://www.indeed.com/viewjob?jk=103ee5571d54eb71",
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://grnh.se/swwrzm7q4us"
-},
-{
-"title": "API Gateway Engineer",
-"company": "T-Rex Solutions",
-"location": "Remote · United States",
-"posted": "2026-12-19",
-"link": "https://www.indeed.com/viewjob?jk=601d4dd0c5484b5d",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://grnh.se/0s9vjiz42us"
-},
-{
-"title": "Artificial Intelligence Strategy Practice Leader",
-"company": "Desjardins",
-"location": "Montréal",
-"posted": "2026-12-19",
-"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-pratique--Stratgie-de-l-intelligence-artificielle_R2615183-1",
-"source": "Desjardins careers",
-"country": "CA",
-"years": null
+"apply": "https://grnh.se/30xitbt99us"
 },
 {
 "title": "Scrum Master-Global Payments Engineering",
