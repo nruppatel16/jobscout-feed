@@ -1,71 +1,27 @@
 {
-"updated": "2026-12-20T07:18:12+00:00",
+"updated": "2026-12-20T07:28:11+00:00",
 "jobs": [
 {
-"title": "Customer Support Specialist",
-"company": "Clear Road",
-"location": "Remote · United States",
+"title": "Customer Service/Sales support",
+"company": "Wholesale paper products",
+"location": "Ottawa, ON, CA",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=7e8e18c7fc6554e1",
-"source": "Indeed",
-"country": "US",
-"years": 1,
-"apply": "http://www.indeed.com/job/customer-support-specialist-7e8e18c7fc6554e1"
-},
-{
-"title": "Field Service Technician",
-"company": "Technomed",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=2dd2afbc48ef573b",
+"link": "https://ca.indeed.com/viewjob?jk=77533489a07a5263",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/field-service-technician-2dd2afbc48ef573b"
+"apply": "http://ca.indeed.com/job/customer-servicesales-support-77533489a07a5263"
 },
 {
-"title": "Help Desk Technician-Legal or Pro Services industry expereince",
-"company": "FINDit LLC",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
-},
-{
-"title": "Forward Deployed Engineer - Inventory Control Tower",
-"company": "Chooch",
+"title": "Enterprise Application Support Analyst (Remote US East Coast hours)",
+"company": "Vytal Solutions, Inc.",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
+"link": "https://www.indeed.com/viewjob?jk=329f638ebddbd200",
 "source": "Indeed",
 "country": "US",
-"years": 4,
-"apply": "https://apply.workable.com/j/8F844F9056"
-},
-{
-"title": "Développeur(-euse) IA/AA",
-"company": "VLM Clinique familiale privée",
-"location": "Repentigny, QC, CA (remote)",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
-"source": "Indeed",
-"country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
-},
-{
-"title": "Application Security Specialist",
-"company": "Allia Health",
-"location": "Remote · United States",
-"posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=544984cffb4b6491",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
+"apply": "http://www.indeed.com/job/enterprise-application-support-analyst-remote-us-east-coast-hours-329f638ebddbd200"
 },
 {
 "title": "Data Engineer OR Data Analyst",
@@ -80,26 +36,70 @@
 "part_time": true
 },
 {
-"title": "Enterprise Application Support Analyst (Remote US East Coast hours)",
-"company": "Vytal Solutions, Inc.",
+"title": "Application Security Specialist",
+"company": "Allia Health",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=329f638ebddbd200",
+"link": "https://www.indeed.com/viewjob?jk=544984cffb4b6491",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/enterprise-application-support-analyst-remote-us-east-coast-hours-329f638ebddbd200"
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
 },
 {
-"title": "Customer Service/Sales support",
-"company": "Wholesale paper products",
-"location": "Ottawa, ON, CA",
+"title": "Développeur(-euse) IA/AA",
+"company": "VLM Clinique familiale privée",
+"location": "Repentigny, QC, CA (remote)",
 "posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=77533489a07a5263",
+"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/customer-servicesales-support-77533489a07a5263"
+"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
+},
+{
+"title": "Forward Deployed Engineer - Inventory Control Tower",
+"company": "Chooch",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://apply.workable.com/j/8F844F9056"
+},
+{
+"title": "Help Desk Technician-Legal or Pro Services industry expereince",
+"company": "FINDit LLC",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
+},
+{
+"title": "Field Service Technician",
+"company": "Technomed",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=2dd2afbc48ef573b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/field-service-technician-2dd2afbc48ef573b"
+},
+{
+"title": "Customer Support Specialist",
+"company": "Clear Road",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=7e8e18c7fc6554e1",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "http://www.indeed.com/job/customer-support-specialist-7e8e18c7fc6554e1"
 },
 {
 "title": "PAM Solution Support Engineer",
@@ -1755,6 +1755,37 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4503326598",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technology Advisor - Dublin, Ireland",
+"company": "Opkalla, Inc.",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=f59a937494be63b7",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://neon.justworks.com/jobs/ce4cee2e-4109-450e-83c5-fb023b1a018d-job?utm_source=indeed"
+},
+{
+"title": "IT Coordinator M/F",
+"company": "VINCI Construction Grands Projets Hellas S.A.",
+"location": "North York, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504334373",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Retail Point of Sale (POS) Integration Specialist",
+"company": "Parkland Corporation",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504193151",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -4572,7 +4603,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 4,
-"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=universitc&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=2446&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=LsNE2ANmvgbC1hpD5tGR864Ju2F%2b3Vw14D5qaeHLt%2bE%3d",
+"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=universitc&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=2446&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=U4ARkYHxxWen1zNy%2bakH5yeRzlRDvcSVu9Dgv9PE308%3d",
 "french": true
 },
 {
@@ -15228,6 +15259,96 @@
 "location": "Moose Jaw, Saskatchewan, Canada",
 "posted": "2026-12-18",
 "link": "https://www.linkedin.com/jobs/view/4504162702",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist I TIS Data Governance & Strategy",
+"company": "Enbridge",
+"location": "2 Locations, Canada",
+"posted": "2026-12-18",
+"link": "https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Calgary-AB-CAN/Specialist-I-TIS-Data-Governance---Strategy_74219-1",
+"source": "Enbridge careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Centre Facilities & Infrastructure Advisor",
+"company": "Enbridge",
+"location": "2 Locations, Canada",
+"posted": "2026-12-18",
+"link": "https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Calgary-AB-CAN/Advisor-IT-Data-Center-Strategy_73509-1",
+"source": "Enbridge careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Quality Assurance",
+"company": "Bombardier",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4375821918",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "FCRM Testing Analyst - Technology Testing (5557)",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504134262",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Coordinator",
+"company": "Metro Supply Chain",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504190255",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Technician",
+"company": "caoutchoucs et plastiques Falpaco inc",
+"location": "Granby, Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4503983341",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Systems Advisor",
+"company": "TC Energy",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502577323",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP BRIM FICA consultant",
+"company": "KTek Resourcing",
+"location": "",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4503217174",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Student Resource Coordinator, Student Support + Case Management",
+"company": "ASSOCIATION OF INDEPENDENT COLLEGES OF ART AND DESIGN INC",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504136867",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -27868,6 +27989,16 @@
 "country": "CA",
 "years": 2,
 "apply": "https://careers.jacobs.com/en_US/careers/JobDetail/Associate-Substation-Engineer-P-C/50033"
+},
+{
+"title": "Advisor IT Application Services",
+"company": "Enbridge",
+"location": "Edmonton, AB, CAN",
+"posted": "2026-12-17",
+"link": "https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Edmonton-AB-CAN/Advisor-IT-Application-Services_73862-2",
+"source": "Enbridge careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Commercial Operations Analyst",
