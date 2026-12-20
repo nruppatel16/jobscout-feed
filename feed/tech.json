@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T20:50:59+00:00",
+"updated": "2026-12-20T21:01:00+00:00",
 "jobs": [
 {
 "title": "Pre-Sales Consultant - GDSN Specialist",
@@ -303,6 +303,17 @@
 "country": "US",
 "years": null,
 "apply": "http://www.indeed.com/job/system-admin-ii-f878efbfce29e98f"
+},
+{
+"title": "AV / Security & Smart Home Automation Technician",
+"company": "OnHive | Smart Home Solutions",
+"location": "Greater Toronto Area, ON, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=5986222c9ee4f7e4",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/av-security-smart-home-automation-technician-5986222c9ee4f7e4"
 },
 {
 "title": "Curam Business Analyst",
@@ -4316,6 +4327,58 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4494245134",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Engineer",
+"company": "Certilytics",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=c9246c6cc26c38b4",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.silkroad.com/CarewiseHealth/Certilytics/jobs/391/?source=Indeed.com"
+},
+{
+"title": "Engine Workshop Technician",
+"company": "Cummins",
+"location": "Surrey, BC, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=9e0d8a0dc690dc8a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://cummins.jobs/FDCB2D9A5BF540FFB63F3EFB2A1E1B9E/job/"
+},
+{
+"title": "Hardware Engineer",
+"company": "ORBCOMM",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4488146649",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "(CAN) Front End Checkout Team Associate",
+"company": "Walmart Canada",
+"location": "Thompson, Manitoba, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4496024232",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Science Intern",
+"company": "Bright Network Consulting",
+"location": "",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4502591860",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -18610,6 +18673,47 @@
 "years": null
 },
 {
+"title": "Vice-président(e) associé(e) aux services d’audit des TI",
+"company": "Co-operators Assurance et services financiers",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502995730",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual Specialist, Quality Assurance",
+"company": "Canada Mortgage and Housing Corporation (CMHC) Société canadienne d'hypothèques et de logement(SCHL)",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504195185",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Front Desk Specialist- USFTGP UMSA RCO Front End",
+"company": "University of South Florida Tampa General Physicians",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=061bcd4ebdef7a5b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://tas-tgh.taleo.net/careersection/amg_ex/jobdetail.ftl?job=26000596&tz=GMT-06%3A00&tzname=America%2FChicago"
+},
+{
+"title": "Intermediate Java Developer",
+"company": "Raise",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504175490",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Analog Design Engineer, AI for Chip Design",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -18768,16 +18872,6 @@
 "link": "https://careers.toasttab.com/jobs?gh_jid=8486316",
 "source": "Toast careers",
 "country": "US",
-"years": null
-},
-{
-"title": "Cloud & AI Solution Area Specialist",
-"company": "Microsoft",
-"location": "Calgary, AB, CA; Vancouver, BC, CA",
-"posted": "2026-12-17T20:55:34+00:00",
-"link": "https://apply.careers.microsoft.com/careers/job/1970393557139453",
-"source": "Microsoft careers",
-"country": "CA",
 "years": null
 }
 ]
