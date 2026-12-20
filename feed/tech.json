@@ -1,28 +1,27 @@
 {
-"updated": "2026-12-20T01:44:25+00:00",
+"updated": "2026-12-20T01:54:24+00:00",
 "jobs": [
 {
-"title": "Data Engineer OR Data Analyst",
-"company": "TalentForge",
-"location": "Remote · United States",
+"title": "Help Desk Technician-Legal or Pro Services industry expereince",
+"company": "FINDit LLC",
+"location": "Vancouver, BC, CA (remote)",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=41455efa49b371c7",
+"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
 "source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-engineer-or-data-analyst-41455efa49b371c7",
-"part_time": true
+"country": "CA",
+"years": 2,
+"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
 },
 {
-"title": "Application Security Specialist",
-"company": "Allia Health",
+"title": "Forward Deployed Engineer - Inventory Control Tower",
+"company": "Chooch",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=544984cffb4b6491",
+"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
+"years": 4,
+"apply": "https://apply.workable.com/j/8F844F9056"
 },
 {
 "title": "Développeur(-euse) IA/AA",
@@ -36,15 +35,27 @@
 "apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
 },
 {
-"title": "Forward Deployed Engineer - Inventory Control Tower",
-"company": "Chooch",
+"title": "Application Security Specialist",
+"company": "Allia Health",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
+"link": "https://www.indeed.com/viewjob?jk=544984cffb4b6491",
 "source": "Indeed",
 "country": "US",
-"years": 4,
-"apply": "https://apply.workable.com/j/8F844F9056"
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
+},
+{
+"title": "Data Engineer OR Data Analyst",
+"company": "TalentForge",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=41455efa49b371c7",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-engineer-or-data-analyst-41455efa49b371c7",
+"part_time": true
 },
 {
 "title": "AI Strategist, Asset Management",
@@ -1156,6 +1167,57 @@
 "location": "Kitchener, Ontario, Canada",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4503311635",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Customer Services - Technical Services (Winter 2027)",
+"company": "Bombardier",
+"location": "Dorval, QC, CA (remote)",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=a76acb9f6224ca34",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.bombardier.com/job/Dorval-Intern%2C-Customer-Services-Technical-Services-%28Winter-2027%29-Qu%C3%A9b-H4S-1Y9/1449627833/?feedId=383233&utm_source=Indeed"
+},
+{
+"title": "developer, software",
+"company": "4CAD Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503315535",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Developer Analyst",
+"company": "Canadian Natural Resources Limited (CNRL)",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4501297580",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Backend Software Developer",
+"company": "Xona",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504188789",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur en orchestration et gestion des données 2 - FR",
+"company": "Symcor",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503313443",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -13904,6 +13966,118 @@
 "years": null
 },
 {
+"title": "Professional Sales Engineer",
+"company": "Bombardier",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=4fa5d584d8e3cb48",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.bombardier.com/job/Dorval-Professional-Sales-Engineer-Qu%C3%A9b-H4S-1Y9/1458524533/?feedId=383233&utm_source=Indeed"
+},
+{
+"title": "Développeur C++ de solutions en métrologie 3D",
+"company": "InnovMetric",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4493902682",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Layer1",
+"company": "Arista Networks",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502995840",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Sales Coordinator",
+"company": "Penn Interactive Ventures",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=4885274169f2e406",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/ovr5jkow4us"
+},
+{
+"title": "Full Stack Developer (ASP.NET / MVC)",
+"company": "Quantum World Technologies Inc.",
+"location": "",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504125011",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Planner & Scheduler - Infrastructure",
+"company": "Graham",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4452485668",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Project Engineer/Analyst",
+"company": "Kinectrics",
+"location": "Tiverton, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4486494193",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Power System Engineer",
+"company": "Independent Electricity System Operator (IESO)",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502950091",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Engineer",
+"company": "AssetWorks Inc",
+"location": "",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504146077",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Developer – Gen AI (1796) $75-80hr",
+"company": "Direct IT Recruiting Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4501811384",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Beenox Stage Été 2027 - Stagiaire artiste UI",
+"company": "Activision",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504164780",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Analog Design Engineer, AI for Chip Design",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -26619,116 +26793,6 @@
 "source": "Deloitte careers",
 "country": "CA",
 "years": 3
-},
-{
-"title": "Software Developer",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5A 3X5",
-"posted": "2026-12-17T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Software-Developer-ON-M5A-3X5/607183517/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": 3
-},
-{
-"title": "Conseiller(ère), Solutions pour la clientèle - Centre Rockland",
-"company": "Scotiabank",
-"location": "Montreal, QC, CA",
-"posted": "2026-12-17T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Montreal-Conseiller%28%C3%A8re%29%2C-Solutions-pour-la-client%C3%A8le-Centre-Rockland-QC/608032317/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Client Solutions Advisor - Quartier Laval",
-"company": "Scotiabank",
-"location": "Laval, QC, CA",
-"posted": "2026-12-17T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Laval-Client-Solutions-Advisor-Quartier-Laval-QC/606307517/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Technical Business Analyst",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5C2V9",
-"posted": "2026-12-17T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Technical-Business-Analyst-ON-M5C2V9/607197017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": 3
-},
-{
-"title": "Client Solutions Advisor - Eastgate Crossing, Regina, Saskatchewan",
-"company": "Scotiabank",
-"location": "Regina, SK, CA",
-"posted": "2026-12-17T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Regina-Client-Solutions-Advisor-Eastgate-Crossing%2C-Regina%2C-Saskatchewan-SK/606296217/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Data Scientist, Fraud Threat Management",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5H1H1",
-"posted": "2026-12-17T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Data-Scientist%2C-Fraud-Threat-Management-ON-M5H1H1/606200317/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": 3
-},
-{
-"title": "Pentest Service Advisor",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M1K 5L1",
-"posted": "2026-12-17T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Pentest-Service-Advisor-ON-M1K-5L1/608167317/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": 3
-},
-{
-"title": "Intern, Customer Services - Technical Services (Winter 2027)",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-17T02:00:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Intern%2C-Customer-Services-Technical-Services-%28Winter-2027%29-Qu%C3%A9b-H4S-1Y9/1449627833/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Professional Sales Engineer",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-17T02:00:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Professional-Sales-Engineer-Qu%C3%A9b-H4S-1Y9/1458524533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Client Solutions Advisor - Rockland Centre",
-"company": "Scotiabank",
-"location": "Montreal, QC, CA",
-"posted": "2026-12-17T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Montreal-Client-Solutions-Advisor-Rockland-Centre-QC/608032217/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Conseiller(ère), Solutions pour la clientèle - Quartier Laval",
-"company": "Scotiabank",
-"location": "Laval, QC, CA",
-"posted": "2026-12-17T02:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Laval-Conseiller%28%C3%A8re%29%2C-Solutions-pour-la-client%C3%A8le-Quartier-Laval-QC/606307617/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
 }
 ]
 }
