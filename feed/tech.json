@@ -1,39 +1,16 @@
 {
-"updated": "2026-12-20T02:44:24+00:00",
+"updated": "2026-12-20T02:54:25+00:00",
 "jobs": [
 {
-"title": "Data Engineer OR Data Analyst",
-"company": "TalentForge",
-"location": "Remote · United States",
+"title": "Help Desk Technician-Legal or Pro Services industry expereince",
+"company": "FINDit LLC",
+"location": "Vancouver, BC, CA (remote)",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=41455efa49b371c7",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-engineer-or-data-analyst-41455efa49b371c7",
-"part_time": true
-},
-{
-"title": "Application Security Specialist",
-"company": "Allia Health",
-"location": "Remote · United States",
-"posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=544984cffb4b6491",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
-},
-{
-"title": "Développeur(-euse) IA/AA",
-"company": "VLM Clinique familiale privée",
-"location": "Repentigny, QC, CA (remote)",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
+"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
+"years": 2,
+"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
 },
 {
 "title": "Forward Deployed Engineer - Inventory Control Tower",
@@ -47,15 +24,38 @@
 "apply": "https://apply.workable.com/j/8F844F9056"
 },
 {
-"title": "Help Desk Technician-Legal or Pro Services industry expereince",
-"company": "FINDit LLC",
-"location": "Vancouver, BC, CA (remote)",
+"title": "Développeur(-euse) IA/AA",
+"company": "VLM Clinique familiale privée",
+"location": "Repentigny, QC, CA (remote)",
 "posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
+"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
 "source": "Indeed",
 "country": "CA",
-"years": 2,
-"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
+"years": null,
+"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
+},
+{
+"title": "Application Security Specialist",
+"company": "Allia Health",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=544984cffb4b6491",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
+},
+{
+"title": "Data Engineer OR Data Analyst",
+"company": "TalentForge",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=41455efa49b371c7",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-engineer-or-data-analyst-41455efa49b371c7",
+"part_time": true
 },
 {
 "title": "PAM Solution Support Engineer",
@@ -1297,6 +1297,46 @@
 "location": "Burnaby, British Columbia, Canada",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4502564995",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Platform Engineer",
+"company": "Accenture",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4443271646",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien.ne en informatique – Support technique – Centre de support TI (CSIT)",
+"company": "Santé Québec Centre-Ouest-de-l'Île-de-Montréal - Universitaire",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503904943",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist Business Intelligence Performance Measurement and Reporting",
+"company": "Provincial Health Services Authority",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503983689",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste en développement SQL",
+"company": "Intact",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503306720",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -14207,6 +14247,88 @@
 "years": null
 },
 {
+"title": "Coach Agile Sénior",
+"company": "Hays",
+"location": "Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504177129",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Stage en gestion de projet, Secteur TI, Hiver 2027-FR",
+"company": "Desjardins",
+"location": "Lévis, Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4460252722",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sales Administrator - OpenRoad Toyota Abbotsford",
+"company": "OpenRoad Auto",
+"location": "Abbotsford, BC, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=3928242a6642b055",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://orag.bamboohr.com/careers/5145?source=indeed&src=indeed&postedDate=2026-12-18"
+},
+{
+"title": "Field Application Engineer",
+"company": "ABB",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=fa57c039c644cb7e",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Remote-California-United-States-of-America/Field-Application-Engineer_JR00050391"
+},
+{
+"title": "Distinguished Engineer - Software IDE & AI Assisted Development",
+"company": "Robertson & Company Ltd.",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4489055793",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Division & Practice Support Coordinator",
+"company": "IG Gestion de patrimoine Équipe Lanoue Laudi & Associés",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502995280",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Engineer- Specialist",
+"company": "Nasdaq",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502993185",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Coordonnateur ou coordonnatrice de projets TI",
+"company": "ALFACONSEIL.CA",
+"location": "Montréal-Ouest, Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502968196",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Analog Design Engineer, AI for Chip Design",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -21727,16 +21849,6 @@
 "years": null
 },
 {
-"title": "Cloud Platform Engineer",
-"company": "Accenture",
-"location": "Ottawa, Ontario, Canada",
-"posted": "2026-12-17",
-"link": "https://www.linkedin.com/jobs/view/4443271646",
-"source": "LinkedIn",
-"country": "CA",
-"years": null
-},
-{
 "title": "Platform Engineer, AVP",
 "company": "State Street",
 "location": "Toronto, Ontario, Canada",
@@ -26851,6 +26963,17 @@
 "country": "CA",
 "years": null,
 "apply": "https://gfs.wd5.myworkdayjobs.com/en-US/usjobs-french/job/Montreal-Quebec/Dveloppeur--Boissons-et-produis-de-nettoyage---InnoServ_R-61167"
+},
+{
+"title": "Associate Substation Engineer – P&C",
+"company": "Jacobs",
+"location": "Calgary, AB, CA (remote)",
+"posted": "2026-12-17",
+"link": "https://ca.indeed.com/viewjob?jk=b9667c6f99329957",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://careers.jacobs.com/en_US/careers/JobDetail/Associate-Substation-Engineer-P-C/50033"
 },
 {
 "title": "Commercial Operations Analyst",
