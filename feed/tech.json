@@ -1,39 +1,83 @@
 {
-"updated": "2026-12-20T11:20:55+00:00",
+"updated": "2026-12-20T11:30:55+00:00",
 "jobs": [
 {
-"title": "Student – Investment Data Management and Governance Analyst",
-"company": "iA Groupe financier",
-"location": "Quebec City, QC, CA",
+"title": "Help Desk Assistant",
+"company": "Complete Technologies",
+"location": "Saskatoon, SK, CA (remote)",
 "posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=56ad19bc4beb225e",
+"link": "https://ca.indeed.com/viewjob?jk=852dbea487841596",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "https://ia.ca/en/carrieres/job/JR10028509",
+"years": 0,
+"apply": "http://ca.indeed.com/job/help-desk-assistant-852dbea487841596",
 "french": true
 },
 {
-"title": "Customer Service/Sales support",
-"company": "Wholesale paper products",
-"location": "Ottawa, ON, CA",
+"title": "Customer Support Specialist",
+"company": "Clear Road",
+"location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=77533489a07a5263",
+"link": "https://www.indeed.com/viewjob?jk=7e8e18c7fc6554e1",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "http://www.indeed.com/job/customer-support-specialist-7e8e18c7fc6554e1"
+},
+{
+"title": "Field Service Technician",
+"company": "Technomed",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=2dd2afbc48ef573b",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/customer-servicesales-support-77533489a07a5263"
+"apply": "http://ca.indeed.com/job/field-service-technician-2dd2afbc48ef573b"
 },
 {
-"title": "Enterprise Application Support Analyst (Remote US East Coast hours)",
-"company": "Vytal Solutions, Inc.",
+"title": "Help Desk Technician-Legal or Pro Services industry expereince",
+"company": "FINDit LLC",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
+},
+{
+"title": "Forward Deployed Engineer - Inventory Control Tower",
+"company": "Chooch",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=329f638ebddbd200",
+"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
 "source": "Indeed",
 "country": "US",
+"years": 4,
+"apply": "https://apply.workable.com/j/8F844F9056"
+},
+{
+"title": "Développeur(-euse) IA/AA",
+"company": "VLM Clinique familiale privée",
+"location": "Repentigny, QC, CA (remote)",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
+"source": "Indeed",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/enterprise-application-support-analyst-remote-us-east-coast-hours-329f638ebddbd200"
+"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
+},
+{
+"title": "Application Security Specialist",
+"company": "Allia Health",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=544984cffb4b6491",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
 },
 {
 "title": "Data Engineer OR Data Analyst",
@@ -48,81 +92,37 @@
 "part_time": true
 },
 {
-"title": "Application Security Specialist",
-"company": "Allia Health",
+"title": "Enterprise Application Support Analyst (Remote US East Coast hours)",
+"company": "Vytal Solutions, Inc.",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=544984cffb4b6491",
+"link": "https://www.indeed.com/viewjob?jk=329f638ebddbd200",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
+"years": null,
+"apply": "http://www.indeed.com/job/enterprise-application-support-analyst-remote-us-east-coast-hours-329f638ebddbd200"
 },
 {
-"title": "Développeur(-euse) IA/AA",
-"company": "VLM Clinique familiale privée",
-"location": "Repentigny, QC, CA (remote)",
+"title": "Customer Service/Sales support",
+"company": "Wholesale paper products",
+"location": "Ottawa, ON, CA",
 "posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
+"link": "https://ca.indeed.com/viewjob?jk=77533489a07a5263",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
+"apply": "http://ca.indeed.com/job/customer-servicesales-support-77533489a07a5263"
 },
 {
-"title": "Forward Deployed Engineer - Inventory Control Tower",
-"company": "Chooch",
-"location": "Remote · United States",
+"title": "Student – Investment Data Management and Governance Analyst",
+"company": "iA Groupe financier",
+"location": "Quebec City, QC, CA",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
-"source": "Indeed",
-"country": "US",
-"years": 4,
-"apply": "https://apply.workable.com/j/8F844F9056"
-},
-{
-"title": "Help Desk Technician-Legal or Pro Services industry expereince",
-"company": "FINDit LLC",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
-},
-{
-"title": "Field Service Technician",
-"company": "Technomed",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=2dd2afbc48ef573b",
+"link": "https://ca.indeed.com/viewjob?jk=56ad19bc4beb225e",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/field-service-technician-2dd2afbc48ef573b"
-},
-{
-"title": "Customer Support Specialist",
-"company": "Clear Road",
-"location": "Remote · United States",
-"posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=7e8e18c7fc6554e1",
-"source": "Indeed",
-"country": "US",
-"years": 1,
-"apply": "http://www.indeed.com/job/customer-support-specialist-7e8e18c7fc6554e1"
-},
-{
-"title": "Help Desk Assistant",
-"company": "Complete Technologies",
-"location": "Saskatoon, SK, CA (remote)",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=852dbea487841596",
-"source": "Indeed",
-"country": "CA",
-"years": 0,
-"apply": "http://ca.indeed.com/job/help-desk-assistant-852dbea487841596",
+"apply": "https://ia.ca/en/carrieres/job/JR10028509",
 "french": true
 },
 {
