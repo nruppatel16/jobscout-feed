@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T19:20:59+00:00",
+"updated": "2026-12-20T19:31:00+00:00",
 "jobs": [
 {
 "title": "Pre-Sales Consultant - GDSN Specialist",
@@ -236,6 +236,29 @@
 "country": "US",
 "years": 5,
 "apply": "https://grnh.se/izf1k29p5us"
+},
+{
+"title": "Technical Support Technician",
+"company": "Ontario Laundry Systems Inc.",
+"location": "Toronto Gore, ON, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=ea184ef2df32aa88",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/technical-support-technician-ea184ef2df32aa88"
+},
+{
+"title": "WordPress Web Designer & Builder VOLUNTEER Needed – Create a \"WOW\" Website for ADHD/AuDHD Charity",
+"company": "Collide",
+"location": "Remote, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=c58e1fa71866310a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/wordpress-web-designer-builder-volunteer-needed-create-wow-website-adhdaudhd-charity-c58e1fa71866310a",
+"part_time": true
 },
 {
 "title": "Curam Business Analyst",
@@ -4019,6 +4042,66 @@
 "location": "",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4503392057",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Engineer – Corporate Actions & Asset Servicing",
+"company": "Capco",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4488027736",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Tester - TV",
+"company": "Best Buy Canada",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503371513",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Java Developer",
+"company": "Citi",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4486910759",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern-Stage Car Productivity - Network Operations",
+"company": "CN",
+"location": "",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4495350130",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Embedded Software Engineer",
+"company": "Analog Devices",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4469376115",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en assurance qualité (QA)",
+"company": "TEHORA inc.",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504375218",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -18218,7 +18301,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50953793",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 5,
+"french": true
 },
 {
 "title": "Client Onboarding Specialist (AI & Digital Marketing)",
@@ -18259,6 +18343,16 @@
 "posted": "2026-12-18",
 "link": "https://www.linkedin.com/jobs/view/4502569019",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems specialist - computer systems",
+"company": "The Government of Nova Scotia",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-18",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50959992",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
