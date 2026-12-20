@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T22:51:00+00:00",
+"updated": "2026-12-20T23:00:59+00:00",
 "jobs": [
 {
 "title": "Pre-Sales Consultant - GDSN Specialist",
@@ -249,7 +249,7 @@
 "apply": "http://ca.indeed.com/job/technical-support-technician-ea184ef2df32aa88"
 },
 {
-"title": "WordPress Web Designer & Builder VOLUNTEER Needed – Create a \"WOW\" Website for ADHD/AuDHD Charity",
+"title": "WordPress Web Designer & Builder VOLUNTEER Unpaid – Create a \"WOW\" Website for ADHD/AuDHD Charity",
 "company": "Collide",
 "location": "Remote, CA",
 "posted": "2026-12-20",
@@ -257,7 +257,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "http://ca.indeed.com/job/wordpress-web-designer-builder-volunteer-needed-create-wow-website-adhdaudhd-charity-c58e1fa71866310a",
+"apply": "http://ca.indeed.com/job/wordpress-web-designer-builder-volunteer-unpaid-create-wow-website-adhdaudhd-charity-c58e1fa71866310a",
 "part_time": true
 },
 {
@@ -4604,6 +4604,106 @@
 "location": "Coquitlam, British Columbia, Canada",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4500508959",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cyber Security Analyst",
+"company": "Spait Infotech",
+"location": "",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503394207",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Center Asset Management Warrenty Lifecycle Specialist",
+"company": "Bell",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4485650285",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Kubernetes Reliability Engineer",
+"company": "Roche",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504374204",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Power System Controls Engineer – Data Centers",
+"company": "Jacobs",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4479730123",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Consultant II (35731)",
+"company": "Myticas Consulting",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503375882",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer",
+"company": "Spait Infotech",
+"location": "",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503395140",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II, Full Stack (Card Acquisition)",
+"company": "Affirm",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4479324683",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP TMS Consultant",
+"company": "W3Global",
+"location": "",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4483814645",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Account Executive - Biodiversity Data Product",
+"company": "Alvéole",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504385244",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Network Engineer (36174)",
+"company": "Myticas Consulting",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503379745",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -19023,6 +19123,17 @@
 "country": "US",
 "years": 2,
 "apply": "https://www.governmentjobs.com/careers/wyoming/jobs/5584437/pinyon-jay-and-black-rosy-finch-survey-technician-2026-02986"
+},
+{
+"title": "Implementation Specialist II",
+"company": "VertexOne",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=005ac735e04cd0ec",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/vertexone/CANDIDATEPORTAL/jobs/4159"
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
