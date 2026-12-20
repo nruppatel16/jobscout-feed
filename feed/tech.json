@@ -1,83 +1,50 @@
 {
-"updated": "2026-12-20T13:10:34+00:00",
+"updated": "2026-12-20T13:20:34+00:00",
 "jobs": [
 {
-"title": "Help Desk Assistant",
-"company": "Complete Technologies",
-"location": "Saskatoon, SK, CA (remote)",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=852dbea487841596",
-"source": "Indeed",
-"country": "CA",
-"years": 0,
-"apply": "http://ca.indeed.com/job/help-desk-assistant-852dbea487841596",
-"french": true
-},
-{
-"title": "Customer Support Specialist",
-"company": "Clear Road",
+"title": "Pre-Sales Consultant - GDSN Specialist",
+"company": "NielsenIQ",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=7e8e18c7fc6554e1",
-"source": "Indeed",
-"country": "US",
-"years": 1,
-"apply": "http://www.indeed.com/job/customer-support-specialist-7e8e18c7fc6554e1"
-},
-{
-"title": "Field Service Technician",
-"company": "Technomed",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=2dd2afbc48ef573b",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/field-service-technician-2dd2afbc48ef573b"
-},
-{
-"title": "Help Desk Technician-Legal or Pro Services industry expereince",
-"company": "FINDit LLC",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
-},
-{
-"title": "Forward Deployed Engineer - Inventory Control Tower",
-"company": "Chooch",
-"location": "Remote · United States",
-"posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
-"source": "Indeed",
-"country": "US",
-"years": 4,
-"apply": "https://apply.workable.com/j/8F844F9056"
-},
-{
-"title": "Développeur(-euse) IA/AA",
-"company": "VLM Clinique familiale privée",
-"location": "Repentigny, QC, CA (remote)",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
-},
-{
-"title": "Application Security Specialist",
-"company": "Allia Health",
-"location": "Remote · United States",
-"posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=544984cffb4b6491",
+"link": "https://www.indeed.com/viewjob?jk=6ea1220f708ebc1c",
 "source": "Indeed",
 "country": "US",
 "years": 3,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
+"apply": "https://jobs.smartrecruiters.com/NielsenIQ/744000168041648-pre-sales-consultant-gdsn-specialist"
+},
+{
+"title": "Student – Investment Data Management and Governance Analyst",
+"company": "iA Groupe financier",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=56ad19bc4beb225e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ia.ca/en/carrieres/job/JR10028509",
+"french": true
+},
+{
+"title": "Customer Service/Sales support",
+"company": "Wholesale paper products",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=77533489a07a5263",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/customer-servicesales-support-77533489a07a5263"
+},
+{
+"title": "Enterprise Application Support Analyst (Remote US East Coast hours)",
+"company": "Vytal Solutions, Inc.",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=329f638ebddbd200",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/enterprise-application-support-analyst-remote-us-east-coast-hours-329f638ebddbd200"
 },
 {
 "title": "Data Engineer OR Data Analyst",
@@ -92,37 +59,81 @@
 "part_time": true
 },
 {
-"title": "Enterprise Application Support Analyst (Remote US East Coast hours)",
-"company": "Vytal Solutions, Inc.",
+"title": "Application Security Specialist",
+"company": "Allia Health",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=329f638ebddbd200",
+"link": "https://www.indeed.com/viewjob?jk=544984cffb4b6491",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/enterprise-application-support-analyst-remote-us-east-coast-hours-329f638ebddbd200"
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
 },
 {
-"title": "Customer Service/Sales support",
-"company": "Wholesale paper products",
-"location": "Ottawa, ON, CA",
+"title": "Développeur(-euse) IA/AA",
+"company": "VLM Clinique familiale privée",
+"location": "Repentigny, QC, CA (remote)",
 "posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=77533489a07a5263",
+"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/customer-servicesales-support-77533489a07a5263"
+"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
 },
 {
-"title": "Student – Investment Data Management and Governance Analyst",
-"company": "iA Groupe financier",
-"location": "Quebec City, QC, CA",
+"title": "Forward Deployed Engineer - Inventory Control Tower",
+"company": "Chooch",
+"location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=56ad19bc4beb225e",
+"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://apply.workable.com/j/8F844F9056"
+},
+{
+"title": "Help Desk Technician-Legal or Pro Services industry expereince",
+"company": "FINDit LLC",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
+},
+{
+"title": "Field Service Technician",
+"company": "Technomed",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=2dd2afbc48ef573b",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://ia.ca/en/carrieres/job/JR10028509",
+"apply": "http://ca.indeed.com/job/field-service-technician-2dd2afbc48ef573b"
+},
+{
+"title": "Customer Support Specialist",
+"company": "Clear Road",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=7e8e18c7fc6554e1",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "http://www.indeed.com/job/customer-support-specialist-7e8e18c7fc6554e1"
+},
+{
+"title": "Help Desk Assistant",
+"company": "Complete Technologies",
+"location": "Saskatoon, SK, CA (remote)",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=852dbea487841596",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "http://ca.indeed.com/job/help-desk-assistant-852dbea487841596",
 "french": true
 },
 {
@@ -2546,6 +2557,116 @@
 "location": "Mississauga, Ontario, Canada",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4492971568",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Center Asset Management Warrenty Lifecycle Specialist",
+"company": "Bell",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4485656020",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste, Gestion des actifs et du cycle de vie des garanties - Centres de données",
+"company": "Bell",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4485612534",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cluster Operations Software Engineer",
+"company": "Cerebras",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4454305768",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller(ère) en sécurité TI",
+"company": "Sollio Agriculture",
+"location": "Longueuil, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4442669649",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Valve Technician",
+"company": "Wajax",
+"location": "Grande Prairie, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4495884965",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Technician",
+"company": "ASSA ABLOY Group",
+"location": "Abbotsford, British Columbia, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4450185647",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security and Healthcare Technician",
+"company": "Convergint",
+"location": "Dartmouth, Nova Scotia, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4488402227",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior Full Stack Developer",
+"company": "CGI",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4488104527",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevOps Developer - Euna Grants",
+"company": "Euna Solutions",
+"location": "Oakville, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4488089151",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste intelligence d'affaires | Business Intelligence Analyst",
+"company": "L'Oréal",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4494700363",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Coordinator, Environmental Data Management",
+"company": "Glencore Canada",
+"location": "Sparwood, British Columbia, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504314109",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -5373,7 +5494,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 4,
-"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=universitc&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=2446&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=U4ARkYHxxWen1zNy%2bakH5yeRzlRDvcSVu9Dgv9PE308%3d",
+"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=universitc&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=2446&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=r4jxzOP5t%2bS0glAND6XhYXPhiF7XlibSAqZqceJEXkI%3d",
 "french": true
 },
 {
@@ -16374,6 +16495,36 @@
 "location": "Guelph, Ontario, Canada",
 "posted": "2026-12-18",
 "link": "https://www.linkedin.com/jobs/view/4503309332",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Platform Engineer – Build & Release Automation",
+"company": "Synechron",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502552689",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intendant(e) des données",
+"company": "UNIMAX",
+"location": "Boucherville, Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4503300701",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Literacy Specialist",
+"company": "Amii (Alberta Machine Intelligence Institute)",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4501868632",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
