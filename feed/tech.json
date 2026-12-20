@@ -1,28 +1,16 @@
 {
-"updated": "2026-12-20T01:24:24+00:00",
+"updated": "2026-12-20T01:34:25+00:00",
 "jobs": [
 {
-"title": "Data Engineer OR Data Analyst",
-"company": "TalentForge",
+"title": "Forward Deployed Engineer - Inventory Control Tower",
+"company": "Chooch",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=41455efa49b371c7",
+"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-engineer-or-data-analyst-41455efa49b371c7",
-"part_time": true
-},
-{
-"title": "Application Security Specialist",
-"company": "Allia Health",
-"location": "Remote · United States",
-"posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=544984cffb4b6491",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
+"years": 4,
+"apply": "https://apply.workable.com/j/8F844F9056"
 },
 {
 "title": "Développeur(-euse) IA/AA",
@@ -36,15 +24,27 @@
 "apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
 },
 {
-"title": "Forward Deployed Engineer - Inventory Control Tower",
-"company": "Chooch",
+"title": "Application Security Specialist",
+"company": "Allia Health",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
+"link": "https://www.indeed.com/viewjob?jk=544984cffb4b6491",
 "source": "Indeed",
 "country": "US",
-"years": 4,
-"apply": "https://apply.workable.com/j/8F844F9056"
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
+},
+{
+"title": "Data Engineer OR Data Analyst",
+"company": "TalentForge",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=41455efa49b371c7",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-engineer-or-data-analyst-41455efa49b371c7",
+"part_time": true
 },
 {
 "title": "AI Strategist, Asset Management",
