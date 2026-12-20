@@ -1,38 +1,17 @@
 {
-"updated": "2026-12-20T03:53:48+00:00",
+"updated": "2026-12-20T04:03:47+00:00",
 "jobs": [
 {
-"title": "Help Desk Technician-Legal or Pro Services industry expereince",
-"company": "FINDit LLC",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
-},
-{
-"title": "Forward Deployed Engineer - Inventory Control Tower",
-"company": "Chooch",
+"title": "Data Engineer OR Data Analyst",
+"company": "TalentForge",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
+"link": "https://www.indeed.com/viewjob?jk=41455efa49b371c7",
 "source": "Indeed",
 "country": "US",
-"years": 4,
-"apply": "https://apply.workable.com/j/8F844F9056"
-},
-{
-"title": "Développeur(-euse) IA/AA",
-"company": "VLM Clinique familiale privée",
-"location": "Repentigny, QC, CA (remote)",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
-"source": "Indeed",
-"country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
+"apply": "http://www.indeed.com/job/data-engineer-or-data-analyst-41455efa49b371c7",
+"part_time": true
 },
 {
 "title": "Application Security Specialist",
@@ -46,16 +25,37 @@
 "apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
 },
 {
-"title": "Data Engineer OR Data Analyst",
-"company": "TalentForge",
+"title": "Développeur(-euse) IA/AA",
+"company": "VLM Clinique familiale privée",
+"location": "Repentigny, QC, CA (remote)",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
+},
+{
+"title": "Forward Deployed Engineer - Inventory Control Tower",
+"company": "Chooch",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=41455efa49b371c7",
+"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-engineer-or-data-analyst-41455efa49b371c7",
-"part_time": true
+"years": 4,
+"apply": "https://apply.workable.com/j/8F844F9056"
+},
+{
+"title": "Help Desk Technician-Legal or Pro Services industry expereince",
+"company": "FINDit LLC",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
 },
 {
 "title": "PAM Solution Support Engineer",
@@ -1452,6 +1452,16 @@
 "years": null
 },
 {
+"title": "Artificial Intelligence Strategy Practice Leader",
+"company": "Desjardins",
+"location": "Montréal",
+"posted": "2026-12-19",
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-pratique--Stratgie-de-l-intelligence-artificielle_R2615183-1",
+"source": "Desjardins careers",
+"country": "CA",
+"years": null
+},
+{
 "title": "Business Technology Analyst / Consultant (Technology Strategy and Transformation)",
 "company": "Deloitte",
 "location": "Ottawa, ON, CA, K1P 5T8",
@@ -1670,16 +1680,6 @@
 "link": "https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379",
 "source": "OpenAI careers",
 "country": "US",
-"years": null
-},
-{
-"title": "Artificial Intelligence Strategy Practice Leader",
-"company": "Desjardins",
-"location": "Montréal",
-"posted": "2026-12-18",
-"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-pratique--Stratgie-de-l-intelligence-artificielle_R2615183-1",
-"source": "Desjardins careers",
-"country": "CA",
 "years": null
 },
 {
@@ -14591,6 +14591,16 @@
 "years": null
 },
 {
+"title": "Release Train Engineer (RTE)",
+"company": "Desjardins",
+"location": "Montréal",
+"posted": "2026-12-18",
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-train-de-livraison-agile--RTE-_R2615057",
+"source": "Desjardins careers",
+"country": "CA",
+"years": null
+},
+{
 "title": "Analog Design Engineer, AI for Chip Design",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -14798,16 +14808,6 @@
 "posted": "2026-12-17T11:26:17-05:00",
 "link": "https://boards.greenhouse.io/robinhood/jobs/8496628?t=gh_src=&gh_jid=8496628",
 "source": "Robinhood careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Release Train Engineer (RTE)",
-"company": "Desjardins",
-"location": "Montréal",
-"posted": "2026-12-17",
-"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-train-de-livraison-agile--RTE-_R2615057",
-"source": "Desjardins careers",
 "country": "CA",
 "years": null
 },
