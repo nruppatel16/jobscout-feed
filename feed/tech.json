@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T23:20:50+00:00",
+"updated": "2026-12-20T23:30:50+00:00",
 "jobs": [
 {
 "title": "Pre-Sales Consultant - GDSN Specialist",
@@ -358,6 +358,17 @@
 "country": "US",
 "years": null,
 "apply": "http://www.indeed.com/job/sales-engineer-enterprise-connectivity-networking-02568a659565676a"
+},
+{
+"title": "IT Support & Technology Specialist",
+"company": "Situate business solutions",
+"location": "Calgary, AB, CA (remote)",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=cb917f4040e2715d",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/it-support-technology-specialist-cb917f4040e2715d"
 },
 {
 "title": "Curam Business Analyst",
@@ -1400,7 +1411,7 @@
 "apply": "https://www.usajobs.gov:443/job/897163200"
 },
 {
-"title": "Application Developer (with IT MSP Support Role)",
+"title": "IT Specialist (Application Development & MSP Support)",
 "company": "Situate business solutions",
 "location": "Calgary, AB, CA (remote)",
 "posted": "2026-12-19",
@@ -1408,7 +1419,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "http://ca.indeed.com/job/application-developer-it-msp-support-role-966d4d152889be6a"
+"apply": "http://ca.indeed.com/job/it-specialist-application-development-msp-support-966d4d152889be6a"
 },
 {
 "title": "Radiation Oncology Clinical Implementation Consultant (Remote/Travel)",
@@ -4704,6 +4715,206 @@
 "location": "Ottawa, Ontario, Canada",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4503379745",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevOps Specialist - Kubernetes (35700)",
+"company": "Myticas Consulting",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503383586",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Operations Engineer – Azure AKS Terraform (36170)",
+"company": "Myticas Consulting",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503376865",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur(e) DevSecOps",
+"company": "KPMG Canada",
+"location": "St John’s, Newfoundland and Labrador, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4488092924",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevSecOps Engineer",
+"company": "KPMG Canada",
+"location": "Hamilton, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4488112142",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevSecOps Engineer",
+"company": "KPMG Canada",
+"location": "North Bay, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4488107416",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevSecOps Engineer",
+"company": "KPMG Canada",
+"location": "Kingston, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4488092921",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Level 2 Technical Support Engineer (36243)",
+"company": "Myticas Consulting",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503374963",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Dispatch and Customer Support",
+"company": "Collective Waste Solutions",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4502983787",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Administrator",
+"company": "Black & McDonald Limited",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503313309",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Python Developer",
+"company": "Hi5 Recruitment",
+"location": "",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504376682",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Consultant I Junior Software Engineer (36069)",
+"company": "Myticas Consulting",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503388465",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Control Systems Software Designer",
+"company": "ATS Industrial Automation",
+"location": "Cambridge, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4495313615",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician (Mid-West Territory)",
+"company": "GEA Group",
+"location": "Burlington, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4463155809",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Powerline Technician",
+"company": "Spark Power ⚡",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4486771998",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Workshop Service Technician - Acheson (x2)",
+"company": "Liebherr-Canada Ltd.",
+"location": "Acheson, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4495313862",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Meter Technician",
+"company": "Regional Municipality of Wood Buffalo",
+"location": "Fort McMurray, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504357078",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Developer",
+"company": "Spait Infotech",
+"location": "",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503381591",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Engineer",
+"company": "Hi5 Recruitment",
+"location": "",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504380462",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Game Software Engineer | Remote",
+"company": "Crossing Hurdles",
+"location": "(remote)",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4495349981",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Game Engine Programmer | Remote",
+"company": "Crossing Hurdles",
+"location": "(remote)",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4495356915",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
