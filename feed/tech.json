@@ -1,49 +1,39 @@
 {
-"updated": "2026-12-20T05:14:07+00:00",
+"updated": "2026-12-20T05:24:07+00:00",
 "jobs": [
 {
-"title": "Field Service Technician",
-"company": "Technomed",
-"location": "Mississauga, ON, CA",
+"title": "Customer Service/Sales support",
+"company": "Wholesale paper products",
+"location": "Ottawa, ON, CA",
 "posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=2dd2afbc48ef573b",
+"link": "https://ca.indeed.com/viewjob?jk=77533489a07a5263",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/field-service-technician-2dd2afbc48ef573b"
+"apply": "http://ca.indeed.com/job/customer-servicesales-support-77533489a07a5263"
 },
 {
-"title": "Help Desk Technician-Legal or Pro Services industry expereince",
-"company": "FINDit LLC",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
-},
-{
-"title": "Forward Deployed Engineer - Inventory Control Tower",
-"company": "Chooch",
+"title": "Enterprise Application Support Analyst (Remote US East Coast hours)",
+"company": "Vytal Solutions, Inc.",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
+"link": "https://www.indeed.com/viewjob?jk=329f638ebddbd200",
 "source": "Indeed",
 "country": "US",
-"years": 4,
-"apply": "https://apply.workable.com/j/8F844F9056"
+"years": null,
+"apply": "http://www.indeed.com/job/enterprise-application-support-analyst-remote-us-east-coast-hours-329f638ebddbd200"
 },
 {
-"title": "Développeur(-euse) IA/AA",
-"company": "VLM Clinique familiale privée",
-"location": "Repentigny, QC, CA (remote)",
+"title": "Data Engineer OR Data Analyst",
+"company": "TalentForge",
+"location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
+"link": "https://www.indeed.com/viewjob?jk=41455efa49b371c7",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
+"apply": "http://www.indeed.com/job/data-engineer-or-data-analyst-41455efa49b371c7",
+"part_time": true
 },
 {
 "title": "Application Security Specialist",
@@ -57,16 +47,48 @@
 "apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
 },
 {
-"title": "Data Engineer OR Data Analyst",
-"company": "TalentForge",
+"title": "Développeur(-euse) IA/AA",
+"company": "VLM Clinique familiale privée",
+"location": "Repentigny, QC, CA (remote)",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
+},
+{
+"title": "Forward Deployed Engineer - Inventory Control Tower",
+"company": "Chooch",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=41455efa49b371c7",
+"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
 "source": "Indeed",
 "country": "US",
+"years": 4,
+"apply": "https://apply.workable.com/j/8F844F9056"
+},
+{
+"title": "Help Desk Technician-Legal or Pro Services industry expereince",
+"company": "FINDit LLC",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
+},
+{
+"title": "Field Service Technician",
+"company": "Technomed",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=2dd2afbc48ef573b",
+"source": "Indeed",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/data-engineer-or-data-analyst-41455efa49b371c7",
-"part_time": true
+"apply": "http://ca.indeed.com/job/field-service-technician-2dd2afbc48ef573b"
 },
 {
 "title": "PAM Solution Support Engineer",
@@ -1560,6 +1582,47 @@
 "location": "Ottawa, Ontario, Canada",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4503334511",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Quality Analyst",
+"company": "Equifax",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503321241",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technology Advisor - Atlanta, GA",
+"company": "Opkalla, Inc.",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=51d2419fbd7fbfc4",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://neon.justworks.com/jobs/a60b1b14-9f47-4af8-a378-7a1aa82e2ce1-job?utm_source=indeed"
+},
+{
+"title": "Technical Support Analyst",
+"company": "Parkland Corporation",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504187417",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Success Intern - TAM - Summer 2027 (Remote, CAN)",
+"company": "CrowdStrike",
+"location": "(remote)",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4502555449",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -9073,7 +9136,7 @@
 "years": null
 },
 {
-"title": "DevSecOps Analyst",
+"title": "Analyste DevSecOps",
 "company": "Alithya",
 "location": "Quebec, Canada",
 "posted": "2026-12-18",
@@ -14810,6 +14873,77 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-18",
 "link": "https://www.linkedin.com/jobs/view/4501320003",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "COORDINATOR, DATA AND ANALYTICS",
+"company": "Northern Health - BC",
+"location": "Prince George, British Columbia, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504175484",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Directeur(trice) Données SAP et transformation par l'IA",
+"company": "Deloitte",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4486543464",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information Management Administrator",
+"company": "Canadian Security Intelligence Service (CSIS) | Service canadien du renseignement de sécurité (SCRS)",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502940884",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GIS Analyst",
+"company": "City of Delta",
+"location": "Delta, British Columbia, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502974078",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Peer Recovery Support Coach",
+"company": "Seneca Health Services, Inc",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=d854e4f166546e09",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=199dbc5e-ef15-41a0-9e03-c29501bac59d&ccId=19000101_000001&jobId=573358&source=IN&lang=en_US"
+},
+{
+"title": "Spécialiste, plateforme Azure et intégration",
+"company": "KPMG Canada",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4487701370",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP ERM Consultant",
+"company": "Experis Canada",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502978944",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
