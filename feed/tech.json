@@ -1,38 +1,17 @@
 {
-"updated": "2026-12-20T03:13:47+00:00",
+"updated": "2026-12-20T03:23:47+00:00",
 "jobs": [
 {
-"title": "Help Desk Technician-Legal or Pro Services industry expereince",
-"company": "FINDit LLC",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
-},
-{
-"title": "Forward Deployed Engineer - Inventory Control Tower",
-"company": "Chooch",
+"title": "Data Engineer OR Data Analyst",
+"company": "TalentForge",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
+"link": "https://www.indeed.com/viewjob?jk=41455efa49b371c7",
 "source": "Indeed",
 "country": "US",
-"years": 4,
-"apply": "https://apply.workable.com/j/8F844F9056"
-},
-{
-"title": "Développeur(-euse) IA/AA",
-"company": "VLM Clinique familiale privée",
-"location": "Repentigny, QC, CA (remote)",
-"posted": "2026-12-20",
-"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
-"source": "Indeed",
-"country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
+"apply": "http://www.indeed.com/job/data-engineer-or-data-analyst-41455efa49b371c7",
+"part_time": true
 },
 {
 "title": "Application Security Specialist",
@@ -46,16 +25,37 @@
 "apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4e7045bc-9c7f-4f9b-be17-00658ef8555a&ccId=9200882031396_2&jobId=562877&source=IN&lang=en_US"
 },
 {
-"title": "Data Engineer OR Data Analyst",
-"company": "TalentForge",
+"title": "Développeur(-euse) IA/AA",
+"company": "VLM Clinique familiale privée",
+"location": "Repentigny, QC, CA (remote)",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=4a1e7090186e117e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/d%C3%A9veloppeur-euse-iaaa-4a1e7090186e117e"
+},
+{
+"title": "Forward Deployed Engineer - Inventory Control Tower",
+"company": "Chooch",
 "location": "Remote · United States",
 "posted": "2026-12-20",
-"link": "https://www.indeed.com/viewjob?jk=41455efa49b371c7",
+"link": "https://www.indeed.com/viewjob?jk=9a4c083fe57c2247",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-engineer-or-data-analyst-41455efa49b371c7",
-"part_time": true
+"years": 4,
+"apply": "https://apply.workable.com/j/8F844F9056"
+},
+{
+"title": "Help Desk Technician-Legal or Pro Services industry expereince",
+"company": "FINDit LLC",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
 },
 {
 "title": "PAM Solution Support Engineer",
@@ -1337,6 +1337,106 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4503306720",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrateur de bases de données Oracle et Microsoft SQL Server",
+"company": "LGS, an IBM Company",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4504306089",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist SQL Developer",
+"company": "Intact",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503315389",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Web developer",
+"company": "EllisDon",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50965228",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Integration Developer (ID#5635)",
+"company": "New Value Solutions",
+"location": "",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503310523",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Success Intern - TAM - Summer 2027 (Remote, CAN)",
+"company": "CrowdStrike",
+"location": "New Brunswick, Canada (remote)",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4502566084",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Success Intern - TAM - Summer 2027 (Remote, CAN)",
+"company": "CrowdStrike",
+"location": "Greater Toronto Area, Canada (remote)",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4502567082",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur-analyste sénior",
+"company": "Societe Generale",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4502578390",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant réseautique infonuagique et automatisation (Azure / Terraform)",
+"company": "Procom",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503309688",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Aerial Lineperson - Telecom Construction",
+"company": "Ledcor",
+"location": "Milton, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503900603",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Coordinating Technician, Network Control Centre and TV Master Control (T & I) (On-site) - On Call",
+"company": "CBC/Radio-Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503311571",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -7800,7 +7900,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://www.husky.co/en/careers/portal/details/?id=CfDJ8Hgwk4KimBtLgNyxe9s39uuZy3a_h1RwA_4q5cSqDNMmymnbqKEIa88QuRLs8lkRcYEn5Svsq8_tXQZiviUfJob5ttCon0PxMPwKxG9v3zWA7uoGqBgMW-XpZ5jjchMabA&title=Designer,+Customer+Success"
+"apply": "https://www.husky.co/en/careers/portal/details/?id=CfDJ8Hgwk4KimBtLgNyxe9s39usX8YViM0ySU9Hk3-68jculB8xZe2zZthMiZ_lQoLLtbWCjM8Vnp2bKGQpQdENRuAxL1lb7Wv-wEdsQPuij4fXmp8yCm-W8aTOScfqO4Fqo5A&title=Designer,+Customer+Success"
 },
 {
 "title": "IT Technician (Hybrid)",
@@ -14324,6 +14424,76 @@
 "location": "Montréal-Ouest, Quebec, Canada",
 "posted": "2026-12-18",
 "link": "https://www.linkedin.com/jobs/view/4502968196",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste - Données et Intelligence artificielle - Gouvernance, Intégration",
+"company": "Air Canada",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502568726",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Instrumentation Technician - All Levels",
+"company": "CDN",
+"location": "Drumheller, Alberta, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4490524223",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Powerline Technician (PWU)",
+"company": "Alectra Inc.",
+"location": "Hamilton, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502089148",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Systems Analyst, Coupa (12-month temporary)",
+"company": "Swim Recruiting",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502983802",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technician - Telecommunications & Security",
+"company": "BPA",
+"location": "Gatineau, Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4502988184",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technician",
+"company": "Communications & Power Industries (CPI)",
+"location": "Georgetown, Ontario, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4487557393",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Coordinating Technician, Network Control Centre and TV Master Control (T & I) (On-site) - On Call",
+"company": "Radio-Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-18",
+"link": "https://www.linkedin.com/jobs/view/4504169797",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
