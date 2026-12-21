@@ -1,60 +1,38 @@
 {
-"updated": "2026-12-21T03:50:50+00:00",
+"updated": "2026-12-21T04:00:50+00:00",
 "jobs": [
 {
-"title": "Data Engineer",
-"company": "Saitech Solutions",
-"location": "Remote · United States",
+"title": "Technicien-ne en assurance qualité - Quart de soir",
+"company": "CHO America",
+"location": "Saint-Laurent, QC, CA",
 "posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=ecbbc642e78d1965",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/data-engineer-ecbbc642e78d1965"
-},
-{
-"title": "IT Tester",
-"company": "Saitech Solutions",
-"location": "Remote · United States",
-"posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=807ef980c6099235",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/it-tester-807ef980c6099235"
-},
-{
-"title": "Snr Backend Engineer",
-"company": "Pacer Health, Inc.",
-"location": "Remote, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=c7c2cd96df5fdd76",
+"link": "https://ca.indeed.com/viewjob?jk=ce9180a34df3dcff",
 "source": "Indeed",
 "country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/snr-backend-engineer-c7c2cd96df5fdd76"
+"years": 2,
+"apply": "https://cho-america.careerplug.com/j/038lvrw"
 },
 {
-"title": "Sales Operations Administrator",
-"company": "Hi!Funjob Inc.",
-"location": "Vaughan, ON, CA",
+"title": "Junior IT Technician (Part-Time Contract)",
+"company": "Carbon Networks",
+"location": "Lower Mainland, BC, CA",
 "posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=026136584cbce77f",
+"link": "https://ca.indeed.com/viewjob?jk=0f978eb9f7be0ac0",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/sales-operations-administrator-026136584cbce77f"
+"apply": "http://ca.indeed.com/job/junior-it-technician-part-time-contract-0f978eb9f7be0ac0"
 },
 {
-"title": "Quality Assurance Tester - Web & App (Work From Home)",
-"company": "ARV systems",
+"title": "Machine Learning Engineer",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=aa11485cf3f0266e",
+"link": "https://www.indeed.com/viewjob?jk=3cc689c156098846",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/quality-assurance-tester-web-app-work-home-aa11485cf3f0266e"
+"apply": "http://www.indeed.com/job/machine-learning-engineer-3cc689c156098846"
 },
 {
 "title": "Help Desk Technician-Legal or Pro Services industry experience",
@@ -68,15 +46,59 @@
 "apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
 },
 {
-"title": "Machine Learning Engineer",
-"company": "",
+"title": "Quality Assurance Tester - Web & App (Work From Home)",
+"company": "ARV systems",
 "location": "Remote · United States",
 "posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=3cc689c156098846",
+"link": "https://www.indeed.com/viewjob?jk=aa11485cf3f0266e",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/machine-learning-engineer-3cc689c156098846"
+"apply": "http://www.indeed.com/job/quality-assurance-tester-web-app-work-home-aa11485cf3f0266e"
+},
+{
+"title": "Sales Operations Administrator",
+"company": "Hi!Funjob Inc.",
+"location": "Vaughan, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=026136584cbce77f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-operations-administrator-026136584cbce77f"
+},
+{
+"title": "Snr Backend Engineer",
+"company": "Pacer Health, Inc.",
+"location": "Remote, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=c7c2cd96df5fdd76",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/snr-backend-engineer-c7c2cd96df5fdd76"
+},
+{
+"title": "IT Tester",
+"company": "Saitech Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=807ef980c6099235",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/it-tester-807ef980c6099235"
+},
+{
+"title": "Data Engineer",
+"company": "Saitech Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=ecbbc642e78d1965",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-engineer-ecbbc642e78d1965"
 },
 {
 "title": "Technical Threat Investigator (Violent Activities)",
@@ -855,7 +877,7 @@
 },
 {
 "title": "Applied AI Scientist, Investment Analytics",
-"company": "RBC",
+"company": "",
 "location": "Toronto, ON, CA",
 "posted": "2026-12-19",
 "link": "https://ca.indeed.com/viewjob?jk=1e721c1d51f88730",
@@ -5567,6 +5589,37 @@
 "years": null
 },
 {
+"title": "Artificial Intelligence Strategy Practice Leader",
+"company": "Desjardins",
+"location": "Montréal",
+"posted": "2026-12-19",
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-pratique--Stratgie-de-l-intelligence-artificielle_R2615183-1",
+"source": "Desjardins careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Engineer",
+"company": "narrative",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=44ff0533eebf9f8b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/narrative/cbd1eca8-6abc-4cfd-a839-29dbe9244de8?utm_source=bxp0OvBRjr"
+},
+{
+"title": "Coherent Optical Systems Engineer (35886)",
+"company": "Myticas Consulting",
+"location": "Kanata, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503391258",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Business Technology Analyst / Consultant (Technology Strategy and Transformation)",
 "company": "Deloitte",
 "location": "Ottawa, ON, CA, K1P 5T8",
@@ -5785,16 +5838,6 @@
 "link": "https://jobs.ashbyhq.com/openai/2d54a2c3-3fc5-4492-bfe3-724357977379",
 "source": "OpenAI careers",
 "country": "US",
-"years": null
-},
-{
-"title": "Artificial Intelligence Strategy Practice Leader",
-"company": "Desjardins",
-"location": "Montréal",
-"posted": "2026-12-18",
-"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-pratique--Stratgie-de-l-intelligence-artificielle_R2615183-1",
-"source": "Desjardins careers",
-"country": "CA",
 "years": null
 },
 {
@@ -20092,6 +20135,16 @@
 "years": null,
 "apply": "https://www.governmentjobs.com/careers/fortlauderdalefl/jobs/5585223/it-field-camera-technician-pt-temporary-f-t",
 "part_time": true
+},
+{
+"title": "Release Train Engineer (RTE)",
+"company": "Desjardins",
+"location": "Montréal",
+"posted": "2026-12-18",
+"link": "https://desjardins.wd10.myworkdayjobs.com/Desjardins/job/Montral/Leader-de-train-de-livraison-agile--RTE-_R2615057",
+"source": "Desjardins careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
