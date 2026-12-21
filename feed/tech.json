@@ -1,27 +1,49 @@
 {
-"updated": "2026-12-21T03:20:50+00:00",
+"updated": "2026-12-21T03:30:51+00:00",
 "jobs": [
 {
-"title": "Machine Learning Engineer",
-"company": "",
+"title": "Data Engineer",
+"company": "Saitech Solutions",
 "location": "Remote · United States",
 "posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=3cc689c156098846",
+"link": "https://www.indeed.com/viewjob?jk=ecbbc642e78d1965",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/machine-learning-engineer-3cc689c156098846"
+"apply": "http://www.indeed.com/job/data-engineer-ecbbc642e78d1965"
 },
 {
-"title": "Help Desk Technician-Legal or Pro Services industry experience",
-"company": "FINDit LLC",
-"location": "Vancouver, BC, CA (remote)",
+"title": "IT Tester",
+"company": "Saitech Solutions",
+"location": "Remote · United States",
 "posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
+"link": "https://www.indeed.com/viewjob?jk=807ef980c6099235",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/it-tester-807ef980c6099235"
+},
+{
+"title": "Snr Backend Engineer",
+"company": "Pacer Health, Inc.",
+"location": "Remote, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=c7c2cd96df5fdd76",
 "source": "Indeed",
 "country": "CA",
-"years": 2,
-"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
+"years": 5,
+"apply": "http://ca.indeed.com/job/snr-backend-engineer-c7c2cd96df5fdd76"
+},
+{
+"title": "Sales Operations Administrator",
+"company": "Hi!Funjob Inc.",
+"location": "Vaughan, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=026136584cbce77f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-operations-administrator-026136584cbce77f"
 },
 {
 "title": "Quality Assurance Tester - Web & App (Work From Home)",
@@ -35,15 +57,26 @@
 "apply": "http://www.indeed.com/job/quality-assurance-tester-web-app-work-home-aa11485cf3f0266e"
 },
 {
-"title": "Sales Operations Administrator",
-"company": "Hi!Funjob Inc.",
-"location": "Vaughan, ON, CA",
+"title": "Help Desk Technician-Legal or Pro Services industry experience",
+"company": "FINDit LLC",
+"location": "Vancouver, BC, CA (remote)",
 "posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=026136584cbce77f",
+"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
 "source": "Indeed",
 "country": "CA",
+"years": 2,
+"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
+},
+{
+"title": "Machine Learning Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=3cc689c156098846",
+"source": "Indeed",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/sales-operations-administrator-026136584cbce77f"
+"apply": "http://www.indeed.com/job/machine-learning-engineer-3cc689c156098846"
 },
 {
 "title": "Technical Threat Investigator (Violent Activities)",
@@ -5497,6 +5530,38 @@
 "location": "Kitchener, Ontario, Canada",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4488480584",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "In-Home Service Technician (Mandarin Required)",
+"company": "Vynew Service Inc.",
+"location": "Windsor, ON, CA",
+"posted": "2026-12-19",
+"link": "https://ca.indeed.com/viewjob?jk=ee987ae28d916303",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/-home-service-technician-mandarin-required-ee987ae28d916303"
+},
+{
+"title": "Applied Research Engineer",
+"company": "narrative",
+"location": "Remote · United States",
+"posted": "2026-12-19",
+"link": "https://www.indeed.com/viewjob?jk=8dba7f1c0297203c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/narrative/ec1ff518-8f2c-4370-b608-f454ed811d03?utm_source=bxp0OvBRjr"
+},
+{
+"title": "Salesforce AI Consultant",
+"company": "The Salesforce Trainers",
+"location": "",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4502930903",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
