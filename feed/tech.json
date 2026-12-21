@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T23:50:51+00:00",
+"updated": "2026-12-21T00:00:50+00:00",
 "jobs": [
 {
 "title": "Pre-Sales Consultant - GDSN Specialist",
@@ -369,6 +369,49 @@
 "country": "CA",
 "years": 1,
 "apply": "http://ca.indeed.com/job/it-support-technology-specialist-cb917f4040e2715d"
+},
+{
+"title": "Technical Support Engineer",
+"company": "ABC Technologies",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=2d33a3ae65813fad",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/technical-support-engineer-2d33a3ae65813fad"
+},
+{
+"title": "Platform and DevOps Engineer",
+"company": "Deloitte",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=9026ba4221896916",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.deloitte.ca/job/Platform-and-DevOps-Engineer/136380-en_US"
+},
+{
+"title": "Field Service Technician",
+"company": "",
+"location": "Brampton, ON, CA",
+"posted": "2026-12-20",
+"link": "https://ca.indeed.com/viewjob?jk=a5d2644626067f45",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/field-service-technician-a5d2644626067f45"
+},
+{
+"title": "Network support analyst",
+"company": "Pacificom Integration Ltd",
+"location": "Surrey, British Columbia, Canada",
+"posted": "2026-12-20",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50967225",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "Curam Business Analyst",
@@ -4915,6 +4958,66 @@
 "location": "(remote)",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4495356915",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer – .NET C# & Generative AI (36366)",
+"company": "Myticas Consulting",
+"location": "Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503384569",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Incident Coordinator",
+"company": "KPMG Canada",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4488493107",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Incident Coordinator",
+"company": "KPMG Canada",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4488483358",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Incident Coordinator",
+"company": "KPMG Canada",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4488480654",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "NPI Engineer - New Product Introduction",
+"company": "Bailey Electronics",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4502596185",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Management System Developer (35520)",
+"company": "Myticas Consulting",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4503388467",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -19347,6 +19450,61 @@
 "apply": "https://jobs.dayforcehcm.com/en-US/vertexone/CANDIDATEPORTAL/jobs/4159"
 },
 {
+"title": "Quality Trust Engineer",
+"company": "Scotiabank",
+"location": "Scarborough, ON, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=acd05e3e22da0791",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.scotiabank.com/job/Scarborough-Quality-Trust-Engineer-ON-N5A6S9/609136217/"
+},
+{
+"title": "Software Engineer",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=be89ef8161458d12",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-ON-M5H-1H1/609148717/"
+},
+{
+"title": "Electronic Technician BOSC",
+"company": "Stelco",
+"location": "Nanticoke, ON, CA (remote)",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=887f1ea58422a3d9",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://stelco.wd3.myworkdayjobs.com/en-US/Stelco/job/Lake-Erie-Works/Electronic-Technician-BOSC_JR330"
+},
+{
+"title": "Network Administrator - Ground System Specialist",
+"company": "Infinity Systems Engineering",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=2967dffafd307fb6",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91b491ae-dad2-4b75-b7cb-1c424e338c10&ccId=19000101_000001&jobId=595084&source=IN&lang=en_US"
+},
+{
+"title": "Computer Assisted Ordering Technican",
+"company": "United States Department Of Defense",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=7c858c42758c2c3d",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897383600"
+},
+{
 "title": "Analog Design Engineer, AI for Chip Design",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -19444,56 +19602,6 @@
 "posted": "2026-12-17T19:32:28-05:00",
 "link": "https://www.samsara.com/company/careers/roles/8498922?gh_jid=8498922",
 "source": "Samsara careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Technical Writer",
-"company": "Bombardier",
-"location": "Dorval, Québec, CA, H4S 1Y9",
-"posted": "2026-12-18T00:00:00+00:00",
-"link": "https://jobs.bombardier.com/job/Dorval-Technical-Writer-Qu%C3%A9b-H4S-1Y9/1467925433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bombardier careers",
-"country": "CA",
-"years": 3
-},
-{
-"title": "Platform and DevOps Engineer",
-"company": "Deloitte",
-"location": "Toronto, ON, CA, M5H 0A9",
-"posted": "2026-12-18T00:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Platform-and-DevOps-Engineer-ON-M5H-0A9/1460013700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
-"country": "CA",
-"years": 3
-},
-{
-"title": "Bilingual Specialist, Quality Assurance",
-"company": "CMHC",
-"location": "Ottawa",
-"posted": "2026-12-18T00:00:00+00:00",
-"link": "https://careers.cmhc-schl.gc.ca/job/Ottawa-Bilingual-Specialist%2C-Quality-Assurance/609138317/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "CMHC careers",
-"country": "CA",
-"years": 3
-},
-{
-"title": "Quality Trust Engineer",
-"company": "Scotiabank",
-"location": "Scarborough, ON, CA, N5A6S9",
-"posted": "2026-12-18T00:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Scarborough-Quality-Trust-Engineer-ON-N5A6S9/609136217/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software Engineer",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5H 1H1",
-"posted": "2026-12-18T00:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-ON-M5H-1H1/609148717/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
 "country": "CA",
 "years": null
 }
