@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T16:51:24+00:00",
+"updated": "2026-12-21T17:01:24+00:00",
 "jobs": [
 {
 "title": "Computer network technician",
@@ -9,7 +9,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969308",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 5
 },
 {
 "title": "Platform Security Engineer",
@@ -1093,7 +1093,7 @@
 "apply": "https://recruiting.ultipro.ca/BRA5100BRCS/JobBoard/c4b12519-25d7-498d-beef-f1ffb71c4d54/OpportunityDetail?opportunityId=fd113990-39a0-4559-8818-402bcbf63f78&postingId=d9cfd07c-b666-4f43-8cdd-5ecc14a05cc0"
 },
 {
-"title": "NexGen - Project Engineer",
+"title": "NexGen Rook I - Project Engineer",
 "company": "CEMENTATION CANADA",
 "location": "La Loche, SK, CA",
 "posted": "2026-12-21",
@@ -1397,8 +1397,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50970328",
 "source": "Job Bank",
 "country": "CA",
-"years": 2,
-"french": true
+"years": 2
 },
 {
 "title": "ACS/PHYS-2112 (051): Scientific Computing with Python - Teaching Assistant, Physics (Winter 2027)",
@@ -1424,7 +1423,7 @@
 "apply": "http://ca.indeed.com/job/administrateurtrice-syst%C3%A8mes-projets-et-infrastructures-ti-13545c61f6c996a7"
 },
 {
-"title": "Web Designer & Content Writer (SEO & Blogging)",
+"title": "Wordpress, Website Design & Content Writer (SEO & Blogging)",
 "company": "The Pulse Way",
 "location": "Mississauga, ON, CA",
 "posted": "2026-12-21",
@@ -1432,7 +1431,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "http://ca.indeed.com/job/web-designer-content-writer-seo-blogging-b8fbd3b518b066c5"
+"apply": "http://ca.indeed.com/job/wordpress-website-design-content-writer-seo-blogging-b8fbd3b518b066c5"
 },
 {
 "title": "General Engineer (Safety) (Open to both U.S. Citizens and Federal Employees)",
@@ -1552,7 +1551,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50970254",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 3
 },
 {
 "title": "Apprentice lineman/woman - electric power systems",
@@ -1562,7 +1561,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969991",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Apprentice lineman/woman - electric power systems",
@@ -1572,7 +1572,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969860",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Apprentice lineman/woman - electric power systems",
@@ -1582,7 +1583,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969307",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Procurement engineer",
@@ -1707,6 +1709,183 @@
 "french": true
 },
 {
+"title": "Canada Impact+ Emerging Leader, Artificial Intelligence and Advanced Digital Technologies",
+"company": "Dalhousie University",
+"location": "Halifax, NS, CA (remote)",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=3f42ede035261a90",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://dal.peopleadmin.ca/postings/22811"
+},
+{
+"title": "Intern, Client Solutions",
+"company": "Connor, Clark & Lunn Investment Management",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=0fdac98596711c42",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/rxk13oug9us"
+},
+{
+"title": "Software installer –2 week period",
+"company": "Paymate Software Corporation",
+"location": "Richmond Hill, ON, CA (remote)",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=d57fa8034b8111a4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/software-installer-2-week-period-d57fa8034b8111a4"
+},
+{
+"title": "Financial Systems Analyst",
+"company": "Videotron",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=2b5e2f34b0428cb2",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/Videotron/744000168271189-financial-systems-analyst"
+},
+{
+"title": "I.T. Security Coordinator (PFT) (NU 47.26)",
+"company": "Norfolk County",
+"location": "Simcoe, ON, CA (remote)",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=8ac5476a746e2477",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://apply.workable.com/j/81B2CA2740"
+},
+{
+"title": "Customer Service Support",
+"company": "BMO Financial Group",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=e9fa98ae30640188",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Customer-Service-Support_R260034174"
+},
+{
+"title": "Telecommunications & Fibre Optic Installation Technician – NOC 72205",
+"company": "A1TEL",
+"location": "Cambridge, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=2ddec07ba803e3f8",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/telecommunications-fibre-optic-installation-technician-noc-72205-2ddec07ba803e3f8"
+},
+{
+"title": "Administrative Clerical Support (26-325)",
+"company": "CITY OF CORNWALL",
+"location": "Cornwall, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=367729daaf5e8513",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://atlas.workland.com/work/97395/administrative-clerical-support-26-325?source=Indeed&lang=en",
+"french": true
+},
+{
+"title": "Help Desk Specialist",
+"company": "Briljent",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=1ee3695d452d51bb",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://apply.workable.com/j/E51A2F654E"
+},
+{
+"title": "Clinical Specialist CRM",
+"company": "Medtronic",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=b3717486375a22ed",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Florence-South-Carolina-United-States-of-America/Clinical-Specialist-CRM_R84195-1"
+},
+{
+"title": "SAP MM Functional Consultant II",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=0c7b3c1ec9fb4a00",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://grnh.se/2smg6ocv9us"
+},
+{
+"title": "Technical Specialist- Mid Level",
+"company": "Smart Tech Skills LLC",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=dc3daa429ef3677f",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://smart-tech-skills.careerplug.com/j/038mpld"
+},
+{
+"title": "Intern, Client Solutions",
+"company": "Connor, Clark & Lunn Investment Management",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=2ba2a5c7936b3f22",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/uagzucc09us"
+},
+{
+"title": "Technical Support Specialist",
+"company": "Catapult",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=3eb7a49872e8a25b",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://letscatapult.applicantpool.com/jobs/1346683-198447.html"
+},
+{
+"title": "Telecommunications Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=d92a49af52c6da50",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/telecommunications-engineer-d92a49af52c6da50"
+},
+{
+"title": "Web developer",
+"company": "EMCI TV",
+"location": "Saint-Alphonse-de-Granby, Quebec, Canada",
+"posted": "2026-12-21",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50970825",
+"source": "Job Bank",
+"country": "CA",
+"years": 2,
+"french": true
+},
+{
 "title": "(Canada) Software Implementation Consultant II - Financial",
 "company": "PointClickCare",
 "location": "Mississauga; Canada",
@@ -1782,6 +1961,26 @@
 "location": "Toronto, ON, CA, M2H0A1",
 "posted": "2026-12-21T02:00:00+00:00",
 "link": "https://jobs.scotiabank.com/Tangerine/job/Toronto-Data-Engineer-%28Data-ModelingData-Governance%29-ON-M2H0A1/606471417/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": 5
+},
+{
+"title": "SimCorp Developer",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA, M5H 1A1",
+"posted": "2026-12-21T00:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-SimCorp-Developer-ON-M5H-1A1/609166117/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": 5
+},
+{
+"title": "CRD Engineer",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA, M5H 1A1",
+"posted": "2026-12-21T00:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-CRD-Engineer-ON-M5H-1A1/609166617/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "source": "Scotiabank careers",
 "country": "CA",
 "years": 5
@@ -3637,6 +3836,96 @@
 "location": "Ottawa, Ontario, Canada",
 "posted": "2026-12-20",
 "link": "https://www.linkedin.com/jobs/view/4488434536",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Infrastructure Developer, Platform Engineering",
+"company": "MaintainX",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4461930164",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Applied Machine Learning Scientist II",
+"company": "OpenTable",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4461940850",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Governance Specialist",
+"company": "Fidelity Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4477753085",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Designer",
+"company": "Dollarama",
+"location": "Mont-Royal, Quebec, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4479378947",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Telecom Co-Op - Summer 2027",
+"company": "BBA Consultants",
+"location": "Sudbury, Ontario, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4502829575",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Quality Assurance - Supplier Quality Liaison",
+"company": "Bombardier",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4453326836",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual Quality Assurance Coordinator – Vocational Services",
+"company": "Lifemark Health Group",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4461454116",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SKYWISE AI Automation Developer",
+"company": "Airbus",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4477772504",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur, FileMaker",
+"company": "Dollarama",
+"location": "Mont-Royal, Quebec, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4452395587",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
