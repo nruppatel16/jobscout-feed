@@ -1,60 +1,16 @@
 {
-"updated": "2026-12-21T03:30:51+00:00",
+"updated": "2026-12-21T03:40:50+00:00",
 "jobs": [
 {
-"title": "Data Engineer",
-"company": "Saitech Solutions",
+"title": "Machine Learning Engineer",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=ecbbc642e78d1965",
+"link": "https://www.indeed.com/viewjob?jk=3cc689c156098846",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/data-engineer-ecbbc642e78d1965"
-},
-{
-"title": "IT Tester",
-"company": "Saitech Solutions",
-"location": "Remote · United States",
-"posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=807ef980c6099235",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/it-tester-807ef980c6099235"
-},
-{
-"title": "Snr Backend Engineer",
-"company": "Pacer Health, Inc.",
-"location": "Remote, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=c7c2cd96df5fdd76",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/snr-backend-engineer-c7c2cd96df5fdd76"
-},
-{
-"title": "Sales Operations Administrator",
-"company": "Hi!Funjob Inc.",
-"location": "Vaughan, ON, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=026136584cbce77f",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sales-operations-administrator-026136584cbce77f"
-},
-{
-"title": "Quality Assurance Tester - Web & App (Work From Home)",
-"company": "ARV systems",
-"location": "Remote · United States",
-"posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=aa11485cf3f0266e",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/quality-assurance-tester-web-app-work-home-aa11485cf3f0266e"
+"apply": "http://www.indeed.com/job/machine-learning-engineer-3cc689c156098846"
 },
 {
 "title": "Help Desk Technician-Legal or Pro Services industry experience",
@@ -68,15 +24,59 @@
 "apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
 },
 {
-"title": "Machine Learning Engineer",
-"company": "",
+"title": "Quality Assurance Tester - Web & App (Work From Home)",
+"company": "ARV systems",
 "location": "Remote · United States",
 "posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=3cc689c156098846",
+"link": "https://www.indeed.com/viewjob?jk=aa11485cf3f0266e",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/machine-learning-engineer-3cc689c156098846"
+"apply": "http://www.indeed.com/job/quality-assurance-tester-web-app-work-home-aa11485cf3f0266e"
+},
+{
+"title": "Sales Operations Administrator",
+"company": "Hi!Funjob Inc.",
+"location": "Vaughan, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=026136584cbce77f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-operations-administrator-026136584cbce77f"
+},
+{
+"title": "Snr Backend Engineer",
+"company": "Pacer Health, Inc.",
+"location": "Remote, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=c7c2cd96df5fdd76",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/snr-backend-engineer-c7c2cd96df5fdd76"
+},
+{
+"title": "IT Tester",
+"company": "Saitech Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=807ef980c6099235",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/it-tester-807ef980c6099235"
+},
+{
+"title": "Data Engineer",
+"company": "Saitech Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=ecbbc642e78d1965",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-engineer-ecbbc642e78d1965"
 },
 {
 "title": "Technical Threat Investigator (Violent Activities)",
