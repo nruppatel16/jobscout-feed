@@ -1,93 +1,16 @@
 {
-"updated": "2026-12-21T05:20:50+00:00",
+"updated": "2026-12-21T05:30:50+00:00",
 "jobs": [
 {
-"title": "Machine Learning Research Engineer (Computer Vision)",
-"company": "Mohajerani Lab",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=1ce442347abf66d2",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/machine-learning-research-engineer-computer-vision-1ce442347abf66d2"
-},
-{
-"title": "Technicien-ne en assurance qualité - Quart de soir",
-"company": "CHO America",
-"location": "Saint-Laurent, QC, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=ce9180a34df3dcff",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://cho-america.careerplug.com/j/038lvrw"
-},
-{
-"title": "Junior IT Technician (Part-Time Contract)",
-"company": "Carbon Networks",
-"location": "Lower Mainland, BC, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=0f978eb9f7be0ac0",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/junior-it-technician-part-time-contract-0f978eb9f7be0ac0"
-},
-{
-"title": "Machine Learning Engineer",
-"company": "",
+"title": "Data Engineer",
+"company": "Saitech Solutions",
 "location": "Remote · United States",
 "posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=3cc689c156098846",
+"link": "https://www.indeed.com/viewjob?jk=ecbbc642e78d1965",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/machine-learning-engineer-3cc689c156098846"
-},
-{
-"title": "Help Desk Technician-Legal or Pro Services industry experience",
-"company": "FINDit LLC",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
-},
-{
-"title": "Quality Assurance Tester - Web & App (Work From Home)",
-"company": "ARV systems",
-"location": "Remote · United States",
-"posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=aa11485cf3f0266e",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/quality-assurance-tester-web-app-work-home-aa11485cf3f0266e"
-},
-{
-"title": "Sales Operations Administrator",
-"company": "Hi!Funjob Inc.",
-"location": "Vaughan, ON, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=026136584cbce77f",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sales-operations-administrator-026136584cbce77f"
-},
-{
-"title": "Snr Backend Engineer",
-"company": "Pacer Health, Inc.",
-"location": "Remote, CA",
-"posted": "2026-12-21",
-"link": "https://ca.indeed.com/viewjob?jk=c7c2cd96df5fdd76",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/snr-backend-engineer-c7c2cd96df5fdd76"
+"apply": "http://www.indeed.com/job/data-engineer-ecbbc642e78d1965"
 },
 {
 "title": "IT Tester",
@@ -101,15 +24,92 @@
 "apply": "http://www.indeed.com/job/it-tester-807ef980c6099235"
 },
 {
-"title": "Data Engineer",
-"company": "Saitech Solutions",
+"title": "Snr Backend Engineer",
+"company": "Pacer Health, Inc.",
+"location": "Remote, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=c7c2cd96df5fdd76",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/snr-backend-engineer-c7c2cd96df5fdd76"
+},
+{
+"title": "Sales Operations Administrator",
+"company": "Hi!Funjob Inc.",
+"location": "Vaughan, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=026136584cbce77f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-operations-administrator-026136584cbce77f"
+},
+{
+"title": "Quality Assurance Tester - Web & App (Work From Home)",
+"company": "ARV systems",
 "location": "Remote · United States",
 "posted": "2026-12-21",
-"link": "https://www.indeed.com/viewjob?jk=ecbbc642e78d1965",
+"link": "https://www.indeed.com/viewjob?jk=aa11485cf3f0266e",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/data-engineer-ecbbc642e78d1965"
+"apply": "http://www.indeed.com/job/quality-assurance-tester-web-app-work-home-aa11485cf3f0266e"
+},
+{
+"title": "Help Desk Technician-Legal or Pro Services industry experience",
+"company": "FINDit LLC",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=891054ebc8aaf3ae",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://app.workwolf.com/pipelineLink/PGTRJDCA?utm_source=INDEED"
+},
+{
+"title": "Machine Learning Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=3cc689c156098846",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/machine-learning-engineer-3cc689c156098846"
+},
+{
+"title": "Junior IT Technician (Part-Time Contract)",
+"company": "Carbon Networks",
+"location": "Lower Mainland, BC, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=0f978eb9f7be0ac0",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/junior-it-technician-part-time-contract-0f978eb9f7be0ac0"
+},
+{
+"title": "Technicien-ne en assurance qualité - Quart de soir",
+"company": "CHO America",
+"location": "Saint-Laurent, QC, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=ce9180a34df3dcff",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://cho-america.careerplug.com/j/038lvrw"
+},
+{
+"title": "Machine Learning Research Engineer (Computer Vision)",
+"company": "Mohajerani Lab",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=1ce442347abf66d2",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/machine-learning-research-engineer-computer-vision-1ce442347abf66d2"
 },
 {
 "title": "Technical Threat Investigator (Violent Activities)",
@@ -664,6 +664,47 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-20",
 "link": "https://www.linkedin.com/jobs/view/4502814418",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Store Modeler",
+"company": "Virtusa",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4502808649",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Support Representative",
+"company": "LIT METHOD",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=0b910d762f4a772b",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "http://www.indeed.com/job/customer-support-representative-0b910d762f4a772b"
+},
+{
+"title": "QA Automation Engineer",
+"company": "Virtusa",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4502800817",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Production Support",
+"company": "Virtusa",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4502812441",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -20288,6 +20329,17 @@
 "source": "Moneris careers",
 "country": "CA",
 "years": null
+},
+{
+"title": "Computer Assisted Ordering Technician",
+"company": "United States Department Of Defense",
+"location": "Remote · United States",
+"posted": "2026-12-18",
+"link": "https://www.indeed.com/viewjob?jk=9070712602a1a045",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897397800"
 },
 {
 "title": "Analog Design Engineer, AI for Chip Design",
