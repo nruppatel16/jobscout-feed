@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21T01:20:51+00:00",
+"updated": "2026-12-21T01:30:50+00:00",
 "jobs": [
 {
 "title": "Quality Assurance Tester - Web & App (Work From Home)",
@@ -425,7 +425,7 @@
 "years": 2
 },
 {
-"title": "Process Automation Developer (volunteer role)",
+"title": "Process Automation Developer (Volunteer Role)",
 "company": "The Brickers Foundation",
 "location": "Remote · United States",
 "posted": "2026-12-20",
@@ -435,6 +435,28 @@
 "years": null,
 "apply": "http://www.indeed.com/job/process-automation-developer-volunteer-role-28e37699f00aa6d4",
 "part_time": true
+},
+{
+"title": "Account Executive | Nonprofit Fundraising Technology",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=4ae31a7be78339d0",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/account-executive-nonprofit-fundraising-technology-4ae31a7be78339d0"
+},
+{
+"title": "Cable Technician",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-20",
+"link": "https://www.indeed.com/viewjob?jk=c4ae37acf710baf6",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://d2sllc.jobs.agile-ats.com/jobs/details/79"
 },
 {
 "title": "Curam Business Analyst",
@@ -5152,6 +5174,36 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-19",
 "link": "https://www.linkedin.com/jobs/view/4485899602",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste, Gestion des actifs et du cycle de vie des garanties - Centres de données",
+"company": "Bell",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4485610596",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Architecte de Solutions, Fidélisation",
+"company": "Couche-Tard",
+"location": "Laval, Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4502564994",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "NA Sales Representative - ERP Applications, Canadian Provincial Govt",
+"company": "Oracle",
+"location": "Quebec, Canada",
+"posted": "2026-12-19",
+"link": "https://www.linkedin.com/jobs/view/4502570810",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -19650,6 +19702,17 @@
 "apply": "https://nutrabolt.wd108.myworkdayjobs.com/en-US/Nutrabolt_Careers/job/US-Remote---TX/D365-Security---Governance-Administrator_R-100448"
 },
 {
+"title": "NPI Engineer - New Product Introduction",
+"company": "Bailey International LLC",
+"location": "Victoria, BC, CA",
+"posted": "2026-12-18",
+"link": "https://ca.indeed.com/viewjob?jk=6a54e300a35c237f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careerspage.io/bailey-international/npi-engineer-new-product-introduction-ba103?src=17"
+},
+{
 "title": "Analog Design Engineer, AI for Chip Design",
 "company": "OpenAI",
 "location": "Remote · United States",
@@ -19728,16 +19791,6 @@
 "link": "https://jobs.ashbyhq.com/cohere/52a2b83b-7537-4e88-af7b-e4e9630a96e0",
 "source": "Cohere careers",
 "country": "CA",
-"years": null
-},
-{
-"title": "Enterprise Sales Engineer - Central",
-"company": "Chainguard",
-"location": "Remote · United States",
-"posted": "2026-12-17T20:30:38-05:00",
-"link": "https://job-boards.greenhouse.io/chainguard/jobs/4728582006",
-"source": "Chainguard careers",
-"country": "US",
 "years": null
 }
 ]
