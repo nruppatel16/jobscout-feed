@@ -1,49 +1,16 @@
 {
-"updated": "2026-12-22T02:10:32+00:00",
+"updated": "2026-12-22T02:20:31+00:00",
 "jobs": [
 {
-"title": "Employee Support Representative",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=636099dd33dc2a45",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://jobs.ledcor.com/jobs/18599702-employee-support-representative"
-},
-{
-"title": "Software Developer",
-"company": "Cisco",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=da9fbeb2dfff2932",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2029913"
-},
-{
-"title": "Digital Marketing & AI Specialist",
-"company": "",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=8bc6e363bb3a1aff",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/digital-marketing-ai-specialist-8bc6e363bb3a1aff"
-},
-{
-"title": "IT Systems Administrator",
-"company": "TVT",
+"title": "Technical Meteorologist",
+"company": "Athenium Analytics",
 "location": "Remote · United States",
 "posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=9375d5ddb492804f",
+"link": "https://www.indeed.com/viewjob?jk=90141ec65016ac8d",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/it-systems-administrator-9375d5ddb492804f"
+"years": null,
+"apply": "http://www.indeed.com/job/technical-meteorologist-90141ec65016ac8d"
 },
 {
 "title": "Cellphone Technician & Sales Representative",
@@ -57,15 +24,48 @@
 "apply": "http://ca.indeed.com/job/cellphone-technician-sales-representative-5a352f3a00eebb1f"
 },
 {
-"title": "Technical Meteorologist",
-"company": "Athenium Analytics",
+"title": "IT Systems Administrator",
+"company": "TVT",
 "location": "Remote · United States",
 "posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=90141ec65016ac8d",
+"link": "https://www.indeed.com/viewjob?jk=9375d5ddb492804f",
 "source": "Indeed",
 "country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/it-systems-administrator-9375d5ddb492804f"
+},
+{
+"title": "Digital Marketing & AI Specialist",
+"company": "",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=8bc6e363bb3a1aff",
+"source": "Indeed",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/technical-meteorologist-90141ec65016ac8d"
+"apply": "http://ca.indeed.com/job/digital-marketing-ai-specialist-8bc6e363bb3a1aff"
+},
+{
+"title": "Software Developer",
+"company": "Cisco",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=da9fbeb2dfff2932",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2029913"
+},
+{
+"title": "Employee Support Representative",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=636099dd33dc2a45",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.ledcor.com/jobs/18599702-employee-support-representative"
 },
 {
 "title": "Technical Analyst - Tandem (HPE NonStop) Infrastructure",
@@ -77,6 +77,79 @@
 "country": "CA",
 "years": null,
 "french": true
+},
+{
+"title": "Professional Engineering - Electrical Systems Integration - Pool Posting",
+"company": "Bombardier",
+"location": "Dorval, Québec, CA, H4S 1Y9",
+"posted": "2026-12-22T02:00:00+00:00",
+"link": "https://jobs.bombardier.com/job/Dorval-Professional-Engineering-Electrical-Systems-Integration-Pool-Posting-Qu%C3%A9b-H4S-1Y9/1390082133/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Analyste, coordonnateur assurance qualité",
+"company": "Bombardier",
+"location": "Dorval, Québec, CA, H4S 1Y9",
+"posted": "2026-12-22T02:00:00+00:00",
+"link": "https://jobs.bombardier.com/job/Dorval-Analyste%2C-coordonnateur-assurance-qualit%C3%A9-Qu%C3%A9b-H4S-1Y9/1390069033/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": null,
+"french": true
+},
+{
+"title": "Analyst, Quality Assurance Coordinator",
+"company": "Bombardier",
+"location": "Dorval, Québec, CA, H4S 1Y9",
+"posted": "2026-12-22T02:00:00+00:00",
+"link": "https://jobs.bombardier.com/job/Dorval-Analyst%2C-Quality-Assurance-Coordinator-Qu%C3%A9b-H4S-1Y9/1390068933/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": 5,
+"french": true
+},
+{
+"title": "Documentation Agent",
+"company": "Bombardier",
+"location": "St-Laurent, Québec, CA, H4R 1K2",
+"posted": "2026-12-22T02:00:00+00:00",
+"link": "https://jobs.bombardier.com/job/St-Laurent-Documentation-Agent-Qu%C3%A9b-H4R-1K2/1016612901/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Commis à la documentation",
+"company": "Bombardier",
+"location": "St-Laurent, Québec, CA, H4R 1K2",
+"posted": "2026-12-22T02:00:00+00:00",
+"link": "https://jobs.bombardier.com/job/St-Laurent-Commis-%C3%A0-la-documentation-Qu%C3%A9b-H4R-1K2/1016612801/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Account, Engineer (Permanent)",
+"company": "Bombardier",
+"location": "Dorval, Québec, CA, H4S 1Y9",
+"posted": "2026-12-22T02:00:00+00:00",
+"link": "https://jobs.bombardier.com/job/Dorval-Customer-Account%2C-Engineer-%28Permanent%29-Qu%C3%A9b-H4S-1Y9/1441624633/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": 3,
+"french": true
+},
+{
+"title": "Analyst, Data Science & AI",
+"company": "Bombardier",
+"location": "Dorval, Québec, CA, H4S 1Y9",
+"posted": "2026-12-22T02:00:00+00:00",
+"link": "https://jobs.bombardier.com/job/Dorval-Analyst%2C-Data-Science-&-AI-Qu%C3%A9b-H4S-1Y9/1420904733/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": 5
 },
 {
 "title": "Specialist Seller, Enterprise Select (AI Products)",
