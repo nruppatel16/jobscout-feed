@@ -1,38 +1,16 @@
 {
-"updated": "2026-12-22T01:30:31+00:00",
+"updated": "2026-12-22T01:40:31+00:00",
 "jobs": [
 {
-"title": "Employee Support Representative",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
+"title": "Cellphone Technician & Sales Representative",
+"company": "Rideau Cell Phone",
+"location": "Ottawa, ON, CA",
 "posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=636099dd33dc2a45",
+"link": "https://ca.indeed.com/viewjob?jk=5a352f3a00eebb1f",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "https://jobs.ledcor.com/jobs/18599702-employee-support-representative"
-},
-{
-"title": "Software Developer",
-"company": "Cisco",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=da9fbeb2dfff2932",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2029913"
-},
-{
-"title": "Digital Marketing & AI Specialist",
-"company": "",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=8bc6e363bb3a1aff",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/digital-marketing-ai-specialist-8bc6e363bb3a1aff"
+"years": 1,
+"apply": "http://ca.indeed.com/job/cellphone-technician-sales-representative-5a352f3a00eebb1f"
 },
 {
 "title": "IT Systems Administrator",
@@ -46,15 +24,37 @@
 "apply": "http://www.indeed.com/job/it-systems-administrator-9375d5ddb492804f"
 },
 {
-"title": "Cellphone Technician & Sales Representative",
-"company": "Rideau Cell Phone",
-"location": "Ottawa, ON, CA",
+"title": "Digital Marketing & AI Specialist",
+"company": "",
+"location": "Edmonton, AB, CA",
 "posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=5a352f3a00eebb1f",
+"link": "https://ca.indeed.com/viewjob?jk=8bc6e363bb3a1aff",
 "source": "Indeed",
 "country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/cellphone-technician-sales-representative-5a352f3a00eebb1f"
+"years": null,
+"apply": "http://ca.indeed.com/job/digital-marketing-ai-specialist-8bc6e363bb3a1aff"
+},
+{
+"title": "Software Developer",
+"company": "Cisco",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=da9fbeb2dfff2932",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2029913"
+},
+{
+"title": "Employee Support Representative",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=636099dd33dc2a45",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.ledcor.com/jobs/18599702-employee-support-representative"
 },
 {
 "title": "Specialist Seller, Enterprise Select (AI Products)",
