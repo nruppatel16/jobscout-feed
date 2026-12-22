@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T20:29:14+00:00",
+"updated": "2026-12-22T20:39:14+00:00",
 "jobs": [
 {
 "title": "Solution Engineer",
@@ -19,7 +19,7 @@
 "link": "https://job-boards.greenhouse.io/gusto/jobs/8244953",
 "source": "Gusto careers",
 "country": "CA",
-"years": null
+"years": 3
 },
 {
 "title": "AV & Event Engineer",
@@ -828,7 +828,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975869",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Digital Agriculture Technologist",
@@ -2426,7 +2427,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50977779",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 5
 },
 {
 "title": "développeur/développeuse de logiciels",
@@ -2545,6 +2546,250 @@
 "source": "Job Bank",
 "country": "CA",
 "years": null
+},
+{
+"title": "Analytics and Insights Analyst (CPG ) - Contractor",
+"company": "Mosaic North America",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=36c8bff23978061a",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://eczy.fa.us2.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/47397"
+},
+{
+"title": "People Analytics Analyst",
+"company": "Livingston International",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=7f193f43037e8e2e",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.livingstonintl.com/job/Toronto-People-Analytics-Analyst-ON-M9C-5J5/1460801600/"
+},
+{
+"title": "Oakville Fire Data Analyst",
+"company": "TOWN OF OAKVILLE",
+"location": "Oakville, ON, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=6b686e3b218b587b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://tre.tbe.taleo.net/tre01/ats/careers/v2/viewRequisition?org=TOWNOFOA&cws=43&rid=4857"
+},
+{
+"title": "Consultant, Offensive Security, Canada, Offensive Security Services",
+"company": "Google",
+"location": "Quebec City, QC, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=db9148abd277be68",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.google.com/jobs/results/133932513503388358-consultant/"
+},
+{
+"title": "Helpdesk Administrator",
+"company": "Dynamic Construction Services",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=99dc38c897fffb69",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/helpdesk-administrator-99dc38c897fffb69"
+},
+{
+"title": "Field Service Technician",
+"company": "harco co ltd",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=28d59907fd0426ba",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/field-service-technician-28d59907fd0426ba"
+},
+{
+"title": "Data Engineer",
+"company": "World Wide Technology",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=29cdfdf69b3d358d",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001244605206&c=2166501&d=WWTExternalCareerSite&rb=INDEED&idUnique=5001244605206"
+},
+{
+"title": "Spécialiste en intégration de l'IA - AI Integration Specialist",
+"company": "Quesys",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=36ab648004cf8b80",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/sp%C3%A9cialiste-en-int%C3%A9gration-de-lia-ai-integration-specialist-36ab648004cf8b80",
+"french": true
+},
+{
+"title": "Medical Radiation Technologist (MRI), Diagnostic Imaging (Permanent, Part-Time)",
+"company": "Northumberland Hills Hospital",
+"location": "Cobourg, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=2a14434b73acca32",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://nhh.ca/Careers/CurrentOpportunities/career/1209",
+"part_time": true
+},
+{
+"title": "AI Implementation Specialist",
+"company": "Avenge Energy Services",
+"location": "Fort Saskatchewan, AB, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=c060ff28fffd711c",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/ai-implementation-specialist-c060ff28fffd711c"
+},
+{
+"title": "Business Intelligence Coordinator",
+"company": "2020 Companies",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=1625da9fd8fc66d9",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://2020companies.wd1.myworkdayjobs.com/External_Careers/job/Atlanta-GA/Business-Intelligence-Coordinator_REQ_119361"
+},
+{
+"title": "Retirement & Wealth - Sales Support Specialist (Remote)",
+"company": "Inspira Financial",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=8add21099255dabe",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001243995306&c=2202139&d=ExternalCareerSite&rb=INDEED&idUnique=5001243995306"
+},
+{
+"title": "Data Analyst",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=c84e2bf31979fbb0",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/data-analyst-c84e2bf31979fbb0"
+},
+{
+"title": "Analyst, Technical Support Engineering",
+"company": "Merative",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=00878ae4a07f8a1d",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://merative.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Remote--United-States/Analyst--Technical-Support-Engineering_JR01840-1"
+},
+{
+"title": "Support Specialist I",
+"company": "Stallion Infrastructure Services",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=50c603c56b75ad96",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001244786706&c=2218739&d=ExternalCareerSite&rb=INDEED&idUnique=5001244786706"
+},
+{
+"title": "Quality Assurance Specialist Immunotherapy Platform",
+"company": "MD Anderson Cancer Center",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=1666b13728412b87",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.mdanderson.org/search/jobdetails/quality-assurance-specialist-immunotherapy-platform/3e4d4e4a-a22a-40b7-b821-b541b709805c?utm_campaign=indeed_organic&utm_medium=organic_job_board&utm_source=indeed"
+},
+{
+"title": "IT Help Desk",
+"company": "Hercules Industries",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=355371d17aa29152",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://recruiting2.ultipro.com/HER1013HERC/JobBoard/4cb6e573-dc3c-4d88-882d-d068f5b460c6/OpportunityDetail?opportunityId=bdaf23a3-17af-4f97-8ba5-6d286898cb43&postingId=a6dfa0d3-c41e-49f3-aab7-fdf6db520d7d"
+},
+{
+"title": "Sales Operations Analyst",
+"company": "SS&C",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=1c574b57da97f318",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://ssctech.wd1.myworkdayjobs.com/en-US/SSCTechnologies/job/Remote---South-Carolina-US/Sales-Operations-Analyst_R48323"
+},
+{
+"title": "Default Reporting Analyst II",
+"company": "Freedom Mortgage",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=10cc6a3f88eb3f6c",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.freedommortgage.com/us/en/job/FMJFMVUSJR107778EXTERNALENUS/Default-Reporting-Analyst-II?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Technical Support Specialist",
+"company": "Canvas Medical",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=a27dd0d90ed10b7d",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://jobs.ashbyhq.com/canvas-medical/4e43e06d-0c63-41da-8a17-9d4a14df78ce?utm_source=dQOPVBYELB"
+},
+{
+"title": "Quality Control / Quality Assurance Assistant",
+"company": "Vision Plastics",
+"location": "Langley, BC, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=4b646ea7e20d41ac",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/quality-control-quality-assurance-assistant-4b646ea7e20d41ac"
+},
+{
+"title": "Controls Engineer - Technical Training Specialist",
+"company": "Quest Global",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=ddecdad5ab1a4074",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://careers.quest-global.com/global/en/job/QGRQGAGLOBALP125592EXTERNALENGLOBAL/Controls-Engineer-Technical-Training-Specialist?utm_source=indeed&utm_medium=phenom-feeds"
 },
 {
 "title": "Software Engineer, Backend",
@@ -2816,6 +3061,16 @@
 "location": "Ottawa, ON, CA, K1P 5T8",
 "posted": "2026-12-22T00:00:00+00:00",
 "link": "https://careers.deloitte.ca/job/Ottawa%2C-ON-Architecte-de-solutions-SAP-S4HANA-Public-Cloud-ON-K1P-5T8/1460784400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Deloitte careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Directeur ou directrice, SAP S/4HANA Public Cloud (interfonctionnel)",
+"company": "Deloitte",
+"location": "Ottawa, ON, CA, K1P 5T8",
+"posted": "2026-12-22T00:00:00+00:00",
+"link": "https://careers.deloitte.ca/job/Ottawa%2C-ON-Directeur-ou-directrice%2C-SAP-S4HANA-Public-Cloud-%28interfonctionnel%29-ON-K1P-5T8/1460816200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "source": "Deloitte careers",
 "country": "CA",
 "years": null
@@ -4410,8 +4665,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969991",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Apprentice lineman/woman - electric power systems",
@@ -12701,6 +12955,97 @@
 "location": "Windsor, Ontario, Canada",
 "posted": "2026-12-21",
 "link": "https://www.linkedin.com/jobs/view/4504884193",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst & Data Reviewer - Bioanalysis LC-MS",
+"company": "Charles River Laboratories",
+"location": "Senneville, QC, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=8cc710d495e305f9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.criver.com/job/24341583/analyst-data-reviewer-bioanalysis-lc-ms-montreal-ca/"
+},
+{
+"title": "Spécialiste support technique après-vente",
+"company": "Umano Medical",
+"location": "Lévis, Quebec, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504069505",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ERP specialist/Application Support Specialist",
+"company": "White Owl Family Office Group",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504884432",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "Énergie NB Power",
+"location": "Fredericton, New Brunswick, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4503129105",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Microsoft Dynamics 365 Developer| Développeuse ou développeur Microsoft Dynamics 365",
+"company": "Communications Security Establishment Canada | Centre de la sécurité des télécommunications Canada",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504885353",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Syniti Data Migration Developer",
+"company": "Experis",
+"location": "",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504064655",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance and Systems Specialist",
+"company": "Government of Alberta",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4503665644",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "System Administrator | Administrateurs de système (open to current government employees)",
+"company": "Communications Security Establishment Canada | Centre de la sécurité des télécommunications Canada",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504886275",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Desktop Support Engineer",
+"company": "Robert Half",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504065547",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
