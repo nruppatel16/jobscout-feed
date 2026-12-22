@@ -1,92 +1,28 @@
 {
-"updated": "2026-12-22T04:20:31+00:00",
+"updated": "2026-12-22T04:30:32+00:00",
 "jobs": [
 {
-"title": "Software Developer",
-"company": "NAV CANADA",
-"location": "Ottawa",
+"title": "Sales Representative – Bolt Wireless (Authorized TELUS Dealer)",
+"company": "Bolt Wireless Inc.",
+"location": "Calgary, AB, CA (remote)",
 "posted": "2026-12-22",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8687",
-"source": "NAV CANADA careers",
+"link": "https://ca.indeed.com/viewjob?jk=ee8feebd655a4403",
+"source": "Indeed",
 "country": "CA",
-"years": null
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-representative-bolt-wireless-authorized-telus-dealer-ee8feebd655a4403",
+"part_time": true
 },
 {
-"title": "Regional Technical Sales Representative - OEM",
-"company": "Brecoflex",
-"location": "Remote · United States",
+"title": "Project Management Administrator",
+"company": "ARS Responds Canada",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=1d1a97348eadbe20",
+"link": "https://ca.indeed.com/viewjob?jk=95c7a130034a1f65",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": 3,
-"apply": "https://brecoflex.recruiterbox.com/jobs/fk0zgwc?fjb_hash=ezLpq610"
-},
-{
-"title": "Technical Meteorologist",
-"company": "Athenium Analytics",
-"location": "Remote · United States",
-"posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=90141ec65016ac8d",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/technical-meteorologist-90141ec65016ac8d"
-},
-{
-"title": "Cellphone Technician & Sales Representative",
-"company": "Rideau Cell Phone",
-"location": "Ottawa, ON, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=5a352f3a00eebb1f",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/cellphone-technician-sales-representative-5a352f3a00eebb1f"
-},
-{
-"title": "IT Systems Administrator",
-"company": "TVT",
-"location": "Remote · United States",
-"posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=9375d5ddb492804f",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/it-systems-administrator-9375d5ddb492804f"
-},
-{
-"title": "Digital Marketing & AI Specialist",
-"company": "",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=8bc6e363bb3a1aff",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/digital-marketing-ai-specialist-8bc6e363bb3a1aff"
-},
-{
-"title": "Software Developer",
-"company": "Cisco",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=da9fbeb2dfff2932",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2029913"
-},
-{
-"title": "Employee Support Representative",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=636099dd33dc2a45",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://jobs.ledcor.com/jobs/18599702-employee-support-representative"
+"apply": "http://ca.indeed.com/job/project-management-administrator-95c7a130034a1f65"
 },
 {
 "title": "Engineer / Fixture Designer",
@@ -100,15 +36,91 @@
 "apply": "http://ca.indeed.com/job/engineer-fixture-designer-0720724370fa5c21"
 },
 {
-"title": "Project Management Administrator",
-"company": "ARS Responds Canada",
-"location": "Toronto, ON, CA",
+"title": "Employee Support Representative",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
 "posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=95c7a130034a1f65",
+"link": "https://ca.indeed.com/viewjob?jk=636099dd33dc2a45",
 "source": "Indeed",
 "country": "CA",
+"years": null,
+"apply": "https://jobs.ledcor.com/jobs/18599702-employee-support-representative"
+},
+{
+"title": "Software Developer",
+"company": "Cisco",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=da9fbeb2dfff2932",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2029913"
+},
+{
+"title": "Digital Marketing & AI Specialist",
+"company": "",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=8bc6e363bb3a1aff",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/digital-marketing-ai-specialist-8bc6e363bb3a1aff"
+},
+{
+"title": "IT Systems Administrator",
+"company": "TVT",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=9375d5ddb492804f",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/it-systems-administrator-9375d5ddb492804f"
+},
+{
+"title": "Cellphone Technician & Sales Representative",
+"company": "Rideau Cell Phone",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=5a352f3a00eebb1f",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/cellphone-technician-sales-representative-5a352f3a00eebb1f"
+},
+{
+"title": "Technical Meteorologist",
+"company": "Athenium Analytics",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=90141ec65016ac8d",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/technical-meteorologist-90141ec65016ac8d"
+},
+{
+"title": "Regional Technical Sales Representative - OEM",
+"company": "Brecoflex",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=1d1a97348eadbe20",
+"source": "Indeed",
+"country": "US",
 "years": 3,
-"apply": "http://ca.indeed.com/job/project-management-administrator-95c7a130034a1f65"
+"apply": "https://brecoflex.recruiterbox.com/jobs/fk0zgwc?fjb_hash=ezLpq610"
+},
+{
+"title": "Software Developer",
+"company": "NAV CANADA",
+"location": "Ottawa",
+"posted": "2026-12-22",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8687",
+"source": "NAV CANADA careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Technical Analyst - Tandem (HPE NonStop) Infrastructure",
@@ -5310,7 +5322,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/zqCJpUpQgcO6uE0omxerpnoza_ckCd004qkxcMrXBJQ#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/5ok_RlVuMTQeTZBEcESZs-XNfOURI-Ua08JFUTWQuTc#.job_boards.Indeed"
 },
 {
 "title": "SAP ISU Data Conversion Consultant",
@@ -6924,6 +6936,116 @@
 "location": "St-Jean-Sur-Richelieu, Quebec, Canada",
 "posted": "2026-12-21",
 "link": "https://www.linkedin.com/jobs/view/4502793835",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "2027 Summer Student Opportunities Technology & Operations - Process Engineering Analyst, 12 Months",
+"company": "RBC",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=748fb09bb931ef37",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195827&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195827%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e51ae3-fd7e-11f1-9d01-2716395ff32d%26rx_job%3DR-0000195827%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261222T040411Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "2027 Summer Student Opportunities Technology & Operations - Operations Associate, 4 Months",
+"company": "RBC",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=6f2a64e72b4fd652",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1002&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e50bd8-fd7e-11f1-b97e-2716395ff32d%26rx_job%3DR-0000195811_1002%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261222T040411Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "Field Technician",
+"company": "Apex Testing",
+"location": "Tilbury, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=c9ff0cba40cff5a9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/field-technician-c9ff0cba40cff5a9"
+},
+{
+"title": "Software Engineering, Full Stack",
+"company": "Zillow",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=bd0abda38e9af6d4",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Software-Engineering--Full-Stack_P752268"
+},
+{
+"title": "Software Development Engineer, Full Stack",
+"company": "Zillow",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=d941bab2ce8e12ee",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://zillow.wd5.myworkdayjobs.com/en-US/Zillow_Group_External/job/Remote-USA/Software-Development-Engineer--Full-Stack_P752252-1"
+},
+{
+"title": "Documentation Clerk - Casual - New Orchard Lodge",
+"company": "Extendicare",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=14c865bd51344e3b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://extendicare.wd10.myworkdayjobs.com/Extendicare2023/job/LTC---New-Orchard-Lodge-New-Orchard-Ave-99-New-Orchard-Avenue--Ottawa--ON/Documentation-Clerk---Casual---New-Orchard-Lodge_R38126",
+"part_time": true
+},
+{
+"title": "IT Project Portfolio Management Analyst",
+"company": "Government of Canada",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=25f137019609f25e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://recruitment-recrutement.nrc-cnrc.gc.ca/job/Ottawa-IT-Project-Portfolio-Management-Analyst-ON/609174717/"
+},
+{
+"title": "2027 Summer Student Opportunities Technology & Operations - Operations Associate, 4 Months",
+"company": "RBC",
+"location": "Halifax, NS, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=348336a76c7d2a21",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4fb54-fd7e-11f1-92ba-2716395ff32d%26rx_job%3DR-0000195811_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261222T040411Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "2027 Summer Student Opportunities Technology & Operations - Operations Associate, 4 Months",
+"company": "RBC",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=90c9bb30bbac0c37",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4eb6b-fd7e-11f1-be90-2716395ff32d%26rx_job%3DR-0000195811%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261222T040411Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "Appian Platform Engineer",
+"company": "LanceSoft, Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4502957131",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
