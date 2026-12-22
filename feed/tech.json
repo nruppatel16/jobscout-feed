@@ -1,114 +1,17 @@
 {
-"updated": "2026-12-22T05:19:10+00:00",
+"updated": "2026-12-22T05:29:10+00:00",
 "jobs": [
 {
-"title": "Data Analytics Engineer II",
-"company": "GEICO",
-"location": "Remote · United States",
+"title": "Sales Representative – Bolt Wireless (Authorized TELUS Dealer)",
+"company": "Bolt Wireless Inc.",
+"location": "Calgary, AB, CA (remote)",
 "posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=dfa6883cb225b57d",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://click.appcast.io/t/Kz5pZsb0528PJ1wxZGIbu55dSUAgjzDPScHpsbMBDaU="
-},
-{
-"title": "Software Developer",
-"company": "NAV CANADA",
-"location": "Ottawa",
-"posted": "2026-12-22",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8687",
-"source": "NAV CANADA careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Regional Technical Sales Representative - OEM",
-"company": "Brecoflex",
-"location": "Remote · United States",
-"posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=1d1a97348eadbe20",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://brecoflex.recruiterbox.com/jobs/fk0zgwc?fjb_hash=ezLpq610"
-},
-{
-"title": "Technical Meteorologist",
-"company": "Athenium Analytics",
-"location": "Remote · United States",
-"posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=90141ec65016ac8d",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/technical-meteorologist-90141ec65016ac8d"
-},
-{
-"title": "Cellphone Technician & Sales Representative",
-"company": "Rideau Cell Phone",
-"location": "Ottawa, ON, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=5a352f3a00eebb1f",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/cellphone-technician-sales-representative-5a352f3a00eebb1f"
-},
-{
-"title": "IT Systems Administrator",
-"company": "TVT",
-"location": "Remote · United States",
-"posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=9375d5ddb492804f",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/it-systems-administrator-9375d5ddb492804f"
-},
-{
-"title": "Digital Marketing & AI Specialist",
-"company": "",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=8bc6e363bb3a1aff",
+"link": "https://ca.indeed.com/viewjob?jk=ee8feebd655a4403",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/digital-marketing-ai-specialist-8bc6e363bb3a1aff"
-},
-{
-"title": "Software Developer",
-"company": "Cisco",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=da9fbeb2dfff2932",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2029913"
-},
-{
-"title": "Employee Support Representative",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=636099dd33dc2a45",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://jobs.ledcor.com/jobs/18599702-employee-support-representative"
-},
-{
-"title": "Engineer / Fixture Designer",
-"company": "Gauge-Rite (2011) Inc.",
-"location": "Oldcastle, ON, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=0720724370fa5c21",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/engineer-fixture-designer-0720724370fa5c21"
+"apply": "http://ca.indeed.com/job/sales-representative-bolt-wireless-authorized-telus-dealer-ee8feebd655a4403",
+"part_time": true
 },
 {
 "title": "Project Management Administrator",
@@ -122,16 +25,113 @@
 "apply": "http://ca.indeed.com/job/project-management-administrator-95c7a130034a1f65"
 },
 {
-"title": "Sales Representative – Bolt Wireless (Authorized TELUS Dealer)",
-"company": "Bolt Wireless Inc.",
-"location": "Calgary, AB, CA (remote)",
+"title": "Engineer / Fixture Designer",
+"company": "Gauge-Rite (2011) Inc.",
+"location": "Oldcastle, ON, CA",
 "posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=ee8feebd655a4403",
+"link": "https://ca.indeed.com/viewjob?jk=0720724370fa5c21",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/engineer-fixture-designer-0720724370fa5c21"
+},
+{
+"title": "Employee Support Representative",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=636099dd33dc2a45",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/sales-representative-bolt-wireless-authorized-telus-dealer-ee8feebd655a4403",
-"part_time": true
+"apply": "https://jobs.ledcor.com/jobs/18599702-employee-support-representative"
+},
+{
+"title": "Software Developer",
+"company": "Cisco",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=da9fbeb2dfff2932",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2029913"
+},
+{
+"title": "Digital Marketing & AI Specialist",
+"company": "",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=8bc6e363bb3a1aff",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/digital-marketing-ai-specialist-8bc6e363bb3a1aff"
+},
+{
+"title": "IT Systems Administrator",
+"company": "TVT",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=9375d5ddb492804f",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/it-systems-administrator-9375d5ddb492804f"
+},
+{
+"title": "Cellphone Technician & Sales Representative",
+"company": "Rideau Cell Phone",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=5a352f3a00eebb1f",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/cellphone-technician-sales-representative-5a352f3a00eebb1f"
+},
+{
+"title": "Technical Meteorologist",
+"company": "Athenium Analytics",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=90141ec65016ac8d",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/technical-meteorologist-90141ec65016ac8d"
+},
+{
+"title": "Regional Technical Sales Representative - OEM",
+"company": "Brecoflex",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=1d1a97348eadbe20",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://brecoflex.recruiterbox.com/jobs/fk0zgwc?fjb_hash=ezLpq610"
+},
+{
+"title": "Software Developer",
+"company": "NAV CANADA",
+"location": "Ottawa",
+"posted": "2026-12-22",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8687",
+"source": "NAV CANADA careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analytics Engineer II",
+"company": "GEICO",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=dfa6883cb225b57d",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://click.appcast.io/t/Kz5pZsb0528PJ1wxZGIbu55dSUAgjzDPScHpsbMBDaU="
 },
 {
 "title": "Technical Analyst - Tandem (HPE NonStop) Infrastructure",
@@ -1837,8 +1837,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969991",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Apprentice lineman/woman - electric power systems",
@@ -1848,8 +1847,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969860",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Apprentice lineman/woman - electric power systems",
@@ -1859,8 +1857,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969307",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Procurement engineer",
@@ -1981,8 +1978,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50968825",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Canada Impact+ Emerging Leader, Artificial Intelligence and Advanced Digital Technologies",
@@ -7162,6 +7158,60 @@
 "apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195093_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195093%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D8bd1e982-fd7e-11f1-a9c4-2716395ff32d%26rx_job%3DR-0000195093_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261222T040411Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
+"title": "Technicien(ne) en informatique",
+"company": "Centre de services scolaire de la Rivière-du-Nord",
+"location": "Saint-Jérôme, QC, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=1cf2bb16a0988755",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://atlas.workland.com/work/99026/technicienne-en-informatique?source=Indeed&lang=fr"
+},
+{
+"title": "Software developer",
+"company": "McCain Foods",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50972767",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Automation Engineer II",
+"company": "Rogue Credit Union",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=db91688b39ceca12",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=51c37692-2a31-4483-9a40-7d4bf5fe276f&ccId=19000101_000001&jobId=601277&source=IN&lang=en_US"
+},
+{
+"title": "Business Analyst (Bioinformatics)",
+"company": "CODE PLUS INC",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=be7376bddd91f594",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9c6fc1a0-db3d-47e1-a724-8072be7d3219&ccId=9200510141015_3&jobId=472320&jwId=9200510141015_1&source=IN&lang=en_US"
+},
+{
+"title": "Investment Security Policy Analyst",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=924137b36f098b6d",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897470500"
+},
+{
 "title": "(Canada) Software Implementation Consultant II - Financial",
 "company": "PointClickCare",
 "location": "Mississauga; Canada",
@@ -10096,6 +10146,36 @@
 "location": "Nepean, Ontario, Canada",
 "posted": "2026-12-20",
 "link": "https://www.linkedin.com/jobs/view/4504544204",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II, Backend",
+"company": "Affirm",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4491823402",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Coordinator - Multi-site Projects, Research & Technology (R&T)",
+"company": "Bombardier",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4435363191",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Platform Administrator/Developer",
+"company": "BBA Consultants",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-20",
+"link": "https://www.linkedin.com/jobs/view/4504546218",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -15484,8 +15564,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50972488",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"part_time": true
+"years": null
 },
 {
 "title": "Scrum master",
