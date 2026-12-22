@@ -1,49 +1,16 @@
 {
-"updated": "2026-12-22T02:00:31+00:00",
+"updated": "2026-12-22T02:10:32+00:00",
 "jobs": [
 {
-"title": "Technical Meteorologist",
-"company": "Athenium Analytics",
-"location": "Remote · United States",
-"posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=90141ec65016ac8d",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/technical-meteorologist-90141ec65016ac8d"
-},
-{
-"title": "Cellphone Technician & Sales Representative",
-"company": "Rideau Cell Phone",
-"location": "Ottawa, ON, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=5a352f3a00eebb1f",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/cellphone-technician-sales-representative-5a352f3a00eebb1f"
-},
-{
-"title": "IT Systems Administrator",
-"company": "TVT",
-"location": "Remote · United States",
-"posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=9375d5ddb492804f",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/it-systems-administrator-9375d5ddb492804f"
-},
-{
-"title": "Digital Marketing & AI Specialist",
-"company": "",
+"title": "Employee Support Representative",
+"company": "Ledcor",
 "location": "Edmonton, AB, CA",
 "posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=8bc6e363bb3a1aff",
+"link": "https://ca.indeed.com/viewjob?jk=636099dd33dc2a45",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/digital-marketing-ai-specialist-8bc6e363bb3a1aff"
+"apply": "https://jobs.ledcor.com/jobs/18599702-employee-support-representative"
 },
 {
 "title": "Software Developer",
@@ -57,15 +24,48 @@
 "apply": "https://careers.cisco.com/global/en/job/2029913"
 },
 {
-"title": "Employee Support Representative",
-"company": "Ledcor",
+"title": "Digital Marketing & AI Specialist",
+"company": "",
 "location": "Edmonton, AB, CA",
 "posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=636099dd33dc2a45",
+"link": "https://ca.indeed.com/viewjob?jk=8bc6e363bb3a1aff",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jobs.ledcor.com/jobs/18599702-employee-support-representative"
+"apply": "http://ca.indeed.com/job/digital-marketing-ai-specialist-8bc6e363bb3a1aff"
+},
+{
+"title": "IT Systems Administrator",
+"company": "TVT",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=9375d5ddb492804f",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/it-systems-administrator-9375d5ddb492804f"
+},
+{
+"title": "Cellphone Technician & Sales Representative",
+"company": "Rideau Cell Phone",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=5a352f3a00eebb1f",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/cellphone-technician-sales-representative-5a352f3a00eebb1f"
+},
+{
+"title": "Technical Meteorologist",
+"company": "Athenium Analytics",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=90141ec65016ac8d",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/technical-meteorologist-90141ec65016ac8d"
 },
 {
 "title": "Technical Analyst - Tandem (HPE NonStop) Infrastructure",
