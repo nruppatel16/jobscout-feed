@@ -1,71 +1,16 @@
 {
-"updated": "2026-12-22T02:30:32+00:00",
+"updated": "2026-12-22T02:40:32+00:00",
 "jobs": [
 {
-"title": "Project Management Administrator",
-"company": "ARS Responds Canada",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=95c7a130034a1f65",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/project-management-administrator-95c7a130034a1f65"
-},
-{
-"title": "Engineer / Fixture Designer",
-"company": "Gauge-Rite (2011) Inc.",
-"location": "Oldcastle, ON, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=0720724370fa5c21",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/engineer-fixture-designer-0720724370fa5c21"
-},
-{
-"title": "Employee Support Representative",
-"company": "Ledcor",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=636099dd33dc2a45",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://jobs.ledcor.com/jobs/18599702-employee-support-representative"
-},
-{
-"title": "Software Developer",
-"company": "Cisco",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=da9fbeb2dfff2932",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2029913"
-},
-{
-"title": "Digital Marketing & AI Specialist",
-"company": "",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-22",
-"link": "https://ca.indeed.com/viewjob?jk=8bc6e363bb3a1aff",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/digital-marketing-ai-specialist-8bc6e363bb3a1aff"
-},
-{
-"title": "IT Systems Administrator",
-"company": "TVT",
+"title": "Technical Meteorologist",
+"company": "Athenium Analytics",
 "location": "Remote · United States",
 "posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=9375d5ddb492804f",
+"link": "https://www.indeed.com/viewjob?jk=90141ec65016ac8d",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "http://www.indeed.com/job/it-systems-administrator-9375d5ddb492804f"
+"years": null,
+"apply": "http://www.indeed.com/job/technical-meteorologist-90141ec65016ac8d"
 },
 {
 "title": "Cellphone Technician & Sales Representative",
@@ -79,15 +24,70 @@
 "apply": "http://ca.indeed.com/job/cellphone-technician-sales-representative-5a352f3a00eebb1f"
 },
 {
-"title": "Technical Meteorologist",
-"company": "Athenium Analytics",
+"title": "IT Systems Administrator",
+"company": "TVT",
 "location": "Remote · United States",
 "posted": "2026-12-22",
-"link": "https://www.indeed.com/viewjob?jk=90141ec65016ac8d",
+"link": "https://www.indeed.com/viewjob?jk=9375d5ddb492804f",
 "source": "Indeed",
 "country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/it-systems-administrator-9375d5ddb492804f"
+},
+{
+"title": "Digital Marketing & AI Specialist",
+"company": "",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=8bc6e363bb3a1aff",
+"source": "Indeed",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/technical-meteorologist-90141ec65016ac8d"
+"apply": "http://ca.indeed.com/job/digital-marketing-ai-specialist-8bc6e363bb3a1aff"
+},
+{
+"title": "Software Developer",
+"company": "Cisco",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=da9fbeb2dfff2932",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2029913"
+},
+{
+"title": "Employee Support Representative",
+"company": "Ledcor",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=636099dd33dc2a45",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.ledcor.com/jobs/18599702-employee-support-representative"
+},
+{
+"title": "Engineer / Fixture Designer",
+"company": "Gauge-Rite (2011) Inc.",
+"location": "Oldcastle, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=0720724370fa5c21",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/engineer-fixture-designer-0720724370fa5c21"
+},
+{
+"title": "Project Management Administrator",
+"company": "ARS Responds Canada",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=95c7a130034a1f65",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/project-management-administrator-95c7a130034a1f65"
 },
 {
 "title": "Technical Analyst - Tandem (HPE NonStop) Infrastructure",
