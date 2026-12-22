@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22T20:59:19+00:00",
+"updated": "2026-12-22T21:09:18+00:00",
 "jobs": [
 {
 "title": "Enterprise Digital Security Specialist",
@@ -2555,7 +2555,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50977780",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2,
+"french": true
 },
 {
 "title": "Analytics and Insights Analyst (CPG ) - Contractor",
@@ -2810,6 +2811,241 @@
 "source": "IBM careers",
 "country": "CA",
 "years": null
+},
+{
+"title": "Junior Web Developer - Développeur web junior",
+"company": "Langmobile",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=f7716760a531fe6a",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "http://ca.indeed.com/job/junior-web-developer-d%C3%A9veloppeur-web-junior-f7716760a531fe6a",
+"part_time": true
+},
+{
+"title": "Software Developer",
+"company": "Cryopak Industries",
+"location": "Anjou, QC, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=2db9a8ee9bbb7c8e",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=17f3997b-cf29-4fb6-870e-662bde99b8dd&ccId=9200188899327_2&jobId=581919&source=IN&lang=en_US"
+},
+{
+"title": "Application Support Intermediate Analyst",
+"company": "Citi",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=c893a63e8e48604b",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.citi.com/job/mississauga/application-support-intermediate-analyst/287/104940180880"
+},
+{
+"title": "IT Support Analyst",
+"company": "Jones Healthcare Group",
+"location": "Brampton, ON, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=39fa0a5047fce309",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://joneshealthcaregroup.hiringplatform.ca/processes/8489560e-b814-42c9-9ba9-a3df5dc4ae40?locale=en&source=indeed"
+},
+{
+"title": "Business Systems Analyst",
+"company": "Co-operators",
+"location": "Regina, SK, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=5db4cef71805b775",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://recruiting.ultipro.com/COO5000COOP/JobBoard/163383cc-cbae-4201-956e-c5e437bbfeb3/OpportunityDetail?opportunityId=ff1d971b-b5ac-47d8-83a8-1dae0642fce3&postingId=cd3af034-83b3-4232-adc5-96b6ea3ac37f"
+},
+{
+"title": "IS18 - Service Desk Agent (Casual)",
+"company": "DXC Technology",
+"location": "Victoria, BC, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=682e308795e6ea26",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://dxctechnology.wd1.myworkdayjobs.com/ASJobs/job/CAN---BC---VICTORIA/IS18---Service-Desk-Agent--Casual-_51595099",
+"part_time": true
+},
+{
+"title": "Security Analyst, Vulnerability Management",
+"company": "FYidoctors",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=457348a84d8d62fa",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://recruiting.ultipro.ca/FYI5000FYID/JobBoard/3d8debde-b43d-451a-9d95-37584008133f/OpportunityDetail?opportunityId=3ed96a94-2d8b-4552-94d1-acfae83a02bb&postingId=9bceab4e-8346-4e2c-a228-e2bb83f3d37d"
+},
+{
+"title": "Développeur logiciel",
+"company": "Cryopak Industries",
+"location": "Anjou, QC, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=e1bfc4f70b344065",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=17f3997b-cf29-4fb6-870e-662bde99b8dd&ccId=9200188899327_2&jobId=581919&source=IN&lang=fr_CA"
+},
+{
+"title": "Installation Technician",
+"company": "Applied Electronics",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=9fd4f35bbeaa0777",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://www.appliedelectronics.com/careers"
+},
+{
+"title": "Technical Support Representative",
+"company": "Solink",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=0d1a4b6cbdf1e00f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/solink/71d5d4c4-407c-4a07-b2be-0f83b7d7f92a?utm_source=GZKRROwnzM",
+"french": true
+},
+{
+"title": "Software Release QA Specialist",
+"company": "Fortinet",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=c422c109d40a3794",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/25486"
+},
+{
+"title": "Design Engineer, Compute Subsystems",
+"company": "Qualcomm",
+"location": "Markham, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=8043cef8f47508f7",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://app.eightfold.ai/careers/job/446722914640?domain=qualcomm.com"
+},
+{
+"title": "Software Engineer, Marketing AI & Automation",
+"company": "TRM Labs",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=d1790ba21bea5f81",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/trm-labs/36bc605d-12d6-4cb7-a4a9-afd23644a701?utm_source=KaWmZ89zGg"
+},
+{
+"title": "Mid-Level Software Engineer",
+"company": "CLERA",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=54270f9178044c8f",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.ashbyhq.com/Clera/fde68494-614d-4ec3-adfd-c2b8d541b351?utm_source=6qJKzkB7bV"
+},
+{
+"title": "Health AI Specialist",
+"company": "International Rescue Committee",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=912e48ed6b9916bc",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://theirc.wd1.myworkdayjobs.com/External_Careers/job/New-York-NY-HQ-USA/Health-AI-Specialist_JR00006570",
+"french": true
+},
+{
+"title": "Intern, Customer Services - Technical Services (Winter 2027)",
+"company": "",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=796a4e0088897c91",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.bombardier.com/job/Dorval-Intern%2C-Customer-Services-Technical-Services-%28Winter-2027%29-Qu%C3%A9b-H4S-1Y9/1450818033/?feedId=383233&utm_source=Indeed"
+},
+{
+"title": "IT Help Desk Specialist",
+"company": "MKS2 Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=a9cff4b529f5c8a0",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://grnh.se/tz76tbul4us"
+},
+{
+"title": "Customer Support Representative (Remote - NJ Residents Only)",
+"company": "BookTix",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=43b1ea820c8391ba",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/customer-support-representative-remote-nj-residents-only-43b1ea820c8391ba"
+},
+{
+"title": "Data Governance Analyst, PIM & DAM",
+"company": "Saint-Gobain",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=341f67110cf3eb97",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://joinus.saint-gobain.com/description?nPostingTargetId=335041&id=Q2FFK026203F3VBQBLO7V8M1O&LG=EN&languageSelect=EN&source=Indeed&sType=Indeed+Organic"
+},
+{
+"title": "Database Developer",
+"company": "Oddball",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=0ef8a0d9e5e5d2c9",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/wc4indow3us"
+},
+{
+"title": "Administrator, Training & Compliance",
+"company": "Paladin Airport Security Services",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=abb50978158f7701",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://paladinsecurity.hiringplatform.ca/processes/881d7483-870a-496a-a602-bda58e71eb6e?locale=en&source=indeed"
 },
 {
 "title": "Software Engineer, Backend",
@@ -4685,7 +4921,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969991",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Apprentice lineman/woman - electric power systems",
@@ -4695,7 +4932,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969860",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Apprentice lineman/woman - electric power systems",
@@ -7126,7 +7364,7 @@
 },
 {
 "title": "Systems Administrator IT Solutions",
-"company": "THE REGIONAL MUNICIPALITY OF NIAGARA",
+"company": "Niagara Transit Commission",
 "location": "St. Catharines, ON, CA",
 "posted": "2026-12-21",
 "link": "https://ca.indeed.com/viewjob?jk=3ba37c07f90757d4",
@@ -7148,7 +7386,7 @@
 },
 {
 "title": "IT Helpdesk Representative",
-"company": "THE REGIONAL MUNICIPALITY OF NIAGARA",
+"company": "Niagara Transit Commission",
 "location": "St. Catharines, ON, CA",
 "posted": "2026-12-21",
 "link": "https://ca.indeed.com/viewjob?jk=cfa596d8652bb846",
@@ -8963,7 +9201,7 @@
 },
 {
 "title": "UX/UI Designer - Contractor",
-"company": "Kabam",
+"company": "",
 "location": "Montréal, QC, CA",
 "posted": "2026-12-21",
 "link": "https://ca.indeed.com/viewjob?jk=2666d91d6ac045b3",
@@ -13066,6 +13304,109 @@
 "location": "Winnipeg, Manitoba, Canada",
 "posted": "2026-12-21",
 "link": "https://www.linkedin.com/jobs/view/4504065547",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Engineer",
+"company": "Sentry",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4427126179",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Maximo (MAS ) Technical Specialist",
+"company": "Accenture",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4495695817",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Systems & Safety Coordinator",
+"company": "George Brown Polytechnic",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504867259",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Vision Sales Engineer, Minnesota",
+"company": "OVERVIEW",
+"location": "Remote · United States",
+"posted": "2026-12-21",
+"link": "https://www.indeed.com/viewjob?jk=ad93fe71db719875",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/overview/6c63f418-8981-447e-bd78-e18ef9080900?utm_source=YyqaPvJaqn"
+},
+{
+"title": "Field Operations Analyst",
+"company": "",
+"location": "Saint-Laurent, QC, CA",
+"posted": "2026-12-21",
+"link": "https://ca.indeed.com/viewjob?jk=7bee54b83a4ad82a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.fedex.com/field-operations-analyst/job/P25-405458-1?utm_domicile=unspecified&utm_persona=unspecified&utm_trackedsource=srm_indeed_org&utm_subco=FECCN",
+"french": true
+},
+{
+"title": "Software Developer (open to current government employees) |",
+"company": "Communications Security Establishment Canada | Centre de la sécurité des télécommunications Canada",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504887445",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeuse ou développeur IA agentique",
+"company": "ODESIA INTELLIGENCE",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4503127330",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Full Stack",
+"company": "Silent Witness",
+"location": "",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504074024",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Developer",
+"company": "Tekshapers",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4503113905",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "[T4] Java Backend Engineer",
+"company": "AMISEQ",
+"location": "",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504888218",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
