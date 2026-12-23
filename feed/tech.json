@@ -1,71 +1,82 @@
 {
-"updated": "2026-12-23T03:31:38+00:00",
+"updated": "2026-12-23T03:41:37+00:00",
 "jobs": [
 {
-"title": "IT Ops Engineer, Networking",
-"company": "Discord",
+"title": "Founding Account Executive - Digital/AI Health Startup",
+"company": "Operationary",
 "location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=1a2540a3d757c8d7",
+"link": "https://www.indeed.com/viewjob?jk=597cbd74973f9098",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://grnh.se/gp22wmhd2us"
+"years": null,
+"apply": "https://apply.workable.com/j/8740B9C23F"
 },
 {
-"title": "Mulesoft Integration Developer",
-"company": "Accenture Federal Services",
-"location": "Remote · United States",
+"title": "Business Systems Analyst, Transportation Systems",
+"company": "Alberta Milk",
+"location": "Edmonton, AB, CA (remote)",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=4e0f8bdb36ab85c1",
+"link": "https://ca.indeed.com/viewjob?jk=25616fd99cbbb95c",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/business-systems-analyst-transportation-systems-25616fd99cbbb95c"
+},
+{
+"title": "Early Childhood Infant Toddler Eduator (ECE/IT)",
+"company": "Little Koala Montessori Academy Delta",
+"location": "Delta, BC, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=525d580a40ae2504",
+"source": "Indeed",
+"country": "CA",
 "years": 2,
-"apply": "https://grnh.se/y8llmknm6us"
+"apply": "http://ca.indeed.com/job/early-childhood-infant-toddler-eduator-eceit-525d580a40ae2504"
 },
 {
-"title": "Mulesoft Integration BA",
-"company": "Accenture Federal Services",
-"location": "Remote · United States",
+"title": "Junior Process Control Engineer",
+"company": "Glencore",
+"location": "Greater Sudbury, ON, CA",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=4fde8f1c415f648d",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://grnh.se/9bwunc6d6us"
-},
-{
-"title": "Software Engineer - Full Stack (Python / .NET)",
-"company": "NextEra Analytics",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=8a68d3c12bb33ab8",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "http://www.indeed.com/job/software-engineer-full-stack-python-net-8a68d3c12bb33ab8"
-},
-{
-"title": "Front Desk Administrator",
-"company": "Service Master of Brantford",
-"location": "Chatham-Kent, ON, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=8d2c872baf71accb",
+"link": "https://ca.indeed.com/viewjob?jk=8f35d46f525083ab",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/front-desk-administrator-8d2c872baf71accb"
+"years": 4,
+"apply": "https://www.glencore.com/en/careers/jobs/PC%20-202609"
 },
 {
-"title": "Junior Product Specialist - Risk Management and Portfolio Solutions",
-"company": "TS Imagine",
-"location": "Montréal, QC, CA (remote)",
+"title": "Clinical Informatics Specialist, Hospital EHR (Contract)",
+"company": "",
+"location": "Remote, CA",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=86cf94c220995f4a",
+"link": "https://ca.indeed.com/viewjob?jk=7fb5100fd868fbc7",
 "source": "Indeed",
 "country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/clinical-informatics-specialist-hospital-ehr-contract-7fb5100fd868fbc7"
+},
+{
+"title": "content strategist- product UX",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=0c3e99d59e75cd36",
+"source": "Indeed",
+"country": "US",
 "years": null,
-"apply": "https://tsimagine.recruiterbox.com/jobs/fk0p8gt?fjb_hash=ezLpq610"
+"apply": "http://www.indeed.com/job/content-strategist-product-ux-0c3e99d59e75cd36"
+},
+{
+"title": "IAM Integrator (Saviynt / SAP)",
+"company": "Xideral",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=60fbca0ca912853d",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://xideral.recruiterbox.com/jobs/fk0zg34?fjb_hash=ezLpq610"
 },
 {
 "title": "Bilingual French/English Help Desk Analyst",
@@ -80,70 +91,70 @@
 "french": true
 },
 {
-"title": "IAM Integrator (Saviynt / SAP)",
-"company": "Xideral",
-"location": "Montréal, QC, CA",
+"title": "Junior Product Specialist - Risk Management and Portfolio Solutions",
+"company": "TS Imagine",
+"location": "Montréal, QC, CA (remote)",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=60fbca0ca912853d",
+"link": "https://ca.indeed.com/viewjob?jk=86cf94c220995f4a",
 "source": "Indeed",
 "country": "CA",
-"years": 5,
-"apply": "https://xideral.recruiterbox.com/jobs/fk0zg34?fjb_hash=ezLpq610"
+"years": null,
+"apply": "https://tsimagine.recruiterbox.com/jobs/fk0p8gt?fjb_hash=ezLpq610"
 },
 {
-"title": "content strategist- product UX",
-"company": "",
+"title": "Front Desk Administrator",
+"company": "Service Master of Brantford",
+"location": "Chatham-Kent, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=8d2c872baf71accb",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-administrator-8d2c872baf71accb"
+},
+{
+"title": "Software Engineer - Full Stack (Python / .NET)",
+"company": "NextEra Analytics",
 "location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=0c3e99d59e75cd36",
+"link": "https://www.indeed.com/viewjob?jk=8a68d3c12bb33ab8",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/content-strategist-product-ux-0c3e99d59e75cd36"
+"years": 3,
+"apply": "http://www.indeed.com/job/software-engineer-full-stack-python-net-8a68d3c12bb33ab8"
 },
 {
-"title": "Clinical Informatics Specialist, Hospital EHR (Contract)",
-"company": "",
-"location": "Remote, CA",
+"title": "Mulesoft Integration BA",
+"company": "Accenture Federal Services",
+"location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=7fb5100fd868fbc7",
+"link": "https://www.indeed.com/viewjob?jk=4fde8f1c415f648d",
 "source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/clinical-informatics-specialist-hospital-ehr-contract-7fb5100fd868fbc7"
+"country": "US",
+"years": 3,
+"apply": "https://grnh.se/9bwunc6d6us"
 },
 {
-"title": "Junior Process Control Engineer",
-"company": "Glencore",
-"location": "Greater Sudbury, ON, CA",
+"title": "Mulesoft Integration Developer",
+"company": "Accenture Federal Services",
+"location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=8f35d46f525083ab",
+"link": "https://www.indeed.com/viewjob?jk=4e0f8bdb36ab85c1",
 "source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://www.glencore.com/en/careers/jobs/PC%20-202609"
-},
-{
-"title": "Early Childhood Infant Toddler Eduator (ECE/IT)",
-"company": "Little Koala Montessori Academy Delta",
-"location": "Delta, BC, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=525d580a40ae2504",
-"source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": 2,
-"apply": "http://ca.indeed.com/job/early-childhood-infant-toddler-eduator-eceit-525d580a40ae2504"
+"apply": "https://grnh.se/y8llmknm6us"
 },
 {
-"title": "Business Systems Analyst, Transportation Systems",
-"company": "Alberta Milk",
-"location": "Edmonton, AB, CA (remote)",
+"title": "IT Ops Engineer, Networking",
+"company": "Discord",
+"location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=25616fd99cbbb95c",
+"link": "https://www.indeed.com/viewjob?jk=1a2540a3d757c8d7",
 "source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/business-systems-analyst-transportation-systems-25616fd99cbbb95c"
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/gp22wmhd2us"
 },
 {
 "title": "HR Data Analyst",
@@ -1052,7 +1063,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975883",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Information technology (IT) analyst",
@@ -1062,7 +1074,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975869",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Digital Agriculture Technologist",
@@ -2779,8 +2792,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50977780",
 "source": "Job Bank",
 "country": "CA",
-"years": 2,
-"french": true
+"years": 2
 },
 {
 "title": "Analytics and Insights Analyst (CPG ) - Contractor",
@@ -3324,7 +3336,7 @@
 "link": "https://ca.indeed.com/viewjob?jk=d3781b1972686ce5",
 "source": "Indeed",
 "country": "CA",
-"years": null,
+"years": 2,
 "apply": "https://charter.bamboohr.com/careers/241?source=indeed&src=indeed&postedDate=2026-12-22"
 },
 {
@@ -3449,7 +3461,7 @@
 "apply": "https://eoiq.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/requisitions/preview/1578"
 },
 {
-"title": "Field Service Technician – Vehicle Systems & Telematics",
+"title": "Field Service Engineer – Vehicle Systems & Telematics",
 "company": "Acetech",
 "location": "Mississauga, ON, CA (remote)",
 "posted": "2026-12-22",
@@ -5209,7 +5221,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50978720",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
 },
 {
 "title": "Information technology (IT) analyst",
@@ -5219,7 +5231,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50978549",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 3
 },
 {
 "title": "Field Sales Engineer",
@@ -5274,6 +5286,102 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Software Developer Co-op",
+"company": "Encepta",
+"location": "Burnaby, BC, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=7cb528d11eb9e3f2",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://encepta.bamboohr.com/careers/189?source=indeed&src=indeed&postedDate=2026-12-22"
+},
+{
+"title": "Onboarding Eligibility Implementation Specialist – Admin Advantage",
+"company": "Manulife",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=5ab818317750c124",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.manulife.com/global/en/job/JR26120443/Onboarding-Eligibility-Implementation-Specialist-Admin-Advantage"
+},
+{
+"title": "Course Technician",
+"company": "McGill University",
+"location": "CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=519c7fec046133b9",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://mcgill.wd3.myworkdayjobs.com/en-US/mcgill_careers/job/MacdonaldStewart-Bld/Course-Technician_JR0000084416"
+},
+{
+"title": "IT Infrastructure Analyst",
+"company": "TransLink",
+"location": "Metro Vancouver Regional District, BC, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=601a0b981cde310d",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careersconnect.translink.bc.ca/psc/EXT/EMPLOYEE/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=2&JobOpeningId=20260979&PostingSeq=1"
+},
+{
+"title": "Intern-Data",
+"company": "Rio Tinto",
+"location": "Labrador City, NL, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=0c054010867f1acb",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://wd3.myworkdaysite.com/en-US/recruiting/riotinto/RioTinto_Careers/job/Labrador-City/Intern-Data_R73056"
+},
+{
+"title": "Data Architecture Co-op",
+"company": "Encepta",
+"location": "Burnaby, BC, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=fbc445046ddab01a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://encepta.bamboohr.com/careers/190?source=indeed&src=indeed&postedDate=2026-12-22"
+},
+{
+"title": "User support technician",
+"company": "Termax",
+"location": "Thunder Bay, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50979458",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Sales engineer",
+"company": "Precise Pipe",
+"location": "Richmond, British Columbia, Canada",
+"posted": "2026-12-22",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50978969",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automatic door system installer and servicer",
+"company": "A1+ Door Systems Inc",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-22",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50978085",
+"source": "Job Bank",
+"country": "CA",
+"years": 1
 },
 {
 "title": "Software Engineer, Backend",
@@ -17152,6 +17260,46 @@
 "location": "Richmond, British Columbia, Canada",
 "posted": "2026-12-21",
 "link": "https://www.linkedin.com/jobs/view/4503136258",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Scheduler, Supply Chain",
+"company": "Loblaw Companies Limited",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4505112038",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Finance - Accounts Payable Consultant",
+"company": "Accenture",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504081750",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Premier développeur ou première développeuse Android - Équipe OTT (Services français) (télétravail/hybride)",
+"company": "CBC/Radio-Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504883938",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Developer – Java & React",
+"company": "Apptoza Inc.",
+"location": "British Columbia, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4503139164",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
