@@ -1,71 +1,71 @@
 {
-"updated": "2026-12-23T03:01:38+00:00",
+"updated": "2026-12-23T03:11:38+00:00",
 "jobs": [
 {
-"title": "Business Systems Analyst, Transportation Systems",
-"company": "Alberta Milk",
-"location": "Edmonton, AB, CA (remote)",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=25616fd99cbbb95c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/business-systems-analyst-transportation-systems-25616fd99cbbb95c"
-},
-{
-"title": "Early Childhood Infant Toddler Eduator (ECE/IT)",
-"company": "Little Koala Montessori Academy Delta",
-"location": "Delta, BC, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=525d580a40ae2504",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/early-childhood-infant-toddler-eduator-eceit-525d580a40ae2504"
-},
-{
-"title": "Junior Process Control Engineer",
-"company": "Glencore",
-"location": "Greater Sudbury, ON, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=8f35d46f525083ab",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://www.glencore.com/en/careers/jobs/PC%20-202609"
-},
-{
-"title": "Clinical Informatics Specialist, Hospital EHR (Contract)",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=7fb5100fd868fbc7",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/clinical-informatics-specialist-hospital-ehr-contract-7fb5100fd868fbc7"
-},
-{
-"title": "content strategist- product UX",
-"company": "",
+"title": "IT Ops Engineer, Networking",
+"company": "Discord",
 "location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=0c3e99d59e75cd36",
+"link": "https://www.indeed.com/viewjob?jk=1a2540a3d757c8d7",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/content-strategist-product-ux-0c3e99d59e75cd36"
+"years": 5,
+"apply": "https://grnh.se/gp22wmhd2us"
 },
 {
-"title": "IAM Integrator (Saviynt / SAP)",
-"company": "Xideral",
-"location": "Montréal, QC, CA",
+"title": "Mulesoft Integration Developer",
+"company": "Accenture Federal Services",
+"location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=60fbca0ca912853d",
+"link": "https://www.indeed.com/viewjob?jk=4e0f8bdb36ab85c1",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://grnh.se/y8llmknm6us"
+},
+{
+"title": "Mulesoft Integration BA",
+"company": "Accenture Federal Services",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=4fde8f1c415f648d",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://grnh.se/9bwunc6d6us"
+},
+{
+"title": "Software Engineer - Full Stack (Python / .NET)",
+"company": "NextEra Analytics",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=8a68d3c12bb33ab8",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/software-engineer-full-stack-python-net-8a68d3c12bb33ab8"
+},
+{
+"title": "Front Desk Administrator",
+"company": "Service Master of Brantford",
+"location": "Chatham-Kent, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=8d2c872baf71accb",
 "source": "Indeed",
 "country": "CA",
-"years": 5,
-"apply": "https://xideral.recruiterbox.com/jobs/fk0zg34?fjb_hash=ezLpq610"
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-administrator-8d2c872baf71accb"
+},
+{
+"title": "Junior Product Specialist - Risk Management and Portfolio Solutions",
+"company": "TS Imagine",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=86cf94c220995f4a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://tsimagine.recruiterbox.com/jobs/fk0p8gt?fjb_hash=ezLpq610"
 },
 {
 "title": "Bilingual French/English Help Desk Analyst",
@@ -80,15 +80,70 @@
 "french": true
 },
 {
-"title": "Junior Product Specialist - Risk Management and Portfolio Solutions",
-"company": "TS Imagine",
-"location": "Montréal, QC, CA (remote)",
+"title": "IAM Integrator (Saviynt / SAP)",
+"company": "Xideral",
+"location": "Montréal, QC, CA",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=86cf94c220995f4a",
+"link": "https://ca.indeed.com/viewjob?jk=60fbca0ca912853d",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://xideral.recruiterbox.com/jobs/fk0zg34?fjb_hash=ezLpq610"
+},
+{
+"title": "content strategist- product UX",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=0c3e99d59e75cd36",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/content-strategist-product-ux-0c3e99d59e75cd36"
+},
+{
+"title": "Clinical Informatics Specialist, Hospital EHR (Contract)",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=7fb5100fd868fbc7",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/clinical-informatics-specialist-hospital-ehr-contract-7fb5100fd868fbc7"
+},
+{
+"title": "Junior Process Control Engineer",
+"company": "Glencore",
+"location": "Greater Sudbury, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=8f35d46f525083ab",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://www.glencore.com/en/careers/jobs/PC%20-202609"
+},
+{
+"title": "Early Childhood Infant Toddler Eduator (ECE/IT)",
+"company": "Little Koala Montessori Academy Delta",
+"location": "Delta, BC, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=525d580a40ae2504",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/early-childhood-infant-toddler-eduator-eceit-525d580a40ae2504"
+},
+{
+"title": "Business Systems Analyst, Transportation Systems",
+"company": "Alberta Milk",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=25616fd99cbbb95c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://tsimagine.recruiterbox.com/jobs/fk0p8gt?fjb_hash=ezLpq610"
+"apply": "http://ca.indeed.com/job/business-systems-analyst-transportation-systems-25616fd99cbbb95c"
 },
 {
 "title": "HR Data Analyst",
@@ -1007,8 +1062,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975869",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Digital Agriculture Technologist",
@@ -1346,7 +1400,7 @@
 "link": "https://hoopp.wd10.myworkdayjobs.com/HOOPP/job/Toronto-Ontario-Canada/Business-Systems-Consultant--Business-Process-Engineering--12-Month-Contract-_JR102682",
 "source": "HOOPP careers",
 "country": "CA",
-"years": null
+"years": 5
 },
 {
 "title": "Welding Sales Tech",
@@ -5103,6 +5157,123 @@
 "country": "CA",
 "years": null,
 "apply": "https://jobs.dayforcehcm.com/en-US/lakesidecontrols/CANDIDATEPORTAL/jobs/821"
+},
+{
+"title": "Applications Support Analyst - Global Regulatory - C12",
+"company": "Citi",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=1084ead060c504d2",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.citi.com/job/mississauga/applications-support-analyst-global-regulatory-c12/287/104945770080"
+},
+{
+"title": "Intern-Stage Engineering Advanced Technology - Technologies de pointe de l'Ingénierie",
+"company": "Canadian National Railway",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=0f3e12f0e9099fc1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.cn.ca/job/Intern-Stage-Engineering-Advanced-Technology-Technologies-de-pointe-de-l'Ing%C3%A9nierie/1850-en_US"
+},
+{
+"title": "Junior Technical Analyst",
+"company": "First Nations University of Canada",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4504400388",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Decision Support Analyst",
+"company": "Acxiom",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=ba29460f6322a63c",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://acxiomllc.wd5.myworkdayjobs.com/en-US/AcxiomUSA/job/RemoteHomebased/Decision-Support-Analyst_JR014810-1"
+},
+{
+"title": "Information systems analyst - computer systems",
+"company": "F J Construction specialties ltd",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50978720",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Parent Organization",
+"location": "Montréal, Quebec, Canada",
+"posted": "2026-12-22",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50978549",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Sales Engineer",
+"company": "LA Sales Recruiter",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=33828ad19ec4f037",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.lasalesrecruiter.com/careers/#!/e02a7013-a2c4-4d10-9832-6582a1d83722/detail"
+},
+{
+"title": "Design Engineer",
+"company": "Lumen",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=8f8ba3730a954769",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://careers.lumen.com/careers/job/1133916846030"
+},
+{
+"title": "Substation Automation & EMS Cybersecurity Engineer",
+"company": "GE Vernova",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=d3ac445bfdd5c717",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.gevernova.com/substation-automation-ems-cybersecurity-engineer/job/R5062364"
+},
+{
+"title": "2027 Summer - ECCO, Strategic Execution Program Data & Analytics Intern (4 Months)",
+"company": "RBC",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=e939ab03e713c757",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195673&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195673%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa79954e-fe47-11f1-bd4a-e74c271a2b6a%26rx_job%3DR-0000195673%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T020413Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+},
+{
+"title": "Technical Analyst",
+"company": "First Nations University of Canada",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4504409237",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Software Engineer, Backend",
@@ -16961,6 +17132,26 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-21",
 "link": "https://www.linkedin.com/jobs/view/4505113267",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Operations Analyst",
+"company": "FedEx Canada",
+"location": "Bas-Saint-Laurent, Quebec, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4504865035",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Automation Engineer",
+"company": "Apptoza Inc.",
+"location": "Richmond, British Columbia, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4503136258",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
