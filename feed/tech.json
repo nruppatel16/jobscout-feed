@@ -1,198 +1,702 @@
 {
-"updated": "2026-12-23T12:03:22+00:00",
+"updated": "2026-12-23T12:13:23+00:00",
 "jobs": [
 {
-"title": "Software developer",
+"title": "Information technology (IT) analyst",
 "company": "Maarut",
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-23",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980509",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980492",
 "source": "Job Bank",
 "country": "CA",
 "years": null
 },
 {
-"title": "Data & AI/ML Engineer",
-"company": "Zenith System Solutions",
-"location": "Greater Toronto Area, ON, CA",
+"title": "Information technology (IT) analyst",
+"company": "ADECCO",
+"location": "Markham, Ontario, Canada",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=a860d6b5f6315af7",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980500",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Recrute Action",
+"location": "Vaudreuil-Dorion, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980520",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Engineer",
+"company": "QuinStreet",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=4b8422f11b640a95",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://testdevjobs.com/job/quin-street-qa-engineer-27383/"
+},
+{
+"title": "QA Engineer",
+"company": "Trust Payments",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=4e38836290c8e956",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://testdevjobs.com/job/trust-payments-qa-engineer-27833/"
+},
+{
+"title": "Middle+ QA Engineer (2)",
+"company": "Novacard",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=2a67271f46861668",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://testdevjobs.com/job/novacard-middle-qa-engineer-2-32737/"
+},
+{
+"title": "QA Engineer",
+"company": "Tiled",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=842d5228244257a8",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://testdevjobs.com/job/tiled-qa-engineer-29894/"
+},
+{
+"title": "QA Automation Engineer",
+"company": "Outside",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=069194a101be0321",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://testdevjobs.com/job/outside-qa-automation-engineer-29416/"
+},
+{
+"title": "Manual QA Engineer (Core Team) - Remote",
+"company": "torrero",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=c8233ff75079f068",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://testdevjobs.com/job/torrero-manual-qa-engineer-core-team-remote-28245/"
+},
+{
+"title": "QA Engineer, Quality Ambassador",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=73f147fc796257ba",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://testdevjobs.com/job/quo-fka-open-phone-qa-engineer-quality-ambassador-30134/"
+},
+{
+"title": "Mid SDET (C#/.NET)",
+"company": "Nexaminds",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=3d3cd60e2330b8fe",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://testdevjobs.com/job/nexaminds-mid-sdet-c-net-27554/"
+},
+{
+"title": "Cypress Systems Test Engineer CA 90630",
+"company": "ASSA ABLOY Group",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=bf284a4d1e6874fd",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://testdevjobs.com/job/assa-abloy-opening-solutions-cypress-systems-test-engineer-ca-90630-28430/"
+},
+{
+"title": "Mid-level SDET Engineer ID100771",
+"company": "AgileEngine",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=da7093db23a7376f",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://testdevjobs.com/job/agile-engine-mid-level-sdet-engineer-i-d100771-30718/"
+},
+{
+"title": "QA de Automação - Sênior",
+"company": "Jobgether",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=8b60e9f90135aeed",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://testdevjobs.com/job/jobgether-qa-de-automacao-senior-27945/"
+},
+{
+"title": "Software Quality Assurance Engineer Remote (New York)",
+"company": "Jobgether",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=1b62635c3f914c9e",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://testdevjobs.com/job/jobgether-software-quality-assurance-engineer-remote-new-york-30150/"
+},
+{
+"title": "Mobile QA Automation Engineer / SDET (AI-First, Crypto / Fintech)",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=ffccd764baf610cb",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://testdevjobs.com/job/utorg-labs-mobile-qa-automation-engineer-sdet-ai-first-crypto-fintech-29841/"
+},
+{
+"title": "QA Engineer II - VALORANT, Organized Play",
+"company": "Riot Games",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=58ebe9894b45dfcf",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://testdevjobs.com/job/riot-games-inc-qa-engineer-ii-valorant-organized-play-27549/"
+},
+{
+"title": "Junior/Senior QA Engineer – Data, E-Learning",
+"company": "Truelogic software",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=1cf6965432779d4a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://testdevjobs.com/job/truelogic-software-junior-senior-qa-engineer-data-e-learning-29400/"
+},
+{
+"title": "QA Analyst – Security Testing",
+"company": "Bizmoni",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=b1d5dc1fafac90f9",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://testdevjobs.com/job/bizmoni-qa-analyst-security-testing-27376/"
+},
+{
+"title": "Software Development Engineer in Test II - Poland remote",
+"company": "Akamai",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=dcf010cf7d22dfea",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://testdevjobs.com/job/akamai-software-development-engineer-in-test-ii-poland-remote-30111/"
+},
+{
+"title": "QA Automation, Go",
+"company": "CRH Talento en IT",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=f79f502de28e0a89",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://testdevjobs.com/job/crh-talento-en-it-qa-automation-go-29410/"
+},
+{
+"title": "Software Development Engineer in Test II - Poland remote",
+"company": "Akamai Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=6b592cf08b647860",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://testdevjobs.com/job/akamai-technologies-software-development-engineer-in-test-ii-poland-remote-30104/"
+},
+{
+"title": "Software Development Engineer in Test (SDET) – US Recent Grad (Remote)",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=e64d47ee2d6a2918",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://testdevjobs.com/job/zact-inc-software-development-engineer-in-test-sdet-us-recent-grad-remote-29167/"
+},
+{
+"title": "General QA Engineer (Remote, Contract)",
+"company": "Infuse",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=51d6709cfd4f5cbc",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://testdevjobs.com/job/infuse-general-qa-engineer-remote-contract-27836/"
+},
+{
+"title": "Software Development Engineer in Test - Poland Remote",
+"company": "Akamai",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=5465f71356b2e918",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://testdevjobs.com/job/akamai-software-development-engineer-in-test-poland-remote-30114/"
+},
+{
+"title": "Software Development Engineer in Test - Poland Remote",
+"company": "Akamai Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=122015f24881ba13",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://testdevjobs.com/job/akamai-technologies-software-development-engineer-in-test-poland-remote-30107/"
+},
+{
+"title": "Performance Test Engineer",
+"company": "Bright Vision Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=bb7e56889ec2238a",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://testdevjobs.com/job/bright-vision-technologies-performance-test-engineer-27564/"
+},
+{
+"title": "QA and Data Validation Engineer",
+"company": "Optiveum",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=fef49f957e4a83ee",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://testdevjobs.com/job/optiveum-qa-and-data-validation-engineer-29408/"
+},
+{
+"title": "Analyste - Services réseau - Transition de la TI - Installations",
+"company": "Air Canada",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=c3bb50118d3bd0e0",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/data-aiml-engineer-a860d6b5f6315af7"
+"apply": "https://careers.aircanada.com/ca/fr/job/AIPACICA40314EXTERNALFRCA/Analyste-Services-réseau-Transition-de-la-TI-Installations?utm_source=indeed&utm_medium=phenom-feeds"
 },
 {
-"title": "System Capacity Analytics Developer",
-"company": "Covenant Health Canada",
-"location": "Edmonton, AB, CA",
+"title": "Hematology/Oncology Physician - AI Medical Projects – REMOTE",
+"company": "ELITEBRAIN",
+"location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=f590d77b6aa40637",
+"link": "https://www.indeed.com/viewjob?jk=3353e24561c5137f",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://jobs.smartrecruiters.com/ELITEBRAIN/744000168714568-hematology-oncology-physician-ai-medical-projects-remote"
+},
+{
+"title": "Analyst, Network Services - Facility IT Transitions - FITT",
+"company": "Air Canada",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=699b4624c977d6e7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.aircanada.com/ca/en/job/AIPACICA40314EXTERNALENCA/Analyst-Network-Services-Facility-IT-Transitions-FITT?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Applications Administrator",
+"company": "Sanford Health",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=cd41aaa667fe2c03",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://click.appcast.io/t/AWpIrbd8AY58nLgWiIW6Fc8hQh24a4hITfJ28O1FB5A="
+},
+{
+"title": "Specialist, Customer Success",
+"company": "Pearson",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=be5c234b4c729421",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://pearson.jobs/honolulu-hi/specialist-customer-success/5D46396DE0CC4ADA99546C7709129A53/job/"
+},
+{
+"title": "Data Scientist",
+"company": "ITOPENDOORS",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=c56baf62298c9388",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://www.itopendoors.com/careers"
+},
+{
+"title": "Quality Assurance Specialist",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=b1c19b236a8b81c4",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://www.spot2nite.com/careers/quality-assurance-specialist"
+},
+{
+"title": "Traveler Support Specialist",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=8caa0a89cc820408",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://www.spot2nite.com/careers/traveler-support-specialist"
+},
+{
+"title": "DevOps Engineer",
+"company": "ITOPENDOORS",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=c6e2babb830e0986",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://www.itopendoors.com/careers"
+},
+{
+"title": "Software Developer",
+"company": "Bentley Systems",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=b5c56af0a00d6082",
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://careers.covenanthealth.ca/jobs/system-capacity-analytics-developer-610296"
+"apply": "https://bentleysystems.wd5.myworkdayjobs.com/seequent/job/Calgary-Alberta-Canada/Software-Developer_R448"
 },
 {
-"title": "DevOps Engineer – Production Support | AWS | SRE | Payments",
-"company": "Mas7i",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=9a46a0cd81b24f48",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/devops-engineer-production-support-aws-sre-payments-9a46a0cd81b24f48"
-},
-{
-"title": "Technical Analyst I",
-"company": "Roanoke County, VA",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=45c3c19bb7680cdf",
-"source": "Indeed",
-"country": "US",
-"years": 1,
-"apply": "https://www.governmentjobs.com/careers/roanokeva/jobs/5588257/technical-analyst-i"
-},
-{
-"title": "Infrastructure Operations Engineer",
-"company": "Fortinet",
-"location": "Burnaby, BC, CA (remote)",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=db2a59e0d775f7a7",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/25498"
-},
-{
-"title": "Scrum Master – NASA Enterprise Operations",
-"company": "COLSA",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=5b3ee8b331ad27e9",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://jobs.silkroad.com/Colsa/Careers/jobs/9926/?source=Indeed.com"
-},
-{
-"title": "DevOps Developer",
-"company": "Fortinet",
-"location": "Burnaby, BC, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=1594870b2cea0139",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/25495"
-},
-{
-"title": "Web Developer",
-"company": "Salt Media",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=8f8eb2cf8a0d907c",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://thedarl.com/careers/web-developer/"
-},
-{
-"title": "Verification Software Designer",
-"company": "Autonomous Solutions",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=554d3532bdad9fe1",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://careers.hexagon.com/job-invite/3753/?utm_source=Indeed&locale=en_GB"
-},
-{
-"title": "Platform Software Developer, E.I.T",
-"company": "Autonomous Solutions",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=91852bd543f84c31",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://careers.hexagon.com/job-invite/3752/?utm_source=Indeed&locale=en_GB"
-},
-{
-"title": "Customer Solutions Developer, AI Infrastructure, Google Cloud",
-"company": "Google",
-"location": "Waterloo, ON, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=9ab29c612138193c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://careers.google.com/jobs/results/129787011069289158-customer-solutions-developer/"
-},
-{
-"title": "Web Developer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=490dc2364f0466cd",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/web-developer-490dc2364f0466cd"
-},
-{
-"title": "STAGIAIRE en informatique - Volet réseau/télécommunications",
-"company": "Commission des normes, de l'équité, de la santé et de la sécurité du travail (CNESST)",
-"location": "Quebec City, QC, CA (remote)",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=f190427926e8a145",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://emplois.carrieres.gouv.qc.ca/plateforme-emploi/poste/29207"
-},
-{
-"title": "Technicienne ou technicien en informatique",
-"company": "",
-"location": "Quebec City, QC, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=8dd5d2fe9182fe02",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://emplois.carrieres.gouv.qc.ca/plateforme-emploi/poste/29147"
-},
-{
-"title": "Software Development Engineer",
+"title": "AEM Web Content Author",
 "company": "CVS Health",
 "location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=48afe8f3a008825c",
+"link": "https://www.indeed.com/viewjob?jk=f5b1a6327f0d923e",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://click.appcast.io/t/TNs0WvXMPLzCsK1qAs6pQ2eqkUlBUJ-JINg9rtTWyFo="
+"years": 3,
+"apply": "https://click.appcast.io/t/PBtCxLSXa1zuWYwLUTMJeKINI48ijSW81cQFkdtz3Ag="
 },
 {
-"title": "Manual Software QA",
-"company": "Levi, Ray & Shoup, Inc.",
+"title": "API Process Improvement Analyst II, Insurance",
+"company": "Guardian Life",
 "location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=767fd6d93a73bbc7",
+"link": "https://www.indeed.com/viewjob?jk=a62c4f15262d306c",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://guardianlife.wd5.myworkdayjobs.com/en-US/Guardian-Life-Careers/job/Remote---United-States/API-Process-Improvement-Analyst-II--Insurance_R000110696"
+},
+{
+"title": "Window Cleaning Technician – Summer Student Opportunity",
+"company": "",
+"location": "Sarnia, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=a513b59671edeacd",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/window-cleaning-technician-summer-student-opportunity-a513b59671edeacd"
+},
+{
+"title": "I&C / Industrial Automation Designer",
+"company": "Stantec",
+"location": "Calgary, AB, CA (remote)",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=e1c4c0e3c1e90030",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://rr.jobsyn.org/438AAA4D6E604DD4A7002DF88FD5F28A1554"
+},
+{
+"title": "Service Technician Field",
+"company": "EPIROC",
+"location": "Snow Lake, MB, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=c5a77913b1bf702d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.careerprofile.epiroc.com/job/Snow-Lake-Service-Technician-Field-MB-R0B-1M0/1285975901/"
+},
+{
+"title": "Salesforce Systems Analyst",
+"company": "Our Daily Bread Ministries",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=490c7060bf8a8076",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/manual-software-qa-767fd6d93a73bbc7"
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=20e9dc51-8544-4778-a901-fd8b0de54803&ccId=9200107256560_2&jobId=619694&source=IN&lang=en_US"
+},
+{
+"title": "Buried Drop Technician",
+"company": "",
+"location": "Scarborough, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=9f11f72e1c2c9a93",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/buried-drop-technician-9f11f72e1c2c9a93"
+},
+{
+"title": "Frontend Engineer",
+"company": "Alliance Sourcing Network",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=9c1e983c3cc2f15f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/frontend-engineer-9c1e983c3cc2f15f"
+},
+{
+"title": "IT Ops Engineer, Networking",
+"company": "Discord",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=1a2540a3d757c8d7",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/gp22wmhd2us"
+},
+{
+"title": "Mulesoft Integration Developer",
+"company": "Accenture Federal Services",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=4e0f8bdb36ab85c1",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://grnh.se/y8llmknm6us"
+},
+{
+"title": "Mulesoft Integration BA",
+"company": "Accenture Federal Services",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=4fde8f1c415f648d",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://grnh.se/9bwunc6d6us"
+},
+{
+"title": "Software Engineer - Full Stack (Python / .NET)",
+"company": "NextEra Analytics",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=8a68d3c12bb33ab8",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/software-engineer-full-stack-python-net-8a68d3c12bb33ab8"
+},
+{
+"title": "Front Desk Administrator",
+"company": "Service Master of Brantford",
+"location": "Chatham-Kent, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=8d2c872baf71accb",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/front-desk-administrator-8d2c872baf71accb"
+},
+{
+"title": "Junior Product Specialist - Risk Management and Portfolio Solutions",
+"company": "TS Imagine",
+"location": "Montréal, QC, CA (remote)",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=86cf94c220995f4a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://tsimagine.recruiterbox.com/jobs/fk0p8gt?fjb_hash=ezLpq610"
+},
+{
+"title": "Bilingual French/English Help Desk Analyst",
+"company": "Frontline Managed Services",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=e02e2fc6556e6316",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://frontlinems.recruiterbox.com/jobs/fk0zg31?fjb_hash=ezLpq610",
+"french": true
+},
+{
+"title": "IAM Integrator (Saviynt / SAP)",
+"company": "Xideral",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=60fbca0ca912853d",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://xideral.recruiterbox.com/jobs/fk0zg34?fjb_hash=ezLpq610"
+},
+{
+"title": "content strategist- product UX",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=0c3e99d59e75cd36",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/content-strategist-product-ux-0c3e99d59e75cd36"
+},
+{
+"title": "Clinical Informatics Specialist, Hospital EHR (Contract)",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=7fb5100fd868fbc7",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/clinical-informatics-specialist-hospital-ehr-contract-7fb5100fd868fbc7"
+},
+{
+"title": "Junior Process Control Engineer",
+"company": "Glencore",
+"location": "Greater Sudbury, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=8f35d46f525083ab",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://www.glencore.com/en/careers/jobs/PC%20-202609"
+},
+{
+"title": "Early Childhood Infant Toddler Eduator (ECE/IT)",
+"company": "Little Koala Montessori Academy Delta",
+"location": "Delta, BC, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=525d580a40ae2504",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/early-childhood-infant-toddler-eduator-eceit-525d580a40ae2504"
+},
+{
+"title": "Business Systems Analyst, Transportation Systems",
+"company": "Alberta Milk",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=25616fd99cbbb95c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/business-systems-analyst-transportation-systems-25616fd99cbbb95c"
+},
+{
+"title": "Founding Account Executive - Digital/AI Health Startup",
+"company": "Operationary",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=597cbd74973f9098",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://apply.workable.com/j/8740B9C23F"
+},
+{
+"title": "Student, Associate Software Engineer (Mainframe) (Winter 2027)",
+"company": "Sun Life",
+"location": "Waterloo, Ontario",
+"posted": "2026-12-23",
+"link": "https://sunlife.wd3.myworkdayjobs.com/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
+"source": "Sun Life careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Student, Data Analyst (Summer-Fall 2027)",
+"company": "Sun Life",
+"location": "3 Locations, Canada",
+"posted": "2026-12-23",
+"link": "https://sunlife.wd3.myworkdayjobs.com/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313",
+"source": "Sun Life careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Field Technician",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=ade26f01d64f8569",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/it-field-technician-ade26f01d64f8569",
+"part_time": true
 },
 {
 "title": "Support Specialist, Regulatory Response",
 "company": "Airbnb",
-"location": "Montréal, QC, CA",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=4d088cc5e455e0a3",
+"link": "https://ca.indeed.com/viewjob?jk=b5b5ba4f7795dd58",
 "source": "Indeed",
 "country": "CA",
 "years": 3,
@@ -212,673 +716,199 @@
 {
 "title": "Support Specialist, Regulatory Response",
 "company": "Airbnb",
-"location": "Toronto, ON, CA",
+"location": "Montréal, QC, CA",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=b5b5ba4f7795dd58",
+"link": "https://ca.indeed.com/viewjob?jk=4d088cc5e455e0a3",
 "source": "Indeed",
 "country": "CA",
 "years": 3,
 "apply": "https://grnh.se/5nrqq8q51us"
 },
 {
-"title": "IT Field Technician",
-"company": "",
+"title": "Manual Software QA",
+"company": "Levi, Ray & Shoup, Inc.",
 "location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=ade26f01d64f8569",
+"link": "https://www.indeed.com/viewjob?jk=767fd6d93a73bbc7",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/it-field-technician-ade26f01d64f8569",
-"part_time": true
+"apply": "http://www.indeed.com/job/manual-software-qa-767fd6d93a73bbc7"
 },
 {
-"title": "Student, Data Analyst (Summer-Fall 2027)",
-"company": "Sun Life",
-"location": "3 Locations, Canada",
-"posted": "2026-12-23",
-"link": "https://sunlife.wd3.myworkdayjobs.com/Campus/job/Waterloo-Ontario/Student--Data-Analyst--Summer-Fall-2027-_JR00130313",
-"source": "Sun Life careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Student, Associate Software Engineer (Mainframe) (Winter 2027)",
-"company": "Sun Life",
-"location": "Waterloo, Ontario",
-"posted": "2026-12-23",
-"link": "https://sunlife.wd3.myworkdayjobs.com/Campus/job/Waterloo-Ontario/Student--Associate-Software-Engineer--Winter-2027-_JR00127614",
-"source": "Sun Life careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Founding Account Executive - Digital/AI Health Startup",
-"company": "Operationary",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=597cbd74973f9098",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://apply.workable.com/j/8740B9C23F"
-},
-{
-"title": "Business Systems Analyst, Transportation Systems",
-"company": "Alberta Milk",
-"location": "Edmonton, AB, CA (remote)",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=25616fd99cbbb95c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/business-systems-analyst-transportation-systems-25616fd99cbbb95c"
-},
-{
-"title": "Early Childhood Infant Toddler Eduator (ECE/IT)",
-"company": "Little Koala Montessori Academy Delta",
-"location": "Delta, BC, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=525d580a40ae2504",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/early-childhood-infant-toddler-eduator-eceit-525d580a40ae2504"
-},
-{
-"title": "Junior Process Control Engineer",
-"company": "Glencore",
-"location": "Greater Sudbury, ON, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=8f35d46f525083ab",
-"source": "Indeed",
-"country": "CA",
-"years": 4,
-"apply": "https://www.glencore.com/en/careers/jobs/PC%20-202609"
-},
-{
-"title": "Clinical Informatics Specialist, Hospital EHR (Contract)",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=7fb5100fd868fbc7",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/clinical-informatics-specialist-hospital-ehr-contract-7fb5100fd868fbc7"
-},
-{
-"title": "content strategist- product UX",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=0c3e99d59e75cd36",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/content-strategist-product-ux-0c3e99d59e75cd36"
-},
-{
-"title": "IAM Integrator (Saviynt / SAP)",
-"company": "Xideral",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=60fbca0ca912853d",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://xideral.recruiterbox.com/jobs/fk0zg34?fjb_hash=ezLpq610"
-},
-{
-"title": "Bilingual French/English Help Desk Analyst",
-"company": "Frontline Managed Services",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=e02e2fc6556e6316",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://frontlinems.recruiterbox.com/jobs/fk0zg31?fjb_hash=ezLpq610",
-"french": true
-},
-{
-"title": "Junior Product Specialist - Risk Management and Portfolio Solutions",
-"company": "TS Imagine",
-"location": "Montréal, QC, CA (remote)",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=86cf94c220995f4a",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://tsimagine.recruiterbox.com/jobs/fk0p8gt?fjb_hash=ezLpq610"
-},
-{
-"title": "Front Desk Administrator",
-"company": "Service Master of Brantford",
-"location": "Chatham-Kent, ON, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=8d2c872baf71accb",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/front-desk-administrator-8d2c872baf71accb"
-},
-{
-"title": "Software Engineer - Full Stack (Python / .NET)",
-"company": "NextEra Analytics",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=8a68d3c12bb33ab8",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "http://www.indeed.com/job/software-engineer-full-stack-python-net-8a68d3c12bb33ab8"
-},
-{
-"title": "Mulesoft Integration BA",
-"company": "Accenture Federal Services",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=4fde8f1c415f648d",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://grnh.se/9bwunc6d6us"
-},
-{
-"title": "Mulesoft Integration Developer",
-"company": "Accenture Federal Services",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=4e0f8bdb36ab85c1",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://grnh.se/y8llmknm6us"
-},
-{
-"title": "IT Ops Engineer, Networking",
-"company": "Discord",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=1a2540a3d757c8d7",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://grnh.se/gp22wmhd2us"
-},
-{
-"title": "Frontend Engineer",
-"company": "Alliance Sourcing Network",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=9c1e983c3cc2f15f",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/frontend-engineer-9c1e983c3cc2f15f"
-},
-{
-"title": "Buried Drop Technician",
-"company": "",
-"location": "Scarborough, ON, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=9f11f72e1c2c9a93",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/buried-drop-technician-9f11f72e1c2c9a93"
-},
-{
-"title": "Salesforce Systems Analyst",
-"company": "Our Daily Bread Ministries",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=490c7060bf8a8076",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=20e9dc51-8544-4778-a901-fd8b0de54803&ccId=9200107256560_2&jobId=619694&source=IN&lang=en_US"
-},
-{
-"title": "Service Technician Field",
-"company": "EPIROC",
-"location": "Snow Lake, MB, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=c5a77913b1bf702d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://www.careerprofile.epiroc.com/job/Snow-Lake-Service-Technician-Field-MB-R0B-1M0/1285975901/"
-},
-{
-"title": "I&C / Industrial Automation Designer",
-"company": "Stantec",
-"location": "Calgary, AB, CA (remote)",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=e1c4c0e3c1e90030",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://rr.jobsyn.org/438AAA4D6E604DD4A7002DF88FD5F28A1554"
-},
-{
-"title": "Window Cleaning Technician – Summer Student Opportunity",
-"company": "",
-"location": "Sarnia, ON, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=a513b59671edeacd",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/window-cleaning-technician-summer-student-opportunity-a513b59671edeacd"
-},
-{
-"title": "API Process Improvement Analyst II, Insurance",
-"company": "Guardian Life",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=a62c4f15262d306c",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://guardianlife.wd5.myworkdayjobs.com/en-US/Guardian-Life-Careers/job/Remote---United-States/API-Process-Improvement-Analyst-II--Insurance_R000110696"
-},
-{
-"title": "AEM Web Content Author",
+"title": "Software Development Engineer",
 "company": "CVS Health",
 "location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=f5b1a6327f0d923e",
+"link": "https://www.indeed.com/viewjob?jk=48afe8f3a008825c",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "https://click.appcast.io/t/PBtCxLSXa1zuWYwLUTMJeKINI48ijSW81cQFkdtz3Ag="
+"years": 5,
+"apply": "https://click.appcast.io/t/TNs0WvXMPLzCsK1qAs6pQ2eqkUlBUJ-JINg9rtTWyFo="
 },
 {
-"title": "Software Developer",
-"company": "Bentley Systems",
+"title": "Technicienne ou technicien en informatique",
+"company": "",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=8dd5d2fe9182fe02",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://emplois.carrieres.gouv.qc.ca/plateforme-emploi/poste/29147"
+},
+{
+"title": "STAGIAIRE en informatique - Volet réseau/télécommunications",
+"company": "Commission des normes, de l'équité, de la santé et de la sécurité du travail (CNESST)",
+"location": "Quebec City, QC, CA (remote)",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=f190427926e8a145",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://emplois.carrieres.gouv.qc.ca/plateforme-emploi/poste/29207"
+},
+{
+"title": "Web Developer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=490dc2364f0466cd",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/web-developer-490dc2364f0466cd"
+},
+{
+"title": "Customer Solutions Developer, AI Infrastructure, Google Cloud",
+"company": "Google",
+"location": "Waterloo, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=9ab29c612138193c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.google.com/jobs/results/129787011069289158-customer-solutions-developer/"
+},
+{
+"title": "Platform Software Developer, E.I.T",
+"company": "Autonomous Solutions",
 "location": "Calgary, AB, CA",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=b5c56af0a00d6082",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://bentleysystems.wd5.myworkdayjobs.com/seequent/job/Calgary-Alberta-Canada/Software-Developer_R448"
-},
-{
-"title": "DevOps Engineer",
-"company": "ITOPENDOORS",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=c6e2babb830e0986",
-"source": "Indeed",
-"country": "US",
-"years": 4,
-"apply": "https://www.itopendoors.com/careers"
-},
-{
-"title": "Traveler Support Specialist",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=8caa0a89cc820408",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://www.spot2nite.com/careers/traveler-support-specialist"
-},
-{
-"title": "Quality Assurance Specialist",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=b1c19b236a8b81c4",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://www.spot2nite.com/careers/quality-assurance-specialist"
-},
-{
-"title": "Data Scientist",
-"company": "ITOPENDOORS",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=c56baf62298c9388",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://www.itopendoors.com/careers"
-},
-{
-"title": "Specialist, Customer Success",
-"company": "Pearson",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=be5c234b4c729421",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://pearson.jobs/honolulu-hi/specialist-customer-success/5D46396DE0CC4ADA99546C7709129A53/job/"
-},
-{
-"title": "Applications Administrator",
-"company": "Sanford Health",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=cd41aaa667fe2c03",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://click.appcast.io/t/AWpIrbd8AY58nLgWiIW6Fc8hQh24a4hITfJ28O1FB5A="
-},
-{
-"title": "Analyst, Network Services - Facility IT Transitions - FITT",
-"company": "Air Canada",
-"location": "Dorval, QC, CA",
-"posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=699b4624c977d6e7",
+"link": "https://ca.indeed.com/viewjob?jk=91852bd543f84c31",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://careers.aircanada.com/ca/en/job/AIPACICA40314EXTERNALENCA/Analyst-Network-Services-Facility-IT-Transitions-FITT?utm_source=indeed&utm_medium=phenom-feeds"
+"apply": "https://careers.hexagon.com/job-invite/3752/?utm_source=Indeed&locale=en_GB"
 },
 {
-"title": "Hematology/Oncology Physician - AI Medical Projects – REMOTE",
-"company": "ELITEBRAIN",
+"title": "Verification Software Designer",
+"company": "Autonomous Solutions",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=554d3532bdad9fe1",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://careers.hexagon.com/job-invite/3753/?utm_source=Indeed&locale=en_GB"
+},
+{
+"title": "Web Developer",
+"company": "Salt Media",
 "location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=3353e24561c5137f",
+"link": "https://www.indeed.com/viewjob?jk=8f8eb2cf8a0d907c",
 "source": "Indeed",
 "country": "US",
-"years": 2,
-"apply": "https://jobs.smartrecruiters.com/ELITEBRAIN/744000168714568-hematology-oncology-physician-ai-medical-projects-remote"
+"years": null,
+"apply": "https://thedarl.com/careers/web-developer/"
 },
 {
-"title": "Analyste - Services réseau - Transition de la TI - Installations",
-"company": "Air Canada",
-"location": "Dorval, QC, CA",
+"title": "DevOps Developer",
+"company": "Fortinet",
+"location": "Burnaby, BC, CA",
 "posted": "2026-12-23",
-"link": "https://ca.indeed.com/viewjob?jk=c3bb50118d3bd0e0",
+"link": "https://ca.indeed.com/viewjob?jk=1594870b2cea0139",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://careers.aircanada.com/ca/fr/job/AIPACICA40314EXTERNALFRCA/Analyste-Services-réseau-Transition-de-la-TI-Installations?utm_source=indeed&utm_medium=phenom-feeds"
+"apply": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/25495"
 },
 {
-"title": "QA and Data Validation Engineer",
-"company": "Optiveum",
+"title": "Scrum Master – NASA Enterprise Operations",
+"company": "COLSA",
 "location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=fef49f957e4a83ee",
-"source": "Indeed",
-"country": "US",
-"years": 4,
-"apply": "https://testdevjobs.com/job/optiveum-qa-and-data-validation-engineer-29408/"
-},
-{
-"title": "Performance Test Engineer",
-"company": "Bright Vision Technologies",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=bb7e56889ec2238a",
-"source": "Indeed",
-"country": "US",
-"years": 4,
-"apply": "https://testdevjobs.com/job/bright-vision-technologies-performance-test-engineer-27564/"
-},
-{
-"title": "Software Development Engineer in Test - Poland Remote",
-"company": "Akamai Technologies",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=122015f24881ba13",
+"link": "https://www.indeed.com/viewjob?jk=5b3ee8b331ad27e9",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://testdevjobs.com/job/akamai-technologies-software-development-engineer-in-test-poland-remote-30107/"
+"apply": "https://jobs.silkroad.com/Colsa/Careers/jobs/9926/?source=Indeed.com"
 },
 {
-"title": "Software Development Engineer in Test - Poland Remote",
-"company": "Akamai",
-"location": "Remote · United States",
+"title": "Infrastructure Operations Engineer",
+"company": "Fortinet",
+"location": "Burnaby, BC, CA (remote)",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=5465f71356b2e918",
+"link": "https://ca.indeed.com/viewjob?jk=db2a59e0d775f7a7",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "https://testdevjobs.com/job/akamai-software-development-engineer-in-test-poland-remote-30114/"
+"apply": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/25498"
 },
 {
-"title": "General QA Engineer (Remote, Contract)",
-"company": "Infuse",
+"title": "Technical Analyst I",
+"company": "Roanoke County, VA",
 "location": "Remote · United States",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=51d6709cfd4f5cbc",
+"link": "https://www.indeed.com/viewjob?jk=45c3c19bb7680cdf",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://testdevjobs.com/job/infuse-general-qa-engineer-remote-contract-27836/"
+"years": 1,
+"apply": "https://www.governmentjobs.com/careers/roanokeva/jobs/5588257/technical-analyst-i"
 },
 {
-"title": "Software Development Engineer in Test (SDET) – US Recent Grad (Remote)",
-"company": "",
-"location": "Remote · United States",
+"title": "DevOps Engineer – Production Support | AWS | SRE | Payments",
+"company": "Mas7i",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=e64d47ee2d6a2918",
+"link": "https://ca.indeed.com/viewjob?jk=9a46a0cd81b24f48",
 "source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://testdevjobs.com/job/zact-inc-software-development-engineer-in-test-sdet-us-recent-grad-remote-29167/"
-},
-{
-"title": "Software Development Engineer in Test II - Poland remote",
-"company": "Akamai Technologies",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=6b592cf08b647860",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://testdevjobs.com/job/akamai-technologies-software-development-engineer-in-test-ii-poland-remote-30104/"
-},
-{
-"title": "QA Automation, Go",
-"company": "CRH Talento en IT",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=f79f502de28e0a89",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://testdevjobs.com/job/crh-talento-en-it-qa-automation-go-29410/"
-},
-{
-"title": "Software Development Engineer in Test II - Poland remote",
-"company": "Akamai",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=dcf010cf7d22dfea",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://testdevjobs.com/job/akamai-software-development-engineer-in-test-ii-poland-remote-30111/"
-},
-{
-"title": "QA Analyst – Security Testing",
-"company": "Bizmoni",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=b1d5dc1fafac90f9",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://testdevjobs.com/job/bizmoni-qa-analyst-security-testing-27376/"
-},
-{
-"title": "Junior/Senior QA Engineer – Data, E-Learning",
-"company": "Truelogic software",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=1cf6965432779d4a",
-"source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "https://testdevjobs.com/job/truelogic-software-junior-senior-qa-engineer-data-e-learning-29400/"
+"apply": "http://ca.indeed.com/job/devops-engineer-production-support-aws-sre-payments-9a46a0cd81b24f48"
 },
 {
-"title": "QA Engineer II - VALORANT, Organized Play",
-"company": "Riot Games",
-"location": "Remote · United States",
+"title": "System Capacity Analytics Developer",
+"company": "Covenant Health Canada",
+"location": "Edmonton, AB, CA",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=58ebe9894b45dfcf",
+"link": "https://ca.indeed.com/viewjob?jk=f590d77b6aa40637",
 "source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://testdevjobs.com/job/riot-games-inc-qa-engineer-ii-valorant-organized-play-27549/"
+"country": "CA",
+"years": 5,
+"apply": "https://careers.covenanthealth.ca/jobs/system-capacity-analytics-developer-610296"
 },
 {
-"title": "Mobile QA Automation Engineer / SDET (AI-First, Crypto / Fintech)",
-"company": "",
-"location": "Remote · United States",
+"title": "Data & AI/ML Engineer",
+"company": "Zenith System Solutions",
+"location": "Greater Toronto Area, ON, CA",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=ffccd764baf610cb",
+"link": "https://ca.indeed.com/viewjob?jk=a860d6b5f6315af7",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "https://testdevjobs.com/job/utorg-labs-mobile-qa-automation-engineer-sdet-ai-first-crypto-fintech-29841/"
+"apply": "http://ca.indeed.com/job/data-aiml-engineer-a860d6b5f6315af7"
 },
 {
-"title": "Software Quality Assurance Engineer Remote (New York)",
-"company": "Jobgether",
-"location": "Remote · United States",
+"title": "Software developer",
+"company": "Maarut",
+"location": "Toronto, Ontario, Canada",
 "posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=1b62635c3f914c9e",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://testdevjobs.com/job/jobgether-software-quality-assurance-engineer-remote-new-york-30150/"
-},
-{
-"title": "QA de Automação - Sênior",
-"company": "Jobgether",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=8b60e9f90135aeed",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://testdevjobs.com/job/jobgether-qa-de-automacao-senior-27945/"
-},
-{
-"title": "Mid-level SDET Engineer ID100771",
-"company": "AgileEngine",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=da7093db23a7376f",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://testdevjobs.com/job/agile-engine-mid-level-sdet-engineer-i-d100771-30718/"
-},
-{
-"title": "Cypress Systems Test Engineer CA 90630",
-"company": "ASSA ABLOY Group",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=bf284a4d1e6874fd",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://testdevjobs.com/job/assa-abloy-opening-solutions-cypress-systems-test-engineer-ca-90630-28430/"
-},
-{
-"title": "Mid SDET (C#/.NET)",
-"company": "Nexaminds",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=3d3cd60e2330b8fe",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://testdevjobs.com/job/nexaminds-mid-sdet-c-net-27554/"
-},
-{
-"title": "QA Engineer, Quality Ambassador",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=73f147fc796257ba",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://testdevjobs.com/job/quo-fka-open-phone-qa-engineer-quality-ambassador-30134/"
-},
-{
-"title": "Manual QA Engineer (Core Team) - Remote",
-"company": "torrero",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=c8233ff75079f068",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://testdevjobs.com/job/torrero-manual-qa-engineer-core-team-remote-28245/"
-},
-{
-"title": "QA Automation Engineer",
-"company": "Outside",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=069194a101be0321",
-"source": "Indeed",
-"country": "US",
-"years": 4,
-"apply": "https://testdevjobs.com/job/outside-qa-automation-engineer-29416/"
-},
-{
-"title": "QA Engineer",
-"company": "Tiled",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=842d5228244257a8",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://testdevjobs.com/job/tiled-qa-engineer-29894/"
-},
-{
-"title": "Middle+ QA Engineer (2)",
-"company": "Novacard",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=2a67271f46861668",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://testdevjobs.com/job/novacard-middle-qa-engineer-2-32737/"
-},
-{
-"title": "QA Engineer",
-"company": "Trust Payments",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=4e38836290c8e956",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://testdevjobs.com/job/trust-payments-qa-engineer-27833/"
-},
-{
-"title": "QA Engineer",
-"company": "QuinStreet",
-"location": "Remote · United States",
-"posted": "2026-12-23",
-"link": "https://www.indeed.com/viewjob?jk=4b8422f11b640a95",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://testdevjobs.com/job/quin-street-qa-engineer-27383/"
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980509",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "Directeur(trice), Solutions liées à la plateforme technologique d'entreprise et à l'IA agentique SAP",
@@ -1552,7 +1582,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195701&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195701%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbde0f2-fd9f-11f1-bcce-0758656a8bd8%26rx_job%3DR-0000195701%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100414Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195701&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195701%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbde0f2-fd9f-11f1-bcce-0758656a8bd8%26rx_job%3DR-0000195701%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Systems Analyst",
@@ -1837,8 +1867,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975883",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Information technology (IT) analyst",
@@ -1848,8 +1877,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975869",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Digital Agriculture Technologist",
@@ -5769,7 +5797,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195931&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195931%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a9ced-fe47-11f1-b011-e74c271a2b6a%26rx_job%3DR-0000195931%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100414Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195931&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195931%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a9ced-fe47-11f1-b011-e74c271a2b6a%26rx_job%3DR-0000195931%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Business Analyst, Student Systems - PeopleSoft Campus Solutions",
@@ -5791,7 +5819,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000189320&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000189320%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dacbef997-fe47-11f1-b6b0-e74c271a2b6a%26rx_job%3DR-0000189320%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100414Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000189320&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000189320%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dacbef997-fe47-11f1-b6b0-e74c271a2b6a%26rx_job%3DR-0000189320%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Summer 2027 – GRM, Financial Crimes Reporting Intern (8 months)",
@@ -5802,7 +5830,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195925&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195925%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a8f82-fe47-11f1-a763-e74c271a2b6a%26rx_job%3DR-0000195925%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100414Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195925&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195925%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a8f82-fe47-11f1-a763-e74c271a2b6a%26rx_job%3DR-0000195925%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Treasury Solutions Specialist",
@@ -5813,7 +5841,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195860&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195860%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a5525-fe47-11f1-9d7c-e74c271a2b6a%26rx_job%3DR-0000195860%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100414Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195860&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195860%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a5525-fe47-11f1-9d7c-e74c271a2b6a%26rx_job%3DR-0000195860%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Program Coordinator - Job Developer (Ready to Serve)",
@@ -6029,7 +6057,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195673&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195673%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa79954e-fe47-11f1-bd4a-e74c271a2b6a%26rx_job%3DR-0000195673%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100414Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195673&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195673%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa79954e-fe47-11f1-bd4a-e74c271a2b6a%26rx_job%3DR-0000195673%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Technical Analyst",
@@ -7167,6 +7195,116 @@
 "location": "Québec, Quebec, Canada",
 "posted": "2026-12-22",
 "link": "https://www.linkedin.com/jobs/view/4471548598",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Analyst",
+"company": "Product Madness 📱🎮",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4504454174",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Operations Analyst - Trading/Order Management",
+"company": "Global Technical Talent, an Inc. 5000 Company",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4489785500",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Applied AI Engineer, Guidepoint Labs",
+"company": "Guidepoint",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4496389253",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Chef de service – infrastructure, réseau et cybersécurité",
+"company": "La Maison Simons",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4449757433",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sales Engineer - Modernization",
+"company": "ABB",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4499097479",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sales Engineer - Modernization",
+"company": "ABB",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4499300413",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consulting Solutions Engineer",
+"company": "NetApp",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4503180592",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Représentant des Ventes Solutions Clients",
+"company": "Liebherr-Canada Ltd.",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4504091448",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Applications Engineer - Compression",
+"company": "Enerflex Ltd.",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4494586261",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Highbridge Human Capital",
+"location": "North Vancouver, British Columbia, Canada",
+"posted": "2026-12-22",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980496",
+"source": "Job Bank",
+"country": "CA",
+"years": 1
+},
+{
+"title": "Copilot Platform Administrator",
+"company": "GHD",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4487669229",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -9045,8 +9183,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969991",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Apprentice lineman/woman - electric power systems",
@@ -9056,8 +9193,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969860",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Apprentice lineman/woman - electric power systems",
@@ -9067,8 +9203,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50969307",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Procurement engineer",
@@ -9189,8 +9324,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50968825",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Canada Impact+ Emerging Leader, Artificial Intelligence and Advanced Digital Technologies",
@@ -14168,7 +14302,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195827&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195827%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e51ae3-fd7e-11f1-9d01-2716395ff32d%26rx_job%3DR-0000195827%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100414Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195827&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195827%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e51ae3-fd7e-11f1-9d01-2716395ff32d%26rx_job%3DR-0000195827%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Summer Student Opportunities Technology & Operations - Operations Associate, 4 Months",
@@ -14179,7 +14313,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1002&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e50bd8-fd7e-11f1-b97e-2716395ff32d%26rx_job%3DR-0000195811_1002%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100414Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1002&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e50bd8-fd7e-11f1-b97e-2716395ff32d%26rx_job%3DR-0000195811_1002%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Field Technician",
@@ -14246,7 +14380,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4fb54-fd7e-11f1-92ba-2716395ff32d%26rx_job%3DR-0000195811_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100414Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4fb54-fd7e-11f1-92ba-2716395ff32d%26rx_job%3DR-0000195811_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Summer Student Opportunities Technology & Operations - Operations Associate, 4 Months",
@@ -14257,7 +14391,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4eb6b-fd7e-11f1-be90-2716395ff32d%26rx_job%3DR-0000195811%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100414Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4eb6b-fd7e-11f1-be90-2716395ff32d%26rx_job%3DR-0000195811%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Appian Platform Engineer",
@@ -14345,7 +14479,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195093&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195093%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D8bd1db8b-fd7e-11f1-b0d6-2716395ff32d%26rx_job%3DR-0000195093%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100414Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195093&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195093%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D8bd1db8b-fd7e-11f1-b0d6-2716395ff32d%26rx_job%3DR-0000195093%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Full-Stack Salesforce Developer",
@@ -14367,7 +14501,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195093_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195093%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D8bd1e982-fd7e-11f1-a9c4-2716395ff32d%26rx_job%3DR-0000195093_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100414Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195093_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195093%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D8bd1e982-fd7e-11f1-a9c4-2716395ff32d%26rx_job%3DR-0000195093_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Technicien(ne) en informatique",
@@ -14865,7 +14999,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2618001-OTHLOC-100000740513530&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18599052-c-plus-plus-software-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Db1d3e409-fdb0-11f1-93bf-0ff99759be27%26rx_job%3D2618001-OTHLOC-100000740513530%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2618001-OTHLOC-100000740513530"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2618001-OTHLOC-100000740513530&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18599052-c-plus-plus-software-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Db1d3e409-fdb0-11f1-93bf-0ff99759be27%26rx_job%3D2618001-OTHLOC-100000740513530%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2618001-OTHLOC-100000740513530"
 },
 {
 "title": "SharePoint Web Application Developer",
@@ -14876,7 +15010,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 4,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2617824-OTHLOC-100000771110128&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18599022-sharepoint-web-application-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Db1d31d59-fdb0-11f1-bf48-0ff99759be27%26rx_job%3D2617824-OTHLOC-100000771110128%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T100402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2617824-OTHLOC-100000771110128"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2617824-OTHLOC-100000771110128&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18599022-sharepoint-web-application-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Db1d31d59-fdb0-11f1-bf48-0ff99759be27%26rx_job%3D2617824-OTHLOC-100000771110128%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T120403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2617824-OTHLOC-100000771110128"
 },
 {
 "title": "Technical Services - Security Systems Specialists",
