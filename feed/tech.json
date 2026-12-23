@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T18:06:58+00:00",
+"updated": "2026-12-23T18:16:58+00:00",
 "jobs": [
 {
 "title": "Client End User Services - 14 Month Term",
@@ -1737,6 +1737,106 @@
 "apply": "http://ca.indeed.com/job/office-operations-administrator-79ca2e869b3b4e8d"
 },
 {
+"title": "IT Administrator",
+"company": "Ward's Hydraulic Services LTD",
+"location": "Fort McMurray, AB, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=d5ea2ee362b833ad",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/it-administrator-d5ea2ee362b833ad"
+},
+{
+"title": "Technical Support Specialist",
+"company": "HYDAC CORPORATION",
+"location": "Welland, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=55c87d9f21309b92",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/technical-support-specialist-55c87d9f21309b92"
+},
+{
+"title": "Analyst, Financial Planning & Analytics & Business Analytics",
+"company": "Navacord",
+"location": "Greater Toronto Area, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=fa04959661a5ed23",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://www.navacord.com/api/media/file/Analyst-Financial-Planning-%26-Business-Analytics%20-JD.pdf"
+},
+{
+"title": "Service Technician",
+"company": "Stanley Black & Decker",
+"location": "Quebec City, QC, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=1b896f170a5a90f1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://sbdinc.wd1.myworkdayjobs.com/en-US/Stanley_Black_Decker_Career_Site/job/Quebec-City--Quebec-Canada/Service-Technician_REQ-1000054831"
+},
+{
+"title": "Business Data Analyst (Remote)",
+"company": "Integrated Data Services, Inc.",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=d0de2fce6fd4f0cb",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://apply.clearcompany.com/get-integrated?jobId=3cae874e-9c26-233f-eb2e-4ef933bbbc6e&source=JB-1014"
+},
+{
+"title": "LIMS Application Support Specialist",
+"company": "Katalyst Healthcares & Life Sciences",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=e7af7ce1baf9edc8",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www1.jobdiva.com/candidates/myjobs/openjob_outside.jsp?a=ndjdnw7vk4y5q8swci59eedy2w472z05039bawkobc550aecw9ph653e8wk1g6bh&SearchString=&StatesString=&source=indeed.com&id=33784283&compid=1,"
+},
+{
+"title": "Samsung Digital Appliance Promoter",
+"company": "Premium Retail Services",
+"location": "Surrey, BC, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=42e3eaec46989ea5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://eczy.fa.us2.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/47450",
+"part_time": true
+},
+{
+"title": "Software Engineer, Full Stack",
+"company": "SSRS",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=0527d8d8aed582f9",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.ourcareerpages.com/job/1023040?source=Indeed"
+},
+{
+"title": "Data Scientist, Revenue Management",
+"company": "Sunwing Vacations Group",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=ffed8e85e10ddc02",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.dayforcehcm.com/en-CA/sunwing/CANDIDATEPORTAL/jobs/3038"
+},
+{
 "title": "UI Artist - March of Giants",
 "company": "Ubisoft",
 "location": "Montreal, QC, Canada",
@@ -1875,6 +1975,17 @@
 "source": "Deloitte careers",
 "country": "CA",
 "years": null
+},
+{
+"title": "Consultant(e) en gestion de la pratique, Solutions de patrimoine mondiales - Montréal, QC",
+"company": "Scotiabank",
+"location": "Montreal, QC, CA, M5H 4A9",
+"posted": "2026-12-23T00:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Montreal-Consultant%28e%29-en-gestion-de-la-pratique%2C-Solutions-de-patrimoine-mondiales-Montr%C3%A9al%2C-QC-QC-M5H-4A9/609240217/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": null,
+"french": true
 },
 {
 "title": "Database Analyst, Data Operations (SQL Server)",
@@ -2468,7 +2579,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195701&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195701%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbde0f2-fd9f-11f1-bcce-0758656a8bd8%26rx_job%3DR-0000195701%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T160407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195701&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195701%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dfbbde0f2-fd9f-11f1-bcce-0758656a8bd8%26rx_job%3DR-0000195701%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T180439Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Systems Analyst",
@@ -6653,7 +6764,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195931&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195931%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a9ced-fe47-11f1-b011-e74c271a2b6a%26rx_job%3DR-0000195931%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T160407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195931&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195931%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a9ced-fe47-11f1-b011-e74c271a2b6a%26rx_job%3DR-0000195931%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T180439Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Business Analyst, Student Systems - PeopleSoft Campus Solutions",
@@ -6675,7 +6786,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000189320&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000189320%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dacbef997-fe47-11f1-b6b0-e74c271a2b6a%26rx_job%3DR-0000189320%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T160407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000189320&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000189320%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Dacbef997-fe47-11f1-b6b0-e74c271a2b6a%26rx_job%3DR-0000189320%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T180439Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Summer 2027 – GRM, Financial Crimes Reporting Intern (8 months)",
@@ -6686,7 +6797,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195925&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195925%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a8f82-fe47-11f1-a763-e74c271a2b6a%26rx_job%3DR-0000195925%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T160407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195925&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195925%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a8f82-fe47-11f1-a763-e74c271a2b6a%26rx_job%3DR-0000195925%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T180439Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Treasury Solutions Specialist",
@@ -6697,7 +6808,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195860&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195860%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a5525-fe47-11f1-9d7c-e74c271a2b6a%26rx_job%3DR-0000195860%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T160407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195860&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195860%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa7a5525-fe47-11f1-9d7c-e74c271a2b6a%26rx_job%3DR-0000195860%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T180439Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Program Coordinator - Job Developer (Ready to Serve)",
@@ -6913,7 +7024,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195673&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195673%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa79954e-fe47-11f1-bd4a-e74c271a2b6a%26rx_job%3DR-0000195673%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T160407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195673&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195673%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa79954e-fe47-11f1-bd4a-e74c271a2b6a%26rx_job%3DR-0000195673%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T180439Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Technical Analyst",
@@ -9775,6 +9886,188 @@
 "location": "Québec, Quebec, Canada",
 "posted": "2026-12-22",
 "link": "https://www.linkedin.com/jobs/view/4505432249",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Stagiaire en solutions technologiques et intelligence artificielle – Personnes et culture",
+"company": "Sanimax",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4498308284",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Salesforce Associate (Bilingual FR/EN)",
+"company": "PwC Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4496718976",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI-POWERED DIGITAL MARKETING & GROWTH INTERN",
+"company": "Interact Health PRO",
+"location": "Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4503512255",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Team Leader, Information Technology",
+"company": "Safran Systèmes d’Atterrissage",
+"location": "Mirabel, QC, CA (remote)",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=f88fa2b024367016",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://www.safran-group.com/jobs/canada/mirabel/chef-equipe-technologies-information-195187?utm_campaign=indeed_jobs_apply&utm_source=indeed_jobs_apply&utm_medium=organic&source=indeed_jobs_apply",
+"french": true
+},
+{
+"title": "Developer, BI",
+"company": "Dollarama",
+"location": "Mont-Royal, Quebec, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4452395588",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste en visualisation de données",
+"company": "TEHORA inc.",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4505442186",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst",
+"company": "Motorola Solutions",
+"location": "Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4496534111",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Systems Consultant, Business Process Engineering (12 Month Contract)",
+"company": "HOOPP (Healthcare of Ontario Pension Plan)",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4505447089",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Integration Engineer",
+"company": "Synechron",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4504480109",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Asset Management (SAM) Analyst",
+"company": "Deloitte",
+"location": "",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4496762867",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "VySystems",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4505428845",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Aruba SDWAN Network",
+"company": "Tata Consultancy Services",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4504477654",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Telecommunication and Network Professional - Energy",
+"company": "WSP in Canada",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4494586114",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scientifique de données - II",
+"company": "Intact",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4444004652",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Investment Risk Research and Analytics",
+"company": "Investment Management Corporation of Ontario (IMCO)",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4490947906",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Manger, Business Technology Solutions",
+"company": "Connor, Clark & Lunn Financial Group (CC&L)",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4505408833",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Fullstack Software Developer",
+"company": "Xanadu",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4505446008",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Scrum & Functional Consultant - Operate",
+"company": "Deloitte",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4496763775",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -16776,7 +17069,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195827&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195827%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e51ae3-fd7e-11f1-9d01-2716395ff32d%26rx_job%3DR-0000195827%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T160407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195827&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195827%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e51ae3-fd7e-11f1-9d01-2716395ff32d%26rx_job%3DR-0000195827%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T180439Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Summer Student Opportunities Technology & Operations - Operations Associate, 4 Months",
@@ -16787,7 +17080,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1002&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e50bd8-fd7e-11f1-b97e-2716395ff32d%26rx_job%3DR-0000195811_1002%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T160407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1002&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e50bd8-fd7e-11f1-b97e-2716395ff32d%26rx_job%3DR-0000195811_1002%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T180439Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Field Technician",
@@ -16854,7 +17147,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4fb54-fd7e-11f1-92ba-2716395ff32d%26rx_job%3DR-0000195811_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T160407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4fb54-fd7e-11f1-92ba-2716395ff32d%26rx_job%3DR-0000195811_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T180439Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "2027 Summer Student Opportunities Technology & Operations - Operations Associate, 4 Months",
@@ -16865,7 +17158,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4eb6b-fd7e-11f1-be90-2716395ff32d%26rx_job%3DR-0000195811%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T160407Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195811&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195811%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D88e4eb6b-fd7e-11f1-be90-2716395ff32d%26rx_job%3DR-0000195811%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T180439Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Appian Platform Engineer",
@@ -16975,7 +17268,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195093_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195093%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D8bd1e982-fd7e-11f1-a9c4-2716395ff32d%26rx_job%3DR-0000195093_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T140440Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195093_1001&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195093%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3D8bd1e982-fd7e-11f1-a9c4-2716395ff32d%26rx_job%3DR-0000195093_1001%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T180439Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Technicien(ne) en informatique",
@@ -17473,7 +17766,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2618001-OTHLOC-100000740513530&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18599052-c-plus-plus-software-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Db1d3e409-fdb0-11f1-93bf-0ff99759be27%26rx_job%3D2618001-OTHLOC-100000740513530%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T160403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2618001-OTHLOC-100000740513530"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2618001-OTHLOC-100000740513530&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18599052-c-plus-plus-software-engineer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Db1d3e409-fdb0-11f1-93bf-0ff99759be27%26rx_job%3D2618001-OTHLOC-100000740513530%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T180412Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2618001-OTHLOC-100000740513530"
 },
 {
 "title": "SharePoint Web Application Developer",
@@ -17484,7 +17777,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 4,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2617824-OTHLOC-100000771110128&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18599022-sharepoint-web-application-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Db1d31d59-fdb0-11f1-bf48-0ff99759be27%26rx_job%3D2617824-OTHLOC-100000771110128%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T160403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2617824-OTHLOC-100000771110128"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2617824-OTHLOC-100000771110128&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18599022-sharepoint-web-application-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Db1d31d59-fdb0-11f1-bf48-0ff99759be27%26rx_job%3D2617824-OTHLOC-100000771110128%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261223T180412Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2617824-OTHLOC-100000771110128"
 },
 {
 "title": "Technical Services - Security Systems Specialists",
@@ -22130,6 +22423,16 @@
 "location": "London, Ontario, Canada",
 "posted": "2026-12-21",
 "link": "https://www.linkedin.com/jobs/view/4460059803",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Backend, Level 5, Bitmoji (1 year fixed term)",
+"company": "Snap Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-21",
+"link": "https://www.linkedin.com/jobs/view/4496326088",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
