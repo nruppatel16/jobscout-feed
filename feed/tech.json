@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T19:43:52+00:00",
+"updated": "2026-12-24T19:53:53+00:00",
 "jobs": [
 {
 "title": "Technical Support Specialist - Bilingual Spanish",
@@ -833,6 +833,72 @@
 "country": "CA",
 "years": null,
 "apply": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101894"
+},
+{
+"title": "Network Security Specialist",
+"company": "Canada Computers Inc.",
+"location": "Richmond Hill, ON, CA (remote)",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=e43a46e29e25cf99",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/network-security-specialist-e43a46e29e25cf99"
+},
+{
+"title": "(CAN) Team Leader, Technology Operations",
+"company": "Walmart",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=5e7e10a4c0611378",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-ON-MISSISSAUGA-07088-DISTRIBUTION/XMLNAME--CAN--Team-Leader--Technology-Operations_R-2746601"
+},
+{
+"title": "Business Intelligence Developer - CBO IT Security - Full Time - Days",
+"company": "The Christ Hospital Health Network",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=4c2e34ffe0a2811a",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://fa-etxt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5/requisitions/preview/15853"
+},
+{
+"title": "Full-stack developer",
+"company": "LIFEKEYS AS",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=811460ae14a96a86",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://lifekeyshealth.com/career/full-stack-developer"
+},
+{
+"title": "Data Managment Software Engineer",
+"company": "General Dynamics Information Technology",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=a571bd750c1d4e13",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://www.gdit.com/careers/job/2b0d219be/data-managment-software-engineer/"
+},
+{
+"title": "Data Analyst - Advisor",
+"company": "Gainwell Technologies LLC",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=865a4d988eee172f",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.gainwelltechnologies.com/job/Any-city-Data-Analyst-Advisor-TX-99999/1461218900/"
 },
 {
 "title": "Software Engineer II, Backend",
@@ -9639,6 +9705,169 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4506100364",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "3D Laser Scanning Technician",
+"company": "Kent",
+"location": "Sarnia, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=0403b3faad3ef6cd",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://kentplc.com/careers/3d-laser-scanning-technician"
+},
+{
+"title": "Ingénieur(e) en électronique (Electronics Engineer)",
+"company": "Parker Hannifin",
+"location": "Mirabel, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4418468060",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automation Engineer",
+"company": "Morson Edge",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504908034",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Youth Development Facilitator/ Educational Support",
+"company": "TherapyWorks",
+"location": "Kamloops, BC, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=453f0723f2bebb69",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/youth-development-facilitator-educational-support-453f0723f2bebb69",
+"part_time": true
+},
+{
+"title": "AI and Automation Engineer",
+"company": "Sophos",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4489194577",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Gen AI Engineer",
+"company": "Tata Consultancy Services",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504909929",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller ou conseillère, processus de la commande à l'encaissement (O2C) dans Oracle Cloud ERP",
+"company": "Deloitte",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496640193",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Engineer, Azure, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496767674",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Frontend Engineer, Link",
+"company": "Stripe",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505988774",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Frontend Engineer, Payments & Risk",
+"company": "Stripe",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505998402",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, New Grad",
+"company": "Stripe",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505987929",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Early Career — Immediate Start",
+"company": "Stripe",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505988782",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Site Reliability Engineering I",
+"company": "Loblaw Companies Limited",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505976225",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Developer",
+"company": "Bennett Jones",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503842012",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Developer",
+"company": "Zodiac Solutions, Inc",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503831602",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Basis Consultant - Operate",
+"company": "Deloitte",
+"location": "Saskatoon, Saskatchewan, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496774217",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
