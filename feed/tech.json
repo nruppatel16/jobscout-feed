@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T18:43:48+00:00",
+"updated": "2026-12-24T18:53:48+00:00",
 "jobs": [
 {
 "title": "Technical Support Specialist - Bilingual Spanish",
@@ -9,7 +9,7 @@
 "link": "https://job-boards.greenhouse.io/geotab/jobs/5514009008",
 "source": "Geotab careers",
 "country": "CA",
-"years": null
+"years": 1
 },
 {
 "title": "Technical Support Specialist - Bilingual French",
@@ -19,7 +19,7 @@
 "link": "https://job-boards.greenhouse.io/geotab/jobs/5514027008",
 "source": "Geotab careers",
 "country": "CA",
-"years": null
+"years": 1
 },
 {
 "title": "Implementation Consultant",
@@ -755,6 +755,61 @@
 "years": null,
 "apply": "https://workforce.epsilonsystems.com/jobpostings/e3fbd5eb-0cc3-48de-a91e-2f3ecfe3f9b8?t=indeed",
 "part_time": true
+},
+{
+"title": "Étudiant.e - TI",
+"company": "FPInnovations",
+"location": "Pointe-Claire, QC, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=255c9237293e7a66",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://recruiting.ultipro.ca/FPI5100FPNS/JobBoard/1d779c67-b95d-430d-ab70-36522d7da96c/OpportunityDetail?opportunityId=d2c3d909-dcdf-4a91-b27c-e3c74ca5c82f&postingId=8648683e-9c7c-48d3-a2cd-fb84174f4c23"
+},
+{
+"title": "Service Technician",
+"company": "Swish Maintenance",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=da39ab691535e2c9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/sgoc/CANDIDATEPORTAL/jobs/4062"
+},
+{
+"title": "Helpdesk Technician - Tier 1",
+"company": "IntelliDyne",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=3332a314dcf10802",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://intellidynellc.isolvedhire.com/jobs/1927734-722051.html"
+},
+{
+"title": "Digital Operations Coordinator",
+"company": "Airgas",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=b33be601c2d48dec",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Montreal-QC---Boul-Ren-Lvesque-O-ALC-HO---Support-functions---IM/Digital-Operations-Specialist_R10106906",
+"french": true
+},
+{
+"title": "Informatics consultant",
+"company": "BESPOKE AUTO GALLERY",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50987238",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "Software Engineer II, Backend",
@@ -2064,8 +2119,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980510",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"part_time": true
+"years": null
 },
 {
 "title": "Software Developer II",
@@ -2342,7 +2396,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://click.appcast.io/t/b5o2GaMe-8eE9y4gvVY1m2syslgC2H7VFTQYKNXJVAw="
+"apply": "https://eczy.fa.us2.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/47449"
 },
 {
 "title": "Junior POS Solutions Technical Support",
@@ -9205,6 +9259,136 @@
 "years": null
 },
 {
+"title": "Salesforce Consultant, GoC focus",
+"company": "Deloitte",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496766635",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste d'affaires TI volet assurance de dommage",
+"company": "CGI",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4489415103",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Software Engineer - EA SPORTS™ FC",
+"company": "EA SPORTS",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4495199974",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Full Stack",
+"company": "Capgemini",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505970859",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur.euse sénior",
+"company": "COFOMO",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4497257246",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller ou conseillère en soutien Oracle Cloud - gestion du capital humain - Services d'exécution 1",
+"company": "Deloitte",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496626772",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data & Visual Insights Analyst",
+"company": "Fidelity Canada",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4471222434",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en Valorisation de Données",
+"company": "Astek",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4495055333",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste, analyse d’affaires ERP (Est du Canada)",
+"company": "Avanade",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505997286",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Business Systems Analyst, Summer 2027",
+"company": "Klick",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496689724",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Intern-Western Canada",
+"company": "Hitachi Energy",
+"location": "Kelowna, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4481207589",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "ADECCO",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980500",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste développement et exploitation Infonuagique Azure",
+"company": "Intact",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504925223",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "UI Artist - March of Giants",
 "company": "Ubisoft",
 "location": "Montreal, QC, Canada",
@@ -10262,8 +10446,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975883",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Information technology (IT) analyst",
@@ -10273,8 +10456,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975869",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Digital Agriculture Technologist",
@@ -20609,6 +20791,16 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-22",
 "link": "https://www.linkedin.com/jobs/view/4503542385",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst (ID#5640)",
+"company": "New Value Solutions",
+"location": "Richmond, British Columbia, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4504603526",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
