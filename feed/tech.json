@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T23:16:20+00:00",
+"updated": "2026-12-24T23:26:19+00:00",
 "jobs": [
 {
 "title": "Technical Support Specialist - Bilingual Spanish",
@@ -524,8 +524,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50986412",
 "source": "Job Bank",
 "country": "CA",
-"years": 5,
-"french": true
+"years": 5
 },
 {
 "title": "Network system administrator",
@@ -535,7 +534,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50986130",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 5,
+"french": true
 },
 {
 "title": "Onboarding Specialist (Remote)",
@@ -941,7 +941,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50986405",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 5
 },
 {
 "title": "Junior Software Engineer (US, UK, Canada, Australia, Ireland & New Zealand Only)",
@@ -1251,6 +1251,117 @@
 "country": "US",
 "years": 5,
 "apply": "https://thinkbrg.wd5.myworkdayjobs.com/en-US/BRG_External_Career_Site/job/Remote---Washington-DC/ServiceNow-Administrator_JR101328"
+},
+{
+"title": "Specialist - Data Engineering",
+"company": "LTM Limited",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=13a0857d5743ac96",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ltm.ripplehire.com/candidate/?token=1zzcvOezzB0FHbnYxaVC&lang=en&source=INDEED&ref=INDEED#detail/job/916014"
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Source Code",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988070",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Server administrator",
+"company": "NearSource",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988122",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Business systems analyst",
+"company": "Pacific Coast Distribution",
+"location": "Langley, British Columbia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50987007",
+"source": "Job Bank",
+"country": "CA",
+"years": 0
+},
+{
+"title": "Data steward",
+"company": "CompuMed Solutions",
+"location": "Cambridge, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50986993",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "Parkland County",
+"location": "Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988188",
+"source": "Job Bank",
+"country": "CA",
+"years": 4
+},
+{
+"title": "Technical sales specialist",
+"company": "MEGA ELECTRIC SUPPLY INC",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50987651",
+"source": "Job Bank",
+"country": "CA",
+"years": 0
+},
+{
+"title": "Technical sales representative",
+"company": "AECOMETRIC CORPORATION",
+"location": "Richmond Hill, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50987242",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Software developer",
+"company": "Securiguard",
+"location": "Kelowna, British Columbia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988088",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "AIM Robotics",
+"location": "Waterloo, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50987008",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Alarm system technician",
+"company": "Guardian Security & Technology Solutions",
+"location": "Lethbridge, Alberta, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50986133",
+"source": "Job Bank",
+"country": "CA",
+"years": 1
 },
 {
 "title": "Software Engineer II, Backend",
@@ -9811,16 +9922,6 @@
 "years": null
 },
 {
-"title": "Information technology (IT) analyst",
-"company": "ADECCO",
-"location": "Markham, Ontario, Canada",
-"posted": "2026-12-23",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980500",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Spécialiste développement et exploitation Infonuagique Azure",
 "company": "Intact",
 "location": "Montreal, Quebec, Canada",
@@ -11037,6 +11138,288 @@
 "years": null
 },
 {
+"title": "Technical Specialist, Accessibility Certification (AC)",
+"company": "Rick Hansen Foundation",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504928260",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Product Engineer",
+"company": "Verifast",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504914745",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Site Reliability Engineer - OCP",
+"company": "Capgemini",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505984451",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Health System Specialist",
+"company": "US Military Treatment Facilities under DHA",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=d1cb0544d4e298bc",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897788200"
+},
+{
+"title": "Coder - Outpatient",
+"company": "Rochester Regional Health",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=0c8f3643b8f83c5d",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/Coder---Outpatient_REQ_247393"
+},
+{
+"title": "SAS – Python Migration Specialist",
+"company": "Pacer Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503847525",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Engineer",
+"company": "Stripe",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505987911",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist",
+"company": "Seequent",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4506101803",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst – Procurement & Third-Party Risk -- KUMDC6442774",
+"company": "Compunnel Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505945830",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Consultant Associate (May 2027)",
+"company": "IBM",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503859431",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Consultant Associate (May 2027)",
+"company": "IBM",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503862348",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Analyst",
+"company": "Spait Infotech",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504936136",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Performance Tester",
+"company": "Tecsys Inc.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4475480814",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur ou développeuse de systèmes - Automatisation",
+"company": "Co-operators Assurance et services financiers",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503851719",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Client End User Services - 14 Month Term",
+"company": "Benevity",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504936671",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Support Technical Specialist",
+"company": "Jonas Club Software",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4485370060",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer, Securities Finance",
+"company": "Alpaca",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4490005099",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Developer",
+"company": "Spait Infotech",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504929464",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Intelligence Analyst",
+"company": "Spait Infotech",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504917921",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist",
+"company": "Hi5 Recruitment",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504932438",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ServiceNow Developer, IRM & Security Operations, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496761866",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ServiceNow HAM Pro Developer",
+"company": "Tekgence Inc",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504685874",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Officer – Corporate Security",
+"company": "Aeolus Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505943707",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Vendor Cyber Risk Assessment Analyst, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496771477",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Applied AI Specialist – Front-End Development – 2027",
+"company": "IBM",
+"location": "Bedford, Nova Scotia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503860443",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Engineer",
+"company": "Zafin",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503860192",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java full stack developer",
+"company": "Quantum World Technologies Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505990227",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Guidewire Developer – PolicyCenter",
+"company": "Themesoft Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505943862",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "UI Artist - March of Giants",
 "company": "Ubisoft",
 "location": "Montreal, QC, Canada",
@@ -12094,7 +12477,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975883",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Information technology (IT) analyst",
@@ -12104,7 +12488,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975869",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Digital Agriculture Technologist",
@@ -22514,6 +22899,38 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Technical Records Specialist 2, Communication Sciences & Disorders (3792)",
+"company": "Idaho State University",
+"location": "Remote · United States",
+"posted": "2026-12-22",
+"link": "https://www.indeed.com/viewjob?jk=9d18c80bdd2ea8e4",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://isu.csod.com/ux/ats/careersite/5/home/requisition/2888?c=isu"
+},
+{
+"title": "Ultrasonic & Sandblasting Technician Trainee",
+"company": "Acden",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-22",
+"link": "https://ca.indeed.com/viewjob?jk=1bd18de7954201e3",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.acden.com/jobs/8936854-ultrasonic-sandblasting-technician-trainee"
+},
+{
+"title": "Software development programmer",
+"company": "Arya Health",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-22",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50978080",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
 },
 {
 "title": "Software Engineer, Backend",
