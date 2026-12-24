@@ -1,16 +1,40 @@
 {
-"updated": "2026-12-24T04:41:57+00:00",
+"updated": "2026-12-24T04:51:58+00:00",
 "jobs": [
 {
-"title": "Online English Writing and Analysis Course Developer - All Levels",
-"company": "Jadeclass Education",
+"title": "AI + SELL ON AMAZON + WALMART WEBSITES",
+"company": "Mid city air conditioners",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=188e005cfff962c5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/ai-sell-amazon-walmart-websites-188e005cfff962c5",
+"part_time": true
+},
+{
+"title": "Looking for Entry-level IT support",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-24",
-"link": "https://www.indeed.com/viewjob?jk=f433ac91f8408805",
+"link": "https://www.indeed.com/viewjob?jk=0fe95210f8179a90",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://apply.workable.com/j/9E8B134226",
+"apply": "http://www.indeed.com/job/looking-entry-level-it-support-0fe95210f8179a90",
+"part_time": true
+},
+{
+"title": "Online English Writing and Analysis Course Developer - All Levels",
+"company": "Jadeclass Education",
+"location": "CA (remote)",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=a5601a39739342f4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://apply.workable.com/j/6F0607CCB5",
 "part_time": true
 },
 {
@@ -27,25 +51,13 @@
 {
 "title": "Online English Writing and Analysis Course Developer - All Levels",
 "company": "Jadeclass Education",
-"location": "CA (remote)",
-"posted": "2026-12-24",
-"link": "https://ca.indeed.com/viewjob?jk=a5601a39739342f4",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://apply.workable.com/j/6F0607CCB5",
-"part_time": true
-},
-{
-"title": "Looking for Entry-level IT support",
-"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-24",
-"link": "https://www.indeed.com/viewjob?jk=0fe95210f8179a90",
+"link": "https://www.indeed.com/viewjob?jk=f433ac91f8408805",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/looking-entry-level-it-support-0fe95210f8179a90",
+"apply": "https://apply.workable.com/j/9E8B134226",
 "part_time": true
 },
 {
@@ -348,7 +360,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980520",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "QA Engineer",
@@ -5265,16 +5278,6 @@
 "part_time": true
 },
 {
-"title": "Information technology (IT) analyst",
-"company": "ADECCO",
-"location": "Markham, Ontario, Canada",
-"posted": "2026-12-23",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980500",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Land Acquisition & Technology Analyst",
 "company": "",
 "location": "Remote · United States",
@@ -5344,6 +5347,78 @@
 "location": "",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4501857752",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sales Operations Analyst (Remote)",
+"company": "Access Information Management",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=b05439b6546c633a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001241927100&c=2217239&d=ExternalCareerSite&rb=INDEED&idUnique=5001241927100"
+},
+{
+"title": "Penetration Tester - Infrastructure & Red Team (Canada)",
+"company": "Packetlabs",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504621462",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "School Information Assistant (Office Automation)",
+"company": "US Department of War Education Activity",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=f4525fca15402739",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897610200"
+},
+{
+"title": "People Analytics Analyst",
+"company": "Livingston International",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505606491",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GRC Analyst",
+"company": "Latacora",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505622390",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicienne-analyste ou technicien-analyste en informatique (programmeur-analyste .net - dynamics 365)",
+"company": "Ville de Québec",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505618372",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Customer Support Specialist",
+"company": "Jobgether",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504637595",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -6386,7 +6461,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975883",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Information technology (IT) analyst",
@@ -6396,7 +6472,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975869",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Digital Agriculture Technologist",
@@ -10534,7 +10611,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195673&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195673%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa79954e-fe47-11f1-bd4a-e74c271a2b6a%26rx_job%3DR-0000195673%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261224T020408Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3618&rx_jobId=R-0000195673&rx_url=https%3A%2F%2Fjobs.rbc.com%2Fca%2Fen%2Fjob%2FR-0000195673%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D300081%26rx_id%3Daa79954e-fe47-11f1-bd4a-e74c271a2b6a%26rx_job%3DR-0000195673%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261224T040406Z%26rx_vp%3Dcpc%26source%3DAPPLICANT_SOURCE_INDEEDORGANIC%26utm_medium%3Dcpc%26utm_source%3Dindeedorganic"
 },
 {
 "title": "Technical Analyst",
@@ -10844,7 +10921,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/v9Kzvf-xXP3EV7Lrp-rQdY_FK23xg9wd8AErnzZ966E#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/q1rqQPTGHKTqW2-mq8LUh424ic5lN84nveW7mJpjI20#.job_boards.Indeed"
 },
 {
 "title": "Hardware Asset Management Consultant",
@@ -10855,7 +10932,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/dIrIZ1lgvGXEnbkkfXIrQNC1yjsE1VPB7azdyBzgGW0#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/jBmXuMh1w3kziiNTzGfUsotL_tmUk9x3NAatvvI10HM#.job_boards.Indeed"
 },
 {
 "title": "Implementation Specialist",
@@ -10877,7 +10954,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://candidateportal.ceipal.com/job-details/GMbjbyIDD6rq30_x0J3nIXwornvjTzcgW7MbLTd3YN0#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/UDjhpR9ZADXrggYO9gyAfh4BYEhNljhBBpJ4Zo129c8#.job_boards.Indeed"
 },
 {
 "title": "Business Analyst",
@@ -10899,7 +10976,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/2AOI0VjO2Rj3f535srcUK3o2mz9xUFz5HkLMrDY24Bo#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/fhcGAGZx93q4f0jCQ0fx-Ya_CNS3w_-k9LckVY8rD3s#.job_boards.Indeed"
 },
 {
 "title": "Solutions Consultant 2",
@@ -16217,6 +16294,66 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-22",
 "link": "https://www.linkedin.com/jobs/view/4504609264",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Pega Robotics Developer",
+"company": "Viva Tech Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4505485448",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Consultant I",
+"company": "Gaming Laboratories International, LLC",
+"location": "Moncton, New Brunswick, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4496518462",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Security Consultant",
+"company": "Experis Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4504458819",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Directeur ou directrice, SAP S/4HANA Public Cloud (interfonctionnel)",
+"company": "Deloitte",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4504611564",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Architecte de solutions SAP S/4HANA Public Cloud",
+"company": "Deloitte",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4504617391",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Professionnel.le en cybersécurité TO - Énergie",
+"company": "WSP in Canada",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4496230492",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
