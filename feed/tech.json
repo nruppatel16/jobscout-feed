@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T19:13:49+00:00",
+"updated": "2026-12-24T19:23:48+00:00",
 "jobs": [
 {
 "title": "Technical Support Specialist - Bilingual Spanish",
@@ -524,7 +524,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50986412",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 5,
+"french": true
 },
 {
 "title": "Network system administrator",
@@ -809,7 +810,29 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50987238",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": 2
+},
+{
+"title": "CAD Technician",
+"company": "Caltech BC Land Surveying Inc.",
+"location": "Remote, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=9b246263647c10ad",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/cad-technician-9b246263647c10ad"
+},
+{
+"title": "Piping Engineer, Resources",
+"company": "WSP",
+"location": "Greater Sudbury, ON, CA (remote)",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=a728d54c907c3e8d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/requisitions/preview/101894"
 },
 {
 "title": "Software Engineer II, Backend",
@@ -2119,7 +2142,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980510",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"part_time": true
 },
 {
 "title": "Software Developer II",
@@ -9384,6 +9408,237 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4504925223",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Programmer Analyst Level 2 - Remote",
+"company": "Compugen Inc",
+"location": "CA (remote)",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=922cca289092debf",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://compugen-pc.my.salesforce-sites.com/recruit/fRecruit__ApplyJob?vacancyNo=VN10357&portal=ITR"
+},
+{
+"title": "SAP iXp Intern – Concur Travel Core & AI Software Developer",
+"company": "SAP",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4487857215",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst Intern",
+"company": "Ededge Groups",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504910802",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Master's Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505989796",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst - Intern (GBS) - 2027 Start",
+"company": "TikTok",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504900657",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cyber Agentic AI Analyst, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496755942",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst",
+"company": "Stripe",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505994534",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Implementation Consultant",
+"company": "Stripe",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4506107178",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Bilingual Systems Support Professional",
+"company": "Jolera",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4506108037",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Front End Checkout Team Associate",
+"company": "Walmart Canada",
+"location": "Port Perry, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4489172823",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "PhD Machine Learning Engineer, Intern",
+"company": "Stripe",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505988771",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Co-op or Intern, Technical Consulting (Data Engineering, DevOps Engineering, Full Stack Development) - May 2027",
+"company": "BDO Canada",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505977329",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Co-op or Intern, Functional Consulting (Business Applications & Application Engineering) - May 2027",
+"company": "BDO Canada",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505986049",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application Support Engineer",
+"company": "73 Strings",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4495312019",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Formateur(trice) de logiciel d'imbrication",
+"company": "Machitech",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504628825",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Center Associate",
+"company": "DSV - Global Transport and Logistics",
+"location": "Pointe-Claire, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504697971",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Unix/Linux System Administrator",
+"company": "Tekgence Inc",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504920341",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien services terrain / Field Service Technician",
+"company": "Integrated Power Services",
+"location": "St-Jean-Sur-Richelieu, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4481589333",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Scientist",
+"company": "Saskatchewan Research Council (SRC)",
+"location": "Saskatoon, Saskatchewan, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4502946442",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Gameplay Designer - EA SPORTS™ FC",
+"company": "EA SPORTS",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4495107088",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Artist (Rigging) - EA SPORTS Technology",
+"company": "EA SPORTS",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4495411345",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development Engineer II, AWS Identity - IAM Identity Center",
+"company": "Amazon Web Services (AWS)",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505996178",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Engineer, Enterprise Engineering",
+"company": "Stripe",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4506100364",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -20806,6 +21061,16 @@
 "years": null
 },
 {
+"title": "QA Accessibility Testing",
+"company": "Pacer Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://www.linkedin.com/jobs/view/4503543644",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Software Engineer, Backend",
 "company": "Tailscale",
 "location": "Remote · United States",
@@ -21108,16 +21373,6 @@
 "source": "Plaid careers",
 "country": "US",
 "years": 2
-},
-{
-"title": "Enterprise Sales Engineer - TOLA",
-"company": "Datadog",
-"location": "Remote · United States",
-"posted": "2026-12-21T14:30:44-05:00",
-"link": "https://careers.datadoghq.com/detail/8498418/?gh_jid=8498418",
-"source": "Datadog careers",
-"country": "US",
-"years": null
 }
 ]
 }
