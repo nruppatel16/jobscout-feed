@@ -1,84 +1,37 @@
 {
-"updated": "2026-12-24T07:30:34+00:00",
+"updated": "2026-12-24T07:40:33+00:00",
 "jobs": [
 {
-"title": "Hematology/Oncology Physician - AI Trainer",
-"company": "",
-"location": "Remote · United States",
+"title": "Research Engineer Intern",
+"company": "Thomson Reuters",
+"location": "Canada",
 "posted": "2026-12-24",
-"link": "https://www.indeed.com/viewjob?jk=016bc4cf7adeb992",
+"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059",
+"source": "Thomson Reuters careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician - Laser Cutting Specialty",
+"company": "Les Distributions Spark & Co Inc,",
+"location": "Waterloo, ON, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=257c0e58af6d0fb7",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": 2,
-"apply": "http://www.indeed.com/job/hematologyoncology-physician-ai-trainer-016bc4cf7adeb992"
-},
-{
-"title": "Outpatient Coder - AI Trainer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-24",
-"link": "https://www.indeed.com/viewjob?jk=e33826892f3d3de4",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/outpatient-coder-ai-trainer-e33826892f3d3de4"
-},
-{
-"title": "Systems Administrator",
-"company": "St. Joseph's Healthcare Hamilton",
-"location": "Hamilton, ON, CA",
-"posted": "2026-12-24",
-"link": "https://ca.indeed.com/viewjob?jk=07eda450c9727e6b",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://stjoes.wd10.myworkdayjobs.com/en-US/STJOESHAM/job/Charlton-Campus-Hamilton-Downtown/Systems-Administrator_JR03229"
-},
-{
-"title": "Software Engineer",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-24",
-"link": "https://www.indeed.com/viewjob?jk=06d6603a422f5008",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://app.idealtraits.com/career/Idealtraits-Test-Agency/385200IND"
-},
-{
-"title": "AI + SELL ON AMAZON + WALMART WEBSITES",
-"company": "Mid city air conditioners",
-"location": "Montréal, QC, CA",
-"posted": "2026-12-24",
-"link": "https://ca.indeed.com/viewjob?jk=188e005cfff962c5",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/ai-sell-amazon-walmart-websites-188e005cfff962c5",
-"part_time": true
-},
-{
-"title": "Looking for Entry-level IT support",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-24",
-"link": "https://www.indeed.com/viewjob?jk=0fe95210f8179a90",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/looking-entry-level-it-support-0fe95210f8179a90",
-"part_time": true
+"apply": "http://ca.indeed.com/job/field-service-technician-laser-cutting-specialty-257c0e58af6d0fb7"
 },
 {
 "title": "Online English Writing and Analysis Course Developer - All Levels",
 "company": "Jadeclass Education",
-"location": "CA (remote)",
+"location": "Remote · United States",
 "posted": "2026-12-24",
-"link": "https://ca.indeed.com/viewjob?jk=a5601a39739342f4",
+"link": "https://www.indeed.com/viewjob?jk=f433ac91f8408805",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": null,
-"apply": "https://apply.workable.com/j/6F0607CCB5",
+"apply": "https://apply.workable.com/j/9E8B134226",
 "part_time": true
 },
 {
@@ -95,25 +48,82 @@
 {
 "title": "Online English Writing and Analysis Course Developer - All Levels",
 "company": "Jadeclass Education",
-"location": "Remote · United States",
+"location": "CA (remote)",
 "posted": "2026-12-24",
-"link": "https://www.indeed.com/viewjob?jk=f433ac91f8408805",
+"link": "https://ca.indeed.com/viewjob?jk=a5601a39739342f4",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "https://apply.workable.com/j/9E8B134226",
+"apply": "https://apply.workable.com/j/6F0607CCB5",
 "part_time": true
 },
 {
-"title": "Field Service Technician - Laser Cutting Specialty",
-"company": "Les Distributions Spark & Co Inc,",
-"location": "Waterloo, ON, CA",
+"title": "Looking for Entry-level IT support",
+"company": "",
+"location": "Remote · United States",
 "posted": "2026-12-24",
-"link": "https://ca.indeed.com/viewjob?jk=257c0e58af6d0fb7",
+"link": "https://www.indeed.com/viewjob?jk=0fe95210f8179a90",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/looking-entry-level-it-support-0fe95210f8179a90",
+"part_time": true
+},
+{
+"title": "AI + SELL ON AMAZON + WALMART WEBSITES",
+"company": "Mid city air conditioners",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=188e005cfff962c5",
 "source": "Indeed",
 "country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/ai-sell-amazon-walmart-websites-188e005cfff962c5",
+"part_time": true
+},
+{
+"title": "Software Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=06d6603a422f5008",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://app.idealtraits.com/career/Idealtraits-Test-Agency/385200IND"
+},
+{
+"title": "Systems Administrator",
+"company": "St. Joseph's Healthcare Hamilton",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=07eda450c9727e6b",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://stjoes.wd10.myworkdayjobs.com/en-US/STJOESHAM/job/Charlton-Campus-Hamilton-Downtown/Systems-Administrator_JR03229"
+},
+{
+"title": "Outpatient Coder - AI Trainer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=e33826892f3d3de4",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/outpatient-coder-ai-trainer-e33826892f3d3de4"
+},
+{
+"title": "Hematology/Oncology Physician - AI Trainer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=016bc4cf7adeb992",
+"source": "Indeed",
+"country": "US",
 "years": 2,
-"apply": "http://ca.indeed.com/job/field-service-technician-laser-cutting-specialty-257c0e58af6d0fb7"
+"apply": "http://www.indeed.com/job/hematologyoncology-physician-ai-trainer-016bc4cf7adeb992"
 },
 {
 "title": "Scotia Jarislowsky Fraser Portfolio Administrator - Collingwood",
@@ -2060,16 +2070,6 @@
 "country": "CA",
 "years": 3,
 "apply": "https://jobs.dayforcehcm.com/en-CA/sunwing/CANDIDATEPORTAL/jobs/3038"
-},
-{
-"title": "Research Engineer Intern",
-"company": "Thomson Reuters",
-"location": "Canada",
-"posted": "2026-12-23",
-"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059",
-"source": "Thomson Reuters careers",
-"country": "CA",
-"years": null
 },
 {
 "title": "New Home Sales Administrator",
