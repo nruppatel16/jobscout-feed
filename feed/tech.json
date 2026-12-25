@@ -1,38 +1,36 @@
 {
-"updated": "2026-12-25T10:49:06+00:00",
+"updated": "2026-12-25T10:59:05+00:00",
 "jobs": [
 {
-"title": "Software Developer",
-"company": "SOFTLINE TECHNOLOGY",
-"location": "Toronto, ON, CA",
+"title": "Computer department coordinator",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=f2740a1ee36dcc7b",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Production Technician",
+"company": "Air Products",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-25",
+"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://softlinetechnology.com/job/title-dashed-rq12150/"
+"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
 },
 {
-"title": "Field Technician (Infrastructure)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Rope access technician (RAT)",
+"company": "Aurora High Altitude Maintenance Ltd.",
+"location": "Surrey, British Columbia, Canada",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
+"source": "Job Bank",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
-},
-{
-"title": "Service Desk Analyst (Advanced Remote Support)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
-"posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
+"years": 3
 },
 {
 "title": "Volunteer Recruitment & Onboarding Coordinator",
@@ -47,25 +45,37 @@
 "part_time": true
 },
 {
-"title": "Rope access technician (RAT)",
-"company": "Aurora High Altitude Maintenance Ltd.",
-"location": "Surrey, British Columbia, Canada",
+"title": "Service Desk Analyst (Advanced Remote Support)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
+"source": "Indeed",
 "country": "CA",
-"years": 3
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
 },
 {
-"title": "Production Technician",
-"company": "Air Products",
-"location": "Edmonton, AB, CA",
+"title": "Field Technician (Infrastructure)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
+"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
+"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
+},
+{
+"title": "Software Developer",
+"company": "SOFTLINE TECHNOLOGY",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-25",
+"link": "https://ca.indeed.com/viewjob?jk=f2740a1ee36dcc7b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://softlinetechnology.com/job/title-dashed-rq12150/"
 },
 {
 "title": "AI Research Engineer",
@@ -1886,7 +1896,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/QHGbGvqk87QgqbrsfVFNmMWYiFNgQ3O8zOiz3rhXY98#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/pcTT46khMTBL1JkjTXbdYHmmKlcifs1VW1reIJV5cNA#.job_boards.Indeed"
 },
 {
 "title": "Développeur·e IA - Agents autonomes & Déploiements clients | Télétravail 100 %",
@@ -2436,6 +2446,86 @@
 "location": "Waterloo, Ontario, Canada",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4496916553",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Engineering Intern - AI & Analytics (May - December 2027)",
+"company": "Rivian and Volkswagen Group Technologies",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4497120086",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Support Specialist - Head Office (Yorkdale)",
+"company": "RETAILORS",
+"location": "North York, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4497801173",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrateur(trice) systèmes Microsoft (Azure)",
+"company": "LGS, an IBM Company",
+"location": "Ville-Marie, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4497864745",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Systems Administrator",
+"company": "Gates Corporation",
+"location": "Brantford, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4495431254",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer, Co-op",
+"company": "Clio",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4475474568",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer support representative - wholesale",
+"company": "TEKsystems",
+"location": "Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989243",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Mechatronics Application Engineer (MAE)",
+"company": "Festo",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504208158",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller ou conseillère en architecture fonctionnelle Microsoft Power Platform",
+"company": "Alithya",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4467089616",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -13869,6 +13959,56 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4505995446",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GRC Platform Configurator - Decision Focus Tool",
+"company": "Randstad Digital",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504923518",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant, Contracts & Technology Transformation",
+"company": "Deloitte",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4497097394",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant, Third Party Risk - Cyber, Strategy & Transformation",
+"company": "Deloitte",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4497210081",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Specialist - Formal & Symbolic Methods",
+"company": "Xanadu",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505938972",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Advisor, AI Risk Engineering and Assurances",
+"company": "Canada Mortgage and Housing Corporation (CMHC) Société canadienne d'hypothèques et de logement(SCHL)",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4497036399",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -25415,16 +25555,6 @@
 "posted": "2026-12-22T09:58:48-05:00",
 "link": "https://careers.datadoghq.com/detail/8500889/?gh_jid=8500889",
 "source": "Datadog careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software Engineer I",
-"company": "Affirm",
-"location": "Remote Canada",
-"posted": "2026-12-22T05:52:55-05:00",
-"link": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
-"source": "Affirm careers",
 "country": "CA",
 "years": null
 }
