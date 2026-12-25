@@ -1,16 +1,27 @@
 {
-"updated": "2026-12-25T05:49:18+00:00",
+"updated": "2026-12-25T05:59:18+00:00",
 "jobs": [
 {
-"title": "Field Technician (Infrastructure)",
+"title": "Volunteer Recruitment & Onboarding Coordinator",
 "company": "",
-"location": "Ottawa, ON, CA (remote)",
+"location": "Remote · United States",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
+"link": "https://www.indeed.com/viewjob?jk=46eedf777fe3ded3",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
+"apply": "http://www.indeed.com/job/volunteer-recruitment-onboarding-coordinator-46eedf777fe3ded3",
+"part_time": true
+},
+{
+"title": "Infrastructure Analyst (3 positions)",
+"company": "NAV CANADA",
+"location": "Ottawa",
+"posted": "2026-12-25",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
+"source": "NAV CANADA careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Service Desk Analyst (Advanced Remote Support)",
@@ -24,26 +35,15 @@
 "apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
 },
 {
-"title": "Infrastructure Analyst (3 positions)",
-"company": "NAV CANADA",
-"location": "Ottawa",
-"posted": "2026-12-25",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
-"source": "NAV CANADA careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Volunteer Recruitment & Onboarding Coordinator",
+"title": "Field Technician (Infrastructure)",
 "company": "",
-"location": "Remote · United States",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=46eedf777fe3ded3",
+"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/volunteer-recruitment-onboarding-coordinator-46eedf777fe3ded3",
-"part_time": true
+"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
 },
 {
 "title": "Director, Student Financial Support & Op",
@@ -1892,6 +1892,36 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4506134329",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Data valorization",
+"company": "Desjardins",
+"location": "Lévis, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4503846134",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Data valorization",
+"company": "Desjardins",
+"location": "Montréal-Ouest, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4503834645",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Developer",
+"company": "PwC Canada",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4506145418",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -13127,6 +13157,37 @@
 "location": "Regina, Saskatchewan, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4505976219",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Programs and Systems Specialist",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=798b61529e83e28e",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897822100"
+},
+{
+"title": "Full Stack Developer .Net",
+"company": "Yochana",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504926160",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Engineer, Azure, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496775177",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
