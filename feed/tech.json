@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T16:27:32+00:00",
+"updated": "2026-12-25T16:37:31+00:00",
 "jobs": [
 {
 "title": "People Systems Administrator",
@@ -111,6 +111,17 @@
 "years": null,
 "apply": "https://cityjobs.nyc.gov/job/desktop-support-intern-in-manhattan-jid-50669",
 "part_time": true
+},
+{
+"title": "IT Analyst II",
+"company": "Alberta Health Services",
+"location": "Calgary, AB, CA (remote)",
+"posted": "2026-12-25",
+"link": "https://ca.indeed.com/viewjob?jk=0447895f2fcba206",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.albertahealthservices.ca/jobs/it-analyst-ii-610585"
 },
 {
 "title": "AI Research Engineer",
@@ -1932,7 +1943,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/pcTT46khMTBL1JkjTXbdYHmmKlcifs1VW1reIJV5cNA#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/Rr4a3SQyWFPRaRxmCbVg8nvS_PNTBAyHkVHc2TtwA00#.job_boards.Indeed"
 },
 {
 "title": "Développeur·e IA - Agents autonomes & Déploiements clients | Télétravail 100 %",
@@ -4124,6 +4135,167 @@
 "posted": "2026-12-24",
 "link": "https://sunlife.wd3.myworkdayjobs.com/Campus/job/Montreal-Quebec/Student--Payout-Annuity-Client-Service-Administrator--Summer-2027-_JR00131135",
 "source": "Sun Life careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Embedded Firmware Security Developer/ Développeur sécurité des micrologiciels embarqués",
+"company": "dormakaba",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4454920416",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur de logiciels embarqués – Architecte",
+"company": "MDA Space",
+"location": "Sainte-Anne-de-Bellevue, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4497855095",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur(euse) de systèmes Edge – Systèmes de vol / Edge Systems Developer – Flight Systems",
+"company": "Flyscan Systems Inc.",
+"location": "Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4505204401",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Controls Design Engineer",
+"company": "Skyjack Inc.",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4496943471",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Engineer",
+"company": "Symbotic",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=358797975be68f86",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Remote--Travel/Technical-Support-Engineer_R8232"
+},
+{
+"title": "DB2 Database Admin",
+"company": "Smart IT Frame LLC",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504470305",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Package Consultant - SAP HANA Basis",
+"company": "IBM",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4495414280",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Package Consultant - SAP HANA Basis",
+"company": "IBM",
+"location": "Bedford, Nova Scotia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4495404709",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste - Données et Intelligence artificielle - Gouvernance, Intégration",
+"company": "Air Canada",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4502568726",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste Microsoft 365 (Sénior)",
+"company": "Services SFT",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4495493771",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Venue Support Specialist",
+"company": "Taiv",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4495451618",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate DevOps/MLOps Engineer",
+"company": "MDA Space",
+"location": "Richmond, British Columbia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4496937591",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAS - Python Migration Specialist",
+"company": "Viva Tech Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4506179706",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Engineer — Mobile Banking Payments Testing, API Testing",
+"company": "Tata Consultancy Services",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4505205511",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Support Specialist, Premium",
+"company": "Airbnb",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4446385029",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Job ID #32420: Application Support Coordinator",
+"company": "City Of Hamilton",
+"location": "Hamilton, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4506303019",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
@@ -15896,6 +16068,56 @@
 "years": null
 },
 {
+"title": "Product Scrum & Functional Consultant - Operate",
+"company": "Deloitte",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496773273",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Engineer, Azure, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496759990",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien, assurance qualité fournisseurs",
+"company": "Safran",
+"location": "Mirabel, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504947174",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Wireless Sales Representative",
+"company": "The Mobile Shop",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4502158402",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IBMi Application Developer",
+"company": "Giant Tiger",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4487407756",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "UI Artist - March of Giants",
 "company": "Ubisoft",
 "location": "Montreal, QC, Canada",
@@ -16177,26 +16399,6 @@
 "source": "Socket careers",
 "country": "US",
 "years": null
-},
-{
-"title": "Specialist Account Executive - AI Security",
-"company": "Zscaler",
-"location": "Remote · United States",
-"posted": "2026-12-22T11:43:04-05:00",
-"link": "https://job-boards.greenhouse.io/zscaler/jobs/5320738007",
-"source": "Zscaler careers",
-"country": "US",
-"years": null
-},
-{
-"title": "Associate Security Engineer",
-"company": "Top Hat",
-"location": "Canada",
-"posted": "2026-12-22T16:38:52.700+00:00",
-"link": "https://jobs.ashbyhq.com/top-hat/1b8f1f0f-7361-4183-a30e-282f82b5b599",
-"source": "Top Hat careers",
-"country": "CA",
-"years": 2
 }
 ]
 }
