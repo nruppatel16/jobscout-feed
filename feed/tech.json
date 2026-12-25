@@ -1,15 +1,27 @@
 {
-"updated": "2026-12-25T07:59:45+00:00",
+"updated": "2026-12-25T08:09:46+00:00",
 "jobs": [
 {
-"title": "Rope access technician (RAT)",
-"company": "Aurora High Altitude Maintenance Ltd.",
-"location": "Surrey, British Columbia, Canada",
+"title": "Field Technician (Infrastructure)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
+"source": "Indeed",
 "country": "CA",
-"years": 3
+"years": null,
+"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
+},
+{
+"title": "Service Desk Analyst (Advanced Remote Support)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
+"posted": "2026-12-25",
+"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
 },
 {
 "title": "Volunteer Recruitment & Onboarding Coordinator",
@@ -24,26 +36,14 @@
 "part_time": true
 },
 {
-"title": "Service Desk Analyst (Advanced Remote Support)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Rope access technician (RAT)",
+"company": "Aurora High Altitude Maintenance Ltd.",
+"location": "Surrey, British Columbia, Canada",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
+"source": "Job Bank",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
-},
-{
-"title": "Field Technician (Infrastructure)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
-"posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
+"years": 3
 },
 {
 "title": "Director, Student Financial Support & Op",
@@ -13163,16 +13163,6 @@
 "years": null
 },
 {
-"title": "Business Systems Consultant, Business Process Engineering (12 Month Contract)",
-"company": "HOOPP",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-23",
-"link": "https://hoopp.wd10.myworkdayjobs.com/HOOPP/job/Toronto-Ontario-Canada/Business-Systems-Consultant--Business-Process-Engineering--12-Month-Contract-_JR102682",
-"source": "HOOPP careers",
-"country": "CA",
-"years": 5
-},
-{
 "title": "Java Developer",
 "company": "Insight Global",
 "location": "Toronto, Ontario, Canada",
@@ -13789,6 +13779,16 @@
 "source": "Tailscale careers",
 "country": "CA",
 "years": null
+},
+{
+"title": "Business Systems Consultant, Business Process Engineering (12 Month Contract)",
+"company": "HOOPP",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-22",
+"link": "https://hoopp.wd10.myworkdayjobs.com/HOOPP/job/Toronto-Ontario-Canada/Business-Systems-Consultant--Business-Process-Engineering--12-Month-Contract-_JR102682",
+"source": "HOOPP careers",
+"country": "CA",
+"years": 5
 },
 {
 "title": "Software Developer",
