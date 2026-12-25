@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T02:17:38+00:00",
+"updated": "2026-12-25T02:27:34+00:00",
 "jobs": [
 {
 "title": "Director, Student Financial Support & Op",
@@ -1618,26 +1618,6 @@
 "years": null
 },
 {
-"title": "Web developer",
-"company": "Source Code",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-24",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988125",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Data engineer",
-"company": "The Skyline Group of Companies",
-"location": "Guelph, Ontario, Canada",
-"posted": "2026-12-24",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988178",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Software Dev Engineer II, Oracle Database@AWS",
 "company": "Amazon Web Services (AWS)",
 "location": "Vancouver, British Columbia, Canada",
@@ -1653,6 +1633,16 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4504957310",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ALMT Trade Processing Business Analyst",
+"company": "Xcelerated Consulting Group, LLC.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504961193",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -5221,7 +5211,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3312&rx_jobId=JR-2026-01553185_20261222&rx_url=https%3A%2F%2Fjobs.chipotle.com%2Fen%2Fjob%2F-%2F-%2F282%2F104950331648%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D142364%26rx_id%3D01c131ee-fef0-11f1-a186-0d5a549c2b36%26rx_job%3DJR-2026-01553185_20261222%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T000436Z%26rx_vp%3Dcpc%26source%3DRecruiticsIndeedOrganic%26src%3DJB-10063"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3312&rx_jobId=JR-2026-01553185_20261222&rx_url=https%3A%2F%2Fjobs.chipotle.com%2Fen%2Fjob%2F-%2F-%2F282%2F104950331648%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D142364%26rx_id%3D01c131ee-fef0-11f1-a186-0d5a549c2b36%26rx_job%3DJR-2026-01553185_20261222%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T020449Z%26rx_vp%3Dcpc%26source%3DRecruiticsIndeedOrganic%26src%3DJB-10063"
 },
 {
 "title": "Composite technician - boat assembly",
@@ -6435,7 +6425,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620267&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18602639-cac2s-integration-technician%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D126280%26rx_id%3D86a337c9-fede-11f1-aac4-81644ee76b36%26rx_job%3D2620267%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T000407Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620267"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620267&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18602639-cac2s-integration-technician%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D126280%26rx_id%3D86a337c9-fede-11f1-aac4-81644ee76b36%26rx_job%3D2620267%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T020409Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620267"
 },
 {
 "title": "Cyber Security Engineer",
@@ -7443,7 +7433,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3436&rx_jobId=R-01379470&rx_url=https%3A%2F%2Fjobs.thermofisher.com%2Fglobal%2Fen%2Fjob%2FR-01379470%2FTechnical-Support-Specialist-Trace-Elemental-Analysis-ICP-MS-ICP-OES-AA-REMOTE%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D123525%26rx_id%3D549efe4f-ff11-11f1-b73f-37f4661a977e%26rx_job%3DR-01379470%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T000444Z%26rx_vp%3Dcpc%26utm_medium%3Dppc%26utm_source%3Drecruitics_indeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3436&rx_jobId=R-01379470&rx_url=https%3A%2F%2Fjobs.thermofisher.com%2Fglobal%2Fen%2Fjob%2FR-01379470%2FTechnical-Support-Specialist-Trace-Elemental-Analysis-ICP-MS-ICP-OES-AA-REMOTE%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D123525%26rx_id%3D549efe4f-ff11-11f1-b73f-37f4661a977e%26rx_job%3DR-01379470%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T020457Z%26rx_vp%3Dcpc%26utm_medium%3Dppc%26utm_source%3Drecruitics_indeedorganic"
 },
 {
 "title": "Information Systems Engineer",
@@ -12532,6 +12522,48 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4505602987",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Services Specialist 1",
+"company": "Choice Hotels",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=5c584996d794faf8",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://choicehotels.wd5.myworkdayjobs.com/en-US/External/job/Scottsdale-AZ---Technology--Digital-Commerce-Center/Technical-Services-Specialist-1_R22884"
+},
+{
+"title": "Wafer Yield & Failure Analysis Engineer",
+"company": "WD",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=05e782d60396c9d1",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.smartrecruiters.com/WesternDigital/744000168792298-wafer-yield-failure-analysis-engineer"
+},
+{
+"title": "QA Strategist",
+"company": "Blue J",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4488486219",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Powerline Technician, Capital Transmission Line Crew",
+"company": "SaskPower",
+"location": "Saskatchewan, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504929624",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
