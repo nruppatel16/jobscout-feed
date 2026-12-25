@@ -1,93 +1,16 @@
 {
-"updated": "2026-12-25T15:47:22+00:00",
+"updated": "2026-12-25T15:57:21+00:00",
 "jobs": [
 {
-"title": "Desktop Support Intern",
-"company": "Department of Finance",
+"title": "People Systems Administrator",
+"company": "Nebius",
 "location": "Remote · United States",
 "posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=7e99394e84ed1506",
+"link": "https://www.indeed.com/viewjob?jk=9c30f4dea4590c6a",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "https://cityjobs.nyc.gov/job/desktop-support-intern-in-manhattan-jid-50669",
-"part_time": true
-},
-{
-"title": "Computer department coordinator",
-"company": "IMP Aerospace and Defence",
-"location": "Halifax, Nova Scotia, Canada",
-"posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Production Technician",
-"company": "Air Products",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
-},
-{
-"title": "Rope access technician (RAT)",
-"company": "Aurora High Altitude Maintenance Ltd.",
-"location": "Surrey, British Columbia, Canada",
-"posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
-"source": "Job Bank",
-"country": "CA",
-"years": 3
-},
-{
-"title": "Volunteer Recruitment & Onboarding Coordinator",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=46eedf777fe3ded3",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/volunteer-recruitment-onboarding-coordinator-46eedf777fe3ded3",
-"part_time": true
-},
-{
-"title": "Service Desk Analyst (Advanced Remote Support)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
-"posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
-"source": "Indeed",
-"country": "CA",
 "years": 2,
-"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
-},
-{
-"title": "Field Technician (Infrastructure)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
-"posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
-},
-{
-"title": "Software Developer",
-"company": "SOFTLINE TECHNOLOGY",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=f2740a1ee36dcc7b",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://softlinetechnology.com/job/title-dashed-rq12150/"
+"apply": "https://grnh.se/gtoq1tb2teu"
 },
 {
 "title": "Part-Time On-Call ISP & BGP Network Engineer (Remote, Asia Time UTC+8)",
@@ -102,15 +25,92 @@
 "part_time": true
 },
 {
-"title": "People Systems Administrator",
-"company": "Nebius",
+"title": "Software Developer",
+"company": "SOFTLINE TECHNOLOGY",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-25",
+"link": "https://ca.indeed.com/viewjob?jk=f2740a1ee36dcc7b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://softlinetechnology.com/job/title-dashed-rq12150/"
+},
+{
+"title": "Field Technician (Infrastructure)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
+"posted": "2026-12-25",
+"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
+},
+{
+"title": "Service Desk Analyst (Advanced Remote Support)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
+"posted": "2026-12-25",
+"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
+},
+{
+"title": "Volunteer Recruitment & Onboarding Coordinator",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=9c30f4dea4590c6a",
+"link": "https://www.indeed.com/viewjob?jk=46eedf777fe3ded3",
 "source": "Indeed",
 "country": "US",
-"years": 2,
-"apply": "https://grnh.se/gtoq1tb2teu"
+"years": null,
+"apply": "http://www.indeed.com/job/volunteer-recruitment-onboarding-coordinator-46eedf777fe3ded3",
+"part_time": true
+},
+{
+"title": "Rope access technician (RAT)",
+"company": "Aurora High Altitude Maintenance Ltd.",
+"location": "Surrey, British Columbia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
+"source": "Job Bank",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Production Technician",
+"company": "Air Products",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-25",
+"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
+},
+{
+"title": "Computer department coordinator",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Desktop Support Intern",
+"company": "Department of Finance",
+"location": "Remote · United States",
+"posted": "2026-12-25",
+"link": "https://www.indeed.com/viewjob?jk=7e99394e84ed1506",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://cityjobs.nyc.gov/job/desktop-support-intern-in-manhattan-jid-50669",
+"part_time": true
 },
 {
 "title": "AI Research Engineer",
@@ -27150,26 +27150,6 @@
 "posted": "2026-12-22",
 "link": "https://enbridge.wd3.myworkdayjobs.com/enbridge_careers/job/Savona-BC-CAN/E-I-Tech_74084-1",
 "source": "Enbridge careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software Engineer, Backend",
-"company": "Tailscale",
-"location": "Remote · United States",
-"posted": "2026-12-22T10:57:32-05:00",
-"link": "https://job-boards.greenhouse.io/tailscale/jobs/4766389005",
-"source": "Tailscale careers",
-"country": "US",
-"years": null
-},
-{
-"title": "Software Engineer, Backend",
-"company": "Tailscale",
-"location": "Remote (Canada",
-"posted": "2026-12-22T10:57:30-05:00",
-"link": "https://job-boards.greenhouse.io/tailscale/jobs/4766345005",
-"source": "Tailscale careers",
 "country": "CA",
 "years": null
 }
