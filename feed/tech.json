@@ -1,16 +1,27 @@
 {
-"updated": "2026-12-25T06:49:22+00:00",
+"updated": "2026-12-25T06:59:22+00:00",
 "jobs": [
 {
-"title": "Field Technician (Infrastructure)",
+"title": "Volunteer Recruitment & Onboarding Coordinator",
 "company": "",
-"location": "Ottawa, ON, CA (remote)",
+"location": "Remote · United States",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
+"link": "https://www.indeed.com/viewjob?jk=46eedf777fe3ded3",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
+"apply": "http://www.indeed.com/job/volunteer-recruitment-onboarding-coordinator-46eedf777fe3ded3",
+"part_time": true
+},
+{
+"title": "Infrastructure Analyst (3 positions)",
+"company": "NAV CANADA",
+"location": "Ottawa",
+"posted": "2026-12-25",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
+"source": "NAV CANADA careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Service Desk Analyst (Advanced Remote Support)",
@@ -24,26 +35,15 @@
 "apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
 },
 {
-"title": "Infrastructure Analyst (3 positions)",
-"company": "NAV CANADA",
-"location": "Ottawa",
-"posted": "2026-12-25",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
-"source": "NAV CANADA careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Volunteer Recruitment & Onboarding Coordinator",
+"title": "Field Technician (Infrastructure)",
 "company": "",
-"location": "Remote · United States",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=46eedf777fe3ded3",
+"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/volunteer-recruitment-onboarding-coordinator-46eedf777fe3ded3",
-"part_time": true
+"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
 },
 {
 "title": "Director, Student Financial Support & Op",
@@ -1972,6 +1972,56 @@
 "location": "(remote)",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4504981086",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Developer",
+"company": "Corpay",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504964630",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer",
+"company": "ENMAX",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504956589",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Engineer",
+"company": "Hire DigITalent Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504968388",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Appliance Technician",
+"company": "ARS Repair and Installation Services inc",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4506140404",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Student, Operational Support and Analytics (Summer 2027)",
+"company": "Sunlife",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4506104753",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -13280,6 +13330,57 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4506107534",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Unix System Administrator",
+"company": "Pacer Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504901947",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Systems Developer - Automation",
+"company": "Co-operators",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503871023",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrator, Commercial Insurance Intake (12 month Contract)",
+"company": "Definity",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-23",
+"link": "https://ca.indeed.com/viewjob?jk=a7da881e98af173e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://hdks.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/9574"
+},
+{
+"title": "Cyber Agentic AI Analyst, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496758896",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Stagiaire consultant SAP CA (mai 2027 - 4 mois)",
+"company": "IBM",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503853873",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
