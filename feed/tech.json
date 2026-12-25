@@ -1,16 +1,6 @@
 {
-"updated": "2026-12-25T04:48:55+00:00",
+"updated": "2026-12-25T04:58:55+00:00",
 "jobs": [
-{
-"title": "Infrastructure Analyst (3 positions)",
-"company": "NAV CANADA",
-"location": "Ottawa",
-"posted": "2026-12-25",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
-"source": "NAV CANADA careers",
-"country": "CA",
-"years": null
-},
 {
 "title": "Volunteer Recruitment & Onboarding Coordinator",
 "company": "",
@@ -22,6 +12,16 @@
 "years": null,
 "apply": "http://www.indeed.com/job/volunteer-recruitment-onboarding-coordinator-46eedf777fe3ded3",
 "part_time": true
+},
+{
+"title": "Infrastructure Analyst (3 positions)",
+"company": "NAV CANADA",
+"location": "Ottawa",
+"posted": "2026-12-25",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
+"source": "NAV CANADA careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Director, Student Financial Support & Op",
@@ -1790,6 +1790,37 @@
 "posted": "2026-12-24",
 "link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059",
 "source": "Thomson Reuters careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "CLDRSRC10658 - Data Engineer",
+"company": "Cloud Resourcing",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=4dc9bdceea4b6d7c",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://candidateportal.ceipal.com/job-details/QHGbGvqk87QgqbrsfVFNmMWYiFNgQ3O8zOiz3rhXY98#.job_boards.Indeed"
+},
+{
+"title": "Développeur·e IA - Agents autonomes & Déploiements clients | Télétravail 100 %",
+"company": "Jobgether",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504959567",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Financial Systems Business Analyst",
+"company": "Jobgether",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504965238",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
@@ -6561,7 +6592,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620267&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18602639-cac2s-integration-technician%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D126280%26rx_id%3D86a337c9-fede-11f1-aac4-81644ee76b36%26rx_job%3D2620267%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T020409Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620267"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620267&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18602639-cac2s-integration-technician%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D126280%26rx_id%3D86a337c9-fede-11f1-aac4-81644ee76b36%26rx_job%3D2620267%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T040402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620267"
 },
 {
 "title": "Cyber Security Engineer",
@@ -12924,6 +12955,36 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4461919779",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Founding Forward Deployed Engineer",
+"company": "Scout Global",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4499953675",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Workday HRIS Specialist",
+"company": "Perseus Group, Constellation Software",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503848212",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Responsable de l'architecture technique, Oracle",
+"company": "Accenture",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504636860",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -19846,16 +19907,6 @@
 "location": "Kitchener, Ontario, Canada",
 "posted": "2026-12-22",
 "link": "https://www.linkedin.com/jobs/view/4496558042",
-"source": "LinkedIn",
-"country": "CA",
-"years": null
-},
-{
-"title": "Founding Forward Deployed Engineer",
-"company": "Scout Global",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-22",
-"link": "https://www.linkedin.com/jobs/view/4499953675",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
