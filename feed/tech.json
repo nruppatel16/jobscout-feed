@@ -1,15 +1,27 @@
 {
-"updated": "2026-12-25T08:19:45+00:00",
+"updated": "2026-12-25T08:29:45+00:00",
 "jobs": [
 {
-"title": "Rope access technician (RAT)",
-"company": "Aurora High Altitude Maintenance Ltd.",
-"location": "Surrey, British Columbia, Canada",
+"title": "Field Technician (Infrastructure)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
+"source": "Indeed",
 "country": "CA",
-"years": 3
+"years": null,
+"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
+},
+{
+"title": "Service Desk Analyst (Advanced Remote Support)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
+"posted": "2026-12-25",
+"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
 },
 {
 "title": "Volunteer Recruitment & Onboarding Coordinator",
@@ -24,26 +36,34 @@
 "part_time": true
 },
 {
-"title": "Service Desk Analyst (Advanced Remote Support)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Rope access technician (RAT)",
+"company": "Aurora High Altitude Maintenance Ltd.",
+"location": "Surrey, British Columbia, Canada",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
+"source": "Job Bank",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
+"years": 3
 },
 {
-"title": "Field Technician (Infrastructure)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
-"posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
-"source": "Indeed",
+"title": "AI Research Engineer",
+"company": "Deloitte",
+"location": "Toronto, ON, CA, M5H 0A9",
+"posted": "2026-12-25T08:00:00+00:00",
+"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-AI-Research-Engineer-ON-M5H-0A9/1319229600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Deloitte careers",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
+"years": 3
+},
+{
+"title": "Salesforce Developer - Digital Customer : Future Opportunities",
+"company": "Deloitte",
+"location": "Toronto, ON, CA, M5H 0A9",
+"posted": "2026-12-25T08:00:00+00:00",
+"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Salesforce-Developer-Digital-Customer-Future-Opportunities-ON-M5H-0A9/1434982700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Deloitte careers",
+"country": "CA",
+"years": 3
 },
 {
 "title": "Director, Student Financial Support & Op",
@@ -1816,16 +1836,6 @@
 "apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4749590/eSimplicity/DevSecOps-Engineer?source=Indeed_Feed"
 },
 {
-"title": "Research Engineer Intern",
-"company": "Thomson Reuters",
-"location": "Canada",
-"posted": "2026-12-24",
-"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059",
-"source": "Thomson Reuters careers",
-"country": "CA",
-"years": null
-},
-{
 "title": "CLDRSRC10658 - Data Engineer",
 "company": "Cloud Resourcing",
 "location": "Toronto, ON, CA",
@@ -2119,6 +2129,46 @@
 "years": null
 },
 {
+"title": "Software Engineer, Infrastructure & Tooling",
+"company": "Tailscale",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4503887470",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development Engineer – Platform",
+"company": "Apera AI",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4506152469",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste-programmeur PL-SQL",
+"company": "Fujitsu",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4506153259",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Finance - Accounts Payable Consultant",
+"company": "Accenture",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504081750",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Software Engineer II, Backend",
 "company": "Toast",
 "location": "Remote - Canada",
@@ -2301,6 +2351,16 @@
 "source": "Benevity careers",
 "country": "CA",
 "years": 2
+},
+{
+"title": "Research Engineer Intern",
+"company": "Thomson Reuters",
+"location": "Canada",
+"posted": "2026-12-23",
+"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059",
+"source": "Thomson Reuters careers",
+"country": "CA",
+"years": null
 },
 {
 "title": "Computer network technician",
@@ -5672,7 +5732,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 5,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3312&rx_jobId=JR-2026-01553185_20261222&rx_url=https%3A%2F%2Fjobs.chipotle.com%2Fen%2Fjob%2F-%2F-%2F282%2F104950331648%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D142364%26rx_id%3D01c131ee-fef0-11f1-a186-0d5a549c2b36%26rx_job%3DJR-2026-01553185_20261222%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T060411Z%26rx_vp%3Dcpc%26source%3DRecruiticsIndeedOrganic%26src%3DJB-10063"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3312&rx_jobId=JR-2026-01553185_20261222&rx_url=https%3A%2F%2Fjobs.chipotle.com%2Fen%2Fjob%2F-%2F-%2F282%2F104950331648%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D142364%26rx_id%3D01c131ee-fef0-11f1-a186-0d5a549c2b36%26rx_job%3DJR-2026-01553185_20261222%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T080408Z%26rx_vp%3Dcpc%26source%3DRecruiticsIndeedOrganic%26src%3DJB-10063"
 },
 {
 "title": "Composite technician - boat assembly",
@@ -6886,7 +6946,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620267&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18602639-cac2s-integration-technician%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D126280%26rx_id%3D86a337c9-fede-11f1-aac4-81644ee76b36%26rx_job%3D2620267%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T060405Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620267"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620267&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18602639-cac2s-integration-technician%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D126280%26rx_id%3D86a337c9-fede-11f1-aac4-81644ee76b36%26rx_job%3D2620267%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T080402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620267"
 },
 {
 "title": "Cyber Security Engineer",
@@ -7894,7 +7954,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3436&rx_jobId=R-01379470&rx_url=https%3A%2F%2Fjobs.thermofisher.com%2Fglobal%2Fen%2Fjob%2FR-01379470%2FTechnical-Support-Specialist-Trace-Elemental-Analysis-ICP-MS-ICP-OES-AA-REMOTE%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D123525%26rx_id%3D549efe4f-ff11-11f1-b73f-37f4661a977e%26rx_job%3DR-01379470%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T060412Z%26rx_vp%3Dcpc%26utm_medium%3Dppc%26utm_source%3Drecruitics_indeedorganic"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3436&rx_jobId=R-01379470&rx_url=https%3A%2F%2Fjobs.thermofisher.com%2Fglobal%2Fen%2Fjob%2FR-01379470%2FTechnical-Support-Specialist-Trace-Elemental-Analysis-ICP-MS-ICP-OES-AA-REMOTE%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D123525%26rx_id%3D549efe4f-ff11-11f1-b73f-37f4661a977e%26rx_job%3DR-01379470%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261225T080410Z%26rx_vp%3Dcpc%26utm_medium%3Dppc%26utm_source%3Drecruitics_indeedorganic"
 },
 {
 "title": "Information Systems Engineer",
@@ -10262,16 +10322,6 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4496644080",
-"source": "LinkedIn",
-"country": "CA",
-"years": null
-},
-{
-"title": "Salesforce Developer - Digital Customer : Future Opportunities",
-"company": "Deloitte",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-23",
-"link": "https://www.linkedin.com/jobs/view/4496763758",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -13453,6 +13503,27 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4503853873",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Imaging Technician",
+"company": "National Archives of Australia",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=4ec227bb0cba3a55",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/897878600"
+},
+{
+"title": "Gestionnaire de projets TI",
+"company": "ALFACONSEIL.CA",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496650516",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
