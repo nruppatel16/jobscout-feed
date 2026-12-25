@@ -1,50 +1,48 @@
 {
-"updated": "2026-12-25T14:53:49+00:00",
+"updated": "2026-12-25T15:03:50+00:00",
 "jobs": [
 {
-"title": "Part-Time On-Call ISP & BGP Network Engineer (Remote, Asia Time UTC+8)",
-"company": "Black Sea Network Co., Ltd.",
+"title": "Desktop Support Intern",
+"company": "Department of Finance",
 "location": "Remote · United States",
 "posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=56e509828658088a",
+"link": "https://www.indeed.com/viewjob?jk=7e99394e84ed1506",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "http://www.indeed.com/job/part-time-call-isp-bgp-network-engineer-remote-asia-time-utc8-56e509828658088a",
+"years": null,
+"apply": "https://cityjobs.nyc.gov/job/desktop-support-intern-in-manhattan-jid-50669",
 "part_time": true
 },
 {
-"title": "Software Developer",
-"company": "SOFTLINE TECHNOLOGY",
-"location": "Toronto, ON, CA",
+"title": "Computer department coordinator",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=f2740a1ee36dcc7b",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Production Technician",
+"company": "Air Products",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-25",
+"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://softlinetechnology.com/job/title-dashed-rq12150/"
+"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
 },
 {
-"title": "Field Technician (Infrastructure)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Rope access technician (RAT)",
+"company": "Aurora High Altitude Maintenance Ltd.",
+"location": "Surrey, British Columbia, Canada",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
+"source": "Job Bank",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
-},
-{
-"title": "Service Desk Analyst (Advanced Remote Support)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
-"posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
+"years": 3
 },
 {
 "title": "Volunteer Recruitment & Onboarding Coordinator",
@@ -59,46 +57,48 @@
 "part_time": true
 },
 {
-"title": "Rope access technician (RAT)",
-"company": "Aurora High Altitude Maintenance Ltd.",
-"location": "Surrey, British Columbia, Canada",
+"title": "Service Desk Analyst (Advanced Remote Support)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
+"source": "Indeed",
 "country": "CA",
-"years": 3
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
 },
 {
-"title": "Production Technician",
-"company": "Air Products",
-"location": "Edmonton, AB, CA",
+"title": "Field Technician (Infrastructure)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
+"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
+"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
 },
 {
-"title": "Computer department coordinator",
-"company": "IMP Aerospace and Defence",
-"location": "Halifax, Nova Scotia, Canada",
+"title": "Software Developer",
+"company": "SOFTLINE TECHNOLOGY",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=f2740a1ee36dcc7b",
+"source": "Indeed",
 "country": "CA",
-"years": null
+"years": null,
+"apply": "https://softlinetechnology.com/job/title-dashed-rq12150/"
 },
 {
-"title": "Desktop Support Intern",
-"company": "Department of Finance",
+"title": "Part-Time On-Call ISP & BGP Network Engineer (Remote, Asia Time UTC+8)",
+"company": "Black Sea Network Co., Ltd.",
 "location": "Remote · United States",
 "posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=7e99394e84ed1506",
+"link": "https://www.indeed.com/viewjob?jk=56e509828658088a",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "https://cityjobs.nyc.gov/job/desktop-support-intern-in-manhattan-jid-50669",
+"years": 3,
+"apply": "http://www.indeed.com/job/part-time-call-isp-bgp-network-engineer-remote-asia-time-utc8-56e509828658088a",
 "part_time": true
 },
 {
@@ -3502,6 +3502,206 @@
 "location": "",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4505207069",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Professional Services Intern",
+"company": "Axis Communications",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4497822844",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineering Intern, AI Inference Systems - Summer 2027",
+"company": "NVIDIA",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4497128006",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Business Analyst",
+"company": "Scotiabank",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4480710894",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Mulesoft Business Analyst",
+"company": "Cognizant",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4496988000",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Curam Business Analyst",
+"company": "Deloitte",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4498145131",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Operations Analyst",
+"company": "Hammond Power Solutions",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4489643764",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Technician",
+"company": "Infotree Global Solutions",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4505200478",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer",
+"company": "Scotiabank",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4487835954",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur·euse Full Stack",
+"company": "ALFACONSEIL.CA",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504992772",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administratrice ou administrateur Google Workspace",
+"company": "BRP",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4482132161",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Analyst",
+"company": "Scotiabank",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4480274446",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Product Assurance Engineer",
+"company": "MDA Space",
+"location": "Sainte-Anne-de-Bellevue, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4496941464",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste assurance qualité opérations",
+"company": "Air Inuit",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4496986169",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Representative",
+"company": "Omterra",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4497140104",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Support Specialist - Collision",
+"company": "Fix Network World",
+"location": "Burlington, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4470893896",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GL Implementation Consultant",
+"company": "Dayforce",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4495443155",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "HR Data Product Business Analyst (Hybrid) / Analyste d’affaires, produits de données RH (hybride)",
+"company": "Morgan Stanley",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4480285576",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur·euse front-end",
+"company": "REF Digital",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4497260270",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Design Engineer - Canada",
+"company": "Ashby",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4427249883",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Engineer",
+"company": "Hillview Consulting Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4501884176",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -15139,6 +15339,36 @@
 "years": null
 },
 {
+"title": "Associate Solutions Engineer (Full Time) – Canada",
+"company": "Cisco",
+"location": "Saint-Laurent, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505968727",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien administratif, technologies de l'information TI",
+"company": "Familiprix",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504915218",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Class Assessment Engineer-In-Training",
+"company": "TC Energy",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503834480",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "UI Artist - March of Giants",
 "company": "Ubisoft",
 "location": "Montreal, QC, Canada",
@@ -26690,16 +26920,6 @@
 "source": "Amplitude careers",
 "country": "US",
 "years": 2
-},
-{
-"title": "Enterprise Sales Engineer - Canada",
-"company": "Datadog",
-"location": "Ontario, Canada, Remote",
-"posted": "2026-12-22T09:58:48-05:00",
-"link": "https://careers.datadoghq.com/detail/8500889/?gh_jid=8500889",
-"source": "Datadog careers",
-"country": "CA",
-"years": null
 }
 ]
 }
