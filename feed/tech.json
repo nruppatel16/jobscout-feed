@@ -1,27 +1,16 @@
 {
-"updated": "2026-12-25T07:19:46+00:00",
+"updated": "2026-12-25T07:29:45+00:00",
 "jobs": [
 {
-"title": "Volunteer Recruitment & Onboarding Coordinator",
+"title": "Field Technician (Infrastructure)",
 "company": "",
-"location": "Remote · United States",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=46eedf777fe3ded3",
+"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
 "source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/volunteer-recruitment-onboarding-coordinator-46eedf777fe3ded3",
-"part_time": true
-},
-{
-"title": "Infrastructure Analyst (3 positions)",
-"company": "NAV CANADA",
-"location": "Ottawa",
-"posted": "2026-12-25",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
-"source": "NAV CANADA careers",
 "country": "CA",
-"years": null
+"years": null,
+"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
 },
 {
 "title": "Service Desk Analyst (Advanced Remote Support)",
@@ -35,15 +24,26 @@
 "apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
 },
 {
-"title": "Field Technician (Infrastructure)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Infrastructure Analyst (3 positions)",
+"company": "NAV CANADA",
+"location": "Ottawa",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
-"source": "Indeed",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
+"source": "NAV CANADA careers",
 "country": "CA",
+"years": null
+},
+{
+"title": "Volunteer Recruitment & Onboarding Coordinator",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-25",
+"link": "https://www.indeed.com/viewjob?jk=46eedf777fe3ded3",
+"source": "Indeed",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
+"apply": "http://www.indeed.com/job/volunteer-recruitment-onboarding-coordinator-46eedf777fe3ded3",
+"part_time": true
 },
 {
 "title": "Director, Student Financial Support & Op",
@@ -2023,6 +2023,57 @@
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4506104753",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sales Enablement Specialist- Guaranteed Wealth Solutions",
+"company": "Manulife",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504943531",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Locksmith Technician",
+"company": "Gunnebo",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=6935876d496ca25b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://apply.workable.com/j/CC3A4CCB2A"
+},
+{
+"title": "Post-Training Research Engineer (Remote)",
+"company": "Crewlia",
+"location": "(remote)",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504960889",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Server administrator",
+"company": "Parent Organization",
+"location": "Onward Willow, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989145",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Software systems designer",
+"company": "PCL Construction",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989071",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
