@@ -1,16 +1,27 @@
 {
-"updated": "2026-12-25T07:49:46+00:00",
+"updated": "2026-12-25T07:59:45+00:00",
 "jobs": [
 {
-"title": "Field Technician (Infrastructure)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Rope access technician (RAT)",
+"company": "Aurora High Altitude Maintenance Ltd.",
+"location": "Surrey, British Columbia, Canada",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
+"source": "Job Bank",
 "country": "CA",
+"years": 3
+},
+{
+"title": "Volunteer Recruitment & Onboarding Coordinator",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-25",
+"link": "https://www.indeed.com/viewjob?jk=46eedf777fe3ded3",
+"source": "Indeed",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
+"apply": "http://www.indeed.com/job/volunteer-recruitment-onboarding-coordinator-46eedf777fe3ded3",
+"part_time": true
 },
 {
 "title": "Service Desk Analyst (Advanced Remote Support)",
@@ -24,26 +35,15 @@
 "apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
 },
 {
-"title": "Infrastructure Analyst (3 positions)",
-"company": "NAV CANADA",
-"location": "Ottawa",
-"posted": "2026-12-25",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
-"source": "NAV CANADA careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Volunteer Recruitment & Onboarding Coordinator",
+"title": "Field Technician (Infrastructure)",
 "company": "",
-"location": "Remote · United States",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=46eedf777fe3ded3",
+"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/volunteer-recruitment-onboarding-coordinator-46eedf777fe3ded3",
-"part_time": true
+"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
 },
 {
 "title": "Director, Student Financial Support & Op",
@@ -154,6 +154,16 @@
 "posted": "2026-12-24T16:08:40.552+00:00",
 "link": "https://jobs.ashbyhq.com/benevity/d81c9a4f-9968-4123-970e-ad8c09b0be49",
 "source": "Benevity careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Infrastructure Analyst (3 positions)",
+"company": "NAV CANADA",
+"location": "Ottawa",
+"posted": "2026-12-24",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
+"source": "NAV CANADA careers",
 "country": "CA",
 "years": null
 },
@@ -2074,6 +2084,37 @@
 "posted": "2026-12-24",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989071",
 "source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Heating, Refrigeration, Air Conditioning Technician",
+"company": "LOYALIST COLLEGE",
+"location": "Tyendinaga, ON, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=f1d92022d184c7c1",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://gjobs.neogov.ca/careers/loyalistcollege/jobs/121424/heating-refrigeration-air-conditioning-hrac-technician"
+},
+{
+"title": "Technical Writer - Proposals Group",
+"company": "EBC Inc.",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4496978841",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Finance – Group Reporting Consultant",
+"company": "Accenture",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504091392",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
@@ -13132,16 +13173,6 @@
 "years": 5
 },
 {
-"title": "Software Developer",
-"company": "NAV CANADA",
-"location": "Ottawa",
-"posted": "2026-12-23",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8687",
-"source": "NAV CANADA careers",
-"country": "CA",
-"years": null
-},
-{
 "title": "Java Developer",
 "company": "Insight Global",
 "location": "Toronto, Ontario, Canada",
@@ -13756,6 +13787,16 @@
 "posted": "2026-12-22T11:01:15-05:00",
 "link": "https://job-boards.greenhouse.io/tailscale/jobs/4766339005",
 "source": "Tailscale careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer",
+"company": "NAV CANADA",
+"location": "Ottawa",
+"posted": "2026-12-22",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8687",
+"source": "NAV CANADA careers",
 "country": "CA",
 "years": null
 },
@@ -24990,46 +25031,6 @@
 "source": "Affirm careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "Architecte de solutions, services professionnels",
-"company": "Bell",
-"location": "Ville de Québec, QC, CA",
-"posted": "2026-12-22T08:00:00+00:00",
-"link": "https://jobs.bce.ca/bell/job/Ville-de-Qu%C3%A9bec-Architecte-de-solutions%2C-services-professionnels-QC/1438432700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Bell careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Consultant, Third Party Risk - Cyber, Strategy & Transformation",
-"company": "Deloitte",
-"location": "Toronto, ON, CA, M5H 0A9",
-"posted": "2026-12-22T08:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Consultant%2C-Third-Party-Risk-Cyber%2C-Strategy-&-Transformation-ON-M5H-0A9/1453052100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
-"country": "CA",
-"years": 1
-},
-{
-"title": "Cloud Engineer, Azure, Deloitte Global Technology",
-"company": "Deloitte",
-"location": "Toronto, ON, CA, M5H 0A9",
-"posted": "2026-12-22T08:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Cloud-Engineer%2C-Azure%2C-Deloitte-Global-Technology-ON-M5H-0A9/1452925200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
-"country": "CA",
-"years": 3
-},
-{
-"title": "Consultant, Contracts & Technology Transformation",
-"company": "Deloitte",
-"location": "Toronto, ON, CA, M5H 0A9",
-"posted": "2026-12-22T08:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Consultant%2C-Contracts-&-Technology-Transformation-ON-M5H-0A9/1453157400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
-"country": "CA",
-"years": 1
 }
 ]
 }
