@@ -1,26 +1,27 @@
 {
-"updated": "2026-12-25T09:18:37+00:00",
+"updated": "2026-12-25T09:28:37+00:00",
 "jobs": [
 {
-"title": "Production Technician",
-"company": "Air Products",
-"location": "Edmonton, AB, CA",
+"title": "Field Technician (Infrastructure)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
+"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
+"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
 },
 {
-"title": "Rope access technician (RAT)",
-"company": "Aurora High Altitude Maintenance Ltd.",
-"location": "Surrey, British Columbia, Canada",
+"title": "Service Desk Analyst (Advanced Remote Support)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
+"source": "Indeed",
 "country": "CA",
-"years": 3
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
 },
 {
 "title": "Volunteer Recruitment & Onboarding Coordinator",
@@ -35,26 +36,25 @@
 "part_time": true
 },
 {
-"title": "Service Desk Analyst (Advanced Remote Support)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Rope access technician (RAT)",
+"company": "Aurora High Altitude Maintenance Ltd.",
+"location": "Surrey, British Columbia, Canada",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
+"source": "Job Bank",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
+"years": 3
 },
 {
-"title": "Field Technician (Infrastructure)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Production Technician",
+"company": "Air Products",
+"location": "Edmonton, AB, CA",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
+"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
+"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
 },
 {
 "title": "AI Research Engineer",
@@ -530,7 +530,7 @@
 {
 "title": "FRONT END DEVELOPER | TELEHEALTH AND ECOMMERCE",
 "company": "",
-"location": "Halifax, NS, CA (remote)",
+"location": "Halifax, NS, CA",
 "posted": "2026-12-24",
 "link": "https://ca.indeed.com/viewjob?jk=690967787516782a",
 "source": "Indeed",
@@ -541,13 +541,13 @@
 {
 "title": "CONVERSION RATE OPTIMIZATION SPECIALIST | TELEHEALTH AND ECOMMERCE",
 "company": "",
-"location": "Halifax, NS, CA (remote)",
+"location": "Halifax, NS, CA",
 "posted": "2026-12-24",
 "link": "https://ca.indeed.com/viewjob?jk=46e750537ad9381a",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://wowsuite.bamboohr.com/careers/1381?source=indeed&src=indeed&postedDate=2026-12-24"
+"apply": "https://wowsuite.bamboohr.com/careers/1381?source=indeed&src=indeed&postedDate=2026-12-25"
 },
 {
 "title": "User support technician",
@@ -2235,6 +2235,46 @@
 "location": "Surrey, British Columbia, Canada",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4503860455",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist II, Marketing",
+"company": "Thumbtack",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4489693997",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Learning Technology Systems Administrator",
+"company": "York University",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4481537527",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Programmer Analyst 2 - .Net C# Remote Contract",
+"company": "Compugen Inc",
+"location": "Rankin Location 15 D, Ontario, Canada (remote)",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504963580",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
+"company": "EY",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504980242",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -13611,6 +13651,26 @@
 "apply": "https://careers.fedex.com/operations-administrator-ii/job/P25-406024-1?utm_domicile=unspecified&utm_persona=unspecified&utm_trackedsource=srm_indeed_org&utm_subco=FECCN",
 "french": true,
 "part_time": true
+},
+{
+"title": "Supply Chain Network Operation, Sourcing & Procurement Consultant",
+"company": "Deloitte",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496777073",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant Application Development",
+"company": "CIBC",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4493945500",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "UI Artist - March of Giants",
