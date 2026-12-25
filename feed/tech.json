@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T01:16:54+00:00",
+"updated": "2026-12-25T01:26:53+00:00",
 "jobs": [
 {
 "title": "Technical Support Specialist - Bilingual Spanish",
@@ -406,18 +406,18 @@
 "apply": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=80271&lang=en_US&jobPipeline=Indeed"
 },
 {
-"title": "Clinical Informatics Specialist, Generic Health Sciences",
+"title": "Clinical Informatics Specialist, Generic Health Sciences - BC Cancer Prince George",
 "company": "Provincial Health Services Authority (PHSA)",
-"location": "Prince George, BC, CA",
+"location": "Prince George, BC, CA (remote)",
 "posted": "2026-12-24",
 "link": "https://ca.indeed.com/viewjob?jk=fb645cbb4dbaa7eb",
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://jobs.phsa.ca/job/clinical-informatics-specialist-generic-health-sciences"
+"apply": "https://jobs.phsa.ca/job/clinical-informatics-specialist-generic-health-sciences-bc-cancer-prince-george"
 },
 {
-"title": "Nurse, Clinical Informatics Specialist",
+"title": "Nurse, Clinical Informatics Specialist - BC Cancer Vancouver",
 "company": "Provincial Health Services Authority (PHSA)",
 "location": "Vancouver, BC, CA",
 "posted": "2026-12-24",
@@ -425,7 +425,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 3,
-"apply": "https://jobs.phsa.ca/job/nurse-clinical-informatics-specialist-0"
+"apply": "https://jobs.phsa.ca/job/nurse-clinical-informatics-specialist-bc-cancer-vancouver"
 },
 {
 "title": "Responsable des technologies numériques et solutions d'affaires",
@@ -1431,16 +1431,6 @@
 "apply": "https://grnh.se/i0v4isdf2us"
 },
 {
-"title": "Data engineer",
-"company": "The Skyline Group of Companies",
-"location": "Guelph, Ontario, Canada",
-"posted": "2026-12-24",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988178",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Adaptive Technology Specialist",
 "company": "Connecticut State Community College",
 "location": "Remote · United States",
@@ -1488,6 +1478,49 @@
 "location": "Greater Sudbury, Ontario, Canada",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4506101929",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Teaching & Learning Technician",
+"company": "Carleton University",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4505221422",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Monitor Technician I",
+"company": "Lexington Health",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=8180b9b89deefdb5",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.lexhealth.com/LMC/job/West-Columbia-Monitor-Technician-I-SC-29169/1461253200/"
+},
+{
+"title": "Front End Checkout Team Associate",
+"company": "Walmart",
+"location": "Hawkesbury, ON, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=2ad3cf77829e0e47",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/CAN-ON-HAWKESBURY-01159-WM-SUPERCENTER/Front-End-Checkout-Team-Associate_R-2746737",
+"part_time": true
+},
+{
+"title": "Technicien en infrastructure réseau | Network Infrastructure Technician, Global Network Deploy - YUL",
+"company": "Amazon Web Services (AWS)",
+"location": "Pointe-Claire, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4506115282",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -2800,7 +2833,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980510",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"part_time": true
 },
 {
 "title": "Software Developer II",
@@ -11959,16 +11993,6 @@
 "years": null
 },
 {
-"title": "Information technology (IT) analyst",
-"company": "ADECCO",
-"location": "Markham, Ontario, Canada",
-"posted": "2026-12-23",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980500",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Bilingual IT Support Specialists-2",
 "company": "Advance Auto Parts",
 "location": "Bolton, Ontario, Canada",
@@ -12134,6 +12158,117 @@
 "location": "Greater Toronto Area, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4503853063",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste Assurance Qualité",
+"company": "Robotiq",
+"location": "St-Nicolas, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504690977",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Accessibility Testing",
+"company": "Apptoza Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505960142",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Supplier Quality Assurance Technician",
+"company": "Safran",
+"location": "Mirabel, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504948149",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Supplier Quality Assurance Engineer",
+"company": "Modexus Solutions",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4491745552",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technology Support Specialist",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-23",
+"link": "https://www.indeed.com/viewjob?jk=bba5d7dc872c3ea0",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://apply.appone.com:443/job/6b2c0f782935691bc990578c?utm_source=INDEED"
+},
+{
+"title": "Python Developer",
+"company": "Grand Software Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505961780",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate, Cyber Strategy and Transformation",
+"company": "PwC Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505979647",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Business Systems Analyst (Data/Fraud)",
+"company": "BeachHead",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4506101376",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Superviseur, Livraison d'applications - Guidewire (D2M)",
+"company": "Wawanesa Insurance",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4501384916",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Supply Chain Network Operation, Sourcing & Procurement Consultant",
+"company": "Deloitte",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496765816",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Consultant Intern (May 2027 - 4 Months)",
+"company": "IBM",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503868227",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -13196,7 +13331,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975883",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Information technology (IT) analyst",
@@ -13206,7 +13342,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50975869",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Digital Agriculture Technologist",
