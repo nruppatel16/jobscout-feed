@@ -1,27 +1,26 @@
 {
-"updated": "2026-12-25T09:08:37+00:00",
+"updated": "2026-12-25T09:18:37+00:00",
 "jobs": [
 {
-"title": "Field Technician (Infrastructure)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Production Technician",
+"company": "Air Products",
+"location": "Edmonton, AB, CA",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
+"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
+"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
 },
 {
-"title": "Service Desk Analyst (Advanced Remote Support)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Rope access technician (RAT)",
+"company": "Aurora High Altitude Maintenance Ltd.",
+"location": "Surrey, British Columbia, Canada",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
+"source": "Job Bank",
 "country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
+"years": 3
 },
 {
 "title": "Volunteer Recruitment & Onboarding Coordinator",
@@ -36,25 +35,26 @@
 "part_time": true
 },
 {
-"title": "Rope access technician (RAT)",
-"company": "Aurora High Altitude Maintenance Ltd.",
-"location": "Surrey, British Columbia, Canada",
+"title": "Service Desk Analyst (Advanced Remote Support)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
+"source": "Indeed",
 "country": "CA",
-"years": 3
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
 },
 {
-"title": "Production Technician",
-"company": "Air Products",
-"location": "Edmonton, AB, CA",
+"title": "Field Technician (Infrastructure)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
+"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
+"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
 },
 {
 "title": "AI Research Engineer",
@@ -75,6 +75,26 @@
 "source": "Deloitte careers",
 "country": "CA",
 "years": 3
+},
+{
+"title": "ServiceNow Developer, IRM & Security Operations, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Toronto, ON, CA, M5H 0A9",
+"posted": "2026-12-25T08:00:00+00:00",
+"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-ServiceNow-Developer%2C-IRM-&-Security-Operations%2C-Deloitte-Global-Technology-ON-M5H-0A9/1454039800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Deloitte careers",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Consultant, Supply Chain & Network Operations -Logistics & Distribution",
+"company": "Deloitte",
+"location": "Montreal, QC, CA, H3B 4T9",
+"posted": "2026-12-25T08:00:00+00:00",
+"link": "https://careers.deloitte.ca/job/Montreal%2C-QC-Consultant%2C-Supply-Chain-&-Network-Operations-Logistics-&-Distribution-QC-H3B-4T9/1454044900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Deloitte careers",
+"country": "CA",
+"years": 2
 },
 {
 "title": "Director, Student Financial Support & Op",
@@ -22418,16 +22438,6 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-22",
 "link": "https://www.linkedin.com/jobs/view/4503512202",
-"source": "LinkedIn",
-"country": "CA",
-"years": null
-},
-{
-"title": "ServiceNow Developer, IRM & Security Operations, Deloitte Global Technology",
-"company": "Deloitte",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-22",
-"link": "https://www.linkedin.com/jobs/view/4496779029",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
