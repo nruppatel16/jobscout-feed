@@ -1,50 +1,36 @@
 {
-"updated": "2026-12-25T11:49:05+00:00",
+"updated": "2026-12-25T11:59:05+00:00",
 "jobs": [
 {
-"title": "Part-Time On-Call ISP & BGP Network Engineer (Remote, Asia Time UTC+8)",
-"company": "Black Sea Network Co., Ltd.",
-"location": "Remote · United States",
+"title": "Computer department coordinator",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
 "posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=56e509828658088a",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "http://www.indeed.com/job/part-time-call-isp-bgp-network-engineer-remote-asia-time-utc8-56e509828658088a",
-"part_time": true
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
-"title": "Software Developer",
-"company": "SOFTLINE TECHNOLOGY",
-"location": "Toronto, ON, CA",
+"title": "Production Technician",
+"company": "Air Products",
+"location": "Edmonton, AB, CA",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=f2740a1ee36dcc7b",
+"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://softlinetechnology.com/job/title-dashed-rq12150/"
+"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
 },
 {
-"title": "Field Technician (Infrastructure)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Rope access technician (RAT)",
+"company": "Aurora High Altitude Maintenance Ltd.",
+"location": "Surrey, British Columbia, Canada",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
+"source": "Job Bank",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
-},
-{
-"title": "Service Desk Analyst (Advanced Remote Support)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
-"posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
+"years": 3
 },
 {
 "title": "Volunteer Recruitment & Onboarding Coordinator",
@@ -59,35 +45,49 @@
 "part_time": true
 },
 {
-"title": "Rope access technician (RAT)",
-"company": "Aurora High Altitude Maintenance Ltd.",
-"location": "Surrey, British Columbia, Canada",
+"title": "Service Desk Analyst (Advanced Remote Support)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
+"source": "Indeed",
 "country": "CA",
-"years": 3
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
 },
 {
-"title": "Production Technician",
-"company": "Air Products",
-"location": "Edmonton, AB, CA",
+"title": "Field Technician (Infrastructure)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
+"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
+"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
 },
 {
-"title": "Computer department coordinator",
-"company": "IMP Aerospace and Defence",
-"location": "Halifax, Nova Scotia, Canada",
+"title": "Software Developer",
+"company": "SOFTLINE TECHNOLOGY",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=f2740a1ee36dcc7b",
+"source": "Indeed",
 "country": "CA",
-"years": null
+"years": null,
+"apply": "https://softlinetechnology.com/job/title-dashed-rq12150/"
+},
+{
+"title": "Part-Time On-Call ISP & BGP Network Engineer (Remote, Asia Time UTC+8)",
+"company": "Black Sea Network Co., Ltd.",
+"location": "Remote · United States",
+"posted": "2026-12-25",
+"link": "https://www.indeed.com/viewjob?jk=56e509828658088a",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/part-time-call-isp-bgp-network-engineer-remote-asia-time-utc8-56e509828658088a",
+"part_time": true
 },
 {
 "title": "AI Research Engineer",
@@ -2638,6 +2638,96 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4496996984",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "FY27 Intern - Firmware Engineering Internship - Canada (16 months)",
+"company": "Qualcomm",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4488380688",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Nuclear Digital Consulting Intern (Coming Soon!)",
+"company": "Nuclear Promise X",
+"location": "Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4442855426",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer",
+"company": "Thomson Reuters",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4481189188",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GTM Engineer",
+"company": "Just Appraised",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4495444028",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Support Technician/Technicien de soutien informatique",
+"company": "Omterra",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4497131450",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur de support en service pour l'ingénierie des structures avion - In-service Support Engineer for Structure Engineering",
+"company": "Airbus Aircraft",
+"location": "Mirabel, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4503883632",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Guards Evening/Overnight - Vancouver",
+"company": "Guardteck Security Corp.",
+"location": "Metro Vancouver A, British Columbia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4506133121",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Engineer I, Systems Reliability Engineering",
+"company": "Levi Strauss & Co.",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4489042479",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Success Associate - 12 Month Contract",
+"company": "Trudell Medical International",
+"location": "London, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4489049459",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -14171,6 +14261,26 @@
 "location": "Dartmouth, Nova Scotia, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4502166139",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Consultant Associate (May 2027)",
+"company": "IBM",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503853741",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security & Incident Controller",
+"company": "OCS",
+"location": "Windsor, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4491272696",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
