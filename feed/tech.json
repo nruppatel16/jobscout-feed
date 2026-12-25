@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T23:46:19+00:00",
+"updated": "2026-12-24T23:56:19+00:00",
 "jobs": [
 {
 "title": "Technical Support Specialist - Bilingual Spanish",
@@ -1362,6 +1362,63 @@
 "source": "Job Bank",
 "country": "CA",
 "years": 1
+},
+{
+"title": "Associate GRC Analyst",
+"company": "407 ETR Concession Company",
+"location": "Woodbridge, ON, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=37d780eb3c6b1879",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://407etr.wd3.myworkdayjobs.com/en-US/407_ETR_Careers/job/Woodbridge-Ontario/Associate-GRC-Analyst_JR101339",
+"part_time": true
+},
+{
+"title": "Project Engineer II",
+"company": "Parkland County",
+"location": "Parkland County, AB, CA (remote)",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=46a748e875e98b0c",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://parklandcounty.applytojob.com/apply/vs1b8R01oA/Project-Engineer-II?source=INDE&~"
+},
+{
+"title": "Full Stack Software Developer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=4b16a843c130988f",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/full-stack-software-developer-4b16a843c130988f"
+},
+{
+"title": "Full Stack .NET Developer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=f6600d1e4f7ae077",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/full-stack-net-developer-f6600d1e4f7ae077"
+},
+{
+"title": "NW-SCORE Research Scientist/Engineer 2",
+"company": "University Of Washington",
+"location": "Remote · United States",
+"posted": "2026-12-24",
+"link": "https://www.indeed.com/viewjob?jk=26a1a7bb50d1638a",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://wd5.myworkdaysite.com/en-US/recruiting/uw/uwhires/job/Seattle-Campus/NW-SCORE-Research-Scientist-Engineer-2_REQ-0000140185",
+"part_time": true
 },
 {
 "title": "Software Engineer II, Backend",
@@ -6141,7 +6198,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620267&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18602639-cac2s-integration-technician%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D126280%26rx_id%3D86a337c9-fede-11f1-aac4-81644ee76b36%26rx_job%3D2620267%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261224T200402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620267"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620267&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18602639-cac2s-integration-technician%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D126280%26rx_id%3D86a337c9-fede-11f1-aac4-81644ee76b36%26rx_job%3D2620267%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261224T220403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620267"
 },
 {
 "title": "Cyber Security Engineer",
@@ -11415,6 +11472,226 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4505943862",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénierie en service - Spécialiste de système hydraulique / In-Service Eng - Hydraulic System Specialist",
+"company": "Airbus",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4480987681",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Principle Software Engineer, Data and Applied AI",
+"company": "Carter Forest Products",
+"location": "",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4502992023",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Applied AI Specialist – Front-End Development – 2027",
+"company": "IBM",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503858532",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Graduate Engineer, Process Controls",
+"company": "DMC Mining Services",
+"location": "Thunder Bay, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4487971787",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Junior R&D Design Engineer",
+"company": "Bourgault Industries Ltd.",
+"location": "St Brieux, Saskatchewan, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496779378",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrator, Corporate Radio System",
+"company": "City of Ottawa / Ville d’Ottawa",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503278094",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Support Specialist, Regulatory Response",
+"company": "Airbnb",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505925232",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Applied AI Specialist – Cloud Full Stack Development – 2027",
+"company": "IBM",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503866118",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Applied AI Specialist – Cloud Full Stack Development – 2027",
+"company": "IBM",
+"location": "Bedford, Nova Scotia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503861324",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sales Engineer, IND",
+"company": "GRUNDFOS",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505698943",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Life Safety Systems Representative",
+"company": "Johnson Controls",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4487431759",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant SAP associé CA (mai 2027)",
+"company": "IBM",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503852903",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant SAP Fieldglass",
+"company": "Deloitte",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496759935",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant SAP associé CA (mai 2027)",
+"company": "IBM",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503861454",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Payment Systems Production Support",
+"company": "Aptino, Inc.",
+"location": "Quebec, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503867236",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, IT & Software Engineering - Summer 2027",
+"company": "MaRS Discovery District",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504605880",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Consultant Intern (May 2027 - 4 Months)",
+"company": "IBM",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503865235",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Stagiaire consultant SAP CA (mai 2027 - 4 mois)",
+"company": "IBM",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4503873038",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Indigenous Engineer Intern/co-op",
+"company": "GHD",
+"location": "Dartmouth, Nova Scotia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4406536687",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Android Engineer, Terminal - CA",
+"company": "Stripe",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4505994531",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Developer",
+"company": "Altis",
+"location": "Greater Vancouver, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504928236",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Game Developer | $60/hr Remote",
+"company": "Crossing Hurdles",
+"location": "(remote)",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4496297572",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -23135,86 +23412,6 @@
 "source": "Bombardier careers",
 "country": "CA",
 "years": 5
-},
-{
-"title": "Tech & Transformation - Engineering - Co-op/Intern 2027 - Multiple Locations",
-"company": "Deloitte",
-"location": "Montreal, QC, CA, H3B 4T9",
-"posted": "2026-12-22T00:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Montreal%2C-QC-Tech-&-Transformation-Engineering-Co-opIntern-2027-Multiple-Locations-QC-H3B-4T9/1460588100/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Bilingual Scrum Master, Global Payments Engineering (English/Spanish)",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M1L 4S2",
-"posted": "2026-12-22T00:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Bilingual-Scrum-Master%2C-Global-Payments-Engineering-%28EnglishSpanish%29-ON-M1L-4S2/609193717/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": 3
-},
-{
-"title": "Software Engineer (Java)",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M5C2V9",
-"posted": "2026-12-22T00:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Software-Engineer-%28Java%29-ON-M5C2V9/609195217/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Data Analyst",
-"company": "PCL Construction",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-22T00:00:00+00:00",
-"link": "https://careers.pcl.com/job/Edmonton-Data-Analyst-AB/1460713300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "PCL Construction careers",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Engineer, Manufacturing Electronics Test Development",
-"company": "Celestica",
-"location": "Newmarket, ON, CA",
-"posted": "2026-12-22T00:00:00+00:00",
-"link": "https://careers.celestica.com/job/Newmarket-Engineer%2C-Manufacturing-Electronics-Test-Development-ON/1468778333/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Celestica careers",
-"country": "CA",
-"years": 4
-},
-{
-"title": "Software Developer-Global Payments Engineering",
-"company": "Scotiabank",
-"location": "Toronto, ON, CA, M1L 4S2",
-"posted": "2026-12-22T00:00:00+00:00",
-"link": "https://jobs.scotiabank.com/job/Toronto-Software-Developer-Global-Payments-Engineering-ON-M1L-4S2/609207317/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Scotiabank careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Architecte de solutions SAP S/4HANA Public Cloud",
-"company": "Deloitte",
-"location": "Ottawa, ON, CA, K1P 5T8",
-"posted": "2026-12-22T00:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Ottawa%2C-ON-Architecte-de-solutions-SAP-S4HANA-Public-Cloud-ON-K1P-5T8/1460784400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Directeur ou directrice, SAP S/4HANA Public Cloud (interfonctionnel)",
-"company": "Deloitte",
-"location": "Ottawa, ON, CA, K1P 5T8",
-"posted": "2026-12-22T00:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Ottawa%2C-ON-Directeur-ou-directrice%2C-SAP-S4HANA-Public-Cloud-%28interfonctionnel%29-ON-K1P-5T8/1460816200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
-"country": "CA",
-"years": null
 }
 ]
 }
