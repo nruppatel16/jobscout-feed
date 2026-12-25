@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T20:29:15+00:00",
+"updated": "2026-12-25T20:39:16+00:00",
 "jobs": [
 {
 "title": "People Systems Administrator",
@@ -144,6 +144,36 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/business-technology-analyst-oracle-applications-fd4239f07281926e"
+},
+{
+"title": "Financial security advisor",
+"company": "Vigilis Solutions Collectives Inc.",
+"location": "Laval, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50991028",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network support technician",
+"company": "Black Pearl Transport",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50992139",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "Source Code",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50991517",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "AI Research Engineer",
@@ -5842,6 +5872,106 @@
 "years": null
 },
 {
+"title": "Network Services Coordinator",
+"company": "Jobgether",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4504957504",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Curam Tester",
+"company": "Deloitte",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4498143185",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Consultant II - CAN",
+"company": "GLI Secure",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4481743140",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Informatics consultant",
+"company": "Armada Credit Group Inc.",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50991052",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Specialist",
+"company": "Haystack",
+"location": "",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4505221236",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Aerospace Telecommunications and Information Systems Technician",
+"company": "Canadian Armed Forces | Forces armées canadiennes",
+"location": "Sherbrooke, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4495722207",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Advisor",
+"company": "CGI",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4478642472",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Consultant II - CAN",
+"company": "GLI Secure",
+"location": "Moncton, New Brunswick, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4481734529",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Asset Management Analyst (AUX)",
+"company": "NTT DATA North America",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4496934357",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Mainframe Application Developer",
+"company": "ISM",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4505208164",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Software Engineer II, Backend",
 "company": "Toast",
 "location": "Remote - Canada",
@@ -6204,7 +6334,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980520",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "QA Engineer",
@@ -17734,16 +17865,6 @@
 "apply": "https://pneudart.bamboohr.com/careers/143?source=indeed&src=indeed&postedDate=2026-12-23"
 },
 {
-"title": "Devops engineer",
-"company": "Cyient",
-"location": "Mississauga, Ontario, Canada",
-"posted": "2026-12-23",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50982723",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Software Design Engineer",
 "company": "Actalent",
 "location": "Ottawa, Ontario, Canada",
@@ -17796,16 +17917,6 @@
 "years": null
 },
 {
-"title": "Information technology (IT) analyst",
-"company": "ADECCO",
-"location": "Markham, Ontario, Canada",
-"posted": "2026-12-23",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50980500",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Conseiller en automatisation d'infrastructures – Ansible/Azure DevOps",
 "company": "Mykad",
 "location": "Québec, Quebec, Canada",
@@ -17821,6 +17932,16 @@
 "location": "",
 "posted": "2026-12-23",
 "link": "https://www.linkedin.com/jobs/view/4503844505",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Lineworker/Power Line Technician",
+"company": "FortisBC",
+"location": "Kelowna, British Columbia, Canada",
+"posted": "2026-12-23",
+"link": "https://www.linkedin.com/jobs/view/4504931416",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -18055,16 +18176,6 @@
 "posted": "2026-12-22T21:18:08.765Z",
 "link": "https://jobs.smartrecruiters.com/Ubisoft2/744000168616390",
 "source": "Ubisoft careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Enterprise Digital Security Specialist",
-"company": "Microsoft",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-22T20:37:55+00:00",
-"link": "https://apply.careers.microsoft.com/careers/job/1970393557139941",
-"source": "Microsoft careers",
 "country": "CA",
 "years": null
 }
