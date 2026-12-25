@@ -1,61 +1,48 @@
 {
-"updated": "2026-12-25T15:35:47+00:00",
+"updated": "2026-12-25T15:47:22+00:00",
 "jobs": [
 {
-"title": "People Systems Administrator",
-"company": "Nebius",
+"title": "Desktop Support Intern",
+"company": "Department of Finance",
 "location": "Remote · United States",
 "posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=9c30f4dea4590c6a",
+"link": "https://www.indeed.com/viewjob?jk=7e99394e84ed1506",
 "source": "Indeed",
 "country": "US",
-"years": 2,
-"apply": "https://grnh.se/gtoq1tb2teu"
-},
-{
-"title": "Part-Time On-Call ISP & BGP Network Engineer (Remote, Asia Time UTC+8)",
-"company": "Black Sea Network Co., Ltd.",
-"location": "Remote · United States",
-"posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=56e509828658088a",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "http://www.indeed.com/job/part-time-call-isp-bgp-network-engineer-remote-asia-time-utc8-56e509828658088a",
+"years": null,
+"apply": "https://cityjobs.nyc.gov/job/desktop-support-intern-in-manhattan-jid-50669",
 "part_time": true
 },
 {
-"title": "Software Developer",
-"company": "SOFTLINE TECHNOLOGY",
-"location": "Toronto, ON, CA",
+"title": "Computer department coordinator",
+"company": "IMP Aerospace and Defence",
+"location": "Halifax, Nova Scotia, Canada",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=f2740a1ee36dcc7b",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Production Technician",
+"company": "Air Products",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-25",
+"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://softlinetechnology.com/job/title-dashed-rq12150/"
+"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
 },
 {
-"title": "Field Technician (Infrastructure)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
+"title": "Rope access technician (RAT)",
+"company": "Aurora High Altitude Maintenance Ltd.",
+"location": "Surrey, British Columbia, Canada",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
+"source": "Job Bank",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
-},
-{
-"title": "Service Desk Analyst (Advanced Remote Support)",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
-"posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
+"years": 3
 },
 {
 "title": "Volunteer Recruitment & Onboarding Coordinator",
@@ -70,47 +57,60 @@
 "part_time": true
 },
 {
-"title": "Rope access technician (RAT)",
-"company": "Aurora High Altitude Maintenance Ltd.",
-"location": "Surrey, British Columbia, Canada",
+"title": "Service Desk Analyst (Advanced Remote Support)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989236",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=e928801e1dfb95fe",
+"source": "Indeed",
 "country": "CA",
-"years": 3
+"years": 2,
+"apply": "http://ca.indeed.com/job/service-desk-analyst-advanced-remote-support-e928801e1dfb95fe"
 },
 {
-"title": "Production Technician",
-"company": "Air Products",
-"location": "Edmonton, AB, CA",
+"title": "Field Technician (Infrastructure)",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2026-12-25",
-"link": "https://ca.indeed.com/viewjob?jk=f2780c39dafe275c",
+"link": "https://ca.indeed.com/viewjob?jk=e54c3714bbb5fc4c",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://airproducts.wd5.myworkdayjobs.com/AP0001/job/Edmonton-Alberta/Production-Technician_JR-2026-21055"
+"apply": "http://ca.indeed.com/job/field-technician-infrastructure-e54c3714bbb5fc4c"
 },
 {
-"title": "Computer department coordinator",
-"company": "IMP Aerospace and Defence",
-"location": "Halifax, Nova Scotia, Canada",
+"title": "Software Developer",
+"company": "SOFTLINE TECHNOLOGY",
+"location": "Toronto, ON, CA",
 "posted": "2026-12-25",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50989382",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=f2740a1ee36dcc7b",
+"source": "Indeed",
 "country": "CA",
-"years": null
+"years": null,
+"apply": "https://softlinetechnology.com/job/title-dashed-rq12150/"
 },
 {
-"title": "Desktop Support Intern",
-"company": "Department of Finance",
+"title": "Part-Time On-Call ISP & BGP Network Engineer (Remote, Asia Time UTC+8)",
+"company": "Black Sea Network Co., Ltd.",
 "location": "Remote · United States",
 "posted": "2026-12-25",
-"link": "https://www.indeed.com/viewjob?jk=7e99394e84ed1506",
+"link": "https://www.indeed.com/viewjob?jk=56e509828658088a",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "https://cityjobs.nyc.gov/job/desktop-support-intern-in-manhattan-jid-50669",
+"years": 3,
+"apply": "http://www.indeed.com/job/part-time-call-isp-bgp-network-engineer-remote-asia-time-utc8-56e509828658088a",
 "part_time": true
+},
+{
+"title": "People Systems Administrator",
+"company": "Nebius",
+"location": "Remote · United States",
+"posted": "2026-12-25",
+"link": "https://www.indeed.com/viewjob?jk=9c30f4dea4590c6a",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://grnh.se/gtoq1tb2teu"
 },
 {
 "title": "AI Research Engineer",
@@ -27172,16 +27172,6 @@
 "source": "Tailscale careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "Solutions Consultant, Emerging Enterprise - West",
-"company": "Amplitude",
-"location": "Remote · United States",
-"posted": "2026-12-22T15:46:38.640+00:00",
-"link": "https://jobs.ashbyhq.com/amplitude/07945e8c-e957-43d0-a563-b5912be838ae",
-"source": "Amplitude careers",
-"country": "US",
-"years": 2
 }
 ]
 }
