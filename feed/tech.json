@@ -1,37 +1,16 @@
 {
-"updated": "2026-12-26T14:27:21+00:00",
+"updated": "2026-12-26T14:37:21+00:00",
 "jobs": [
 {
-"title": "Procurement engineer",
-"company": "Khrome Produit-Transport",
-"location": "Drummondville, Quebec, Canada",
-"posted": "2026-12-26",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994312",
-"source": "Job Bank",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Website Developer & SEO Specialist | WordPress Developer | Technical SEO | On-Page SEO | Local SEO &",
-"company": "",
+"title": "Epic - Software Developer",
+"company": "CVS Health",
 "location": "Remote · United States",
 "posted": "2026-12-26",
-"link": "https://www.indeed.com/viewjob?jk=bef86a759387eba5",
+"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/website-developer-seo-specialist-wordpress-developer-technical-seo-page-seo-local-seo-bef86a759387eba5"
-},
-{
-"title": "Web & App Developer – AI, Automation & Digital Design",
-"company": "Prio Auto Sales",
-"location": "Nepean, ON, CA",
-"posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d"
+"years": 5,
+"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU="
 },
 {
 "title": "AI Engineer – Backend Infrastructure",
@@ -45,15 +24,36 @@
 "apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca"
 },
 {
-"title": "Epic - Software Developer",
-"company": "CVS Health",
+"title": "Web & App Developer – AI, Automation & Digital Design",
+"company": "Prio Auto Sales",
+"location": "Nepean, ON, CA",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d"
+},
+{
+"title": "Website Developer & SEO Specialist | WordPress Developer | Technical SEO | On-Page SEO | Local SEO &",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-26",
-"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
+"link": "https://www.indeed.com/viewjob?jk=bef86a759387eba5",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU="
+"years": null,
+"apply": "http://www.indeed.com/job/website-developer-seo-specialist-wordpress-developer-technical-seo-page-seo-local-seo-bef86a759387eba5"
+},
+{
+"title": "Procurement engineer",
+"company": "Khrome Produit-Transport",
+"location": "Drummondville, Quebec, Canada",
+"posted": "2026-12-26",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994312",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
 },
 {
 "title": "Student Intern, Process and Applications (SCM)",
@@ -1213,6 +1213,176 @@
 "location": "Winnipeg, Manitoba, Canada",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4496783666",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Systems Analyst- Payments Modernization",
+"company": "CGI",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4431169746",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Game Developer | Remote",
+"company": "Crossing Hurdles",
+"location": "(remote)",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4489256409",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Canada Power Field Service Representative - Newfoundland",
+"company": "Vertiv",
+"location": "Nova Scotia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498272404",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "BAS Technician - FIFO 14/14 (Contract 18 months)",
+"company": "Convergint",
+"location": "Fort McMurray, Alberta, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498272405",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Representative I - Thermal",
+"company": "Vertiv",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4490388107",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Buildings & Systems Engineering Specialist",
+"company": "UPS",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4497393053",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "High Voltage Field Service Technologist",
+"company": "Spark Power ⚡",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4472352891",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Technician - Service",
+"company": "Convergint",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498215581",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur logiciel",
+"company": "Fix Network World",
+"location": "Blainville, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4495756443",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "MTS Software Factory",
+"company": "GC AI",
+"location": "",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4506346519",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Analyst",
+"company": "Nobelia Wealth",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4471929966",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Consultant, NetSuite | Strategic",
+"company": "Ramp",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498296158",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste UiPath sénior",
+"company": "TEHORA inc.",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4506340194",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Student Intern, Analytics Centre of Excellence",
+"company": "Celestica",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4489018498",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Consultant, Business Central | Mid-Market",
+"company": "Ramp",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498268265",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ScotiaMcLeod Branch Systems Administrator - Montreal, QC",
+"company": "Scotiabank",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4497348392",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Springboot Developer",
+"company": "Infosys",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4495702867",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -8724,6 +8894,47 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4478661195",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Design Engineer",
+"company": "INNOVATIVE TRAILER DESIGN INDUSTRIES",
+"location": "Etobicoke, ON, CA",
+"posted": "2026-12-24",
+"link": "https://ca.indeed.com/viewjob?jk=2be5d39bc370de45",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/design-engineer-2be5d39bc370de45"
+},
+{
+"title": "Instrument Operator Technician",
+"company": "VitalBio",
+"location": "Oakville, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4501122174",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Electronic-Optronic Technician",
+"company": "Canadian Armed Forces | Forces armées canadiennes",
+"location": "Red Deer, Alberta, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4495709656",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Upgrade Engineer",
+"company": "Valmet",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4498197700",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
