@@ -1,38 +1,15 @@
 {
-"updated": "2026-12-26T12:56:55+00:00",
+"updated": "2026-12-26T13:06:55+00:00",
 "jobs": [
 {
-"title": "Epic - Software Developer",
-"company": "CVS Health",
-"location": "Remote · United States",
+"title": "Procurement engineer",
+"company": "Khrome Produit-Transport",
+"location": "Drummondville, Quebec, Canada",
 "posted": "2026-12-26",
-"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU="
-},
-{
-"title": "AI Engineer – Backend Infrastructure",
-"company": "Chumie technologies inc",
-"location": "Toronto, ON, CA (remote)",
-"posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=98b1c77be59994ca",
-"source": "Indeed",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994312",
+"source": "Job Bank",
 "country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca"
-},
-{
-"title": "Web & App Developer – AI, Automation & Digital Design",
-"company": "Prio Auto Sales",
-"location": "Nepean, ON, CA",
-"posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d"
+"years": 5
 },
 {
 "title": "Website Developer & SEO Specialist | WordPress Developer | Technical SEO | On-Page SEO | Local SEO &",
@@ -46,14 +23,37 @@
 "apply": "http://www.indeed.com/job/website-developer-seo-specialist-wordpress-developer-technical-seo-page-seo-local-seo-bef86a759387eba5"
 },
 {
-"title": "Procurement engineer",
-"company": "Khrome Produit-Transport",
-"location": "Drummondville, Quebec, Canada",
+"title": "Web & App Developer – AI, Automation & Digital Design",
+"company": "Prio Auto Sales",
+"location": "Nepean, ON, CA",
 "posted": "2026-12-26",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994312",
-"source": "Job Bank",
+"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
+"source": "Indeed",
 "country": "CA",
-"years": 5
+"years": null,
+"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d"
+},
+{
+"title": "AI Engineer – Backend Infrastructure",
+"company": "Chumie technologies inc",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=98b1c77be59994ca",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca"
+},
+{
+"title": "Epic - Software Developer",
+"company": "CVS Health",
+"location": "Remote · United States",
+"posted": "2026-12-26",
+"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU="
 },
 {
 "title": "Student Intern, Process and Applications (SCM)",
@@ -903,6 +903,106 @@
 "location": "Coquitlam, British Columbia, Canada",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4498207141",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Machine Learning Engineer",
+"company": "EvenUp",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4481154512",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer - Forward Deployed Engineering",
+"company": "Baseten",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4439323961",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste sécurité, Service configuration des postes mondiaux",
+"company": "BRP",
+"location": "",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4489987292",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "MS Cloud Administrator",
+"company": "Osler, Hoskin & Harcourt LLP",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4495725090",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cyber Security Specialist",
+"company": "Canaccord Genuity Group Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4481389145",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Ops Engineer",
+"company": "Signal 1",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4506343750",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SAP Functional Integration",
+"company": "BRP",
+"location": "",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4452595683",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Platform Engineering Intern",
+"company": "People Inc.",
+"location": "",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4473534572",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data (Python) Developer",
+"company": "DarkVision",
+"location": "North Vancouver, British Columbia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4495474877",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Administrator, FST",
+"company": "Domtar",
+"location": "Dolbeau-Mistassini, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4480725463",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
