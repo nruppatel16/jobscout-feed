@@ -1,48 +1,16 @@
 {
-"updated": "2026-12-26T15:26:28+00:00",
+"updated": "2026-12-26T15:36:29+00:00",
 "jobs": [
 {
-"title": "Software Developer",
-"company": "ExaSystems Development Inc.",
-"location": "Mississauga, ON, CA (remote)",
-"posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=4105a20a8af1fa64",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/software-developer-4105a20a8af1fa64"
-},
-{
-"title": "Procurement engineer",
-"company": "Khrome Produit-Transport",
-"location": "Drummondville, Quebec, Canada",
-"posted": "2026-12-26",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994312",
-"source": "Job Bank",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Website Developer & SEO Specialist | WordPress Developer | Technical SEO | On-Page SEO | Local SEO &",
-"company": "",
+"title": "Epic - Software Developer",
+"company": "CVS Health",
 "location": "Remote · United States",
 "posted": "2026-12-26",
-"link": "https://www.indeed.com/viewjob?jk=bef86a759387eba5",
+"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/website-developer-seo-specialist-wordpress-developer-technical-seo-page-seo-local-seo-bef86a759387eba5"
-},
-{
-"title": "Web & App Developer – AI, Automation & Digital Design",
-"company": "Prio Auto Sales",
-"location": "Nepean, ON, CA",
-"posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d"
+"years": 5,
+"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU="
 },
 {
 "title": "AI Engineer – Backend Infrastructure",
@@ -56,15 +24,47 @@
 "apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca"
 },
 {
-"title": "Epic - Software Developer",
-"company": "CVS Health",
+"title": "Web & App Developer – AI, Automation & Digital Design",
+"company": "Prio Auto Sales",
+"location": "Nepean, ON, CA",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d"
+},
+{
+"title": "Website Developer & SEO Specialist | WordPress Developer | Technical SEO | On-Page SEO | Local SEO &",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-26",
-"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
+"link": "https://www.indeed.com/viewjob?jk=bef86a759387eba5",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU="
+"years": null,
+"apply": "http://www.indeed.com/job/website-developer-seo-specialist-wordpress-developer-technical-seo-page-seo-local-seo-bef86a759387eba5"
+},
+{
+"title": "Procurement engineer",
+"company": "Khrome Produit-Transport",
+"location": "Drummondville, Quebec, Canada",
+"posted": "2026-12-26",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994312",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Software Developer",
+"company": "ExaSystems Development Inc.",
+"location": "Mississauga, ON, CA (remote)",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=4105a20a8af1fa64",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/software-developer-4105a20a8af1fa64"
 },
 {
 "title": "Student Intern, Process and Applications (SCM)",
@@ -1514,6 +1514,146 @@
 "location": "Sherbrooke, Quebec, Canada",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4495724102",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician",
+"company": "FLSmidth",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4472652123",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consumer Operations Support Specialist",
+"company": "TransUnion",
+"location": "Burlington, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4472346721",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Engine Field Service Technician",
+"company": "Cummins Inc.",
+"location": "Grande Prairie, Alberta, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4454920118",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevOps Engineer/Platform Engineer - Azure",
+"company": "Pet Valu",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4473934213",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Virtualization Platform Specialist",
+"company": "Bombardier",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4488606979",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Enterprise Endpoint Strategy & Administration Specialist",
+"company": "McKesson",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498533005",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevOps Engineering Specialist (Hybrid) // Spécialiste en ingénierie DevOps (hybride)",
+"company": "Morgan Stanley",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4497308973",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Engineering (Infrastructure as Code)",
+"company": "Allstate Canada",
+"location": "",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4480732203",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Procurement, Change & Relationship Management Services – Level 4",
+"company": "Alberta Health Services",
+"location": "Medicine Hat, Alberta, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4505248187",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II",
+"company": "Microsoft",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498174764",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Database Developer, PL/SQL",
+"company": "Banyan Software",
+"location": "",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4472580821",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Engineer",
+"company": "HiredBuddy",
+"location": "Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4505264000",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Communications Technician , Data Centers & Mission Critical Facilities - Trinity",
+"company": "Bird Construction",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498164958",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Analytics Implementation Consultant",
+"company": "Co-operators",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498256775",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -9090,6 +9230,26 @@
 "country": "US",
 "years": 5,
 "apply": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Jacksonville-FL/Clinical-Support-Representative---Jacksonville_R21090"
+},
+{
+"title": "Technical Specialist, Project Management",
+"company": "Defence Construction Canada",
+"location": "Borden, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4505203595",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data engineer",
+"company": "The Skyline Group of Companies",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988178",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "Software Engineer II, Backend",
