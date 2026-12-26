@@ -1,37 +1,16 @@
 {
-"updated": "2026-12-26T12:26:41+00:00",
+"updated": "2026-12-26T12:36:42+00:00",
 "jobs": [
 {
-"title": "Procurement engineer",
-"company": "Khrome Produit-Transport",
-"location": "Drummondville, Quebec, Canada",
-"posted": "2026-12-26",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994312",
-"source": "Job Bank",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Website Developer & SEO Specialist | WordPress Developer | Technical SEO | On-Page SEO | Local SEO &",
-"company": "",
+"title": "Epic - Software Developer",
+"company": "CVS Health",
 "location": "Remote · United States",
 "posted": "2026-12-26",
-"link": "https://www.indeed.com/viewjob?jk=bef86a759387eba5",
+"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/website-developer-seo-specialist-wordpress-developer-technical-seo-page-seo-local-seo-bef86a759387eba5"
-},
-{
-"title": "Web & App Developer – AI, Automation & Digital Design",
-"company": "Prio Auto Sales",
-"location": "Nepean, ON, CA",
-"posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d"
+"years": 5,
+"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU="
 },
 {
 "title": "AI Engineer – Backend Infrastructure",
@@ -45,15 +24,36 @@
 "apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca"
 },
 {
-"title": "Epic - Software Developer",
-"company": "CVS Health",
+"title": "Web & App Developer – AI, Automation & Digital Design",
+"company": "Prio Auto Sales",
+"location": "Nepean, ON, CA",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d"
+},
+{
+"title": "Website Developer & SEO Specialist | WordPress Developer | Technical SEO | On-Page SEO | Local SEO &",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-26",
-"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
+"link": "https://www.indeed.com/viewjob?jk=bef86a759387eba5",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU="
+"years": null,
+"apply": "http://www.indeed.com/job/website-developer-seo-specialist-wordpress-developer-technical-seo-page-seo-local-seo-bef86a759387eba5"
+},
+{
+"title": "Procurement engineer",
+"company": "Khrome Produit-Transport",
+"location": "Drummondville, Quebec, Canada",
+"posted": "2026-12-26",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994312",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
 },
 {
 "title": "Student Intern, Process and Applications (SCM)",
@@ -783,6 +783,126 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4462537330",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste informatique ERP - Québec",
+"company": "Manulift",
+"location": "Saint-Augustin-de-Desmaures, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498252330",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Business Analyst, Canada",
+"company": "CI&T",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498251326",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Corporate Treasury Reporting Analyst",
+"company": "RBC",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498250440",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Civil Engineering Technology Student - Orangeville, ON",
+"company": "R.J. Burnside & Associates Limited",
+"location": "Orangeville, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4481151513",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Analyst, Global Endpoint Engineering",
+"company": "BRP",
+"location": "",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4488244047",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Conseiller(ère) en cybersécurité",
+"company": "CGI",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498289347",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Consultant II - CAN",
+"company": "Gaming Laboratories International, LLC",
+"location": "Moncton, New Brunswick, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4497329098",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Analytics Implementation Consultant",
+"company": "Co-operators",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498262644",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Analytics Implementation Consultant",
+"company": "Co-operators",
+"location": "Burlington, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498273303",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Sales and Field Service Engineer",
+"company": "Captiveaire - Region 114 Western PA",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4506346273",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Services Account Executive - Regional Role",
+"company": "Trane Technologies",
+"location": "Burnaby, British Columbia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4454274494",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Sales Representative - Coquitlam, BC",
+"company": "Intertek",
+"location": "Coquitlam, British Columbia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498207141",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
