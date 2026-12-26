@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T21:25:24+00:00",
+"updated": "2026-12-26T21:35:24+00:00",
 "jobs": [
 {
 "title": "Epic - Software Developer",
@@ -225,6 +225,27 @@
 "country": "US",
 "years": null,
 "apply": "http://www.indeed.com/job/generalist-ai-trainer-visual-evaluator-573feb2c262a51b4"
+},
+{
+"title": "DBA (database analyst)",
+"company": "Uap Inc. (Napa Auto Parts and Traction HVPD)",
+"location": "Montréal, Quebec, Canada",
+"posted": "2026-12-26",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50995869",
+"source": "Job Bank",
+"country": "CA",
+"years": 2,
+"french": true
+},
+{
+"title": "Medical radiation technologist (MRT)",
+"company": "Pureform Radiology",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-26",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50995870",
+"source": "Job Bank",
+"country": "CA",
+"years": 2
 },
 {
 "title": "Student Intern, Process and Applications (SCM)",
@@ -2774,6 +2795,16 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4471525410",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Agentic AI Platform Specialist",
+"company": "Bombardier",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4489686523",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
