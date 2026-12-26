@@ -1,37 +1,16 @@
 {
-"updated": "2026-12-26T13:26:59+00:00",
+"updated": "2026-12-26T13:36:59+00:00",
 "jobs": [
 {
-"title": "Procurement engineer",
-"company": "Khrome Produit-Transport",
-"location": "Drummondville, Quebec, Canada",
-"posted": "2026-12-26",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994312",
-"source": "Job Bank",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Website Developer & SEO Specialist | WordPress Developer | Technical SEO | On-Page SEO | Local SEO &",
-"company": "",
+"title": "Epic - Software Developer",
+"company": "CVS Health",
 "location": "Remote · United States",
 "posted": "2026-12-26",
-"link": "https://www.indeed.com/viewjob?jk=bef86a759387eba5",
+"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/website-developer-seo-specialist-wordpress-developer-technical-seo-page-seo-local-seo-bef86a759387eba5"
-},
-{
-"title": "Web & App Developer – AI, Automation & Digital Design",
-"company": "Prio Auto Sales",
-"location": "Nepean, ON, CA",
-"posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d"
+"years": 5,
+"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU="
 },
 {
 "title": "AI Engineer – Backend Infrastructure",
@@ -45,15 +24,36 @@
 "apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca"
 },
 {
-"title": "Epic - Software Developer",
-"company": "CVS Health",
+"title": "Web & App Developer – AI, Automation & Digital Design",
+"company": "Prio Auto Sales",
+"location": "Nepean, ON, CA",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d"
+},
+{
+"title": "Website Developer & SEO Specialist | WordPress Developer | Technical SEO | On-Page SEO | Local SEO &",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-26",
-"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
+"link": "https://www.indeed.com/viewjob?jk=bef86a759387eba5",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU="
+"years": null,
+"apply": "http://www.indeed.com/job/website-developer-seo-specialist-wordpress-developer-technical-seo-page-seo-local-seo-bef86a759387eba5"
+},
+{
+"title": "Procurement engineer",
+"company": "Khrome Produit-Transport",
+"location": "Drummondville, Quebec, Canada",
+"posted": "2026-12-26",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994312",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
 },
 {
 "title": "Student Intern, Process and Applications (SCM)",
@@ -1003,6 +1003,96 @@
 "location": "Dolbeau-Mistassini, Quebec, Canada",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4480725463",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "vCAD Administrator",
+"company": "Versaterm",
+"location": "Saint John, New Brunswick, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4490306227",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Embedded Software Developer DSP Applications (Hybrid)",
+"company": "Sonova Group",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4490060963",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Procurement Data and System Specialist",
+"company": "Kruger Inc.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4495499651",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ETL QA",
+"company": "Kumaran Systems",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498215741",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "HIL Simulation Integration Engineer",
+"company": "General Motors",
+"location": "Oshawa, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4489973959",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "HIL Simulation Integration Engineer",
+"company": "General Motors",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4489973962",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Ontario - Customer Support Specialist",
+"company": "Staples Canada",
+"location": "Oakville, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498258382",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Embedded Software Developer DSP Tools & Infrastructure (Hybrid)",
+"company": "Sonova Group",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4490060350",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "M365 Specialist",
+"company": "McKesson",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4473906900",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -8505,6 +8595,16 @@
 "location": "(remote)",
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4504973448",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénierie en service - Spécialiste de système hydraulique / In-Service Eng - Hydraulic System Specialist",
+"company": "Airbus Aircraft",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-24",
+"link": "https://www.linkedin.com/jobs/view/4478661195",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
