@@ -1,48 +1,16 @@
 {
-"updated": "2026-12-26T15:06:28+00:00",
+"updated": "2026-12-26T15:16:29+00:00",
 "jobs": [
 {
-"title": "Software Developer",
-"company": "ExaSystems Development Inc.",
-"location": "Mississauga, ON, CA (remote)",
-"posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=4105a20a8af1fa64",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/software-developer-4105a20a8af1fa64"
-},
-{
-"title": "Procurement engineer",
-"company": "Khrome Produit-Transport",
-"location": "Drummondville, Quebec, Canada",
-"posted": "2026-12-26",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994312",
-"source": "Job Bank",
-"country": "CA",
-"years": 5
-},
-{
-"title": "Website Developer & SEO Specialist | WordPress Developer | Technical SEO | On-Page SEO | Local SEO &",
-"company": "",
+"title": "Epic - Software Developer",
+"company": "CVS Health",
 "location": "Remote · United States",
 "posted": "2026-12-26",
-"link": "https://www.indeed.com/viewjob?jk=bef86a759387eba5",
+"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
 "source": "Indeed",
 "country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/website-developer-seo-specialist-wordpress-developer-technical-seo-page-seo-local-seo-bef86a759387eba5"
-},
-{
-"title": "Web & App Developer – AI, Automation & Digital Design",
-"company": "Prio Auto Sales",
-"location": "Nepean, ON, CA",
-"posted": "2026-12-26",
-"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d"
+"years": 5,
+"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU="
 },
 {
 "title": "AI Engineer – Backend Infrastructure",
@@ -56,15 +24,47 @@
 "apply": "http://ca.indeed.com/job/ai-engineer-backend-infrastructure-98b1c77be59994ca"
 },
 {
-"title": "Epic - Software Developer",
-"company": "CVS Health",
+"title": "Web & App Developer – AI, Automation & Digital Design",
+"company": "Prio Auto Sales",
+"location": "Nepean, ON, CA",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=cc0c63dfda45607d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/web-app-developer-ai-automation-digital-design-cc0c63dfda45607d"
+},
+{
+"title": "Website Developer & SEO Specialist | WordPress Developer | Technical SEO | On-Page SEO | Local SEO &",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-26",
-"link": "https://www.indeed.com/viewjob?jk=4e530778b924ae47",
+"link": "https://www.indeed.com/viewjob?jk=bef86a759387eba5",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://click.appcast.io/t/2twRBZTY5wI1yVh4mAQTMtYUpYk0DjR32bEJExE8mCU="
+"years": null,
+"apply": "http://www.indeed.com/job/website-developer-seo-specialist-wordpress-developer-technical-seo-page-seo-local-seo-bef86a759387eba5"
+},
+{
+"title": "Procurement engineer",
+"company": "Khrome Produit-Transport",
+"location": "Drummondville, Quebec, Canada",
+"posted": "2026-12-26",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994312",
+"source": "Job Bank",
+"country": "CA",
+"years": 5
+},
+{
+"title": "Software Developer",
+"company": "ExaSystems Development Inc.",
+"location": "Mississauga, ON, CA (remote)",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=4105a20a8af1fa64",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/software-developer-4105a20a8af1fa64"
 },
 {
 "title": "Student Intern, Process and Applications (SCM)",
