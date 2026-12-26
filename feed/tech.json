@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T16:26:29+00:00",
+"updated": "2026-12-26T16:36:28+00:00",
 "jobs": [
 {
 "title": "Epic - Software Developer",
@@ -76,6 +76,36 @@
 "country": "US",
 "years": 1,
 "apply": "https://www.usajobs.gov:443/job/897597500"
+},
+{
+"title": "Diagnostic imaging technologist",
+"company": "NL Health Services",
+"location": "Clarenville, Newfoundland and Labrador, Canada",
+"posted": "2026-12-26",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994646",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Diagnostic imaging technologist",
+"company": "NL Health Services",
+"location": "Corner Brook, Newfoundland and Labrador, Canada",
+"posted": "2026-12-26",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994654",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Diagnostic imaging technologist",
+"company": "NL Health Services",
+"location": "St. John's, Newfoundland and Labrador, Canada",
+"posted": "2026-12-26",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50994688",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "Student Intern, Process and Applications (SCM)",
@@ -1795,6 +1825,106 @@
 "location": "",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4497330788",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "Maarut",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50990861",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Engineer, Product Security",
+"company": "Chainlink Labs",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4482196161",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cyber Security SOC Analyst",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498203690",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information technology (IT) analyst",
+"company": "Maarut",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50990885",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Analyst",
+"company": "Nobelia Wealth",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4489504033",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Automation Technician",
+"company": "Epiroc",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4489512443",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician",
+"company": "Linde",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4489023844",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist",
+"company": "Great Value Hiring",
+"location": "",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4497138758",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Engineer",
+"company": "Orion Innovation",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4427277824",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Architecte en système d'information - Volet Infrastructure Infonuagique",
+"company": "Autorité des marchés financiers (Québec)",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4498265106",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -3628,7 +3758,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/Yx6kEtBx1h4npGlwFJqTDj5ZoecLia7aLHeP4wb3Ia0#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/ZKRSwxnNnsIW3V6CHPOaJLJZ_9zaDN1CaPZY7NdPdCE#.job_boards.Indeed"
 },
 {
 "title": "Développeur·e IA - Agents autonomes & Déploiements clients | Télétravail 100 %",
@@ -9379,16 +9509,6 @@
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4505203595",
 "source": "LinkedIn",
-"country": "CA",
-"years": null
-},
-{
-"title": "Data engineer",
-"company": "The Skyline Group of Companies",
-"location": "Guelph, Ontario, Canada",
-"posted": "2026-12-24",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988178",
-"source": "Job Bank",
 "country": "CA",
 "years": null
 },
