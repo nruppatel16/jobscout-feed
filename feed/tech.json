@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T21:55:24+00:00",
+"updated": "2026-12-26T22:05:25+00:00",
 "jobs": [
 {
 "title": "Epic - Software Developer",
@@ -234,8 +234,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50995869",
 "source": "Job Bank",
 "country": "CA",
-"years": 2,
-"french": true
+"years": 2
 },
 {
 "title": "Medical radiation technologist (MRT)",
@@ -246,6 +245,17 @@
 "source": "Job Bank",
 "country": "CA",
 "years": 2
+},
+{
+"title": "Loan Solutions Analyst",
+"company": "Aravana Employment",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=15bbfe077ce062f7",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/loan-solutions-analyst-15bbfe077ce062f7"
 },
 {
 "title": "Student Intern, Process and Applications (SCM)",
@@ -2805,6 +2815,26 @@
 "location": "Dorval, Quebec, Canada",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4489686523",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Site Service Engineer - SPECT",
+"company": "CoberonChronos",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4506358944",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Process Sustaining Engineer",
+"company": "Vecima Networks Inc.",
+"location": "Saskatoon, Saskatchewan, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4495051227",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -10491,6 +10521,36 @@
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4504234246",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Web developer",
+"company": "Source Code",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988125",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "INFOYA",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988115",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data engineer",
+"company": "The Skyline Group of Companies",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988178",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
