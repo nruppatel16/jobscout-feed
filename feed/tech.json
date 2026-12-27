@@ -1,6 +1,17 @@
 {
-"updated": "2026-12-27T02:53:55+00:00",
+"updated": "2026-12-27T03:03:55+00:00",
 "jobs": [
+{
+"title": "IT Administrator",
+"company": "Indigenous Consulting & Bookkeeping Corp.",
+"location": "Winnipeg, MB, CA (remote)",
+"posted": "2026-12-27",
+"link": "https://ca.indeed.com/viewjob?jk=c412d1c721ab8c98",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/it-administrator-c412d1c721ab8c98"
+},
 {
 "title": "Millwork Documentation Specialist",
 "company": "Flory's Custom Woodworking, LLC",
@@ -371,6 +382,17 @@
 "country": "CA",
 "years": null,
 "apply": "https://jobs.dayforcehcm.com/en-US/statewindow/CANDIDATEPORTAL/jobs/11022"
+},
+{
+"title": "Software Dev QA Specialist (FortiNDR)",
+"company": "Fortinet",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-26",
+"link": "https://ca.indeed.com/viewjob?jk=2f51e6bbddf4068f",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/25502"
 },
 {
 "title": "Student Intern, Process and Applications (SCM)",
@@ -3161,6 +3183,36 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4504498775",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Architecte de solution – Stratège Cloud & AI",
+"company": "CGI",
+"location": "Sherbrooke, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4473990866",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Architecte de solutions IA et Cloud",
+"company": "ALFACONSEIL.CA",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4497334471",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Support Sales Representative (PSSR)",
+"company": "Toromont Cat",
+"location": "Vaughan, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4490070725",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -10817,6 +10869,36 @@
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4504234246",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data engineer",
+"company": "The Skyline Group of Companies",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988178",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software developer",
+"company": "INFOYA",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988115",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Web developer",
+"company": "Source Code",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-24",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50988125",
+"source": "Job Bank",
 "country": "CA",
 "years": null
 },
