@@ -1,38 +1,16 @@
 {
-"updated": "2026-12-27T09:54:02+00:00",
+"updated": "2026-12-27T10:04:03+00:00",
 "jobs": [
 {
-"title": "Food Safety & Quality Assurance",
-"company": "",
-"location": "Ottawa, ON, CA",
-"posted": "2026-12-27",
-"link": "https://ca.indeed.com/viewjob?jk=a8f5535ef0231ca1",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/food-safety-quality-assurance-a8f5535ef0231ca1"
-},
-{
-"title": "Millwork Documentation Specialist",
-"company": "Flory's Custom Woodworking, LLC",
+"title": "Business Analyst",
+"company": "Treasure Island Resort & Casino",
 "location": "Remote · United States",
 "posted": "2026-12-27",
-"link": "https://www.indeed.com/viewjob?jk=be7010c9cbcc569b",
+"link": "https://www.indeed.com/viewjob?jk=f0158e7f158b0a7e",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/millwork-documentation-specialist-be7010c9cbcc569b"
-},
-{
-"title": "IT Administrator",
-"company": "Indigenous Consulting & Bookkeeping Corp.",
-"location": "Winnipeg, MB, CA (remote)",
-"posted": "2026-12-27",
-"link": "https://ca.indeed.com/viewjob?jk=c412d1c721ab8c98",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/it-administrator-c412d1c721ab8c98"
+"apply": "http://www.indeed.com/job/business-analyst-f0158e7f158b0a7e"
 },
 {
 "title": "SAP Operations Clerk Part Time Day",
@@ -47,15 +25,37 @@
 "part_time": true
 },
 {
-"title": "Business Analyst",
-"company": "Treasure Island Resort & Casino",
+"title": "IT Administrator",
+"company": "Indigenous Consulting & Bookkeeping Corp.",
+"location": "Winnipeg, MB, CA (remote)",
+"posted": "2026-12-27",
+"link": "https://ca.indeed.com/viewjob?jk=c412d1c721ab8c98",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/it-administrator-c412d1c721ab8c98"
+},
+{
+"title": "Millwork Documentation Specialist",
+"company": "Flory's Custom Woodworking, LLC",
 "location": "Remote · United States",
 "posted": "2026-12-27",
-"link": "https://www.indeed.com/viewjob?jk=f0158e7f158b0a7e",
+"link": "https://www.indeed.com/viewjob?jk=be7010c9cbcc569b",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/business-analyst-f0158e7f158b0a7e"
+"apply": "http://www.indeed.com/job/millwork-documentation-specialist-be7010c9cbcc569b"
+},
+{
+"title": "Food Safety & Quality Assurance",
+"company": "",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-27",
+"link": "https://ca.indeed.com/viewjob?jk=a8f5535ef0231ca1",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/food-safety-quality-assurance-a8f5535ef0231ca1"
 },
 {
 "title": "POS- Business Sales Consultant",
@@ -619,6 +619,136 @@
 "location": "Etobicoke, Ontario, Canada",
 "posted": "2026-12-26",
 "link": "https://www.linkedin.com/jobs/view/4498571777",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Success and Sales Support Representative",
+"company": "Mevotech",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4489822493",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur C# / .NET – Pricing X‑ONE",
+"company": "Societe Generale",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4472956231",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Developer C# / .NET – X ONE Pricing",
+"company": "Societe Generale",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4474330660",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician",
+"company": "Xylem",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4490556403",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Consultant",
+"company": "Bulletproof",
+"location": "Fredericton, New Brunswick, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4496137874",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Consultant",
+"company": "Bulletproof",
+"location": "Moncton, New Brunswick, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4496141809",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Systems Engineer",
+"company": "Thumbtack",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4498831226",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "HVP/Cert Engineer Intern",
+"company": "Aptiv",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4482774126",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Controls Technician",
+"company": "Trane Technologies",
+"location": "Saint John, New Brunswick, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4489508130",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Controls Technician",
+"company": "Trane Technologies",
+"location": "Dartmouth, Nova Scotia, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4489510119",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Systems Engineer",
+"company": "Thumbtack",
+"location": "Victoria, British Columbia, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4498838163",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Fixed Income Electronic Trading - Programmer Analyst",
+"company": "Societe Generale",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4474334524",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Trading électronique Fixed Income - Analyste programmeur",
+"company": "Societe Generale",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4472962024",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -3582,6 +3712,26 @@
 "location": "North York, Ontario, Canada",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4497530075",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Automation Technician",
+"company": "Epiroc",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4489525063",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Automation Technician",
+"company": "Epiroc",
+"location": "Saskatoon, Saskatchewan, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4442241634",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
