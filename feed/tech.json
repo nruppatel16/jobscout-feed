@@ -1,27 +1,28 @@
 {
-"updated": "2026-12-27T08:54:03+00:00",
+"updated": "2026-12-27T09:04:03+00:00",
 "jobs": [
 {
-"title": "Food Safety & Quality Assurance",
-"company": "",
-"location": "Ottawa, ON, CA",
-"posted": "2026-12-27",
-"link": "https://ca.indeed.com/viewjob?jk=a8f5535ef0231ca1",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/food-safety-quality-assurance-a8f5535ef0231ca1"
-},
-{
-"title": "Millwork Documentation Specialist",
-"company": "Flory's Custom Woodworking, LLC",
+"title": "Business Analyst",
+"company": "Treasure Island Resort & Casino",
 "location": "Remote · United States",
 "posted": "2026-12-27",
-"link": "https://www.indeed.com/viewjob?jk=be7010c9cbcc569b",
+"link": "https://www.indeed.com/viewjob?jk=f0158e7f158b0a7e",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/millwork-documentation-specialist-be7010c9cbcc569b"
+"apply": "http://www.indeed.com/job/business-analyst-f0158e7f158b0a7e"
+},
+{
+"title": "SAP Operations Clerk Part Time Day",
+"company": "Real Canadian Superstore",
+"location": "Whitehorse, YT, CA",
+"posted": "2026-12-27",
+"link": "https://ca.indeed.com/viewjob?jk=e039355adf2ff61b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000745676",
+"part_time": true
 },
 {
 "title": "IT Administrator",
@@ -35,16 +36,26 @@
 "apply": "http://ca.indeed.com/job/it-administrator-c412d1c721ab8c98"
 },
 {
-"title": "SAP Operations Clerk Part Time Day",
-"company": "Real Canadian Superstore",
-"location": "Whitehorse, YT, CA",
+"title": "Millwork Documentation Specialist",
+"company": "Flory's Custom Woodworking, LLC",
+"location": "Remote · United States",
 "posted": "2026-12-27",
-"link": "https://ca.indeed.com/viewjob?jk=e039355adf2ff61b",
+"link": "https://www.indeed.com/viewjob?jk=be7010c9cbcc569b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/millwork-documentation-specialist-be7010c9cbcc569b"
+},
+{
+"title": "Food Safety & Quality Assurance",
+"company": "",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-27",
+"link": "https://ca.indeed.com/viewjob?jk=a8f5535ef0231ca1",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000745676",
-"part_time": true
+"years": 5,
+"apply": "http://ca.indeed.com/job/food-safety-quality-assurance-a8f5535ef0231ca1"
 },
 {
 "title": "Technical Business Analyst (xVA Technology)",
@@ -520,6 +531,26 @@
 "country": "US",
 "years": 3,
 "apply": "https://phx.us-west.paycomonline.net/v4/ats/web.php/portal/62E49EAC7D1A7614E774220E32EB1B77/jobs/36410?source=Indeed"
+},
+{
+"title": "Administrateur système SAP",
+"company": "Glencore",
+"location": "Valleyfield, Quebec, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4497586088",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Controls Systems Technician",
+"company": "Johnson Controls",
+"location": "Richmond Hill, Ontario, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4480618238",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Student Intern, Process and Applications (SCM)",
@@ -3470,6 +3501,16 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4416577650",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "General Repair Technician",
+"company": "BGIS",
+"location": "North York, Ontario, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4497530075",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
