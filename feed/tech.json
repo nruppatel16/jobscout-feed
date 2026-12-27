@@ -1,17 +1,6 @@
 {
-"updated": "2026-12-27T03:53:55+00:00",
+"updated": "2026-12-27T04:03:56+00:00",
 "jobs": [
-{
-"title": "Millwork Documentation Specialist",
-"company": "Flory's Custom Woodworking, LLC",
-"location": "Remote · United States",
-"posted": "2026-12-27",
-"link": "https://www.indeed.com/viewjob?jk=be7010c9cbcc569b",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/millwork-documentation-specialist-be7010c9cbcc569b"
-},
 {
 "title": "IT Administrator",
 "company": "Indigenous Consulting & Bookkeeping Corp.",
@@ -22,6 +11,17 @@
 "country": "CA",
 "years": 3,
 "apply": "http://ca.indeed.com/job/it-administrator-c412d1c721ab8c98"
+},
+{
+"title": "Millwork Documentation Specialist",
+"company": "Flory's Custom Woodworking, LLC",
+"location": "Remote · United States",
+"posted": "2026-12-27",
+"link": "https://www.indeed.com/viewjob?jk=be7010c9cbcc569b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/millwork-documentation-specialist-be7010c9cbcc569b"
 },
 {
 "title": "Technical Business Analyst (xVA Technology)",
@@ -3248,6 +3248,46 @@
 "years": null
 },
 {
+"title": "Infrastructure Analyst (3 positions)",
+"company": "NAV CANADA",
+"location": "Ottawa",
+"posted": "2026-12-25",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
+"source": "NAV CANADA careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer",
+"company": "NAV CANADA",
+"location": "Ottawa",
+"posted": "2026-12-25",
+"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8582",
+"source": "NAV CANADA careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Project Administrator - Sustainable Infrastructure",
+"company": "Johnson Controls",
+"location": "Delta, British Columbia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4495752064",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur(e) en calibration moteur et contrôle du groupe motopropulseur/Engine Calibration & Powertrain Controls Engineer",
+"company": "Expleo Group",
+"location": "Valcourt, Quebec, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4495734403",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "AI Research Engineer",
 "company": "Deloitte",
 "location": "Toronto, ON, CA, M5H 0A9",
@@ -3396,26 +3436,6 @@
 "posted": "2026-12-24T16:08:40.552+00:00",
 "link": "https://jobs.ashbyhq.com/benevity/d81c9a4f-9968-4123-970e-ad8c09b0be49",
 "source": "Benevity careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Infrastructure Analyst (3 positions)",
-"company": "NAV CANADA",
-"location": "Ottawa",
-"posted": "2026-12-24",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Infrastructure-Analyst--3-positions-_JR-8710",
-"source": "NAV CANADA careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software Developer",
-"company": "NAV CANADA",
-"location": "Ottawa",
-"posted": "2026-12-24",
-"link": "https://navcanada.wd10.myworkdayjobs.com/NAV_Careers/job/Ottawa/Software-Developer_JR-8582",
-"source": "NAV CANADA careers",
 "country": "CA",
 "years": null
 },
@@ -10899,6 +10919,16 @@
 "posted": "2026-12-24",
 "link": "https://www.linkedin.com/jobs/view/4504234246",
 "source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Research Engineer Intern",
+"company": "Thomson Reuters",
+"location": "Canada",
+"posted": "2026-12-24",
+"link": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site/job/Canada-Toronto-Ontario/Research-Engineer-Intern_JREQ207059",
+"source": "Thomson Reuters careers",
 "country": "CA",
 "years": null
 },
