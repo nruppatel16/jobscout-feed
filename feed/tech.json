@@ -1,28 +1,16 @@
 {
-"updated": "2026-12-27T08:04:03+00:00",
+"updated": "2026-12-27T08:14:03+00:00",
 "jobs": [
 {
-"title": "SAP Operations Clerk Part Time Day",
-"company": "Real Canadian Superstore",
-"location": "Whitehorse, YT, CA",
+"title": "Food Safety & Quality Assurance",
+"company": "",
+"location": "Ottawa, ON, CA",
 "posted": "2026-12-27",
-"link": "https://ca.indeed.com/viewjob?jk=e039355adf2ff61b",
+"link": "https://ca.indeed.com/viewjob?jk=a8f5535ef0231ca1",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000745676",
-"part_time": true
-},
-{
-"title": "IT Administrator",
-"company": "Indigenous Consulting & Bookkeeping Corp.",
-"location": "Winnipeg, MB, CA (remote)",
-"posted": "2026-12-27",
-"link": "https://ca.indeed.com/viewjob?jk=c412d1c721ab8c98",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/it-administrator-c412d1c721ab8c98"
+"years": 5,
+"apply": "http://ca.indeed.com/job/food-safety-quality-assurance-a8f5535ef0231ca1"
 },
 {
 "title": "Millwork Documentation Specialist",
@@ -36,15 +24,27 @@
 "apply": "http://www.indeed.com/job/millwork-documentation-specialist-be7010c9cbcc569b"
 },
 {
-"title": "Food Safety & Quality Assurance",
-"company": "",
-"location": "Ottawa, ON, CA",
+"title": "IT Administrator",
+"company": "Indigenous Consulting & Bookkeeping Corp.",
+"location": "Winnipeg, MB, CA (remote)",
 "posted": "2026-12-27",
-"link": "https://ca.indeed.com/viewjob?jk=a8f5535ef0231ca1",
+"link": "https://ca.indeed.com/viewjob?jk=c412d1c721ab8c98",
 "source": "Indeed",
 "country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/food-safety-quality-assurance-a8f5535ef0231ca1"
+"years": 3,
+"apply": "http://ca.indeed.com/job/it-administrator-c412d1c721ab8c98"
+},
+{
+"title": "SAP Operations Clerk Part Time Day",
+"company": "Real Canadian Superstore",
+"location": "Whitehorse, YT, CA",
+"posted": "2026-12-27",
+"link": "https://ca.indeed.com/viewjob?jk=e039355adf2ff61b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000745676",
+"part_time": true
 },
 {
 "title": "Technical Business Analyst (xVA Technology)",
