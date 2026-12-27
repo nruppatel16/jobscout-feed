@@ -1,16 +1,16 @@
 {
-"updated": "2026-12-27T04:23:56+00:00",
+"updated": "2026-12-27T04:33:55+00:00",
 "jobs": [
 {
-"title": "IT Administrator",
-"company": "Indigenous Consulting & Bookkeeping Corp.",
-"location": "Winnipeg, MB, CA (remote)",
+"title": "Food Safety & Quality Assurance",
+"company": "",
+"location": "Ottawa, ON, CA",
 "posted": "2026-12-27",
-"link": "https://ca.indeed.com/viewjob?jk=c412d1c721ab8c98",
+"link": "https://ca.indeed.com/viewjob?jk=a8f5535ef0231ca1",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/it-administrator-c412d1c721ab8c98"
+"years": 5,
+"apply": "http://ca.indeed.com/job/food-safety-quality-assurance-a8f5535ef0231ca1"
 },
 {
 "title": "Millwork Documentation Specialist",
@@ -22,6 +22,17 @@
 "country": "US",
 "years": null,
 "apply": "http://www.indeed.com/job/millwork-documentation-specialist-be7010c9cbcc569b"
+},
+{
+"title": "IT Administrator",
+"company": "Indigenous Consulting & Bookkeeping Corp.",
+"location": "Winnipeg, MB, CA (remote)",
+"posted": "2026-12-27",
+"link": "https://ca.indeed.com/viewjob?jk=c412d1c721ab8c98",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/it-administrator-c412d1c721ab8c98"
 },
 {
 "title": "Technical Business Analyst (xVA Technology)",
@@ -400,6 +411,36 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-26",
 "link": "https://www.linkedin.com/jobs/view/4506371843",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Analyst",
+"company": "BIS Safety Software",
+"location": "Sherwood Park, Alberta, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4506389145",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Telecom Network Designer",
+"company": "Arcadis",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4492688714",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Telecom Network Designer",
+"company": "Arcadis",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4493003144",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -3283,6 +3324,16 @@
 "location": "Valcourt, Quebec, Canada",
 "posted": "2026-12-25",
 "link": "https://www.linkedin.com/jobs/view/4495734403",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Guidewire Business System Analyst",
+"company": "LanceSoft, Inc.",
+"location": "North Vancouver, British Columbia, Canada",
+"posted": "2026-12-25",
+"link": "https://www.linkedin.com/jobs/view/4503517088",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
