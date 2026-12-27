@@ -1,16 +1,38 @@
 {
-"updated": "2026-12-27T09:04:03+00:00",
+"updated": "2026-12-27T09:14:03+00:00",
 "jobs": [
 {
-"title": "Business Analyst",
-"company": "Treasure Island Resort & Casino",
+"title": "Food Safety & Quality Assurance",
+"company": "",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-27",
+"link": "https://ca.indeed.com/viewjob?jk=a8f5535ef0231ca1",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/food-safety-quality-assurance-a8f5535ef0231ca1"
+},
+{
+"title": "Millwork Documentation Specialist",
+"company": "Flory's Custom Woodworking, LLC",
 "location": "Remote · United States",
 "posted": "2026-12-27",
-"link": "https://www.indeed.com/viewjob?jk=f0158e7f158b0a7e",
+"link": "https://www.indeed.com/viewjob?jk=be7010c9cbcc569b",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/business-analyst-f0158e7f158b0a7e"
+"apply": "http://www.indeed.com/job/millwork-documentation-specialist-be7010c9cbcc569b"
+},
+{
+"title": "IT Administrator",
+"company": "Indigenous Consulting & Bookkeeping Corp.",
+"location": "Winnipeg, MB, CA (remote)",
+"posted": "2026-12-27",
+"link": "https://ca.indeed.com/viewjob?jk=c412d1c721ab8c98",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/it-administrator-c412d1c721ab8c98"
 },
 {
 "title": "SAP Operations Clerk Part Time Day",
@@ -25,37 +47,66 @@
 "part_time": true
 },
 {
-"title": "IT Administrator",
-"company": "Indigenous Consulting & Bookkeeping Corp.",
-"location": "Winnipeg, MB, CA (remote)",
-"posted": "2026-12-27",
-"link": "https://ca.indeed.com/viewjob?jk=c412d1c721ab8c98",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/it-administrator-c412d1c721ab8c98"
-},
-{
-"title": "Millwork Documentation Specialist",
-"company": "Flory's Custom Woodworking, LLC",
+"title": "Business Analyst",
+"company": "Treasure Island Resort & Casino",
 "location": "Remote · United States",
 "posted": "2026-12-27",
-"link": "https://www.indeed.com/viewjob?jk=be7010c9cbcc569b",
+"link": "https://www.indeed.com/viewjob?jk=f0158e7f158b0a7e",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/millwork-documentation-specialist-be7010c9cbcc569b"
+"apply": "http://www.indeed.com/job/business-analyst-f0158e7f158b0a7e"
 },
 {
-"title": "Food Safety & Quality Assurance",
-"company": "",
-"location": "Ottawa, ON, CA",
-"posted": "2026-12-27",
-"link": "https://ca.indeed.com/viewjob?jk=a8f5535ef0231ca1",
-"source": "Indeed",
+"title": "POS- Business Sales Consultant",
+"company": "Rogers",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-27T08:00:00+00:00",
+"link": "https://jobs.rogers.com/job/Calgary-POS-Business-Sales-Consultant-AB/1435708500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Rogers careers",
+"country": "CA",
+"years": 3
+},
+{
+"title": "Data Center Asset Management Warrenty Lifecycle Specialist",
+"company": "Bell",
+"location": "Regina, SK, CA",
+"posted": "2026-12-27T08:00:00+00:00",
+"link": "https://jobs.bce.ca/bell/job/Regina-Data-Center-Asset-Management-Warrenty-Lifecycle-Specialist-SK/1446431200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bell careers",
 "country": "CA",
 "years": 5,
-"apply": "http://ca.indeed.com/job/food-safety-quality-assurance-a8f5535ef0231ca1"
+"french": true
+},
+{
+"title": "Spécialiste, Gestion des actifs et du cycle de vie des garanties - Centres de données",
+"company": "Bell",
+"location": "Regina, SK, CA",
+"posted": "2026-12-27T08:00:00+00:00",
+"link": "https://jobs.bce.ca/bell/job/Regina-Sp%C3%A9cialiste%2C-Gestion-des-actifs-et-du-cycle-de-vie-des-garanties-Centres-de-donn%C3%A9es-SK/1446431300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bell careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Architecte de solutions, SAP",
+"company": "Deloitte",
+"location": "Toronto, ON, CA, M5H 0A9",
+"posted": "2026-12-27T08:00:00+00:00",
+"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Architecte-de-solutions%2C-SAP-ON-M5H-0A9/1435974200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Deloitte careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Visier Developer & Implementation Specialist, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Toronto, ON, CA, M5H 0A9",
+"posted": "2026-12-27T08:00:00+00:00",
+"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Visier-Developer-&-Implementation-Specialist%2C-Deloitte-Global-Technology-ON-M5H-0A9/1446342900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Deloitte careers",
+"country": "CA",
+"years": 5
 },
 {
 "title": "Technical Business Analyst (xVA Technology)",
