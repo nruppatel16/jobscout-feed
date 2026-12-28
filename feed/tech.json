@@ -1,71 +1,38 @@
 {
-"updated": "2026-12-28T05:19:53+00:00",
+"updated": "2026-12-28T05:29:54+00:00",
 "jobs": [
 {
-"title": "Part-Time AI Program & Member Services Coordinator",
-"company": "",
+"title": "Workato Developer",
+"company": "Rapid Eagle Inc",
 "location": "Remote · United States",
 "posted": "2026-12-28",
-"link": "https://www.indeed.com/viewjob?jk=9be2d8b2ac0d0ae9",
+"link": "https://www.indeed.com/viewjob?jk=73246ebed79f9a25",
 "source": "Indeed",
 "country": "US",
+"years": 5,
+"apply": "https://rapid-eagle-inc-1.careerplug.com/j/038svzh"
+},
+{
+"title": "Data Engineer (Data Steward)",
+"company": "Roche",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=db66fa52c0eb1bd4",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.roche.com/de/de/job/202610-127803"
+},
+{
+"title": "Certified Eyelash Extension Technician",
+"company": "Prickly Pear Hair Co.",
+"location": "St. Albert, AB, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=1b4b5714afcfe041",
+"source": "Indeed",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/part-time-ai-program-member-services-coordinator-9be2d8b2ac0d0ae9"
-},
-{
-"title": "Product Solutions (Quoting) Scheduler - Furniture",
-"company": "BRC Business Enterprises Ltd",
-"location": "Georgetown, ON, CA (remote)",
-"posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=2223993741d63fec",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/product-solutions-quoting-scheduler-furniture-2223993741d63fec"
-},
-{
-"title": "Sales & Business Development Representative – Operations Support",
-"company": "Jani-King Vancouver",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=17bc53133e60ac56",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sales-business-development-representative-operations-support-17bc53133e60ac56"
-},
-{
-"title": "Product Solutions (Quoting) Scheduler - Furniture",
-"company": "Brc Group",
-"location": "Georgetown, ON, CA",
-"posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=5e1e377e00d65258",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://apply.workable.com/j/01E0EAF9AC"
-},
-{
-"title": "Security and Systems Engineer",
-"company": "Atticus Administration",
-"location": "Remote · United States",
-"posted": "2026-12-28",
-"link": "https://www.indeed.com/viewjob?jk=ac532b732b95158a",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/security-and-systems-engineer-ac532b732b95158a"
-},
-{
-"title": "network cabling technician",
-"company": "Uniqstar solutions",
-"location": "Fredericton, NB, CA",
-"posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=285987569393dffb",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/network-cabling-technician-285987569393dffb"
+"apply": "http://ca.indeed.com/job/certified-eyelash-extension-technician-1b4b5714afcfe041"
 },
 {
 "title": "Network/IT Technician",
@@ -80,26 +47,70 @@
 "part_time": true
 },
 {
-"title": "Certified Eyelash Extension Technician",
-"company": "Prickly Pear Hair Co.",
-"location": "St. Albert, AB, CA",
+"title": "network cabling technician",
+"company": "Uniqstar solutions",
+"location": "Fredericton, NB, CA",
 "posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=1b4b5714afcfe041",
+"link": "https://ca.indeed.com/viewjob?jk=285987569393dffb",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/network-cabling-technician-285987569393dffb"
+},
+{
+"title": "Security and Systems Engineer",
+"company": "Atticus Administration",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=ac532b732b95158a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/security-and-systems-engineer-ac532b732b95158a"
+},
+{
+"title": "Product Solutions (Quoting) Scheduler - Furniture",
+"company": "Brc Group",
+"location": "Georgetown, ON, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=5e1e377e00d65258",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://apply.workable.com/j/01E0EAF9AC"
+},
+{
+"title": "Sales & Business Development Representative – Operations Support",
+"company": "Jani-King Vancouver",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=17bc53133e60ac56",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/certified-eyelash-extension-technician-1b4b5714afcfe041"
+"apply": "http://ca.indeed.com/job/sales-business-development-representative-operations-support-17bc53133e60ac56"
 },
 {
-"title": "Data Engineer (Data Steward)",
-"company": "Roche",
-"location": "Mississauga, ON, CA",
+"title": "Product Solutions (Quoting) Scheduler - Furniture",
+"company": "BRC Business Enterprises Ltd",
+"location": "Georgetown, ON, CA (remote)",
 "posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=db66fa52c0eb1bd4",
+"link": "https://ca.indeed.com/viewjob?jk=2223993741d63fec",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "https://careers.roche.com/de/de/job/202610-127803"
+"years": 2,
+"apply": "http://ca.indeed.com/job/product-solutions-quoting-scheduler-furniture-2223993741d63fec"
+},
+{
+"title": "Part-Time AI Program & Member Services Coordinator",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=9be2d8b2ac0d0ae9",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/part-time-ai-program-member-services-coordinator-9be2d8b2ac0d0ae9"
 },
 {
 "title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
@@ -3734,6 +3745,16 @@
 "location": "Peterborough, Ontario, Canada",
 "posted": "2026-12-26",
 "link": "https://www.linkedin.com/jobs/view/4473974520",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Materials Engineer - NETE",
+"company": "Weir",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4472634316",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
