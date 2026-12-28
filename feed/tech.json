@@ -1,116 +1,49 @@
 {
-"updated": "2026-12-28T08:28:44+00:00",
+"updated": "2026-12-28T08:38:44+00:00",
 "jobs": [
 {
-"title": "Technical Support Engineer",
-"company": "Nihon Kohden",
-"location": "Remote · United States",
-"posted": "2026-12-28",
-"link": "https://www.indeed.com/viewjob?jk=171abf6c44b74afd",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://apply.clearcompany.com/nihonkohdenamerica?jobId=ecd37414-b32f-55ef-b8cd-ca9255b62edc&source=JB-1014"
-},
-{
-"title": "Digital Customer Experience Student - Summer 2027 (4 months)",
-"company": "Canadian Tire Corporation, Ltd.",
-"location": "Oakville, ON, CA",
-"posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=002bb462b63acd57",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://canadiantirecorporation.wd3.myworkdayjobs.com/en-US/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644"
-},
-{
-"title": "EPM Financial Systems Administrator",
-"company": "Arrowhead Engineered Products",
-"location": "Remote · United States",
-"posted": "2026-12-28",
-"link": "https://www.indeed.com/viewjob?jk=fda43a909336d0ce",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://jobs.dayforcehcm.com/en-US/aep/CANDIDATEPORTAL/jobs/6404"
-},
-{
-"title": "Workato Developer",
+"title": "Workday Developer",
 "company": "Rapid Eagle Inc",
 "location": "Remote · United States",
 "posted": "2026-12-28",
-"link": "https://www.indeed.com/viewjob?jk=73246ebed79f9a25",
+"link": "https://www.indeed.com/viewjob?jk=5ccc3a35a7ac87a7",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://rapid-eagle-inc-1.careerplug.com/j/038svzh"
+"years": null,
+"apply": "https://rapid-eagle-inc-1.careerplug.com/j/038sw0a"
 },
 {
-"title": "Data Engineer (Data Steward)",
-"company": "Roche",
-"location": "Mississauga, ON, CA",
+"title": "Consultant, Business Systems Analysis",
+"company": "CIBC",
+"location": "Toronto, ON, CA (remote)",
 "posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=db66fa52c0eb1bd4",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://careers.roche.com/de/de/job/202610-127803"
-},
-{
-"title": "Certified Eyelash Extension Technician",
-"company": "Prickly Pear Hair Co.",
-"location": "St. Albert, AB, CA",
-"posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=1b4b5714afcfe041",
+"link": "https://ca.indeed.com/viewjob?jk=16a15e1f84f5e2e8",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/certified-eyelash-extension-technician-1b4b5714afcfe041"
+"apply": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Consultant--Business-Systems-Analysis_2626360"
 },
 {
-"title": "Network/IT Technician",
-"company": "Uniqstar solutions",
-"location": "North Bay, ON, CA",
-"posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=bf145f9953f687f3",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/networkit-technician-bf145f9953f687f3",
-"part_time": true
-},
-{
-"title": "network cabling technician",
-"company": "Uniqstar solutions",
-"location": "Fredericton, NB, CA",
-"posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=285987569393dffb",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/network-cabling-technician-285987569393dffb"
-},
-{
-"title": "Security and Systems Engineer",
-"company": "Atticus Administration",
+"title": "Part-Time AI Program & Member Services Coordinator",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-28",
-"link": "https://www.indeed.com/viewjob?jk=ac532b732b95158a",
+"link": "https://www.indeed.com/viewjob?jk=9be2d8b2ac0d0ae9",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/security-and-systems-engineer-ac532b732b95158a"
+"apply": "http://www.indeed.com/job/part-time-ai-program-member-services-coordinator-9be2d8b2ac0d0ae9"
 },
 {
 "title": "Product Solutions (Quoting) Scheduler - Furniture",
-"company": "Brc Group",
-"location": "Georgetown, ON, CA",
+"company": "BRC Business Enterprises Ltd",
+"location": "Georgetown, ON, CA (remote)",
 "posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=5e1e377e00d65258",
+"link": "https://ca.indeed.com/viewjob?jk=2223993741d63fec",
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "https://apply.workable.com/j/01E0EAF9AC"
+"apply": "http://ca.indeed.com/job/product-solutions-quoting-scheduler-furniture-2223993741d63fec"
 },
 {
 "title": "Sales & Business Development Representative – Operations Support",
@@ -125,47 +58,114 @@
 },
 {
 "title": "Product Solutions (Quoting) Scheduler - Furniture",
-"company": "BRC Business Enterprises Ltd",
-"location": "Georgetown, ON, CA (remote)",
+"company": "Brc Group",
+"location": "Georgetown, ON, CA",
 "posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=2223993741d63fec",
+"link": "https://ca.indeed.com/viewjob?jk=5e1e377e00d65258",
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "http://ca.indeed.com/job/product-solutions-quoting-scheduler-furniture-2223993741d63fec"
+"apply": "https://apply.workable.com/j/01E0EAF9AC"
 },
 {
-"title": "Part-Time AI Program & Member Services Coordinator",
-"company": "",
+"title": "Security and Systems Engineer",
+"company": "Atticus Administration",
 "location": "Remote · United States",
 "posted": "2026-12-28",
-"link": "https://www.indeed.com/viewjob?jk=9be2d8b2ac0d0ae9",
+"link": "https://www.indeed.com/viewjob?jk=ac532b732b95158a",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/part-time-ai-program-member-services-coordinator-9be2d8b2ac0d0ae9"
+"apply": "http://www.indeed.com/job/security-and-systems-engineer-ac532b732b95158a"
 },
 {
-"title": "Consultant, Business Systems Analysis",
-"company": "CIBC",
-"location": "Toronto, ON, CA (remote)",
+"title": "network cabling technician",
+"company": "Uniqstar solutions",
+"location": "Fredericton, NB, CA",
 "posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=16a15e1f84f5e2e8",
+"link": "https://ca.indeed.com/viewjob?jk=285987569393dffb",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/network-cabling-technician-285987569393dffb"
+},
+{
+"title": "Network/IT Technician",
+"company": "Uniqstar solutions",
+"location": "North Bay, ON, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=bf145f9953f687f3",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Consultant--Business-Systems-Analysis_2626360"
+"apply": "http://ca.indeed.com/job/networkit-technician-bf145f9953f687f3",
+"part_time": true
 },
 {
-"title": "Workday Developer",
+"title": "Certified Eyelash Extension Technician",
+"company": "Prickly Pear Hair Co.",
+"location": "St. Albert, AB, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=1b4b5714afcfe041",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/certified-eyelash-extension-technician-1b4b5714afcfe041"
+},
+{
+"title": "Data Engineer (Data Steward)",
+"company": "Roche",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=db66fa52c0eb1bd4",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.roche.com/de/de/job/202610-127803"
+},
+{
+"title": "Workato Developer",
 "company": "Rapid Eagle Inc",
 "location": "Remote · United States",
 "posted": "2026-12-28",
-"link": "https://www.indeed.com/viewjob?jk=5ccc3a35a7ac87a7",
+"link": "https://www.indeed.com/viewjob?jk=73246ebed79f9a25",
 "source": "Indeed",
 "country": "US",
+"years": 5,
+"apply": "https://rapid-eagle-inc-1.careerplug.com/j/038svzh"
+},
+{
+"title": "EPM Financial Systems Administrator",
+"company": "Arrowhead Engineered Products",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=fda43a909336d0ce",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.dayforcehcm.com/en-US/aep/CANDIDATEPORTAL/jobs/6404"
+},
+{
+"title": "Digital Customer Experience Student - Summer 2027 (4 months)",
+"company": "Canadian Tire Corporation, Ltd.",
+"location": "Oakville, ON, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=002bb462b63acd57",
+"source": "Indeed",
+"country": "CA",
 "years": null,
-"apply": "https://rapid-eagle-inc-1.careerplug.com/j/038sw0a"
+"apply": "https://canadiantirecorporation.wd3.myworkdayjobs.com/en-US/Enterprise_External_Careers_Site/job/Oakville-ON/Digital-Customer-Experience-Student---Summer-2027--4-months-_JR168644"
+},
+{
+"title": "Technical Support Engineer",
+"company": "Nihon Kohden",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=171abf6c44b74afd",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://apply.clearcompany.com/nihonkohdenamerica?jobId=ecd37414-b32f-55ef-b8cd-ca9255b62edc&source=JB-1014"
 },
 {
 "title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
