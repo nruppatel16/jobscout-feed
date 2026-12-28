@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T17:16:57+00:00",
+"updated": "2026-12-28T17:26:58+00:00",
 "jobs": [
 {
 "title": "Magnetic resonance imaging (MRI) technologist",
@@ -878,6 +878,39 @@
 "country": "US",
 "years": null,
 "apply": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001245317306&c=2187907&d=ExternalCareerSite&rb=INDEED&idUnique=5001245317306"
+},
+{
+"title": "Analyst, Data Analytics",
+"company": "Cardinal Health",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=b430a0cfc3892da0",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://cardinalhealth.wd1.myworkdayjobs.com/EXT/job/US-Nationwide-FIELD/Analyst--Data-Analytics_20193068"
+},
+{
+"title": "Python Developer",
+"company": "Autnhive",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=5c340ea1787814ec",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/python-developer-5c340ea1787814ec"
+},
+{
+"title": "Systems Analyst | 1.0 FT - Remote",
+"company": "Phelps Health",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=a65384c9704fb567",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://phelpshealth.wd5.myworkdayjobs.com/en-US/Phelps/job/Missouri---Remote/Systems-Analyst---10-FT---Remote_JR104576"
 },
 {
 "title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
@@ -2656,6 +2689,96 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-12-27",
 "link": "https://www.linkedin.com/jobs/view/4474537128",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Sales Engineer- IAM/IGA Solutions",
+"company": "Palo Alto Networks",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4463467849",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Sales Representative- Hydraulics",
+"company": "Wajax",
+"location": "Thunder Bay, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4438261483",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Configuration Analyst",
+"company": "FTAI",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4465879366",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Combat Systems Specialist - Material State Validation",
+"company": "Weir",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4353653069",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "UX/Content Designer [AQ-32547]",
+"company": "Aquent",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4504703348",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Stagiaire, Assurance Qualité & Affaires Réglementaires",
+"company": "Saputo Inc.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4488963219",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
+"company": "EY",
+"location": "Saint John, New Brunswick, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4473821427",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Analyst (Remote | $60 –$120/hr)",
+"company": "Synthires",
+"location": "(remote)",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4504752018",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
+"company": "EY",
+"location": "Saskatoon, Saskatchewan, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4473828181",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -5816,6 +5939,38 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Founding Full-Stack Engineer",
+"company": "Sleekr",
+"location": "Remote · United States",
+"posted": "2026-12-26",
+"link": "https://www.indeed.com/viewjob?jk=090c370b9cab7aa5",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "http://www.indeed.com/job/founding-full-stack-engineer-090c370b9cab7aa5"
+},
+{
+"title": "Directeur ou directrice, Oracle Cloud ERP Finance",
+"company": "Deloitte",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4481901384",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "UX/UI Designer",
+"company": "Sleekr",
+"location": "Remote · United States",
+"posted": "2026-12-26",
+"link": "https://www.indeed.com/viewjob?jk=4fa2599a240d603c",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/uxui-designer-4fa2599a240d603c"
 },
 {
 "title": "Student Intern, Process and Applications (SCM)",
