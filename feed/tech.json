@@ -1,72 +1,27 @@
 {
-"updated": "2026-12-28T04:49:53+00:00",
+"updated": "2026-12-28T04:59:53+00:00",
 "jobs": [
 {
-"title": "Data Engineer (Data Steward)",
-"company": "Roche",
-"location": "Mississauga, ON, CA",
-"posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=db66fa52c0eb1bd4",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://careers.roche.com/de/de/job/202610-127803"
-},
-{
-"title": "Certified Eyelash Extension Technician",
-"company": "Prickly Pear Hair Co.",
-"location": "St. Albert, AB, CA",
-"posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=1b4b5714afcfe041",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/certified-eyelash-extension-technician-1b4b5714afcfe041"
-},
-{
-"title": "Network/IT Technician",
-"company": "Uniqstar solutions",
-"location": "North Bay, ON, CA",
-"posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=bf145f9953f687f3",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/networkit-technician-bf145f9953f687f3",
-"part_time": true
-},
-{
-"title": "network cabling technician",
-"company": "Uniqstar solutions",
-"location": "Fredericton, NB, CA",
-"posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=285987569393dffb",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "http://ca.indeed.com/job/network-cabling-technician-285987569393dffb"
-},
-{
-"title": "Security and Systems Engineer",
-"company": "Atticus Administration",
+"title": "Part-Time AI Program & Member Services Coordinator",
+"company": "",
 "location": "Remote · United States",
 "posted": "2026-12-28",
-"link": "https://www.indeed.com/viewjob?jk=ac532b732b95158a",
+"link": "https://www.indeed.com/viewjob?jk=9be2d8b2ac0d0ae9",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/security-and-systems-engineer-ac532b732b95158a"
+"apply": "http://www.indeed.com/job/part-time-ai-program-member-services-coordinator-9be2d8b2ac0d0ae9"
 },
 {
 "title": "Product Solutions (Quoting) Scheduler - Furniture",
-"company": "Brc Group",
-"location": "Georgetown, ON, CA",
+"company": "BRC Business Enterprises Ltd",
+"location": "Georgetown, ON, CA (remote)",
 "posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=5e1e377e00d65258",
+"link": "https://ca.indeed.com/viewjob?jk=2223993741d63fec",
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "https://apply.workable.com/j/01E0EAF9AC"
+"apply": "http://ca.indeed.com/job/product-solutions-quoting-scheduler-furniture-2223993741d63fec"
 },
 {
 "title": "Sales & Business Development Representative – Operations Support",
@@ -81,14 +36,70 @@
 },
 {
 "title": "Product Solutions (Quoting) Scheduler - Furniture",
-"company": "BRC Business Enterprises Ltd",
-"location": "Georgetown, ON, CA (remote)",
+"company": "Brc Group",
+"location": "Georgetown, ON, CA",
 "posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=2223993741d63fec",
+"link": "https://ca.indeed.com/viewjob?jk=5e1e377e00d65258",
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "http://ca.indeed.com/job/product-solutions-quoting-scheduler-furniture-2223993741d63fec"
+"apply": "https://apply.workable.com/j/01E0EAF9AC"
+},
+{
+"title": "Security and Systems Engineer",
+"company": "Atticus Administration",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=ac532b732b95158a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/security-and-systems-engineer-ac532b732b95158a"
+},
+{
+"title": "network cabling technician",
+"company": "Uniqstar solutions",
+"location": "Fredericton, NB, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=285987569393dffb",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/network-cabling-technician-285987569393dffb"
+},
+{
+"title": "Network/IT Technician",
+"company": "Uniqstar solutions",
+"location": "North Bay, ON, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=bf145f9953f687f3",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/networkit-technician-bf145f9953f687f3",
+"part_time": true
+},
+{
+"title": "Certified Eyelash Extension Technician",
+"company": "Prickly Pear Hair Co.",
+"location": "St. Albert, AB, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=1b4b5714afcfe041",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/certified-eyelash-extension-technician-1b4b5714afcfe041"
+},
+{
+"title": "Data Engineer (Data Steward)",
+"company": "Roche",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=db66fa52c0eb1bd4",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://careers.roche.com/de/de/job/202610-127803"
 },
 {
 "title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
@@ -3693,6 +3704,36 @@
 "location": "Fredericton, New Brunswick, Canada",
 "posted": "2026-12-26",
 "link": "https://www.linkedin.com/jobs/view/4481691804",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Wireless Sales Representative",
+"company": "The Mobile Shop",
+"location": "Abbotsford, British Columbia, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4505504265",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Survey Technician",
+"company": "McElhanney",
+"location": "Prince George, British Columbia, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4490536243",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Project Technologist",
+"company": "Pinchin Canada",
+"location": "Peterborough, Ontario, Canada",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4473974520",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
