@@ -1,27 +1,16 @@
 {
-"updated": "2026-12-28T02:49:53+00:00",
+"updated": "2026-12-28T02:59:54+00:00",
 "jobs": [
 {
-"title": "Security and Systems Engineer",
-"company": "Atticus Administration",
-"location": "Remote · United States",
-"posted": "2026-12-28",
-"link": "https://www.indeed.com/viewjob?jk=ac532b732b95158a",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/security-and-systems-engineer-ac532b732b95158a"
-},
-{
 "title": "Product Solutions (Quoting) Scheduler - Furniture",
-"company": "Brc Group",
-"location": "Georgetown, ON, CA",
+"company": "BRC Business Enterprises Ltd",
+"location": "Georgetown, ON, CA (remote)",
 "posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=5e1e377e00d65258",
+"link": "https://ca.indeed.com/viewjob?jk=2223993741d63fec",
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "https://apply.workable.com/j/01E0EAF9AC"
+"apply": "http://ca.indeed.com/job/product-solutions-quoting-scheduler-furniture-2223993741d63fec"
 },
 {
 "title": "Sales & Business Development Representative – Operations Support",
@@ -36,14 +25,25 @@
 },
 {
 "title": "Product Solutions (Quoting) Scheduler - Furniture",
-"company": "BRC Business Enterprises Ltd",
-"location": "Georgetown, ON, CA (remote)",
+"company": "Brc Group",
+"location": "Georgetown, ON, CA",
 "posted": "2026-12-28",
-"link": "https://ca.indeed.com/viewjob?jk=2223993741d63fec",
+"link": "https://ca.indeed.com/viewjob?jk=5e1e377e00d65258",
 "source": "Indeed",
 "country": "CA",
 "years": 2,
-"apply": "http://ca.indeed.com/job/product-solutions-quoting-scheduler-furniture-2223993741d63fec"
+"apply": "https://apply.workable.com/j/01E0EAF9AC"
+},
+{
+"title": "Security and Systems Engineer",
+"company": "Atticus Administration",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=ac532b732b95158a",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/security-and-systems-engineer-ac532b732b95158a"
 },
 {
 "title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
@@ -594,6 +594,16 @@
 "country": "US",
 "years": 2,
 "apply": "https://www.jobs.abbott/us/en/job/ABLAUS31170567ENUSEXTERNAL/Field-Service-Engineer-II-Virginia?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Testing and Integration Engineer (Student Volunteer)",
+"company": "THRC (Toronto Humanoid Robotics Club)",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4505298767",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "POS- Business Sales Consultant",
@@ -3587,6 +3597,27 @@
 "location": "Richmond Hill, Ontario, Canada",
 "posted": "2026-12-26",
 "link": "https://www.linkedin.com/jobs/view/4488503764",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Deployed Engineer (FDE)",
+"company": "Lab.Computer",
+"location": "Remote · United States",
+"posted": "2026-12-26",
+"link": "https://www.indeed.com/viewjob?jk=82ff5f6623b03fc8",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/deployed-engineer-fde-82ff5f6623b03fc8"
+},
+{
+"title": "Software Engineer | Remote",
+"company": "Crossing Hurdles",
+"location": "(remote)",
+"posted": "2026-12-26",
+"link": "https://www.linkedin.com/jobs/view/4505506354",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
