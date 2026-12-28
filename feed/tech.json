@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T16:17:19+00:00",
+"updated": "2026-12-28T16:27:19+00:00",
 "jobs": [
 {
 "title": "Magnetic resonance imaging (MRI) technologist",
@@ -735,6 +735,83 @@
 "country": "US",
 "years": 1,
 "apply": "https://www.usajobs.gov:443/job/897950500"
+},
+{
+"title": "Next.js and React Developer (Canada only)",
+"company": "",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=a5667fd93648f83b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.cloudaid.net/careers/"
+},
+{
+"title": "DevOps Engineer (100% remote)",
+"company": "",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=712a658a6211b0e6",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.cloudaid.net/careers/"
+},
+{
+"title": "Sales Administrator",
+"company": "HERITAGE OFFICE FURNISHINGS",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=afa0fff6167d220c",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/sales-administrator-afa0fff6167d220c"
+},
+{
+"title": "Fleet Specialist, Commercial Fleet, Network Capability Enablement",
+"company": "Nutrien",
+"location": "Saskatoon, SK, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=3b18b1f70a3bf864",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career17.sapsf.com/career?company=nutrien&career_ns=job_listing&career_job_req_id=36078&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Fleet Specialist, Commercial Fleet, Network Capability Enablement",
+"company": "Nutrien",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=721774401067c5ff",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://career17.sapsf.com/career?company=nutrien&career_ns=job_listing&career_job_req_id=36078&lang=en_US&jobPipeline=Indeed"
+},
+{
+"title": "Associate Technical Engineer",
+"company": "United Concordia Dental",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=7d948b12082ba8fd",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://highmarkhealth.wd1.myworkdayjobs.com/en-US/highmark/job/PA-Working-at-Home---Pennsylvania/Associate-Technical-Engineer_J293124"
+},
+{
+"title": "Transportation Security Specialist - Explosive Detection Canine Handler",
+"company": "TSA (Transportation Security Administration)",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=a060e5274e0611af",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://www.usajobs.gov:443/job/897956700"
 },
 {
 "title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
@@ -2323,6 +2400,96 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-12-27",
 "link": "https://www.linkedin.com/jobs/view/4464524675",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Electronic commerce (e-commerce) Web site developer",
+"company": "ScaleJet",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50997802",
+"source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Site Reliability Engineer",
+"company": "MaintainX",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4463511994",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Site Reliability Engineer",
+"company": "Trackunit",
+"location": "London, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4505526532",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Guidewire Business System Analyst",
+"company": "LanceSoft, Inc.",
+"location": "North Vancouver, British Columbia, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4503517088",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Professionnel en Intégration de Modèles de Simulation / Simulation Models Integration Professional",
+"company": "Airbus",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4483160012",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur(e) en Robotique / Robotics engineer",
+"company": "GE Vernova",
+"location": "Longueuil, Quebec, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4489814033",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Developer Relations Engineer",
+"company": "Tailscale",
+"location": "",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4489304204",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Unix Linux System Administrator",
+"company": "LanceSoft, Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4504917745",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Event Audio Visual Technician - GTA - Part-time",
+"company": "Encore Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4389826524",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
