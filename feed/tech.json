@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T16:46:58+00:00",
+"updated": "2026-12-28T16:56:57+00:00",
 "jobs": [
 {
 "title": "Magnetic resonance imaging (MRI) technologist",
@@ -812,6 +812,72 @@
 "country": "US",
 "years": 3,
 "apply": "https://www.usajobs.gov:443/job/897956700"
+},
+{
+"title": "AI Engineer",
+"company": "Bridgeway Benefit Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=88f59670a7d7197f",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://grnh.se/eca8irni2us"
+},
+{
+"title": "AI Coding Trainer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=d549870665a0403b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/ai-coding-trainer-d549870665a0403b"
+},
+{
+"title": "Microsoft Power Platform App Maker (Developer/Engineer)",
+"company": "Accenture Federal Services",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=25cd76aeef8a7925",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/vlp1zhme6us"
+},
+{
+"title": "Patient Care Technician",
+"company": "What's Good Inc.",
+"location": "Oakville, ON, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=e766cd3d900c496f",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/patient-care-technician-e766cd3d900c496f"
+},
+{
+"title": "Tire Technician",
+"company": "LKQ Corporation",
+"location": "London, ON, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=863d9976f5008c42",
+"source": "Indeed",
+"country": "CA",
+"years": 0,
+"apply": "https://lkqcorp.wd5.myworkdayjobs.com/ExternalCareerSite-LKQ/job/7135-London-ON---Shaw-Auto/Tire-Technician_R74693-1"
+},
+{
+"title": "Individual Placement - Mesic Restoration Technician at Hart Mountain National Antelope Refuge",
+"company": "Student Conservation Association",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=680cc508268077b2",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001245317306&c=2187907&d=ExternalCareerSite&rb=INDEED&idUnique=5001245317306"
 },
 {
 "title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
@@ -2405,16 +2471,6 @@
 "years": null
 },
 {
-"title": "Electronic commerce (e-commerce) Web site developer",
-"company": "ScaleJet",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-27",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/50997802",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Site Reliability Engineer",
 "company": "MaintainX",
 "location": "Montreal, Quebec, Canada",
@@ -2490,6 +2546,116 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-27",
 "link": "https://www.linkedin.com/jobs/view/4389826524",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "FR&EN - Integration Consultant",
+"company": "Flexspring",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4484573555",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "PAM Solution Support Engineer",
+"company": "Scotiabank",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4445759909",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Deskside Technician II",
+"company": "Stefanini North America and APAC",
+"location": "Schomberg, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4474501447",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst",
+"company": "Cardinal Health Canada",
+"location": "Concord, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4480686812",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "CF34 Service Engineer",
+"company": "StandardAero",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4456773992",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Support Representative - H135 (Aircraft Maintenance Engineer License Required)",
+"company": "Airbus Helicopters",
+"location": "Fort Erie, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4433994865",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste de test technique II I Technical Test Analyst II",
+"company": "2K Vegas",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4483176960",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician",
+"company": "Toromont Cat",
+"location": "Greater Sudbury, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4483109863",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Equipment Service Technician I",
+"company": "STERIS",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4431304253",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Commercial Overhead Door Technician",
+"company": "BGIS",
+"location": "Windsor, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4482397051",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Engineer In Training",
+"company": "Raytheon",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4474537128",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
