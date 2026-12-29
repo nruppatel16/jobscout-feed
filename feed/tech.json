@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T19:14:08+00:00",
+"updated": "2026-12-29T19:24:09+00:00",
 "jobs": [
 {
 "title": "Software Developer II",
@@ -1466,6 +1466,83 @@
 "source": "Job Bank",
 "country": "CA",
 "years": 5
+},
+{
+"title": "Intermediate Engineer, Renewable Power SCADA & Controls",
+"company": "Enbridge",
+"location": "North York, ON, CA (remote)",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=ea092a78f7e8e9c0",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://enbridge.wd3.myworkdayjobs.com/en-US/enbridge_careers/job/North-York-ON-CAN/Intermediate-Engineer--Renewable-Power-SCADA---Controls_74205"
+},
+{
+"title": "Software sales representative",
+"company": "Jegysoft Inc.",
+"location": "Toronto, ON, Canada",
+"posted": "2026-12-29",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/51013350",
+"source": "Job Bank",
+"country": "CA",
+"years": 1
+},
+{
+"title": "Student Geographic Information System (GIS)",
+"company": "Municipality of Chatham-Kent",
+"location": "Chatham-Kent, ON, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=1c77ee9e7f1508ed",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://recruiting.ultipro.ca/COR5101COMCH/JobBoard/99e5515b-9ffb-4d3b-a84e-95f953a5c0f2/OpportunityDetail?opportunityId=b3f7e1e1-ecb3-43cc-888f-e745381ea32d&postingId=679d0878-1116-421d-8e7e-7722364be055"
+},
+{
+"title": "IAM Saviynt Junior Developer",
+"company": "Ampcus Inc",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=6a30b7fa16cfd894",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "https://www2.jobdiva.com/portal/?a=f6jdnwfgzljyt8nrqe1m5h4azs51kh0512je8vr38o1mau4o0pj56y1nwo2ig9o1&compid=-1#/jobs/33792258"
+},
+{
+"title": "Patient Data Quality & Outreach Analyst",
+"company": "Kavant Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=99bfb760e576d064",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/patient-data-quality-outreach-analyst-99bfb760e576d064"
+},
+{
+"title": "Human Resources Information Systems Analyst",
+"company": "Treasure Island Resort & Casino",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=1835e9cca9f214e6",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://treasureisland.rec.pro.ukg.net/TRE1013TREN/JobBoard/33b5e816-d159-42e2-8829-c1cbd10d0f69/OpportunityDetail?opportunityId=a0084803-32bf-41df-9a2c-52fd879eb173&postingId=35770086-221d-4c7c-b967-f6ed27f3a5c8"
+},
+{
+"title": "IT Service & Support Intern",
+"company": "Green Bay Packaging",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=c6624605a44819fc",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://gbpackaging.rec.pro.ukg.net/GRE1063GREB/JobBoard/886bda0f-8c06-4d54-af26-414b5292e820/OpportunityDetail?opportunityId=64a397e6-e0c8-473e-bb1d-4ca3623ed5b4&postingId=80ed2a67-342c-4089-bc02-a1481ed4b98a",
+"part_time": true
 },
 {
 "title": "Infrastructure Specialist",
@@ -6145,6 +6222,86 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-28",
 "link": "https://www.linkedin.com/jobs/view/4506844160",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Business Systems",
+"company": "Bombardier",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4438534925",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste SAP - SCM/APO/SPP",
+"company": "Bombardier",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4457551024",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application Consultant",
+"company": "Rockwell Automation",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4465876621",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste du support client bilingue/ Bilingual Client Support Specialist",
+"company": "AutoTrader.ca",
+"location": "Boisbriand, Quebec, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4482901862",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
+"company": "EY",
+"location": "St John’s, Newfoundland and Labrador, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4473824270",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network Administrator",
+"company": "Ubisoft",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4505016835",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Infrastructure & Migration Engineer (VMware to Apache CloudStack / KVM)",
+"company": "Themesoft Inc.",
+"location": "",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4496516120",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
+"company": "EY",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4473823366",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
