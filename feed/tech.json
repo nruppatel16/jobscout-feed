@@ -1,28 +1,27 @@
 {
-"updated": "2026-12-29T02:45:30+00:00",
+"updated": "2026-12-29T02:55:29+00:00",
 "jobs": [
 {
-"title": "QA Program Specialist",
-"company": "Agrifoods International Cooperative",
-"location": "Burnaby, BC, CA",
+"title": "Field Service Technician (Sub Contractor)",
+"company": "GillBrothers Telecom Ltd",
+"location": "Calgary, AB, CA",
 "posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=089ed11a35069894",
+"link": "https://ca.indeed.com/viewjob?jk=95461b349a92a27e",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://ibanqy.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/299",
-"french": true
+"apply": "http://ca.indeed.com/job/field-service-technician-sub-contractor-95461b349a92a27e"
 },
 {
-"title": "Oracle HCM Consultant",
-"company": "OT Solutions Inc.",
-"location": "Remote, CA",
+"title": "Software Developer II",
+"company": "Jeppesen Canada Ltd.",
+"location": "Montréal, QC, CA",
 "posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=2a0b23f7b36457f2",
+"link": "https://ca.indeed.com/viewjob?jk=372266883ae1879d",
 "source": "Indeed",
 "country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/oracle-hcm-consultant-2a0b23f7b36457f2"
+"years": 3,
+"apply": "https://recruiting2.ultipro.com/FOR1029FREF/JobBoard/64ac66bb-52b9-46df-9a34-49db2308f2fe/OpportunityDetail?opportunityId=25044f69-537d-4dca-b223-3dd75a2f5fb5&postingId=b8f404cc-1275-489a-b807-f22497263af8"
 },
 {
 "title": "Facilities Technician",
@@ -37,15 +36,27 @@
 "french": true
 },
 {
-"title": "Software Developer II",
-"company": "Jeppesen Canada Ltd.",
-"location": "Montréal, QC, CA",
+"title": "Oracle HCM Consultant",
+"company": "OT Solutions Inc.",
+"location": "Remote, CA",
 "posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=372266883ae1879d",
+"link": "https://ca.indeed.com/viewjob?jk=2a0b23f7b36457f2",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "https://recruiting2.ultipro.com/FOR1029FREF/JobBoard/64ac66bb-52b9-46df-9a34-49db2308f2fe/OpportunityDetail?opportunityId=25044f69-537d-4dca-b223-3dd75a2f5fb5&postingId=b8f404cc-1275-489a-b807-f22497263af8"
+"years": 5,
+"apply": "http://ca.indeed.com/job/oracle-hcm-consultant-2a0b23f7b36457f2"
+},
+{
+"title": "QA Program Specialist",
+"company": "Agrifoods International Cooperative",
+"location": "Burnaby, BC, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=089ed11a35069894",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ibanqy.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/299",
+"french": true
 },
 {
 "title": "Leader Méthodes Support à la Production",
@@ -1516,7 +1527,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 1,
-"apply": "https://jobs.mdanderson.org/search/jobdetails/associate-cybersecurity-analyst/13079586-ee44-4824-a425-ac7899e6166c?utm_campaign=indeed_organic&utm_medium=organic_job_board&utm_source=indeed"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3708&rx_jobId=184990&rx_url=https%3A%2F%2Fjobs.mdanderson.org%2Fsearch%2Fjobdetails%2Fassociate-cybersecurity-analyst%2F13079586-ee44-4824-a425-ac7899e6166c%3Frx_cid%3D3708%26rx_id%3Db42e56b3-02ef-11f2-a363-73680b950cec%26rx_job%3D184990%26rx_source%3Dindeed"
 },
 {
 "title": "Learning Management System Administrator",
@@ -2652,6 +2663,28 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "IT Application Services Section Chiefs",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=7432af7c8ae6fa60",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://wj.wi.gov/psc/wisjobs/CAREERS/HRMS/c/HRS_HRAM_FL.HRS_CG_SEARCH_FL.GBL?Page=HRS_APP_JBPST_FL&Action=U&FOCUS=Applicant&SiteId=1&JobOpeningId=22531&PostingSeq=1"
+},
+{
+"title": "Training and Documentation Specialist",
+"company": "Guidehouse",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=737954235372e8b7",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://guidehouse.wd1.myworkdayjobs.com/External/job/US---VA-McLean/Training-and-Documentation-Specailist_40942-1"
 },
 {
 "title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
