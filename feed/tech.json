@@ -1,39 +1,27 @@
 {
-"updated": "2026-12-29T03:45:29+00:00",
+"updated": "2026-12-29T03:55:30+00:00",
 "jobs": [
 {
-"title": "Technical Support Administrator",
-"company": "CorePark",
-"location": "Remote · United States",
+"title": "Field Service Technician (Sub Contractor)",
+"company": "GillBrothers Telecom Ltd",
+"location": "Calgary, AB, CA",
 "posted": "2026-12-29",
-"link": "https://www.indeed.com/viewjob?jk=619739f6efc6b60b",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "http://www.indeed.com/job/technical-support-administrator-619739f6efc6b60b"
-},
-{
-"title": "QA Program Specialist",
-"company": "Agrifoods International Cooperative",
-"location": "Burnaby, BC, CA",
-"posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=089ed11a35069894",
+"link": "https://ca.indeed.com/viewjob?jk=95461b349a92a27e",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://ibanqy.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/299",
-"french": true
+"apply": "http://ca.indeed.com/job/field-service-technician-sub-contractor-95461b349a92a27e"
 },
 {
-"title": "Oracle HCM Consultant",
-"company": "OT Solutions Inc.",
-"location": "Remote, CA",
+"title": "Software Developer II",
+"company": "Jeppesen Canada Ltd.",
+"location": "Montréal, QC, CA",
 "posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=2a0b23f7b36457f2",
+"link": "https://ca.indeed.com/viewjob?jk=372266883ae1879d",
 "source": "Indeed",
 "country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/oracle-hcm-consultant-2a0b23f7b36457f2"
+"years": 3,
+"apply": "https://recruiting2.ultipro.com/FOR1029FREF/JobBoard/64ac66bb-52b9-46df-9a34-49db2308f2fe/OpportunityDetail?opportunityId=25044f69-537d-4dca-b223-3dd75a2f5fb5&postingId=b8f404cc-1275-489a-b807-f22497263af8"
 },
 {
 "title": "Facilities Technician",
@@ -48,26 +36,38 @@
 "french": true
 },
 {
-"title": "Software Developer II",
-"company": "Jeppesen Canada Ltd.",
-"location": "Montréal, QC, CA",
+"title": "Oracle HCM Consultant",
+"company": "OT Solutions Inc.",
+"location": "Remote, CA",
 "posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=372266883ae1879d",
+"link": "https://ca.indeed.com/viewjob?jk=2a0b23f7b36457f2",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "https://recruiting2.ultipro.com/FOR1029FREF/JobBoard/64ac66bb-52b9-46df-9a34-49db2308f2fe/OpportunityDetail?opportunityId=25044f69-537d-4dca-b223-3dd75a2f5fb5&postingId=b8f404cc-1275-489a-b807-f22497263af8"
+"years": 5,
+"apply": "http://ca.indeed.com/job/oracle-hcm-consultant-2a0b23f7b36457f2"
 },
 {
-"title": "Field Service Technician (Sub Contractor)",
-"company": "GillBrothers Telecom Ltd",
-"location": "Calgary, AB, CA",
+"title": "QA Program Specialist",
+"company": "Agrifoods International Cooperative",
+"location": "Burnaby, BC, CA",
 "posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=95461b349a92a27e",
+"link": "https://ca.indeed.com/viewjob?jk=089ed11a35069894",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/field-service-technician-sub-contractor-95461b349a92a27e"
+"apply": "https://ibanqy.fa.ocs.oraclecloud.com:443/hcmUI/CandidateExperience/en/job/299",
+"french": true
+},
+{
+"title": "Technical Support Administrator",
+"company": "CorePark",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=619739f6efc6b60b",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://www.indeed.com/job/technical-support-administrator-619739f6efc6b60b"
 },
 {
 "title": "Leader Méthodes Support à la Production",
@@ -2781,6 +2781,50 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Operations Technician (Professional Services)",
+"company": "Lake Country Co-op",
+"location": "Shellbrook, SK, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=36312f08df21c364",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://fa-esfc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/17517"
+},
+{
+"title": "Analytics Specialist",
+"company": "Zero Gravity Marketing",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=09f77634af56aed7",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.gusto.com/postings/zero-gravity-marketing-llc-analytics-specialist-cf156d46-ec93-4aba-b287-188db0c4dbfd"
+},
+{
+"title": "Desktop Support Analyst",
+"company": "Outten & Golden LLP",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=8a0e8638349cd397",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://outtengolden.viglobalcloud.com/viRecruitSelfApply/RecDefault.aspx?Tag=9e868868-78b6-4474-88ef-951a64783f2a#"
+},
+{
+"title": "Satellite Ground System Engineer MDX - SSFB",
+"company": "Amentum",
+"location": "Remote · United States",
+"posted": "2026-12-28",
+"link": "https://www.indeed.com/viewjob?jk=b7485f4932b05c03",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.amentumcareers.com/jobs/satellite-ground-system-engineer-mdx-ssfb-colorado-springs-colorado-united-states-0c9b73eb-ec7e-4c3a-b5e5-c555e60ed772?source=Indeed+Feed"
 },
 {
 "title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
