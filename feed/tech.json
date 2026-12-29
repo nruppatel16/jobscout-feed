@@ -1,62 +1,60 @@
 {
-"updated": "2026-12-29T05:15:29+00:00",
+"updated": "2026-12-29T05:25:29+00:00",
 "jobs": [
 {
-"title": "Penetration Testing Report Reviewer (Part-Time, Remote)",
-"company": "Donely",
+"title": "Digital Marketer",
+"company": "Hartcore Media, Inc.",
 "location": "Remote · United States",
 "posted": "2026-12-29",
-"link": "https://www.indeed.com/viewjob?jk=dce5eb4cb0796557",
+"link": "https://www.indeed.com/viewjob?jk=692fdb6c958af8ba",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/penetration-testing-report-reviewer-part-time-remote-dce5eb4cb0796557",
-"part_time": true
+"apply": "http://www.indeed.com/job/digital-marketer-692fdb6c958af8ba"
 },
 {
-"title": "Field Service Technician (Sub Contractor)",
-"company": "GillBrothers Telecom Ltd",
-"location": "Calgary, AB, CA",
+"title": "Analytical Development (AD) Technician",
+"company": "Future Fields",
+"location": "Edmonton, AB, CA",
 "posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=95461b349a92a27e",
+"link": "https://ca.indeed.com/viewjob?jk=82b87c017de2d0f5",
 "source": "Indeed",
 "country": "CA",
+"years": 2,
+"apply": "https://futurefields.humi.ca/job-board/protein+sciences/53207?source=Indeed"
+},
+{
+"title": "Biotech Quality Control (QC) Technician",
+"company": "Future Fields",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=f5d446baee2368b8",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://futurefields.humi.ca/job-board/quality+control/53206?source=Indeed"
+},
+{
+"title": "Software Development, Data and AI intern with communication, leadership, GenAI+ Vibecoding training",
+"company": "Dance4Healing",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=9648411f9f9032af",
+"source": "Indeed",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/field-service-technician-sub-contractor-95461b349a92a27e"
+"apply": "http://www.indeed.com/job/software-development-data-and-ai-intern-communication-leadership-genai-vibecoding-training-9648411f9f9032af"
 },
 {
-"title": "Software Developer II",
-"company": "Jeppesen Canada Ltd.",
-"location": "Montréal, QC, CA",
+"title": "Technical Support Administrator",
+"company": "CorePark",
+"location": "Remote · United States",
 "posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=372266883ae1879d",
+"link": "https://www.indeed.com/viewjob?jk=619739f6efc6b60b",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": 3,
-"apply": "https://recruiting2.ultipro.com/FOR1029FREF/JobBoard/64ac66bb-52b9-46df-9a34-49db2308f2fe/OpportunityDetail?opportunityId=25044f69-537d-4dca-b223-3dd75a2f5fb5&postingId=b8f404cc-1275-489a-b807-f22497263af8"
-},
-{
-"title": "Facilities Technician",
-"company": "Brentwood Bay Resort",
-"location": "Victoria, BC, CA",
-"posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=3d6ed14d87809ac3",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://app-elb.pushoperations.com/ats/job-postings/095ac2d9-aae3-4919-bf1b-7a89f300ed93/public",
-"french": true
-},
-{
-"title": "Oracle HCM Consultant",
-"company": "OT Solutions Inc.",
-"location": "Remote, CA",
-"posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=2a0b23f7b36457f2",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "http://ca.indeed.com/job/oracle-hcm-consultant-2a0b23f7b36457f2"
+"apply": "http://www.indeed.com/job/technical-support-administrator-619739f6efc6b60b"
 },
 {
 "title": "QA Program Specialist",
@@ -71,59 +69,61 @@
 "french": true
 },
 {
-"title": "Technical Support Administrator",
-"company": "CorePark",
-"location": "Remote · United States",
+"title": "Oracle HCM Consultant",
+"company": "OT Solutions Inc.",
+"location": "Remote, CA",
 "posted": "2026-12-29",
-"link": "https://www.indeed.com/viewjob?jk=619739f6efc6b60b",
+"link": "https://ca.indeed.com/viewjob?jk=2a0b23f7b36457f2",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
+"years": 5,
+"apply": "http://ca.indeed.com/job/oracle-hcm-consultant-2a0b23f7b36457f2"
+},
+{
+"title": "Facilities Technician",
+"company": "Brentwood Bay Resort",
+"location": "Victoria, BC, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=3d6ed14d87809ac3",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://app-elb.pushoperations.com/ats/job-postings/095ac2d9-aae3-4919-bf1b-7a89f300ed93/public",
+"french": true
+},
+{
+"title": "Software Developer II",
+"company": "Jeppesen Canada Ltd.",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=372266883ae1879d",
+"source": "Indeed",
+"country": "CA",
 "years": 3,
-"apply": "http://www.indeed.com/job/technical-support-administrator-619739f6efc6b60b"
+"apply": "https://recruiting2.ultipro.com/FOR1029FREF/JobBoard/64ac66bb-52b9-46df-9a34-49db2308f2fe/OpportunityDetail?opportunityId=25044f69-537d-4dca-b223-3dd75a2f5fb5&postingId=b8f404cc-1275-489a-b807-f22497263af8"
 },
 {
-"title": "Software Development, Data and AI intern with communication, leadership, GenAI+ Vibecoding training",
-"company": "Dance4Healing",
+"title": "Field Service Technician (Sub Contractor)",
+"company": "GillBrothers Telecom Ltd",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=95461b349a92a27e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/field-service-technician-sub-contractor-95461b349a92a27e"
+},
+{
+"title": "Penetration Testing Report Reviewer (Part-Time, Remote)",
+"company": "Donely",
 "location": "Remote · United States",
 "posted": "2026-12-29",
-"link": "https://www.indeed.com/viewjob?jk=9648411f9f9032af",
+"link": "https://www.indeed.com/viewjob?jk=dce5eb4cb0796557",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/software-development-data-and-ai-intern-communication-leadership-genai-vibecoding-training-9648411f9f9032af"
-},
-{
-"title": "Biotech Quality Control (QC) Technician",
-"company": "Future Fields",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=f5d446baee2368b8",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://futurefields.humi.ca/job-board/quality+control/53206?source=Indeed"
-},
-{
-"title": "Analytical Development (AD) Technician",
-"company": "Future Fields",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-29",
-"link": "https://ca.indeed.com/viewjob?jk=82b87c017de2d0f5",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://futurefields.humi.ca/job-board/protein+sciences/53207?source=Indeed"
-},
-{
-"title": "Digital Marketer",
-"company": "Hartcore Media, Inc.",
-"location": "Remote · United States",
-"posted": "2026-12-29",
-"link": "https://www.indeed.com/viewjob?jk=692fdb6c958af8ba",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/digital-marketer-692fdb6c958af8ba"
+"apply": "http://www.indeed.com/job/penetration-testing-report-reviewer-part-time-remote-dce5eb4cb0796557",
+"part_time": true
 },
 {
 "title": "Leader Méthodes Support à la Production",
