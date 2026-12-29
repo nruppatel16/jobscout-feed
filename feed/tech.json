@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29T20:14:09+00:00",
+"updated": "2026-12-29T20:24:08+00:00",
 "jobs": [
 {
 "title": "Software Developer II",
@@ -509,8 +509,7 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/51012215",
 "source": "Job Bank",
 "country": "CA",
-"years": null,
-"french": true
+"years": null
 },
 {
 "title": "Satellite Ground System Engineer - DoW",
@@ -1676,6 +1675,60 @@
 "source": "Job Bank",
 "country": "CA",
 "years": 1
+},
+{
+"title": "Intl Customer Solution Coordinator",
+"company": "McCain Foods",
+"location": "Florenceville-Bristol, NB, CA (remote)",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=5c1ae517eaec8310",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://careers.mccain.com/us/en/job/MFOMFBUS46122EXTERNALENUS/Intl-Customer-Solution-Coordinator?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Data Analyst/Data Scientist",
+"company": "Destination Pet, LLC",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=db33009863a0de2d",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://destinationpet.wd5.myworkdayjobs.com/Animetrics/job/Remote-Texas/Data-Analyst-Data-Scientist_JR109662-1"
+},
+{
+"title": "Utilities Planning Engineer",
+"company": "City of North Vancouver",
+"location": "North Vancouver, BC, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=f7703ae5d0b7ba4c",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://cnv.peopleadmin.ca/postings/4410"
+},
+{
+"title": "Software Engineer",
+"company": "Optum",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=ddecd52d595adc4d",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://uhg.taleo.net/careersection/10000/jobdetail.ftl?job=2409326&lang=en"
+},
+{
+"title": "Irrigation system installer",
+"company": "Victoria Garden Sprinklers Co Ltd",
+"location": "Saanichton, British Columbia, Canada",
+"posted": "2026-12-29",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/51013567",
+"source": "Job Bank",
+"country": "CA",
+"years": 0
 },
 {
 "title": "Infrastructure Specialist",
@@ -3705,7 +3758,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620306&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18605804-spatial-etl-and-database-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D36d6dddc-02de-11f2-b280-e5cbc256302a%26rx_job%3D2620306%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261229T180434Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620306"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620306&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18605804-spatial-etl-and-database-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D36d6dddc-02de-11f2-b280-e5cbc256302a%26rx_job%3D2620306%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261229T200402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620306"
 },
 {
 "title": "Mobile App Developer - (iOS/Android)",
@@ -6475,6 +6528,16 @@
 "location": "Dorval, Quebec, Canada",
 "posted": "2026-12-28",
 "link": "https://www.linkedin.com/jobs/view/4457535990",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Field Sales Engineer | Hydraulic Fracturing",
+"company": "Jereh North America Group",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4485778247",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
