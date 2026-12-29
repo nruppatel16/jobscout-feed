@@ -1,6 +1,18 @@
 {
-"updated": "2026-12-29T00:15:54+00:00",
+"updated": "2026-12-29T00:25:54+00:00",
 "jobs": [
+{
+"title": "Facilities Technician",
+"company": "Brentwood Bay Resort",
+"location": "Victoria, BC, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=3d6ed14d87809ac3",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://app-elb.pushoperations.com/ats/job-postings/095ac2d9-aae3-4919-bf1b-7a89f300ed93/public",
+"french": true
+},
 {
 "title": "Magnetic resonance imaging (MRI) technologist",
 "company": "Saskatchewan Health Authority",
@@ -1919,7 +1931,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620306&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18605804-spatial-etl-and-database-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D36d6dddc-02de-11f2-b280-e5cbc256302a%26rx_job%3D2620306%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261228T220419Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620306"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620306&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18605804-spatial-etl-and-database-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D36d6dddc-02de-11f2-b280-e5cbc256302a%26rx_job%3D2620306%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261229T000410Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620306"
 },
 {
 "title": "Mobile App Developer - (iOS/Android)",
@@ -2283,6 +2295,17 @@
 "country": "US",
 "years": null,
 "apply": "https://oklahomafarmbureau.applytojob.com/apply/69GRpYaZVq/IT-Help-Desk-Technician-Tier-1?source=INDE&~"
+},
+{
+"title": "Quick Lube Technician",
+"company": "Jiffy Lube",
+"location": "Maple Ridge, BC, CA",
+"posted": "2026-12-28",
+"link": "https://ca.indeed.com/viewjob?jk=fff0cd0848b4a76d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/quick-lube-technician-fff0cd0848b4a76d"
 },
 {
 "title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
@@ -4501,6 +4524,16 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-27",
 "link": "https://www.linkedin.com/jobs/view/4505539199",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate Hardware Design Engineer",
+"company": "Semtech",
+"location": "Burlington, Ontario, Canada",
+"posted": "2026-12-27",
+"link": "https://www.linkedin.com/jobs/view/4436290091",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
