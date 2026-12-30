@@ -1,6 +1,17 @@
 {
-"updated": "2026-12-30T00:14:12+00:00",
+"updated": "2026-12-30T00:24:13+00:00",
 "jobs": [
+{
+"title": "Data Engineer",
+"company": "Vancouver City Savings Credit Union",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=52c1e571db7e9bb6",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://recruiting.ultipro.com/VAN5000VCSCU/JobBoard/a46cbdaa-ca2c-49b6-8d2b-e0ceaafa0e25/OpportunityDetail?opportunityId=b76b9829-8870-4096-b355-94070f99a02e&postingId=1f2851df-a330-4039-9821-2cd70815cbcf"
+},
 {
 "title": "Insider Threat Investigator",
 "company": "Robinhood",
@@ -519,7 +530,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/51012215",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"french": true
 },
 {
 "title": "Satellite Ground System Engineer - DoW",
@@ -3002,6 +3014,61 @@
 "apply": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Remote-PA-United-States-of-America/COBOL-Programmer--zOS-Mainframe_REQ577796"
 },
 {
+"title": "Call Center Analyst - Application Support",
+"company": "NuAxis Innovations",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=80889cfa10c229fd",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://phg.tbe.taleo.net/phg02/ats/careers/v2/viewRequisition?org=NUAXINNO&cws=39&rid=4336"
+},
+{
+"title": "Forward Deployed Sales Engineer, Corporate - AI (Remote)",
+"company": "CrowdStrike",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=0539cb6eeac3762a",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Remote/Forward-Deployed-Sales-Engineer--Corporate---AI--Remote-_R31542"
+},
+{
+"title": "Solutions Engineer",
+"company": "Imprivata",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=d9a465de55d48687",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=owHgBfwO&s=Indeed"
+},
+{
+"title": "Drafting Technician",
+"company": "Custom Cubes",
+"location": "Delta, BC, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=34f119db73fcf0ed",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://customcubes.betterteam.com/drafting-technician?utm_source=indeed&utm_medium=web_xmlfeed&utm_campaign=indeed_organic"
+},
+{
+"title": "Remote Client Support Specialist",
+"company": "Netchex",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=10f3036c5e812ebc",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://app.higherme.com/jobs/6b34466d19c4b?utm_source=indeed&utm_medium=job_board"
+},
+{
 "title": "Infrastructure Specialist",
 "company": "Rogers",
 "location": "Brampton, ON, CA",
@@ -5029,7 +5096,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620306&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18605804-spatial-etl-and-database-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D36d6dddc-02de-11f2-b280-e5cbc256302a%26rx_job%3D2620306%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261229T220402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620306"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620306&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18605804-spatial-etl-and-database-developer%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3D36d6dddc-02de-11f2-b280-e5cbc256302a%26rx_job%3D2620306%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261230T000402Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620306"
 },
 {
 "title": "Mobile App Developer - (iOS/Android)",
@@ -8381,6 +8448,26 @@
 "location": "Nepean, Ontario, Canada",
 "posted": "2026-12-28",
 "link": "https://www.linkedin.com/jobs/view/4474724410",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur·euse logiciel – Développement assisté par l’intelligence artificielle (IA)",
+"company": "Boire & Frères",
+"location": "Quebec, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4506854434",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automation Technician (442A/ 309A)",
+"company": "Septodont",
+"location": "Cambridge, Ontario, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4436803125",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
