@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T19:40:36+00:00",
+"updated": "2026-12-30T19:50:36+00:00",
 "jobs": [
 {
 "title": "Diagnostic imaging technologist",
@@ -1263,6 +1263,72 @@
 "source": "Job Bank",
 "country": "CA",
 "years": 1
+},
+{
+"title": "GTM Engineer",
+"company": "Treewalk",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=baeace5f7d43f5be",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/gtm-engineer-baeace5f7d43f5be"
+},
+{
+"title": "Rogers Wireline (Cable) Technician",
+"company": "Integrated Solutions",
+"location": "Red Deer, AB, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=55a6c9d493375580",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/rogers-wireline-cable-technician-55a6c9d493375580"
+},
+{
+"title": "Computer Network Technician",
+"company": "",
+"location": "Scarborough, ON, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=7c069dfecc7ea11f",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/computer-network-technician-7c069dfecc7ea11f"
+},
+{
+"title": "Cyber Security Analyst",
+"company": "Redpath Mining Contractors and Engineers",
+"location": "Vaughan, ON, CA (remote)",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=fcdda0b2b74209e3",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://fa-evvx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/9912"
+},
+{
+"title": "Service Technician - Estevan",
+"company": "Stream-Flo Industries",
+"location": "Estevan, SK, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=cec2d82983f7f91d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://recruiting.ultipro.ca/STR5000SFIL/JobBoard/2167be78-5bda-4a81-bd37-f29fd0deed03/OpportunityDetail?opportunityId=59a6ed64-249a-478b-bd9f-2b571c27b427&postingId=acdba514-f7c0-4e6d-96cf-ce866ef3b97e"
+},
+{
+"title": "Internal Tools Engineer",
+"company": "Nutrient",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=a19b6443c80e1a9b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://ats.rippling.com/nutrient/jobs/88a0121c-ea9d-473f-be03-bb756f9234f0?jobSite=Indeed"
 },
 {
 "title": "Tech & Transformation - EAI&D- Op, Industry & Domain Sol - New Grad 2027- Multiple Locations",
@@ -7339,6 +7405,76 @@
 "years": null
 },
 {
+"title": "Intern-Stage Safety Systems - Systèmes de sécurité",
+"company": "CN",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4507068658",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full-Stack Software Engineer",
+"company": "Manulife",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4506248039",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Science Intern, Algorithms (Summer 2027 - Toronto)",
+"company": "Lyft",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4466360400",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Test Engineer",
+"company": "Dye & Durham Corporation",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4505311411",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Engineer (Platform/Devops)",
+"company": "BayOne Solutions",
+"location": "",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4497306939",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud & Platform Engineer",
+"company": "TekStaff IT Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4507051593",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "systems administrator",
+"company": "IT Connex",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4506243381",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Infrastructure Specialist",
 "company": "Rogers",
 "location": "Brampton, ON, CA",
@@ -9894,7 +10030,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 3,
-"apply": "https://career8.successfactors.com/career?career%5fns=job%5flisting&company=mphi&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=5017&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=40%2fvm3i2SXRnXGTI1Eyd0cOQuZGlkFScYRIvmUhAeKI%3d"
+"apply": "https://career8.successfactors.com/career?career%5fns=job%5flisting&company=mphi&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=5017&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=ix7KwHkrkuuYvsqfOAkt5BUoEsEeldHj89UZ7o9nEo4%3d"
 },
 {
 "title": "Salesforce Developer",
@@ -13090,6 +13226,16 @@
 "location": "Dorval, Quebec, Canada",
 "posted": "2026-12-28",
 "link": "https://www.linkedin.com/jobs/view/4447082198",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Middleware L3 Engineer",
+"company": "TekWissen ®",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-28",
+"link": "https://www.linkedin.com/jobs/view/4505822163",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
