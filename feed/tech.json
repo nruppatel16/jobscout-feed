@@ -1,115 +1,27 @@
 {
-"updated": "2026-12-30T04:43:11+00:00",
+"updated": "2026-12-30T04:53:11+00:00",
 "jobs": [
 {
-"title": "IT Technician (Tier 2/3)",
-"company": "IT Organizers Inc.",
-"location": "Edmonton, AB, CA (remote)",
+"title": "IT Support Technician",
+"company": "Today's Technology Management Group",
+"location": "Saskatoon, SK, CA (remote)",
 "posted": "2026-12-30",
-"link": "https://ca.indeed.com/viewjob?jk=99531fd935562d35",
+"link": "https://ca.indeed.com/viewjob?jk=623d627341e6676e",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/it-technician-tier-23-99531fd935562d35"
+"apply": "http://ca.indeed.com/job/it-support-technician-623d627341e6676e"
 },
 {
-"title": "Data Engineer",
-"company": "Vancouver City Savings Credit Union",
-"location": "Vancouver, BC, CA",
-"posted": "2026-12-30",
-"link": "https://ca.indeed.com/viewjob?jk=52c1e571db7e9bb6",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://recruiting.ultipro.com/VAN5000VCSCU/JobBoard/a46cbdaa-ca2c-49b6-8d2b-e0ceaafa0e25/OpportunityDetail?opportunityId=b76b9829-8870-4096-b355-94070f99a02e&postingId=1f2851df-a330-4039-9821-2cd70815cbcf"
-},
-{
-"title": "AI Tutor, Writing - Temporary",
+"title": "AI Tutor, Chemistry - Temporary",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-12-30",
-"link": "https://www.indeed.com/viewjob?jk=a2427ee4d9b3a8c4",
+"link": "https://www.indeed.com/viewjob?jk=a2054dffa2af411a",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://grnh.se/905x5pfa2us"
-},
-{
-"title": "AI Tutor, Humanities - Temporary",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-30",
-"link": "https://www.indeed.com/viewjob?jk=3b445a8dfd6d04e8",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://grnh.se/88qu4rht2us"
-},
-{
-"title": "AI Tutor, Medicine - Temporary",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-30",
-"link": "https://www.indeed.com/viewjob?jk=b242c9a658577e73",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "https://grnh.se/xr6h6fjw2us"
-},
-{
-"title": "AI Tutor, Math - Temporary",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-30",
-"link": "https://www.indeed.com/viewjob?jk=410fddebe89d39f3",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://grnh.se/h5968su62us"
-},
-{
-"title": "AI Tutor, Biology - Temporary",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-30",
-"link": "https://www.indeed.com/viewjob?jk=10363cce1f873c12",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://grnh.se/ulantr9u2us"
-},
-{
-"title": "AI Tutor, Materials Science - Temporary",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-30",
-"link": "https://www.indeed.com/viewjob?jk=6190a6be4cdc4964",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://grnh.se/2q7usqmo2us"
-},
-{
-"title": "AI Tutor, Design - Temporary",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-30",
-"link": "https://www.indeed.com/viewjob?jk=4de7880b8d683255",
-"source": "Indeed",
-"country": "US",
-"years": 1,
-"apply": "https://grnh.se/0ecteoa72us"
-},
-{
-"title": "AI Tutor, Applied Math - Temporary",
-"company": "",
-"location": "Remote · United States",
-"posted": "2026-12-30",
-"link": "https://www.indeed.com/viewjob?jk=3e9d2fd4d558bfc2",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://grnh.se/7qdj4i2n2us"
+"years": 3,
+"apply": "https://grnh.se/xezkhqd92us"
 },
 {
 "title": "AI Tutor, Physics - Temporary",
@@ -123,15 +35,114 @@
 "apply": "https://grnh.se/8p1z3hfs2us"
 },
 {
-"title": "AI Tutor, Chemistry - Temporary",
+"title": "AI Tutor, Applied Math - Temporary",
 "company": "",
 "location": "Remote · United States",
 "posted": "2026-12-30",
-"link": "https://www.indeed.com/viewjob?jk=a2054dffa2af411a",
+"link": "https://www.indeed.com/viewjob?jk=3e9d2fd4d558bfc2",
 "source": "Indeed",
 "country": "US",
-"years": 3,
-"apply": "https://grnh.se/xezkhqd92us"
+"years": null,
+"apply": "https://grnh.se/7qdj4i2n2us"
+},
+{
+"title": "AI Tutor, Design - Temporary",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=4de7880b8d683255",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://grnh.se/0ecteoa72us"
+},
+{
+"title": "AI Tutor, Materials Science - Temporary",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=6190a6be4cdc4964",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/2q7usqmo2us"
+},
+{
+"title": "AI Tutor, Biology - Temporary",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=10363cce1f873c12",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/ulantr9u2us"
+},
+{
+"title": "AI Tutor, Math - Temporary",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=410fddebe89d39f3",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/h5968su62us"
+},
+{
+"title": "AI Tutor, Medicine - Temporary",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=b242c9a658577e73",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://grnh.se/xr6h6fjw2us"
+},
+{
+"title": "AI Tutor, Humanities - Temporary",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=3b445a8dfd6d04e8",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://grnh.se/88qu4rht2us"
+},
+{
+"title": "AI Tutor, Writing - Temporary",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=a2427ee4d9b3a8c4",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://grnh.se/905x5pfa2us"
+},
+{
+"title": "Data Engineer",
+"company": "Vancouver City Savings Credit Union",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=52c1e571db7e9bb6",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://recruiting.ultipro.com/VAN5000VCSCU/JobBoard/a46cbdaa-ca2c-49b6-8d2b-e0ceaafa0e25/OpportunityDetail?opportunityId=b76b9829-8870-4096-b355-94070f99a02e&postingId=1f2851df-a330-4039-9821-2cd70815cbcf"
+},
+{
+"title": "IT Technician (Tier 2/3)",
+"company": "IT Organizers Inc.",
+"location": "Edmonton, AB, CA (remote)",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=99531fd935562d35",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/it-technician-tier-23-99531fd935562d35"
 },
 {
 "title": "Thermal Engineer - Thermal Interface Materials",
@@ -3831,6 +3842,39 @@
 "apply": "https://www.usajobs.gov:443/job/898124900"
 },
 {
+"title": "2027 Summer Intern - Public Affairs & Access: Evidence for Access, Technical Institute",
+"company": "Genentech",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=15e10fc14fb929b6",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.gene.com/us/en/job/GENEUS202612131036EXTERNALENUS/2027-Summer-Intern-Public-Affairs-Access-Evidence-for-Access-Technical-Institute"
+},
+{
+"title": "Treasury Management Implementation Coordinator II",
+"company": "Sunflower Bank",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=5322dd2c49d5bfd4",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4760762/Sunflower-Bank-NA/Treasury-Management-Implementation-Coordinator-II?source=Indeed_Feed"
+},
+{
+"title": "Asset Management Services Administrator",
+"company": "Raymond James",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=5cb5f78317b3657c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://raymondjames.taleo.net/careersection/1_ca/jobdetail.ftl?job=2600775&tz=GMT-06%3A00&tzname=America%2FChicago"
+},
+{
 "title": "Infrastructure Specialist",
 "company": "Rogers",
 "location": "Brampton, ON, CA",
@@ -5978,7 +6022,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 3,
-"apply": "https://candidateportal.ceipal.com/job-details/5np6lx9ZfxaucoVhpIShr-jzEzzv6CyQnhGOwz4legQ#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/t8k9eFmetIRO0_PC8EcPrAfekbDx6tpOWgdWGw4MZQU#.job_boards.Indeed"
 },
 {
 "title": "Business Systems Specialist I",
