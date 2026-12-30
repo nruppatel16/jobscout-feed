@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T17:41:46+00:00",
+"updated": "2026-12-30T17:51:46+00:00",
 "jobs": [
 {
 "title": "Diagnostic imaging technologist",
@@ -944,6 +944,95 @@
 "country": "US",
 "years": null,
 "apply": "http://www.indeed.com/job/ai-behavioral-health-technology-internship-ff176565a7686aeb"
+},
+{
+"title": "Systems Developer",
+"company": "University Health Network",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=5d4da525a1e4fbb6",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://forms.uhn.ca/UHNCareers/Home/Posting/744000169421778"
+},
+{
+"title": "Algorithm Developer",
+"company": "Dynamsoft Corporation",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=2672bcd7e33f3817",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://dynamsoft.humi.ca/job-board/algorithm+team/42131?source=Indeed"
+},
+{
+"title": "SAP Operations Clerk Part Time Night",
+"company": "Real Canadian Superstore",
+"location": "Vernon, BC, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=37c3af29fe0760b5",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-night/job/R2000746347",
+"part_time": true
+},
+{
+"title": "Data input clerk",
+"company": "Estrada & Tan",
+"location": "Whitehorse, Yukon, Canada",
+"posted": "2026-12-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/51015468",
+"source": "Job Bank",
+"country": "CA",
+"years": 1
+},
+{
+"title": "Healthcare IT & AI Automation Specialist (Part-Time)",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=b56218fc65390203",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/healthcare-it-ai-automation-specialist-part-time-b56218fc65390203"
+},
+{
+"title": "Help Desk Level 1 IT",
+"company": "Polaris Healthcare",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=04b9300ebe0dc1d8",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://apply-jobs.apploi.com/job/91x84fb243f9?utm_campaign=integration&utm_medium=job-board-feed&utm_source=indeed-apply-feed"
+},
+{
+"title": "Accounts Receivable Administrator",
+"company": "Homefield Brewing",
+"location": "Surrey, BC, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=b6dbc4840ff7c9b4",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://recruiting2.ultipro.com/MAR5000MAG/JobBoard/27b45f0d-c622-42cd-b871-538af60c2131/OpportunityDetail?opportunityId=42f5b0e2-81d4-4be9-8ab0-d816a7170896&postingId=b4b73f7a-f735-4d1d-abf5-f933e3ec2c49"
+},
+{
+"title": "Inside Sales/Product Specialist – Montreal",
+"company": "Davis Controls",
+"location": "Montréal, QC, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=33685b8f1bc2fa2a",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://www.daviscontrols.com/careers/",
+"french": true
 },
 {
 "title": "Tech & Transformation - EAI&D- Op, Industry & Domain Sol - New Grad 2027- Multiple Locations",
@@ -6697,6 +6786,87 @@
 "years": null
 },
 {
+"title": "Sales Engineer - Modernization",
+"company": "ABB",
+"location": "British Columbia, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4499310079",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Google AI/ML Platform Engineer II",
+"company": "TD",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=a869ed37f9d8682c",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Senior-Manager---Platform-Engineering---AI---ML_R_1528454"
+},
+{
+"title": "Architecte de solutions",
+"company": "LGI Healthcare Solutions",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4463559192",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Architecte de solutions clients - marché intermédiaire",
+"company": "TELUS",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4499471443",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Analyst II",
+"company": "AMA - Alberta Motor Association",
+"location": "",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4502784410",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en cybersécurité sénior",
+"company": "TEHORA inc.",
+"location": "Lévis, Quebec, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4505086121",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technology Operations Analyst - Cybersecurity - Dieppe, New Brunswick",
+"company": "EY",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4473832005",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur(se) fullstack sénior (Python)",
+"company": "AlayaCare",
+"location": "",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4490159375",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Infrastructure Specialist",
 "company": "Rogers",
 "location": "Brampton, ON, CA",
@@ -10231,16 +10401,6 @@
 "location": "St-Jean-Sur-Richelieu, Quebec, Canada",
 "posted": "2026-12-28",
 "link": "https://www.linkedin.com/jobs/view/4499092660",
-"source": "LinkedIn",
-"country": "CA",
-"years": null
-},
-{
-"title": "Sales Engineer - Modernization",
-"company": "ABB",
-"location": "British Columbia, Canada",
-"posted": "2026-12-28",
-"link": "https://www.linkedin.com/jobs/view/4499310079",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
