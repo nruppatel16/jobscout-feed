@@ -1,72 +1,17 @@
 {
-"updated": "2026-12-31T06:02:18+00:00",
+"updated": "2026-12-31T06:12:17+00:00",
 "jobs": [
 {
-"title": "Student Administrator/ Technology Assistant",
-"company": "Ground Electrical Contractors",
-"location": "Edmonton, AB, CA",
+"title": "SAP Operations Clerk Part Time Day",
+"company": "Real Canadian Superstore",
+"location": "Tsuut'ina, AB, CA",
 "posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=7244bc0bf65aef6c",
+"link": "https://ca.indeed.com/viewjob?jk=b9d89dcab5612009",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/student-administrator-technology-assistant-7244bc0bf65aef6c",
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000746567",
 "part_time": true
-},
-{
-"title": "Cell Phone Technician",
-"company": "",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=7007d6c4be06d42e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/cell-phone-technician-7007d6c4be06d42e"
-},
-{
-"title": "AI Tutor, Math - Temporary",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=ea92ae740353b1f4",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://grnh.se/k1fl90iq2us"
-},
-{
-"title": "AI Tutor, Chemistry - Temporary",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=28dfe58d75ece72f",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://grnh.se/sdfj5ed62us"
-},
-{
-"title": "AI Tutor, Biology - Temporary",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=6926019fff4ff702",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://grnh.se/lfwba6xy2us"
-},
-{
-"title": "AI Tutor, Applied Math - Temporary",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=dc64713ab9336591",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://grnh.se/xstj18ee2us"
 },
 {
 "title": "AI Tutor, Physics - Temporary",
@@ -80,15 +25,70 @@
 "apply": "https://grnh.se/c3oeyhkl2us"
 },
 {
-"title": "SAP Operations Clerk Part Time Day",
-"company": "Real Canadian Superstore",
-"location": "Tsuut'ina, AB, CA",
+"title": "AI Tutor, Applied Math - Temporary",
+"company": "",
+"location": "Remote, CA",
 "posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=b9d89dcab5612009",
+"link": "https://ca.indeed.com/viewjob?jk=dc64713ab9336591",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000746567",
+"apply": "https://grnh.se/xstj18ee2us"
+},
+{
+"title": "AI Tutor, Biology - Temporary",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=6926019fff4ff702",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/lfwba6xy2us"
+},
+{
+"title": "AI Tutor, Chemistry - Temporary",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=28dfe58d75ece72f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://grnh.se/sdfj5ed62us"
+},
+{
+"title": "AI Tutor, Math - Temporary",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=ea92ae740353b1f4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/k1fl90iq2us"
+},
+{
+"title": "Cell Phone Technician",
+"company": "",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=7007d6c4be06d42e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/cell-phone-technician-7007d6c4be06d42e"
+},
+{
+"title": "Student Administrator/ Technology Assistant",
+"company": "Ground Electrical Contractors",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=7244bc0bf65aef6c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/student-administrator-technology-assistant-7244bc0bf65aef6c",
 "part_time": true
 },
 {
