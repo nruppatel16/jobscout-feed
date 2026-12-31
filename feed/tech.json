@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T19:17:09+00:00",
+"updated": "2026-12-31T19:27:08+00:00",
 "jobs": [
 {
 "title": "Robotics, Coding & Engineering Instructor",
@@ -901,6 +901,83 @@
 "country": "US",
 "years": 5,
 "apply": "https://grnh.se/aazgtx0s6us"
+},
+{
+"title": "Application Developer, Mobile (Flutter)",
+"company": "Postmedia Network Inc.",
+"location": "Remote, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=c74d1ddd9841efcb",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.dayforcehcm.com/en-CA/postmedia/CANDIDATEPORTAL/jobs/10914"
+},
+{
+"title": "Sales Support - Sanitation",
+"company": "Chandler",
+"location": "Saint John, NB, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=c884f19c876efc34",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/14067"
+},
+{
+"title": "Implementation Analyst",
+"company": "Lumina Care",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=4f057238906a3feb",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/implementation-analyst-4f057238906a3feb"
+},
+{
+"title": "Business Analyst - Remote / Montana",
+"company": "Gainwell Technologies LLC",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=4f90a81e2bc0ae57",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.gainwelltechnologies.com/job/Any-city-Business-Analyst-Remote-Montana-MT-99999/1462047100/"
+},
+{
+"title": "AI Engineer 100% Remote (U.S., Eastern core hours)",
+"company": "Temp Experts",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=072a0174d35238b8",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "http://jobs.tempexperts.com/index.smpl?arg=jb_search_results&view=017227&source=Indeed"
+},
+{
+"title": "AI Software Engineer 100% Remote",
+"company": "Temp Experts",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=f03ea310b0c40206",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "http://jobs.tempexperts.com/index.smpl?arg=jb_search_results&view=017226&source=Indeed"
+},
+{
+"title": "Splunk Customer Success Technical Leader",
+"company": "Cisco",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=316124e7360bdc3c",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2030498"
 },
 {
 "title": "System Planner",
@@ -2968,7 +3045,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=investorsgP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=14453&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=vbHoPnr1OXLgbCAZLvRKsDnV8BlWtPMsf9xvnOoAxLc%3d"
+"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=investorsgP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=14453&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=3kwt0%2fdMQbAdJIbxgsG4QZgalcftK0v%2fFiE20AUn3Ro%3d"
 },
 {
 "title": "Application Programmer Analyst",
@@ -5487,6 +5564,136 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4507515221",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Business Analyst",
+"company": "Cognizant",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4499098581",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer in Test II",
+"company": "Motorola Solutions",
+"location": "",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4498552569",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Analyst",
+"company": "East Side Games",
+"location": "",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4500220529",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Augmented Quality Assurance Analyst I",
+"company": "LGI Healthcare Solutions",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4475420938",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur(e) en automatisation des tests / Test Automation Engineer",
+"company": "Dental Wings",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4497474331",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste augmenté(e) IA I, Assurance qualité",
+"company": "LGI Healthcare Solutions",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4475444017",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce QA Engineer / Test Analyst",
+"company": "Raas Infotek",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507503222",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Marketing Cloud Administrator (Full-Time/Permanent)",
+"company": "CoreFactor",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4500097063",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste, Marketing Cloud Engagement-FR",
+"company": "Groupe Nordik",
+"location": "Gatineau, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4491785259",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Network & Systems Administrator",
+"company": "Blackstone Energy Services Inc.",
+"location": "Greater Toronto Area, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506533733",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Rendering Software Engineer - EA SPORTS™ NHL",
+"company": "EA SPORTS",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4454658825",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur(se) Back-End C – Systèmes critiques",
+"company": "CGI",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4490197018",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur(euse) augmenté(e) IA II (Espresso)",
+"company": "LGI Healthcare Solutions",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4447149877",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
