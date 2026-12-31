@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T23:20:24+00:00",
+"updated": "2026-12-31T23:30:23+00:00",
 "jobs": [
 {
 "title": "Infrastructure Software Engineer, Fleet Automation",
@@ -1424,6 +1424,62 @@
 "country": "CA",
 "years": 4,
 "apply": "https://artengineering.ca/careers/9"
+},
+{
+"title": "ServiceNow ITOM Specialist",
+"company": "LTM Limited",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=8e5ff2fb8d26b0ef",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ltm.ripplehire.com/candidate/?token=YQz2yNtUdqhyNTYcSXlL&lang=en&source=INDEED&ref=INDEED#detail/job/916129"
+},
+{
+"title": "Summer Day Camp / Recreation Programmer",
+"company": "City of Williams Lake",
+"location": "Williams Lake, BC, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=4ad57107086e1ba6",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://www.williamslake.ca/Jobs.aspx?UniqueId=98&From=All&CommunityJobs=False&JobID=Summer-Day-Camp-Recreation-Programmer-377"
+},
+{
+"title": "Part-Time Social Media Content Creator (Photography, Video & AI)",
+"company": "Threadcount Textiles",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=71be9afd41b1822d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/part-time-social-media-content-creator-photography-video-ai-71be9afd41b1822d",
+"part_time": true
+},
+{
+"title": "IT Specialty Analyst",
+"company": "Sentara",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=3c0523bc80251406",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://sentara.wd1.myworkdayjobs.com/SCS/job/Norfolk-VA/IT-Specialty-Analyst_JR-108039-1"
+},
+{
+"title": "Data Scientist",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=406f1f850e0bc3d1",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765228/AffirmedRx-PBC/Data-Scientist?source=Indeed_Feed"
 },
 {
 "title": "System Planner",
@@ -6962,6 +7018,147 @@
 "location": "Alberta, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4505391798",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Strategic Business Analyst (HCM)",
+"company": "Wenco International Mining Systems",
+"location": "",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4497364007",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "HR Technician",
+"company": "Cascades",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4499087084",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Production Test Technician Level 2P",
+"company": "Rockwell Automation",
+"location": "Cambridge, ON, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=652ed9541bf56cc4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Cambridge-Ontario-Canada/Production-Test-Technician-Level-2P_R26-8948-1"
+},
+{
+"title": "Full Stack Developer, Investly",
+"company": "Fidelity Canada",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4481490084",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist - Software Engineering",
+"company": "LTM",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4505384580",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Python React Full Stack Developer",
+"company": "K&K Global Talent Solutions INC.",
+"location": "Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507522354",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicienne-analyste ou technicien-analyste en informatique (programmeur-analyste .net - dynamics 365)",
+"company": "Ville de Québec",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507396210",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Summer Intern 2027 - Platform Developer (Winnipeg/Toronto Office)",
+"company": "IG Wealth Management",
+"location": "Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507505414",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Co-op Applications Engineer | 10105",
+"company": "SiTime",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506565872",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Native Mobile Developer (iOS / Android)",
+"company": "Raas Infotek",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507398187",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Native Mobile Developer (iOS / Android)",
+"company": "Raas Infotek",
+"location": "Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507537033",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Sales Engineer/ Specialist",
+"company": "Xylem",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4505580953",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application Engineering Associate",
+"company": "Lakeside Process Controls",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4505378729",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Client Support Associate",
+"company": "Nest Veterinary",
+"location": "",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507515896",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
