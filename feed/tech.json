@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T17:47:00+00:00",
+"updated": "2026-12-31T17:57:01+00:00",
 "jobs": [
 {
 "title": "Robotics, Coding & Engineering Instructor",
@@ -656,6 +656,61 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/quality-control-technicianinspector-e961cf9addfdc6ca"
+},
+{
+"title": "Field Service Technician",
+"company": "Total PowerGen Solutions",
+"location": "Kamloops, BC, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=2a9fca91777e2fa5",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://primepower.applytojob.com/apply/2tNk6l5Y9W/Field-Service-Technician?source=INDE&~"
+},
+{
+"title": "Field Service Technician",
+"company": "Total PowerGen Solutions",
+"location": "Mississauga, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=70711b0d05024322",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://primepower.applytojob.com/apply/2tWGKDiFS6/Field-Service-Technician?source=INDE&~"
+},
+{
+"title": "Field Service Technician",
+"company": "Total PowerGen Solutions",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=1da324c03cd74b3a",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://primepower.applytojob.com/apply/RmGl4Wc3p3/Field-Service-Technician?source=INDE&~"
+},
+{
+"title": "Field Service Technician",
+"company": "Total PowerGen Solutions",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=5cc8f136e7c3d4bb",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://primepower.applytojob.com/apply/9r86ihiXxK/Field-Service-Technician?source=INDE&~"
+},
+{
+"title": "Customer Support Specialist, IHD",
+"company": "Antech Diagnostics",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=d5abff425443a489",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.antechdiagnostics.com/us/en/job/ADNADUUSR265893EXTERNALENUS/Customer-Support-Specialist-IHD?utm_source=indeed&utm_medium=phenom-feeds"
 },
 {
 "title": "System Planner",
@@ -4852,6 +4907,106 @@
 "location": "Timmins, Ontario, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4491198860",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Operations Analyst II",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4497489721",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste en audiovisuel - volet infrastructure",
+"company": "Santé Québec Montérégie-Ouest",
+"location": "Vaudreuil-Dorion, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4500867027",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Engineer Technician - Winnipeg",
+"company": "Unisys",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4500063577",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Infrastructure Systems Administrator",
+"company": "DXC Technology",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4491491831",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrateur(trice) systèmes et Microsoft 365",
+"company": "CGI",
+"location": "Saguenay, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4500210899",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Co-op Engineer - Compiler",
+"company": "Huawei Canada",
+"location": "Markham, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507388882",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Analyst",
+"company": "Eastlink",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506537290",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Analyst",
+"company": "Brother Canada",
+"location": "Dollard-des-Ormeaux, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4505366880",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Engineer",
+"company": "Wissen Technology",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507397480",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Backend Engineer",
+"company": "GitLab",
+"location": "",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4500089745",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -12264,6 +12419,17 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "VMware VCF Automation Engineer (Aria Automation / vRA / vRO)",
+"company": "PGTEK",
+"location": "Remote · United States",
+"posted": "2026-12-29",
+"link": "https://www.indeed.com/viewjob?jk=8eef8164094a829b",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://apply.workable.com/j/DCEFFF848A"
 },
 {
 "title": "Infrastructure Specialist",
