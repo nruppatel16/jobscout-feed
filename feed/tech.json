@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T21:49:21+00:00",
+"updated": "2026-12-31T21:59:20+00:00",
 "jobs": [
 {
 "title": "Infrastructure Software Engineer, Fleet Automation",
@@ -1177,6 +1177,50 @@
 "country": "CA",
 "years": null,
 "apply": "https://keyfood.prevueaps.com/jobs/343614-9468.html"
+},
+{
+"title": "Business Intelligence Engineer",
+"company": "Flair Airlines Ltd.",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=ab5f43c08681216d",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b969f000-deee-43ae-b41e-ea6f47ea7487&ccId=19000101_000001&jobId=603732&source=IN&lang=en_CA"
+},
+{
+"title": "Operations Analyst - Professional Denials",
+"company": "Cleveland Clinic",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=396521b7f7b01c12",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://clevelandclinic.contacthr.com/154648889"
+},
+{
+"title": "Devops/Platform Engineer",
+"company": "Kavant Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=6b47d24eeed7e76d",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "http://www.indeed.com/job/devopsplatform-engineer-6b47d24eeed7e76d"
+},
+{
+"title": "Help Desk Technician",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=b777e183cc3b078c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/help-desk-technician-b777e183cc3b078c"
 },
 {
 "title": "System Planner",
@@ -3244,7 +3288,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=investorsgP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=14453&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=3kwt0%2fdMQbAdJIbxgsG4QZgalcftK0v%2fFiE20AUn3Ro%3d"
+"apply": "https://career17.sapsf.com/career?career%5fns=job%5flisting&company=investorsgP&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=14453&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=MEyTI4IsYWaYsBmAe0i3%2ff7L0d6pRDHnQVoQR2gVxy4%3d"
 },
 {
 "title": "Application Programmer Analyst",
@@ -6414,6 +6458,87 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4505322677",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate Systems Engineer",
+"company": "Gastops",
+"location": "Ottawa, ON, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=4ba94f59e1af6b37",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=44dfb970-4042-4c3d-8525-e26b418cc3b1&ccId=19000101_000003&jobId=959548&jwId=SYS:JW:001&source=IN&lang=en_CA"
+},
+{
+"title": "MTS Systems Security (Cyber Security)",
+"company": "MDA Space",
+"location": "Richmond, British Columbia, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4499027179",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Design Consultant - SecDesign",
+"company": "Wissen Technology",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507508868",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GRC Analyst",
+"company": "Quantexa",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4491715007",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Security Platforms (Email & Enterprise Protection) (Contract) 1",
+"company": "Teck Resources Limited",
+"location": "Greater Vancouver, British Columbia, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4505342304",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IAM Engineer",
+"company": "K&K Global Talent Solutions INC.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507514600",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevOps Engineer",
+"company": "US Mobile",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4499066211",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Site Reliability Specialist",
+"company": "Robertson & Company Ltd.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4451697955",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
