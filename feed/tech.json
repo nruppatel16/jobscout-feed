@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T19:48:35+00:00",
+"updated": "2026-12-31T19:58:35+00:00",
 "jobs": [
 {
 "title": "Robotics, Coding & Engineering Instructor",
@@ -978,6 +978,73 @@
 "country": "US",
 "years": 5,
 "apply": "https://careers.cisco.com/global/en/job/2030498"
+},
+{
+"title": "Junior Sales Support Coordinator",
+"company": "UNFI",
+"location": "Saint-Laurent, QC, CA (remote)",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=8df1d1efd90f2db1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.unfi.com/job/16713/junior-sales-support-coordinator-sales-ca-qc-st-laurent/"
+},
+{
+"title": "Analyst, Digital Risk & Governance (Contract)",
+"company": "Teck Resources Limited",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=e37890979f613ccc",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://jobs.teck.com/job/Vancouver-Analyst%2C-Digital-Risk-&-Governance-%28Contract%29-Brit/1462062300/?feedId=223000&utm_source=Indeed&utm_campaign=Teck_Indeed"
+},
+{
+"title": "Analyst, Cyber Risk & Governance (Contract)",
+"company": "Teck Resources Limited",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=0ea5e9f9078eb878",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://jobs.teck.com/job/Vancouver-Analyst%2C-Cyber-Risk-&-Governance-%28Contract%29-Brit/1462069500/?feedId=223000&utm_source=Indeed&utm_campaign=Teck_Indeed"
+},
+{
+"title": "Client Success Team Member",
+"company": "True Movement",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=017949860d3dd321",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/client-success-team-member-017949860d3dd321",
+"part_time": true
+},
+{
+"title": "Specialist, Digital Risk & Compliance (Contract)",
+"company": "Teck Resources Limited",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=a874276b5aca0ce0",
+"source": "Indeed",
+"country": "CA",
+"years": 4,
+"apply": "https://jobs.teck.com/job/Vancouver-Specialist%2C-Digital-Risk-&-Compliance-%28Contract%29-Brit/1462057100/?feedId=223000&utm_source=Indeed&utm_campaign=Teck_Indeed"
+},
+{
+"title": "Health System Specialist",
+"company": "US Military Treatment Facilities under DHA",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=685f9fcb8082de4e",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/898289000"
 },
 {
 "title": "System Planner",
@@ -5694,6 +5761,107 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4447149877",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technician II - Security",
+"company": "Bosch Building Technologies",
+"location": "Moncton, NB, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=c88fcfd983d946ae",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://boschbuildingtechnologies.applytojob.com/apply/I4uPq5k8LY/Technician-II-Security?source=INDE&~"
+},
+{
+"title": "ModiFace AI Researcher",
+"company": "L'Oréal",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4464152059",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer - Data and AI (12 month contract)",
+"company": "Hammond Power Solutions",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4445540891",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Solutions Consultant",
+"company": "Palo Alto Networks",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4490154318",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Mechanical Sales Engineer HVAC",
+"company": "Trust Air Conditioners",
+"location": "North Vancouver, British Columbia, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506528829",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Solution Sales Executive - AI Expertise",
+"company": "SAP",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4490150509",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Application Engineer – AMD FPGA & SoC",
+"company": "Radiant Systems Solutions, Inc",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506563373",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Solutions Sales Representative",
+"company": "Liebherr-Canada Ltd.",
+"location": "Burlington, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4499020577",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Inside Sales (Instrumentation, Automation, & Controls)",
+"company": "E.B. Horsman & Son",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4499062882",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Systems Engineer (ID#5522)",
+"company": "New Value Solutions",
+"location": "Richmond, British Columbia, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506565142",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -13114,6 +13282,16 @@
 "location": "Ontario, Canada",
 "posted": "2026-12-29",
 "link": "https://www.linkedin.com/jobs/view/4507081958",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Scientist",
+"company": "Altis",
+"location": "Regina, Saskatchewan, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4505226103",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
