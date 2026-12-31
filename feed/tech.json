@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T16:17:00+00:00",
+"updated": "2026-12-31T16:27:00+00:00",
 "jobs": [
 {
 "title": "Robotics, Coding & Engineering Instructor",
@@ -446,6 +446,84 @@
 "country": "US",
 "years": 1,
 "apply": "https://www.usajobs.gov:443/job/898300800"
+},
+{
+"title": "IT Field Support Specialist",
+"company": "Longhurst Consulting",
+"location": "Red Deer, AB, CA (remote)",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=4742c82a4721c3b3",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/it-field-support-specialist-4742c82a4721c3b3"
+},
+{
+"title": "Customer Success & Fleet Administration Coordinator",
+"company": "J&P Auto",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=76b579f38125fef0",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jandpauto.ca/career/customer-success-fleet-administration-coordinator/"
+},
+{
+"title": "Supervisory IT Cybersecurity Specialist (INFOSEC/PLCYPLN)",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=b974b7f5216bbb41",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/898366400"
+},
+{
+"title": "Endpoint Engineer",
+"company": "Lithia & Driveway",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=71510b881f2701ba",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://lithia.wd504.myworkdayjobs.com/LithiaCareers/job/Remote---FL/Endpoint---Systems-Engineer_R123724"
+},
+{
+"title": "Oracle ERP Financials Cloud",
+"company": "Infinity Quest",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=db8744c5a01f9433",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/oracle-erp-financials-cloud-db8744c5a01f9433"
+},
+{
+"title": "Transportation Security Officer",
+"company": "TSA (Transportation Security Administration)",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=dc5f2c4cd14d3efa",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://www.usajobs.gov:443/job/898353100",
+"part_time": true
+},
+{
+"title": "Transportation Security Specialist-Explosives",
+"company": "TSA (Transportation Security Administration)",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=111b44285affd920",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://www.usajobs.gov:443/job/898361700"
 },
 {
 "title": "System Planner",
@@ -3749,7 +3827,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642492&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fclient-services-support-representative-us-remote%2Fjob%2F2642492%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D4387a9cd-04c4-11f2-bdd0-a9f47615d8d4%26rx_job%3D2642492%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261231T140427Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642492&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fclient-services-support-representative-us-remote%2Fjob%2F2642492%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D4387a9cd-04c4-11f2-bdd0-a9f47615d8d4%26rx_job%3D2642492%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261231T160455Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
 },
 {
 "title": "QA Practitioner",
@@ -4392,6 +4470,56 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4503128595",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste fonctionnel TI - Production",
+"company": "Cascades",
+"location": "Saint-Hubert, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4466144433",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Infrastructure Engineer/SRE",
+"company": "Cresta",
+"location": "",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4411627663",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste données et divulgations RSE",
+"company": "Promutuel Assurance",
+"location": "Longueuil, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4497476055",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Operations Analyst",
+"company": "MDA Space",
+"location": "Sainte-Anne-de-Bellevue, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4497499448",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "Uline",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506525444",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
