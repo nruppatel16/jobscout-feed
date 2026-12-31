@@ -1,161 +1,38 @@
 {
-"updated": "2026-12-31T10:14:45+00:00",
+"updated": "2026-12-31T10:24:46+00:00",
 "jobs": [
 {
-"title": "Cybersecurity Intern",
+"title": "Scrum Master & CRM Master",
 "company": "",
+"location": "Remote, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=3960823ba810b718",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://ecoclaim.ca/jobs/#scrummaster"
+},
+{
+"title": "Full Stack Engineer",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=7ffdbacf443c1fc8",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://ecoclaim.ca/jobs/#fullstack"
+},
+{
+"title": "Leak Survey Picarro Data Analyst",
+"company": "Gridhawk LLC",
 "location": "Remote · United States",
 "posted": "2026-12-31",
-"link": "https://www.indeed.com/viewjob?jk=523bd841027a7ab3",
+"link": "https://www.indeed.com/viewjob?jk=66bfafe8226b5787",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/cybersecurity-intern-523bd841027a7ab3"
-},
-{
-"title": "Clinical Genetics Technologist I",
-"company": "Alberta Precision Labs",
-"location": "Calgary, AB, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=bc3e26a5b92c930c",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://albertahs.referrals.selectminds.com/apl/jobs/clinical-genetics-technologist-i-611060",
-"part_time": true
-},
-{
-"title": "POS Technical Support Specialist",
-"company": "North.",
-"location": "Remote · United States",
-"posted": "2026-12-31",
-"link": "https://www.indeed.com/viewjob?jk=fd62f146bd8254cb",
-"source": "Indeed",
-"country": "US",
-"years": 3,
-"apply": "https://nabancard.wd1.myworkdayjobs.com/en-US/nab/job/US---Remote/POS-Technical-Support-Specialist_JR102181"
-},
-{
-"title": "IT professional",
-"company": "",
-"location": "AB, CA (remote)",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=250739241d6f2c04",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://www.southforty.ca/CareerDescriptions/Hiring-IT%20Professionals%20Feb%202026.pdf"
-},
-{
-"title": "UX Analyst",
-"company": "CONV",
-"location": "Vancouver, BC, CA (remote)",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=90ebb0f6d8d80485",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://conv.ca/careers#"
-},
-{
-"title": "HIM Administrator - Charlton",
-"company": "St. Joseph's Healthcare Hamilton",
-"location": "Hamilton, ON, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=19e2d723e89abfe5",
-"source": "Indeed",
-"country": "CA",
-"years": 2,
-"apply": "https://stjoes.wd10.myworkdayjobs.com/en-US/STJOESHAM/job/Charlton-Campus-Hamilton-Downtown/HIM-Administrator---Charlton_JR03249"
-},
-{
-"title": "Clinical Applications Analyst - JBH",
-"company": "St. Joseph's Healthcare Hamilton",
-"location": "Hamilton, ON, CA (remote)",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=0f5dfcc3e8f34674",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://stjoes.wd10.myworkdayjobs.com/en-US/STJOESHAM/job/Charlton-Campus-Hamilton-Downtown/Clinical-Applications-Analyst---JBH_JR03247"
-},
-{
-"title": "SAP Operations Clerk Part Time Day",
-"company": "Real Canadian Superstore",
-"location": "Tsuut'ina, AB, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=b9d89dcab5612009",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000746567",
-"part_time": true
-},
-{
-"title": "AI Tutor, Physics - Temporary",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=59d27d7cc4320218",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://grnh.se/c3oeyhkl2us"
-},
-{
-"title": "AI Tutor, Applied Math - Temporary",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=dc64713ab9336591",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://grnh.se/xstj18ee2us"
-},
-{
-"title": "AI Tutor, Biology - Temporary",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=6926019fff4ff702",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://grnh.se/lfwba6xy2us"
-},
-{
-"title": "AI Tutor, Chemistry - Temporary",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=28dfe58d75ece72f",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://grnh.se/sdfj5ed62us"
-},
-{
-"title": "AI Tutor, Math - Temporary",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=ea92ae740353b1f4",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://grnh.se/k1fl90iq2us"
-},
-{
-"title": "Cell Phone Technician",
-"company": "",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=7007d6c4be06d42e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/cell-phone-technician-7007d6c4be06d42e"
+"apply": "https://gridhawk.rec.pro.ukg.net/GRI1503GDHK/JobBoard/c6d8f18d-0e47-4c64-926e-4d87f44b095f/OpportunityDetail?opportunityId=c14cbca9-d27c-4f8a-8dad-90cc1f48a7b1&postingId=fe7a3552-b6ba-45e6-9d19-3ab3dfa63e0b"
 },
 {
 "title": "Student Administrator/ Technology Assistant",
@@ -170,15 +47,160 @@
 "part_time": true
 },
 {
-"title": "Leak Survey Picarro Data Analyst",
-"company": "Gridhawk LLC",
+"title": "Cell Phone Technician",
+"company": "",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=7007d6c4be06d42e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/cell-phone-technician-7007d6c4be06d42e"
+},
+{
+"title": "AI Tutor, Math - Temporary",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=ea92ae740353b1f4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/k1fl90iq2us"
+},
+{
+"title": "AI Tutor, Chemistry - Temporary",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=28dfe58d75ece72f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://grnh.se/sdfj5ed62us"
+},
+{
+"title": "AI Tutor, Biology - Temporary",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=6926019fff4ff702",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/lfwba6xy2us"
+},
+{
+"title": "AI Tutor, Applied Math - Temporary",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=dc64713ab9336591",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/xstj18ee2us"
+},
+{
+"title": "AI Tutor, Physics - Temporary",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=59d27d7cc4320218",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/c3oeyhkl2us"
+},
+{
+"title": "SAP Operations Clerk Part Time Day",
+"company": "Real Canadian Superstore",
+"location": "Tsuut'ina, AB, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=b9d89dcab5612009",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000746567",
+"part_time": true
+},
+{
+"title": "Clinical Applications Analyst - JBH",
+"company": "St. Joseph's Healthcare Hamilton",
+"location": "Hamilton, ON, CA (remote)",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=0f5dfcc3e8f34674",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://stjoes.wd10.myworkdayjobs.com/en-US/STJOESHAM/job/Charlton-Campus-Hamilton-Downtown/Clinical-Applications-Analyst---JBH_JR03247"
+},
+{
+"title": "HIM Administrator - Charlton",
+"company": "St. Joseph's Healthcare Hamilton",
+"location": "Hamilton, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=19e2d723e89abfe5",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://stjoes.wd10.myworkdayjobs.com/en-US/STJOESHAM/job/Charlton-Campus-Hamilton-Downtown/HIM-Administrator---Charlton_JR03249"
+},
+{
+"title": "UX Analyst",
+"company": "CONV",
+"location": "Vancouver, BC, CA (remote)",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=90ebb0f6d8d80485",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://conv.ca/careers#"
+},
+{
+"title": "IT professional",
+"company": "",
+"location": "AB, CA (remote)",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=250739241d6f2c04",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.southforty.ca/CareerDescriptions/Hiring-IT%20Professionals%20Feb%202026.pdf"
+},
+{
+"title": "POS Technical Support Specialist",
+"company": "North.",
 "location": "Remote · United States",
 "posted": "2026-12-31",
-"link": "https://www.indeed.com/viewjob?jk=66bfafe8226b5787",
+"link": "https://www.indeed.com/viewjob?jk=fd62f146bd8254cb",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://nabancard.wd1.myworkdayjobs.com/en-US/nab/job/US---Remote/POS-Technical-Support-Specialist_JR102181"
+},
+{
+"title": "Clinical Genetics Technologist I",
+"company": "Alberta Precision Labs",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=bc3e26a5b92c930c",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://albertahs.referrals.selectminds.com/apl/jobs/clinical-genetics-technologist-i-611060",
+"part_time": true
+},
+{
+"title": "Cybersecurity Intern",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=523bd841027a7ab3",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://gridhawk.rec.pro.ukg.net/GRI1503GDHK/JobBoard/c6d8f18d-0e47-4c64-926e-4d87f44b095f/OpportunityDetail?opportunityId=c14cbca9-d27c-4f8a-8dad-90cc1f48a7b1&postingId=fe7a3552-b6ba-45e6-9d19-3ab3dfa63e0b"
+"apply": "http://www.indeed.com/job/cybersecurity-intern-523bd841027a7ab3"
 },
 {
 "title": "System Planner",
@@ -3449,6 +3471,88 @@
 "location": "Moncton, New Brunswick, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4507352511",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cryptographic Software Engineer (Remote)",
+"company": "EndoSec LLC",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=a9cb63116aa87739",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://www.appone.com/applinkportal.asp?r_id=7236434&AdCode=Indeed13609"
+},
+{
+"title": "Client Services Support Representative - US Remote",
+"company": "Labcorp",
+"location": "Remote · United States",
+"posted": "2026-12-30",
+"link": "https://www.indeed.com/viewjob?jk=b6927af7252b4eb3",
+"source": "Indeed",
+"country": "US",
+"years": 1,
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642492&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fclient-services-support-representative-us-remote%2Fjob%2F2642492%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D4387a9cd-04c4-11f2-bdd0-a9f47615d8d4%26rx_job%3D2642492%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261231T100420Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
+},
+{
+"title": "QA Practitioner",
+"company": "Jobgether",
+"location": "",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506514424",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack AI Engineer / Applied AI Engineer",
+"company": "Xsolla",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4348692908",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ServiceNow Developer",
+"company": "Astra-North Infoteck Inc. ~ Conquering today’s challenges, achieving tomorrow’s vision!",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506549787",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Developer- Enhance & Operate",
+"company": "Slalom",
+"location": "",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4409358117",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer in Test - Core Protections",
+"company": "McAfee",
+"location": "Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4491426658",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Consultant Oracle Cloud- Associé",
+"company": "LGS, an IBM Company",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4490129429",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -10625,6 +10729,56 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-29",
 "link": "https://www.linkedin.com/jobs/view/4500066575",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en cybersécurité sénior",
+"company": "TEHORA inc.",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4505074636",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SSDLC Agentic Developer, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Moncton, New Brunswick, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4499894862",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer I, Backend (Edge Traffic)",
+"company": "Affirm",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4499802138",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Consultant I Junior Software Engineer (36069)",
+"company": "Myticas Consulting",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4506269022",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Programmer Analyst - Level 2 (PowerBuilder/KornShell)",
+"company": "Focus Systems Inc.",
+"location": "",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4506226579",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
