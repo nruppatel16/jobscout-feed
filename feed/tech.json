@@ -1,49 +1,16 @@
 {
-"updated": "2026-12-31T03:41:01+00:00",
+"updated": "2026-12-31T03:51:01+00:00",
 "jobs": [
 {
-"title": "Cell Phone Technician",
-"company": "",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=7007d6c4be06d42e",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/cell-phone-technician-7007d6c4be06d42e"
-},
-{
-"title": "AI Tutor, Math - Temporary",
+"title": "AI Tutor, Physics - Temporary",
 "company": "",
 "location": "Remote, CA",
 "posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=ea92ae740353b1f4",
+"link": "https://ca.indeed.com/viewjob?jk=59d27d7cc4320218",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://grnh.se/k1fl90iq2us"
-},
-{
-"title": "AI Tutor, Chemistry - Temporary",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=28dfe58d75ece72f",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "https://grnh.se/sdfj5ed62us"
-},
-{
-"title": "AI Tutor, Biology - Temporary",
-"company": "",
-"location": "Remote, CA",
-"posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=6926019fff4ff702",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://grnh.se/lfwba6xy2us"
+"apply": "https://grnh.se/c3oeyhkl2us"
 },
 {
 "title": "AI Tutor, Applied Math - Temporary",
@@ -57,15 +24,48 @@
 "apply": "https://grnh.se/xstj18ee2us"
 },
 {
-"title": "AI Tutor, Physics - Temporary",
+"title": "AI Tutor, Biology - Temporary",
 "company": "",
 "location": "Remote, CA",
 "posted": "2026-12-31",
-"link": "https://ca.indeed.com/viewjob?jk=59d27d7cc4320218",
+"link": "https://ca.indeed.com/viewjob?jk=6926019fff4ff702",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://grnh.se/c3oeyhkl2us"
+"apply": "https://grnh.se/lfwba6xy2us"
+},
+{
+"title": "AI Tutor, Chemistry - Temporary",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=28dfe58d75ece72f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://grnh.se/sdfj5ed62us"
+},
+{
+"title": "AI Tutor, Math - Temporary",
+"company": "",
+"location": "Remote, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=ea92ae740353b1f4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://grnh.se/k1fl90iq2us"
+},
+{
+"title": "Cell Phone Technician",
+"company": "",
+"location": "Edmonton, AB, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=7007d6c4be06d42e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/cell-phone-technician-7007d6c4be06d42e"
 },
 {
 "title": "Total Wealth Planning Associate, National Support - Toronto, ON",
@@ -3001,6 +3001,38 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4507317582",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Support Networking Assistant",
+"company": "Western Community College",
+"location": "Surrey, BC, CA (remote)",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=a55dc2ac7159b3ba",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "https://wcc.bamboohr.com/careers/205?source=indeed&src=indeed&postedDate=2026-12-30"
+},
+{
+"title": "AI Data Engineer - Head Office",
+"company": "OpenRoad Auto",
+"location": "Richmond, BC, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=706ea9b108b97889",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://orag.bamboohr.com/careers/5156?source=indeed&src=indeed&postedDate=2026-12-30"
+},
+{
+"title": "Software Quality Assurance II",
+"company": "Bentley Systems",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4499615329",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -10046,6 +10078,26 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-29",
 "link": "https://www.linkedin.com/jobs/view/4505315430",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste des applications financières - ERP Oracle Fusion Infonuagique",
+"company": "Intact",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4490905894",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Test Data Management Support Engineer",
+"company": "QualityAI",
+"location": "",
+"posted": "2026-12-29",
+"link": "https://www.linkedin.com/jobs/view/4501807126",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
