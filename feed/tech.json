@@ -1,6 +1,16 @@
 {
-"updated": "2026-12-31T20:48:39+00:00",
+"updated": "2026-12-31T20:58:38+00:00",
 "jobs": [
+{
+"title": "Infrastructure Software Engineer, Fleet Automation",
+"company": "Dropbox",
+"location": "Remote · United States",
+"posted": "2026-12-31T15:51:35-05:00",
+"link": "https://jobs.dropbox.com/listing/8522670?gh_jid=8522670",
+"source": "Dropbox careers",
+"country": "US",
+"years": null
+},
 {
 "title": "Robotics, Coding & Engineering Instructor",
 "company": "School 2.0",
@@ -1045,6 +1055,84 @@
 "country": "US",
 "years": 1,
 "apply": "https://www.usajobs.gov:443/job/898289000"
+},
+{
+"title": "Machine Learning Engineer",
+"company": "CLERA",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=f882a7cd254dc568",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://jobs.ashbyhq.com/Clera/9ad6e983-e9bd-48e0-998b-521488ab70ca?utm_source=6qJKzkB7bV"
+},
+{
+"title": "Website Developer & Designer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=930653179e450258",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/website-developer-designer-930653179e450258",
+"part_time": true
+},
+{
+"title": "Software Engineer II - Java",
+"company": "MeridianLink",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=9b530bf762d3e978",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://jobs.ashbyhq.com/meridianlink/45fc3e3a-475c-49d9-ab81-6468b8231eff"
+},
+{
+"title": "Salesforce Developer",
+"company": "GeneDx",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=d5eaaf3ac4947b2f",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://grnh.se/7k0v9zy25us"
+},
+{
+"title": "Marketing Specialist, Managed IT & Cybersecurity Services",
+"company": "LBMC Technology Solutions",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=85b8baacee462702",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://secure.entertimeonline.com/ta/LBMCTS.careers?ShowJob=755524354"
+},
+{
+"title": "DevOps Engineer",
+"company": "hudu",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=27f3b7b1f9dd19eb",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.ashbyhq.com/hudu/042ca3d3-1826-44ab-bbec-d34514728eeb?utm_source=j72GmQXyee"
+},
+{
+"title": "IT Applications Intern",
+"company": "Microbiologics",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=224d08530fb0bb9b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://secure.entertimeonline.com/ta/KPAY06154.careers?ShowJob=922902146"
 },
 {
 "title": "System Planner",
@@ -6092,6 +6180,116 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4506576250",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "UI/ UXDesigner",
+"company": "Raas Infotek",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507516458",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Information Technology Support Specialist",
+"company": "Telescope Recruitment",
+"location": "Concord, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506577217",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste, ingénierie logicielle (SDET)",
+"company": "Canada Mortgage and Housing Corporation (CMHC) Société canadienne d'hypothèques et de logement(SCHL)",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4473692288",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full Stack Developer (Java)",
+"company": "Tundra Technical Solutions",
+"location": "Cambridge, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507523082",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Center Facilities Technician",
+"company": "Salute",
+"location": "Baie-d’Urfé, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506550154",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Center Engineer",
+"company": "Collabera",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506518848",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Site Reliability Engineer (SRE) – Data Center & Hardware Infrastructure",
+"company": "Collabera",
+"location": "Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4505392024",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Machine Learning Engineer",
+"company": "Jumio Corporation",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4442745842",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intermediate AI Engineer (ID#5518)",
+"company": "New Value Solutions",
+"location": "Richmond, British Columbia, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506553716",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "KDB Platform Engineer",
+"company": "Tata Consultancy Services",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506522898",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Payroll and Accounting Systems Implementation Specialist",
+"company": "Callow & Associates Management Consultants, Inc.",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507389696",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
