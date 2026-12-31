@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T22:20:13+00:00",
+"updated": "2026-12-31T22:30:13+00:00",
 "jobs": [
 {
 "title": "Infrastructure Software Engineer, Fleet Automation",
@@ -1221,6 +1221,142 @@
 "country": "US",
 "years": null,
 "apply": "http://www.indeed.com/job/help-desk-technician-b777e183cc3b078c"
+},
+{
+"title": "Pricing and Data Analyst",
+"company": "Ippolito Group",
+"location": "Burlington, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=b61ac42763e6f3f3",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://jobs.dayforcehcm.com/en-US/ippolito/CANDIDATEPORTAL/jobs/1683"
+},
+{
+"title": "Service Desk Associate Part Time - 7244 Huntsville",
+"company": "Home Depot Canada",
+"location": "Huntsville, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=f004151fafb17493",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.homedepot.ca/job-view-id/2123324?utm_campaign=Indeed.ca",
+"part_time": true
+},
+{
+"title": "IT Support Tech",
+"company": "Aspen Custom Trailers",
+"location": "Leduc, AB, CA (remote)",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=1a62c4d5350a6c52",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/aspentrailers/CANDIDATEPORTAL/jobs/6605"
+},
+{
+"title": "Service Technician - Dartmouth, NS",
+"company": "Eastlink",
+"location": "Dartmouth, NS, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=292e04c14b988536",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/eastlink/CANDIDATEPORTAL/jobs/13801"
+},
+{
+"title": "Restaurant Table Support (Part-Time) - Eataly Don Mills",
+"company": "Eataly",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=556b6a6b4d209577",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://jobs.smartrecruiters.com/Eataly/744000169547048-restaurant-table-support-part-time-eataly-don-mills",
+"part_time": true
+},
+{
+"title": "Service Desk Associate: Part Time - LANGLEY",
+"company": "Home Depot Canada",
+"location": "Langley, BC, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=1d824a5de8298ff9",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.homedepot.ca/job-view-id/2123313?utm_campaign=Indeed.ca",
+"part_time": true
+},
+{
+"title": "AWS Cloud Database Administrator",
+"company": "UST",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=0dd287ef9eebb632",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://usource.ripplehire.com/candidate/?token=XIdtMI965YFw3Utd2lrS&lang=en&source=INDEED&ref=INDEED#detail/job/70565",
+"part_time": true
+},
+{
+"title": "Service Technician - Bedford/Sackville, NS",
+"company": "Eastlink",
+"location": "Lower Sackville, NS, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=8ce160de69de2a38",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/eastlink/CANDIDATEPORTAL/jobs/13643"
+},
+{
+"title": "Computer Engineer",
+"company": "TRISTAR",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=d89d77df2f86e15c",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/3721410/TRISTAR/Computer-Engineer?source=Indeed_Feed"
+},
+{
+"title": "UM Systems Analyst",
+"company": "",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=ae234896ba449c25",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4766019/LSMA-Management-Inc/UM-Systems-Analyst?source=Indeed_Feed"
+},
+{
+"title": "Service Technician - Bedford/Sackville, NS",
+"company": "Eastlink",
+"location": "Bedford, NS, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=9824d3791d4df9f4",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.dayforcehcm.com/en-US/eastlink/CANDIDATEPORTAL/jobs/13643"
+},
+{
+"title": "On-Call Security Guards - General Duty",
+"company": "Paladin Security",
+"location": "Calgary, AB, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=e5b21de2f4a3a5d1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://call.classet.ai/job/general-duty-on-call-security-guards-full-time-calgary-c5du2stwzuoh"
 },
 {
 "title": "System Planner",
@@ -4524,7 +4660,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642492&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fclient-services-support-representative-us-remote%2Fjob%2F2642492%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D4387a9cd-04c4-11f2-bdd0-a9f47615d8d4%26rx_job%3D2642492%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261231T200446Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642492&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fclient-services-support-representative-us-remote%2Fjob%2F2642492%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D4387a9cd-04c4-11f2-bdd0-a9f47615d8d4%26rx_job%3D2642492%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261231T220412Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
 },
 {
 "title": "QA Practitioner",
@@ -6539,6 +6675,36 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4451697955",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "MTS Systems Security (Cyber Security)",
+"company": "49North",
+"location": "Richmond, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4497905015",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GRC Analyst",
+"company": "Quantexa",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4491708558",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Unit Security Officer, AI",
+"company": "Manulife",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506546514",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
