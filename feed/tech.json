@@ -1,38 +1,17 @@
 {
-"updated": "2027-01-01T07:53:25+00:00",
+"updated": "2027-01-01T08:03:25+00:00",
 "jobs": [
 {
-"title": "SCADA / IoT Technical Support Specialist",
-"company": "SCADACore",
-"location": "Calgary, AB, CA",
-"posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
-},
-{
-"title": "IT Systems Administrator",
-"company": "EAG Laboratories",
+"title": "WordPress Developer",
+"company": "K9 Technologies",
 "location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=5ec93c2fee938291",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
-},
-{
-"title": "AI Engineer – Technology & Operational Transformation",
-"company": "",
-"location": "Remote · United States",
-"posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
+"link": "https://www.indeed.com/viewjob?jk=d3c8e45671631e63",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+"apply": "http://www.indeed.com/job/wordpress-developer-d3c8e45671631e63",
+"part_time": true
 },
 {
 "title": "JUNIOR IT TECHNICIAN – MSP TECH",
@@ -46,16 +25,37 @@
 "apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916"
 },
 {
-"title": "WordPress Developer",
-"company": "K9 Technologies",
+"title": "AI Engineer – Technology & Operational Transformation",
+"company": "",
 "location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=d3c8e45671631e63",
+"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/wordpress-developer-d3c8e45671631e63",
-"part_time": true
+"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+},
+{
+"title": "IT Systems Administrator",
+"company": "EAG Laboratories",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=5ec93c2fee938291",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
+},
+{
+"title": "SCADA / IoT Technical Support Specialist",
+"company": "SCADACore",
+"location": "Calgary, AB, CA",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
 },
 {
 "title": "HR Systems and Process Specialist (9-month contract)",
@@ -8569,6 +8569,16 @@
 "years": null
 },
 {
+"title": "Software Asset Management Specialist",
+"company": "WSP in Canada",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4497498102",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "Tech & Transformation - EAI&D- Op, Industry & Domain Sol - New Grad 2027- Multiple Locations",
 "company": "Deloitte",
 "location": "Toronto, ON, CA, M5H 0A9",
@@ -16019,16 +16029,6 @@
 "country": "CA",
 "years": null,
 "apply": "https://careers.deloitte.ca/job/Toronto%2C-ON-Responsable-de-l'int%C3%A9gration-Int%C3%A9grations-de-Workday-ON-M5H-0A9/1461705600/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed"
-},
-{
-"title": "Infrastructure Specialist",
-"company": "Rogers",
-"location": "Brampton, ON, CA",
-"posted": "2026-12-29T08:00:00+00:00",
-"link": "https://jobs.rogers.com/job/Brampton-Infrastructure-Specialist-ON/1454515200/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Rogers careers",
-"country": "CA",
-"years": null
 }
 ]
 }
