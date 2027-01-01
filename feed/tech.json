@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31T23:50:24+00:00",
+"updated": "2027-01-01T00:00:23+00:00",
 "jobs": [
 {
 "title": "Infrastructure Software Engineer, Fleet Automation",
@@ -787,7 +787,7 @@
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://career8.successfactors.com/career?career%5fns=job%5flisting&company=indianaoff&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=488410&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=r4Z5DoPR17%2fwREsJYkL30gJ9jXxCd7VIwoHR04TMXLc%3d"
+"apply": "https://career8.successfactors.com/career?career%5fns=job%5flisting&company=indianaoff&navBarLevel=JOB%5fSEARCH&rcm%5fsite%5flocale=en%5fUS&career_job_req_id=488410&selected_lang=en_US&jobAlertController_jobAlertId=&jobAlertController_jobAlertName=&browserTimeZone=America/Chicago&_s.crb=bDOzEJlgZ3rPLoMFf3QEv9AoJKfHOhsm%2bqDgXeROHqk%3d"
 },
 {
 "title": "Security / Firewall Network Engineer (Remote)",
@@ -1480,6 +1480,51 @@
 "country": "US",
 "years": 2,
 "apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4765228/AffirmedRx-PBC/Data-Scientist?source=Indeed_Feed"
+},
+{
+"title": "Software Engineer II (Java and Angular)",
+"company": "TD",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=6f89a858a363a4ce",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers/job/Toronto-Ontario/Software-Engineer-II--Java-and-Angular-_R_1527942"
+},
+{
+"title": "Master Data Analyst, Co-Op",
+"company": "Loblaw",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=d4e2d2ba46170296",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/master-data-analyst-co-op/job/R2000745437"
+},
+{
+"title": "SAP Operations Clerk Part Time Day",
+"company": "Atlantic Superstore",
+"location": "Dartmouth, NS, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=11453b35119f855c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000746722",
+"part_time": true
+},
+{
+"title": "SQL Developer",
+"company": "BV Teck",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=c185dbfbe3c28935",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://brightvisiontechnologies.applytojob.com/apply/br7Et1TxOi/SQL-Developer?source=INDE&~"
 },
 {
 "title": "System Planner",
@@ -7159,6 +7204,116 @@
 "location": "",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4507515896",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Automation Test Script Developer",
+"company": "Experis",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506570610",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Augmented Quality Assurance Analyst II",
+"company": "LGI Healthcare Solutions",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4473389647",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Chef(fe) de service, assurance qualité",
+"company": "CGI",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4490847257",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Test Automation Engineer",
+"company": "Actalent",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507515801",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SSDLC Agentic Developer, Deloitte Global Technology",
+"company": "Deloitte",
+"location": "Halifax, Nova Scotia, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4499892956",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Advisor, Search and AI Discovery (contract - 12 months) 116 EN",
+"company": "Export Development Canada | Exportation et développement Canada",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507544184",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "UI/UX, Graphic and Brand Designer",
+"company": "G2i",
+"location": "",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4505708263",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Developer",
+"company": "J&M Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507505022",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Architecte premier(ère) conseiller(ère) de plateforme, Salesforce 733 FR",
+"company": "Export Development Canada | Exportation et développement Canada",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507531869",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien soutien informatique Niveau 2 à Québec",
+"company": "Compugen Inc",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4489259978",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Administrator",
+"company": "Government of Manitoba",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507535392",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -14604,6 +14759,28 @@
 "years": null
 },
 {
+"title": "Operations Analyst",
+"company": "Toronto Hydro",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=2881af5db09d15c3",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.torontohydro.com/job/Toronto-Operations-Analyst-ON/609286617/"
+},
+{
+"title": "Responsable de l'intégration - Intégrations de Workday",
+"company": "Deloitte",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-29",
+"link": "https://ca.indeed.com/viewjob?jk=e21740dde9e09330",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.deloitte.ca/job/Toronto%2C-ON-Responsable-de-l'int%C3%A9gration-Int%C3%A9grations-de-Workday-ON-M5H-0A9/1461705600/?feedId=140200&utm_source=Indeed&utm_campaign=Deloitte_Indeed"
+},
+{
 "title": "Infrastructure Specialist",
 "company": "Rogers",
 "location": "Brampton, ON, CA",
@@ -14681,76 +14858,6 @@
 "posted": "2026-12-29T02:00:00+00:00",
 "link": "https://jobs.bombardier.com/job/Dorval-Analyste-Assurance-Qualit%C3%A9-Qu%C3%A9b-H4S-2A3/1433574933/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
 "source": "Bombardier careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Business Systems Analyst Student",
-"company": "PCL Construction",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-29T00:00:00+00:00",
-"link": "https://careers.pcl.com/job/Edmonton-Business-Systems-Analyst-Student-AB/1461575900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "PCL Construction careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Financial Systems Analyst Student",
-"company": "PCL Construction",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-29T00:00:00+00:00",
-"link": "https://careers.pcl.com/job/Edmonton-Financial-Systems-Analyst-Student-AB/1461577300/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "PCL Construction careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software Developer Student",
-"company": "PCL Construction",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-29T00:00:00+00:00",
-"link": "https://careers.pcl.com/job/Edmonton-Software-Developer-Student-AB/1461584400/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "PCL Construction careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Analyst, analytics and reporting",
-"company": "CMHC",
-"location": "Calgary",
-"posted": "2026-12-29T00:00:00+00:00",
-"link": "https://careers.cmhc-schl.gc.ca/job/Calgary-Analyst%2C-analytics-and-reporting/609278917/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "CMHC careers",
-"country": "CA",
-"years": 1
-},
-{
-"title": "Data Science Student",
-"company": "PCL Construction",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-29T00:00:00+00:00",
-"link": "https://careers.pcl.com/job/Edmonton-Data-Science-Student-AB/1461612700/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "PCL Construction careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Operations Analyst",
-"company": "Toronto Hydro",
-"location": "Toronto, ON, CA",
-"posted": "2026-12-29T00:00:00+00:00",
-"link": "https://jobs.torontohydro.com/job/Toronto-Operations-Analyst-ON/609286617/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Toronto Hydro careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Responsable de l'intégration - Intégrations de Workday",
-"company": "Deloitte",
-"location": "Toronto, ON, CA, M5H 0A9",
-"posted": "2026-12-29T00:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Responsable-de-l'int%C3%A9gration-Int%C3%A9grations-de-Workday-ON-M5H-0A9/1461705600/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
 "country": "CA",
 "years": null
 }
