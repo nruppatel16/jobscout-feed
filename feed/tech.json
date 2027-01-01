@@ -1,38 +1,17 @@
 {
-"updated": "2027-01-01T08:53:25+00:00",
+"updated": "2027-01-01T09:03:26+00:00",
 "jobs": [
 {
-"title": "SCADA / IoT Technical Support Specialist",
-"company": "SCADACore",
-"location": "Calgary, AB, CA",
-"posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
-},
-{
-"title": "IT Systems Administrator",
-"company": "EAG Laboratories",
+"title": "WordPress Developer",
+"company": "K9 Technologies",
 "location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=5ec93c2fee938291",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
-},
-{
-"title": "AI Engineer – Technology & Operational Transformation",
-"company": "",
-"location": "Remote · United States",
-"posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
+"link": "https://www.indeed.com/viewjob?jk=d3c8e45671631e63",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+"apply": "http://www.indeed.com/job/wordpress-developer-d3c8e45671631e63",
+"part_time": true
 },
 {
 "title": "JUNIOR IT TECHNICIAN – MSP TECH",
@@ -46,16 +25,37 @@
 "apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916"
 },
 {
-"title": "WordPress Developer",
-"company": "K9 Technologies",
+"title": "AI Engineer – Technology & Operational Transformation",
+"company": "",
 "location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=d3c8e45671631e63",
+"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/wordpress-developer-d3c8e45671631e63",
-"part_time": true
+"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+},
+{
+"title": "IT Systems Administrator",
+"company": "EAG Laboratories",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=5ec93c2fee938291",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
+},
+{
+"title": "SCADA / IoT Technical Support Specialist",
+"company": "SCADACore",
+"location": "Calgary, AB, CA",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
 },
 {
 "title": "HR Systems and Process Specialist (9-month contract)",
@@ -2126,6 +2126,26 @@
 "posted": "2026-12-31",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016815",
 "source": "Job Bank",
+"country": "CA",
+"years": null
+},
+{
+"title": "Telecom and Structured Cabling Technician (Subcontractor)",
+"company": "Jeveny Communications",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4506593606",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Infrastructure Administrator",
+"company": "DCM",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4500407591",
+"source": "LinkedIn",
 "country": "CA",
 "years": null
 },
@@ -8574,6 +8594,16 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4497498102",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technical Sales Representative",
+"company": "SIGA North America",
+"location": "Greater Vancouver, British Columbia, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4497543220",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
