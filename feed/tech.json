@@ -1,16 +1,27 @@
 {
-"updated": "2027-01-01T04:51:49+00:00",
+"updated": "2027-01-01T05:01:49+00:00",
 "jobs": [
 {
-"title": "SCADA / IoT Technical Support Specialist",
-"company": "SCADACore",
-"location": "Calgary, AB, CA",
+"title": "JUNIOR IT TECHNICIAN – MSP TECH",
+"company": "Forbes IT Solutions Ltd.",
+"location": "North Vancouver, BC, CA",
 "posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
+"link": "https://ca.indeed.com/viewjob?jk=782d6bd5f50d4916",
 "source": "Indeed",
 "country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916"
+},
+{
+"title": "AI Engineer – Technology & Operational Transformation",
+"company": "",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
+"source": "Indeed",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
+"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
 },
 {
 "title": "IT Systems Administrator",
@@ -24,15 +35,15 @@
 "apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
 },
 {
-"title": "AI Engineer – Technology & Operational Transformation",
-"company": "",
-"location": "Remote · United States",
+"title": "SCADA / IoT Technical Support Specialist",
+"company": "SCADACore",
+"location": "Calgary, AB, CA",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
+"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
 },
 {
 "title": "HR Systems and Process Specialist (9-month contract)",
@@ -1879,6 +1890,113 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-31",
 "link": "https://www.linkedin.com/jobs/view/4506591430",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Engineer I",
+"company": "Leibel Insurance",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=a1f9d9ba14ba4f8e",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://intactfc.wd3.myworkdayjobs.com/en-US/brokerlink/job/Toronto-Ontario-CAN/Data-Engineer-I_R157304"
+},
+{
+"title": "CLDRSRC10664 - Salesforce / Agentforce Security Specialist - Canada - Remote",
+"company": "Cloud Resourcing",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=3f0ba5bf3edba1f6",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://candidateportal.ceipal.com/job-details/zcOhsKiMxEURtHTi5qNAJHhnrFhPXCf_a1430pDpVJk#.job_boards.Indeed"
+},
+{
+"title": "CLDRSRC10663 - AI / LLM Security Specialist - Canada - Remote",
+"company": "Cloud Resourcing",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=e67e269fdb505008",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://candidateportal.ceipal.com/job-details/ofDL7zyAUNIHzMynajWnY_uvD87xQtyNtH2fV5tLtIQ#.job_boards.Indeed"
+},
+{
+"title": "CLDRSRC10647 - ServiceNow Developer - Toronto - Canada",
+"company": "Cloud Resourcing",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=8f4925a15133f3ea",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://candidateportal.ceipal.com/job-details/apbQIHPGrumCxRW4Xjk4X0ZxlQjcM1J_L0VATTPhwR4#.job_boards.Indeed"
+},
+{
+"title": "CLDRSRC10662 - AI Red Team Specialist - Canada - Remote",
+"company": "Cloud Resourcing",
+"location": "Toronto, ON, CA (remote)",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=12521f5f3cfa3766",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://candidateportal.ceipal.com/job-details/YKZ4oG2C9B0LEjfzyMOrf8a-E6ijmir03bp69YuOtK8#.job_boards.Indeed"
+},
+{
+"title": "Business Consultant - (Payments Systems)",
+"company": "BMO Financial Group",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=f5fe307a8fca618f",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Business-Consultant------Payments-Systems-_R260033771"
+},
+{
+"title": "Databricks & SQL Platform Engineer",
+"company": "Leibel Insurance",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=0413222e97091999",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://intactfc.wd3.myworkdayjobs.com/en-US/brokerlink/job/Toronto-Ontario-CAN/Databricks---SQL-Platform-Engineer_R157314"
+},
+{
+"title": "Data & IA- IT (H/F) - Canada",
+"company": "EIC - Experience Internship Canada",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4506593196",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Summer Intern 2027 - Digital Collaboration pod",
+"company": "IG Wealth Management",
+"location": "Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4507531939",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Summer Intern 2027 - Asset Management Operations Technology",
+"company": "IG Wealth Management",
+"location": "Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4507545226",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -8139,6 +8257,57 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Co-op or Intern, Financial Reporting & Insights - Kitchener-Waterloo Offices - May 2027",
+"company": "BDO Canada",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507529519",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Co-op or Intern, Financial Reporting & Insights - Kitchener-Waterloo Offices - September 2027",
+"company": "BDO Canada",
+"location": "Brantford, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507534213",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Co-op or Intern, Financial Reporting & Insights - Kitchener-Waterloo Offices - September 2027",
+"company": "BDO Canada",
+"location": "Guelph, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507521890",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Co-op or Intern, Financial Reporting & Insights - Kitchener-Waterloo Offices - September 2027",
+"company": "BDO Canada",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507530569",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrator Shareholder Transactions",
+"company": "TMX GROUP",
+"location": "Vancouver, BC, CA",
+"posted": "2026-12-30",
+"link": "https://ca.indeed.com/viewjob?jk=f8e5ef04c35c5e05",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Vancouver---733-Seymour-St/Administrator-Shareholder-Transactions_R-6798"
 },
 {
 "title": "Tech & Transformation - EAI&D- Op, Industry & Domain Sol - New Grad 2027- Multiple Locations",
