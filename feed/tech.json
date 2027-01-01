@@ -1,72 +1,38 @@
 {
-"updated": "2027-01-01T10:23:40+00:00",
+"updated": "2027-01-01T10:33:41+00:00",
 "jobs": [
 {
-"title": "WordPress Developer",
-"company": "K9 Technologies",
+"title": "2027 QA/Soft Dev in Test Technical Intern (May & August hires)",
+"company": "The Church of Jesus Christ of Latter-day Saints",
 "location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=d3c8e45671631e63",
+"link": "https://www.indeed.com/viewjob?jk=c88bbb20512cdfb1",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/wordpress-developer-d3c8e45671631e63",
-"part_time": true
+"apply": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/379286"
 },
 {
-"title": "JUNIOR IT TECHNICIAN – MSP TECH",
-"company": "Forbes IT Solutions Ltd.",
-"location": "North Vancouver, BC, CA",
-"posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=782d6bd5f50d4916",
-"source": "Indeed",
-"country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916"
-},
-{
-"title": "AI Engineer – Technology & Operational Transformation",
-"company": "",
+"title": "Wildfire AI Seasonal Fire Forecasting Postdoc",
+"company": "University of Utah",
 "location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
+"link": "https://www.indeed.com/viewjob?jk=db9f5ae8d94544e7",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+"apply": "https://utah.peopleadmin.com/postings/213203"
 },
 {
-"title": "IT Systems Administrator",
-"company": "EAG Laboratories",
+"title": "Merchandising Intern & Co-op – Advanced Analytics",
+"company": "Dollar Tree",
 "location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=5ec93c2fee938291",
+"link": "https://www.indeed.com/viewjob?jk=912c0d75c9fb669b",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
-},
-{
-"title": "SCADA / IoT Technical Support Specialist",
-"company": "SCADACore",
-"location": "Calgary, AB, CA",
-"posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
-"source": "Indeed",
-"country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
-},
-{
-"title": "Technology Teacher",
-"company": "THE LEO BAECK DAY SCHOOL",
-"location": "Toronto, ON, CA",
-"posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=6e420d181fe4437d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://www.leobaeck.ca/careers/"
+"apply": "https://careers.dollartree.com/us/en/job/DTYDTJUSR379878EXTERNALENUS/Merchandising-Intern-Co-op-Advanced-Analytics?utm_source=indeed&utm_medium=phenom-feeds"
 },
 {
 "title": "Field Technician Level 1",
@@ -80,15 +46,71 @@
 "apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a1968bd4-9b20-4d56-83f0-5bc7132f1457&ccId=19000101_000001&jobId=524248&source=IN&lang=en_CA"
 },
 {
-"title": "Merchandising Intern & Co-op – Advanced Analytics",
-"company": "Dollar Tree",
+"title": "Technology Teacher",
+"company": "THE LEO BAECK DAY SCHOOL",
+"location": "Toronto, ON, CA",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=6e420d181fe4437d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.leobaeck.ca/careers/"
+},
+{
+"title": "SCADA / IoT Technical Support Specialist",
+"company": "SCADACore",
+"location": "Calgary, AB, CA",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
+},
+{
+"title": "IT Systems Administrator",
+"company": "EAG Laboratories",
 "location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=912c0d75c9fb669b",
+"link": "https://www.indeed.com/viewjob?jk=5ec93c2fee938291",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
+},
+{
+"title": "AI Engineer – Technology & Operational Transformation",
+"company": "",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://careers.dollartree.com/us/en/job/DTYDTJUSR379878EXTERNALENUS/Merchandising-Intern-Co-op-Advanced-Analytics?utm_source=indeed&utm_medium=phenom-feeds"
+"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+},
+{
+"title": "JUNIOR IT TECHNICIAN – MSP TECH",
+"company": "Forbes IT Solutions Ltd.",
+"location": "North Vancouver, BC, CA",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=782d6bd5f50d4916",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916"
+},
+{
+"title": "WordPress Developer",
+"company": "K9 Technologies",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=d3c8e45671631e63",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/wordpress-developer-d3c8e45671631e63",
+"part_time": true
 },
 {
 "title": "Supply Chain Network Operation, Sourcing & Procurement Consultant",
@@ -252,7 +274,7 @@
 },
 {
 "title": "Scrum Master & CRM Master",
-"company": "",
+"company": "EcoClaim Solutions",
 "location": "Remote, CA",
 "posted": "2026-12-31",
 "link": "https://ca.indeed.com/viewjob?jk=3960823ba810b718",
@@ -263,7 +285,7 @@
 },
 {
 "title": "Full Stack Engineer",
-"company": "",
+"company": "EcoClaim Solutions",
 "location": "Remote, CA",
 "posted": "2026-12-31",
 "link": "https://ca.indeed.com/viewjob?jk=7ffdbacf443c1fc8",
@@ -408,7 +430,7 @@
 },
 {
 "title": "IT professional",
-"company": "",
+"company": "South Forty Transportation",
 "location": "AB, CA (remote)",
 "posted": "2026-12-31",
 "link": "https://ca.indeed.com/viewjob?jk=250739241d6f2c04",
@@ -2032,7 +2054,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/zcOhsKiMxEURtHTi5qNAJHhnrFhPXCf_a1430pDpVJk#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/bbgxmRGmjC1dK7fUJThME5EXWeOLwOLqFoVX4fzvaio#.job_boards.Indeed"
 },
 {
 "title": "CLDRSRC10663 - AI / LLM Security Specialist - Canada - Remote",
@@ -2043,7 +2065,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/ofDL7zyAUNIHzMynajWnY_uvD87xQtyNtH2fV5tLtIQ#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/gq61eA7_dBhns-zrNt4Sactk0LOV-8FNtUBuGWYXFaY#.job_boards.Indeed"
 },
 {
 "title": "CLDRSRC10647 - ServiceNow Developer - Toronto - Canada",
@@ -2054,7 +2076,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://candidateportal.ceipal.com/job-details/apbQIHPGrumCxRW4Xjk4X0ZxlQjcM1J_L0VATTPhwR4#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/oos91T7qxBzr9l-dEJZK2Oo6NAtRU1n8xHda7lutWK0#.job_boards.Indeed"
 },
 {
 "title": "CLDRSRC10662 - AI Red Team Specialist - Canada - Remote",
@@ -2065,7 +2087,7 @@
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://candidateportal.ceipal.com/job-details/YKZ4oG2C9B0LEjfzyMOrf8a-E6ijmir03bp69YuOtK8#.job_boards.Indeed"
+"apply": "https://candidateportal.ceipal.com/job-details/sSYIRWK0Lu4USP65x-jwxQPPdvXkcGYdKExwKdWKQi8#.job_boards.Indeed"
 },
 {
 "title": "Business Consultant - (Payments Systems)",
@@ -2291,6 +2313,106 @@
 "location": "Montreal, Quebec, Canada",
 "posted": "2026-12-31",
 "link": "https://www.linkedin.com/jobs/view/4491782249",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Application Support Analyst",
+"company": "Societe Generale",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4491771187",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Technicien(ne) Support Production-Informatique",
+"company": "EXFO",
+"location": "Québec, Quebec, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4498305220",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Service Technician, UPS",
+"company": "Eaton",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4490878529",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Transformer Field Service Technician I",
+"company": "Sunbelt Solomon",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4491326288",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Engineer",
+"company": "Samsara",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4500605911",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Engineer",
+"company": "Samsara",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4500624171",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "I.T. Site Specialist",
+"company": "Kruger Inc.",
+"location": "New Westminster, British Columbia, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4465920402",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Site Specialist, Crabtree",
+"company": "Kruger Inc.",
+"location": "Crabtree, Quebec, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4503543666",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II, Fullstack (Capital Orchestration)",
+"company": "Affirm",
+"location": "Edmonton, Alberta, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4500679619",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste technique, TI en santé et PACS",
+"company": "Sectra",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4491137463",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -5556,7 +5678,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620329&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18608908-cybersecurity-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Df55856b4-0490-11f2-9087-436f59df8d68%26rx_job%3D2620329%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20270101T060404Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620329"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620329&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18608908-cybersecurity-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Df55856b4-0490-11f2-9087-436f59df8d68%26rx_job%3D2620329%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20270101T100403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620329"
 },
 {
 "title": "Frontend TypeScript Engineer (AI Training)",
@@ -5598,7 +5720,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642492&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fclient-services-support-representative-us-remote%2Fjob%2F2642492%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D4387a9cd-04c4-11f2-bdd0-a9f47615d8d4%26rx_job%3D2642492%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20270101T080553Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642492&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fclient-services-support-representative-us-remote%2Fjob%2F2642492%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D4387a9cd-04c4-11f2-bdd0-a9f47615d8d4%26rx_job%3D2642492%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20270101T100414Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
 },
 {
 "title": "QA Practitioner",
@@ -8750,6 +8872,16 @@
 "location": "Greater Vancouver, British Columbia, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4497543220",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Implementation Consultant",
+"company": "Lightspeed Commerce",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4505700604",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
