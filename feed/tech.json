@@ -1,27 +1,16 @@
 {
-"updated": "2027-01-01T05:22:05+00:00",
+"updated": "2027-01-01T05:32:05+00:00",
 "jobs": [
 {
-"title": "JUNIOR IT TECHNICIAN – MSP TECH",
-"company": "Forbes IT Solutions Ltd.",
-"location": "North Vancouver, BC, CA",
+"title": "SCADA / IoT Technical Support Specialist",
+"company": "SCADACore",
+"location": "Calgary, AB, CA",
 "posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=782d6bd5f50d4916",
+"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
 "source": "Indeed",
 "country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916"
-},
-{
-"title": "AI Engineer – Technology & Operational Transformation",
-"company": "",
-"location": "Remote · United States",
-"posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
-"source": "Indeed",
-"country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
 },
 {
 "title": "IT Systems Administrator",
@@ -35,15 +24,26 @@
 "apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
 },
 {
-"title": "SCADA / IoT Technical Support Specialist",
-"company": "SCADACore",
-"location": "Calgary, AB, CA",
+"title": "AI Engineer – Technology & Operational Transformation",
+"company": "",
+"location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
+"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+},
+{
+"title": "JUNIOR IT TECHNICIAN – MSP TECH",
+"company": "Forbes IT Solutions Ltd.",
+"location": "North Vancouver, BC, CA",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=782d6bd5f50d4916",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
+"years": 1,
+"apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916"
 },
 {
 "title": "HR Systems and Process Specialist (9-month contract)",
@@ -1997,6 +1997,39 @@
 "location": "Ontario, Canada",
 "posted": "2026-12-31",
 "link": "https://www.linkedin.com/jobs/view/4507545226",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Apprentice Technician - Mercedes-Benz Surrey",
+"company": "OpenRoad Auto",
+"location": "Surrey, BC, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=1f26fa054c5c8695",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://orag.bamboohr.com/careers/5138?source=indeed&src=indeed&postedDate=2026-12-31"
+},
+{
+"title": "Part-time Medical Records Coder - Inpatient",
+"company": "Impact Advisors",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=28f56171b6ed9b12",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://impactadvisors.wd501.myworkdayjobs.com/en-US/impactadvisors/job/US-Remote/Part-time-Medical-Records-Coder---Inpatient_R102613",
+"part_time": true
+},
+{
+"title": "Quality Assurance Technician - Golden West Baking Company",
+"company": "C.H. Guenther",
+"location": "Delta, British Columbia, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4505717502",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -8308,6 +8341,36 @@
 "country": "CA",
 "years": 1,
 "apply": "https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Vancouver---733-Seymour-St/Administrator-Shareholder-Transactions_R-6798"
+},
+{
+"title": "Quantitative Finance Developer",
+"company": "Virtusa",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4505387508",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "QA Engineer",
+"company": "Robertson & Company Ltd.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4482997579",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Customer Support Specialist - Bilingual (French)",
+"company": "Uline",
+"location": "Etobicoke, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506524451",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Tech & Transformation - EAI&D- Op, Industry & Domain Sol - New Grad 2027- Multiple Locations",
