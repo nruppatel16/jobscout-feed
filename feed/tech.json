@@ -1,6 +1,17 @@
 {
-"updated": "2027-01-01T00:50:56+00:00",
+"updated": "2027-01-01T01:00:56+00:00",
 "jobs": [
+{
+"title": "IT Systems Administrator",
+"company": "EAG Laboratories",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=5ec93c2fee938291",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
+},
 {
 "title": "Infrastructure Software Engineer, Fleet Automation",
 "company": "Dropbox",
@@ -1536,6 +1547,38 @@
 "country": "US",
 "years": null,
 "apply": "http://www.indeed.com/job/enterprise-sales-executive-real-estate-technology-ai-77bcb600963cac1f"
+},
+{
+"title": "Databricks & SQL Platform Engineer",
+"company": "BrokerLink",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=ba4f9d11d95731e9",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://intactfc.wd3.myworkdayjobs.com/en-US/brokerlink/job/Toronto-Ontario-CAN/Databricks---SQL-Platform-Engineer_R157314"
+},
+{
+"title": "Data Engineer I",
+"company": "BrokerLink",
+"location": "Toronto, ON, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=f6943c8d1ad5f24e",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "https://intactfc.wd3.myworkdayjobs.com/en-US/brokerlink/job/Toronto-Ontario-CAN/Data-Engineer-I_R157304"
+},
+{
+"title": "Summer Intern 2027 - Data Science (Winnipeg/Toronto Office)",
+"company": "IG Wealth Management",
+"location": "Manitoba, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4507531942",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "System Planner",
@@ -7416,6 +7459,76 @@
 "location": "Québec, Quebec, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4507519859",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Solutions Engineer",
+"company": "Connor, Clark & Lunn Private Capital Ltd. (CC&L)",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4491508782",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur spécialiste en IA – Assurances commerciales et Lignes spécialisées mondiales",
+"company": "Intact",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4491467166",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI/ML Software Engineer-Localization Engineering",
+"company": "Applicantz",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507397117",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Epic Certified Clinical & myChart Applications Analyst",
+"company": "Accenture",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4487439547",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyste en assurance qualité (QA) – Tests logiciels",
+"company": "SQUAD+ TECHNOLOGIES",
+"location": "Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506284508",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Administrateur(trice) de systèmes – Infrastructure co-gérée",
+"company": "S3 Technologies Inc.",
+"location": "Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4498332001",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Support Analyst",
+"company": "Experis",
+"location": "Hawkesbury, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506576544",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
