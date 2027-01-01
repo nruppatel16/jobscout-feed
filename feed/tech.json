@@ -1,27 +1,28 @@
 {
-"updated": "2027-01-01T06:52:52+00:00",
+"updated": "2027-01-01T07:02:52+00:00",
 "jobs": [
 {
-"title": "SCADA / IoT Technical Support Specialist",
-"company": "SCADACore",
-"location": "Calgary, AB, CA",
-"posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
-},
-{
-"title": "IT Systems Administrator",
-"company": "EAG Laboratories",
+"title": "WordPress Developer",
+"company": "K9 Technologies",
 "location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=5ec93c2fee938291",
+"link": "https://www.indeed.com/viewjob?jk=d3c8e45671631e63",
 "source": "Indeed",
 "country": "US",
-"years": 5,
-"apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
+"years": null,
+"apply": "http://www.indeed.com/job/wordpress-developer-d3c8e45671631e63",
+"part_time": true
+},
+{
+"title": "JUNIOR IT TECHNICIAN – MSP TECH",
+"company": "Forbes IT Solutions Ltd.",
+"location": "North Vancouver, BC, CA",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=782d6bd5f50d4916",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916"
 },
 {
 "title": "AI Engineer – Technology & Operational Transformation",
@@ -35,15 +36,26 @@
 "apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
 },
 {
-"title": "JUNIOR IT TECHNICIAN – MSP TECH",
-"company": "Forbes IT Solutions Ltd.",
-"location": "North Vancouver, BC, CA",
+"title": "IT Systems Administrator",
+"company": "EAG Laboratories",
+"location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=782d6bd5f50d4916",
+"link": "https://www.indeed.com/viewjob?jk=5ec93c2fee938291",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
+},
+{
+"title": "SCADA / IoT Technical Support Specialist",
+"company": "SCADACore",
+"location": "Calgary, AB, CA",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
 "source": "Indeed",
 "country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916"
+"years": null,
+"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
 },
 {
 "title": "HR Systems and Process Specialist (9-month contract)",
@@ -2095,6 +2107,27 @@
 "country": "US",
 "years": null,
 "apply": "https://careers.rti-inc.com/us/en/job/RTURTOUSR6194EXTERNALENUS/Remote-Service-Technician?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Arcade Traveling Technician- Los Angeles, CA to San Diego, CA",
+"company": "Bar Partners, Amuze Products, Pipeline Games, Emerson Amusement, Ferris Music",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=e9af958d969c57a8",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/arcade-traveling-technician-los-angeles-ca-san-diego-ca-e9af958d969c57a8"
+},
+{
+"title": "Financial security advisor",
+"company": "Vigilis Solutions Collectives Inc.",
+"location": "Laval, Quebec, Canada",
+"posted": "2026-12-31",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016815",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "System Planner",
@@ -8501,6 +8534,26 @@
 "location": "Dorval, Quebec, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4499035381",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Oracle Cloud Financials Consultant",
+"company": "Accenture",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4479180411",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Directeur ERP - Expérience Client",
+"company": "Innovair Solutions",
+"location": "Lévis, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4477480238",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
