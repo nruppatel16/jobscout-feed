@@ -1,27 +1,16 @@
 {
-"updated": "2027-01-01T06:22:53+00:00",
+"updated": "2027-01-01T06:32:53+00:00",
 "jobs": [
 {
-"title": "JUNIOR IT TECHNICIAN – MSP TECH",
-"company": "Forbes IT Solutions Ltd.",
-"location": "North Vancouver, BC, CA",
+"title": "SCADA / IoT Technical Support Specialist",
+"company": "SCADACore",
+"location": "Calgary, AB, CA",
 "posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=782d6bd5f50d4916",
+"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
 "source": "Indeed",
 "country": "CA",
-"years": 1,
-"apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916"
-},
-{
-"title": "AI Engineer – Technology & Operational Transformation",
-"company": "",
-"location": "Remote · United States",
-"posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
-"source": "Indeed",
-"country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
 },
 {
 "title": "IT Systems Administrator",
@@ -35,15 +24,26 @@
 "apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
 },
 {
-"title": "SCADA / IoT Technical Support Specialist",
-"company": "SCADACore",
-"location": "Calgary, AB, CA",
+"title": "AI Engineer – Technology & Operational Transformation",
+"company": "",
+"location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
+"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+},
+{
+"title": "JUNIOR IT TECHNICIAN – MSP TECH",
+"company": "Forbes IT Solutions Ltd.",
+"location": "North Vancouver, BC, CA",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=782d6bd5f50d4916",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
+"years": 1,
+"apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916"
 },
 {
 "title": "HR Systems and Process Specialist (9-month contract)",
@@ -2086,6 +2086,17 @@
 "years": null
 },
 {
+"title": "Remote Service Technician",
+"company": "Restaurant Technologies",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=7a5fa3f2ff36cd65",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.rti-inc.com/us/en/job/RTURTOUSR6194EXTERNALENUS/Remote-Service-Technician?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
 "title": "System Planner",
 "company": "Rogers",
 "location": "Ottawa, ON, CA",
@@ -2807,7 +2818,8 @@
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/51014563",
 "source": "Job Bank",
 "country": "CA",
-"years": null
+"years": null,
+"part_time": true
 },
 {
 "title": "Technicien.ne informatique",
@@ -5345,7 +5357,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620329&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18608908-cybersecurity-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Df55856b4-0490-11f2-9087-436f59df8d68%26rx_job%3D2620329%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20261231T120416Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620329"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620329&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18608908-cybersecurity-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Df55856b4-0490-11f2-9087-436f59df8d68%26rx_job%3D2620329%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20270101T060404Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620329"
 },
 {
 "title": "Frontend TypeScript Engineer (AI Training)",
@@ -5387,7 +5399,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642492&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fclient-services-support-representative-us-remote%2Fjob%2F2642492%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D4387a9cd-04c4-11f2-bdd0-a9f47615d8d4%26rx_job%3D2642492%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20270101T040504Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642492&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fclient-services-support-representative-us-remote%2Fjob%2F2642492%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D4387a9cd-04c4-11f2-bdd0-a9f47615d8d4%26rx_job%3D2642492%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20270101T060430Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
 },
 {
 "title": "QA Practitioner",
@@ -8469,6 +8481,26 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4506532971",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Specialist",
+"company": "FTAI",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4466322516",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance Auditor - Aviation",
+"company": "Execaire Aviation",
+"location": "Dorval, Quebec, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4499035381",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
