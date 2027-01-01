@@ -1,93 +1,17 @@
 {
-"updated": "2027-01-01T10:33:41+00:00",
+"updated": "2027-01-01T10:43:27+00:00",
 "jobs": [
 {
-"title": "2027 QA/Soft Dev in Test Technical Intern (May & August hires)",
-"company": "The Church of Jesus Christ of Latter-day Saints",
+"title": "WordPress Developer",
+"company": "K9 Technologies",
 "location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=c88bbb20512cdfb1",
+"link": "https://www.indeed.com/viewjob?jk=d3c8e45671631e63",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/379286"
-},
-{
-"title": "Wildfire AI Seasonal Fire Forecasting Postdoc",
-"company": "University of Utah",
-"location": "Remote · United States",
-"posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=db9f5ae8d94544e7",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://utah.peopleadmin.com/postings/213203"
-},
-{
-"title": "Merchandising Intern & Co-op – Advanced Analytics",
-"company": "Dollar Tree",
-"location": "Remote · United States",
-"posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=912c0d75c9fb669b",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "https://careers.dollartree.com/us/en/job/DTYDTJUSR379878EXTERNALENUS/Merchandising-Intern-Co-op-Advanced-Analytics?utm_source=indeed&utm_medium=phenom-feeds"
-},
-{
-"title": "Field Technician Level 1",
-"company": "CORE Linepipe Inc.",
-"location": "Crossfield, AB, CA (remote)",
-"posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=d6cec944cc2b61ac",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a1968bd4-9b20-4d56-83f0-5bc7132f1457&ccId=19000101_000001&jobId=524248&source=IN&lang=en_CA"
-},
-{
-"title": "Technology Teacher",
-"company": "THE LEO BAECK DAY SCHOOL",
-"location": "Toronto, ON, CA",
-"posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=6e420d181fe4437d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://www.leobaeck.ca/careers/"
-},
-{
-"title": "SCADA / IoT Technical Support Specialist",
-"company": "SCADACore",
-"location": "Calgary, AB, CA",
-"posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
-},
-{
-"title": "IT Systems Administrator",
-"company": "EAG Laboratories",
-"location": "Remote · United States",
-"posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=5ec93c2fee938291",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
-},
-{
-"title": "AI Engineer – Technology & Operational Transformation",
-"company": "",
-"location": "Remote · United States",
-"posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+"apply": "http://www.indeed.com/job/wordpress-developer-d3c8e45671631e63",
+"part_time": true
 },
 {
 "title": "JUNIOR IT TECHNICIAN – MSP TECH",
@@ -101,16 +25,92 @@
 "apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916"
 },
 {
-"title": "WordPress Developer",
-"company": "K9 Technologies",
+"title": "AI Engineer – Technology & Operational Transformation",
+"company": "",
 "location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=d3c8e45671631e63",
+"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/wordpress-developer-d3c8e45671631e63",
-"part_time": true
+"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+},
+{
+"title": "IT Systems Administrator",
+"company": "EAG Laboratories",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=5ec93c2fee938291",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
+},
+{
+"title": "SCADA / IoT Technical Support Specialist",
+"company": "SCADACore",
+"location": "Calgary, AB, CA",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
+},
+{
+"title": "Technology Teacher",
+"company": "THE LEO BAECK DAY SCHOOL",
+"location": "Toronto, ON, CA",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=6e420d181fe4437d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.leobaeck.ca/careers/"
+},
+{
+"title": "Field Technician Level 1",
+"company": "CORE Linepipe Inc.",
+"location": "Crossfield, AB, CA (remote)",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=d6cec944cc2b61ac",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a1968bd4-9b20-4d56-83f0-5bc7132f1457&ccId=19000101_000001&jobId=524248&source=IN&lang=en_CA"
+},
+{
+"title": "Merchandising Intern & Co-op – Advanced Analytics",
+"company": "Dollar Tree",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=912c0d75c9fb669b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.dollartree.com/us/en/job/DTYDTJUSR379878EXTERNALENUS/Merchandising-Intern-Co-op-Advanced-Analytics?utm_source=indeed&utm_medium=phenom-feeds"
+},
+{
+"title": "Wildfire AI Seasonal Fire Forecasting Postdoc",
+"company": "University of Utah",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=db9f5ae8d94544e7",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://utah.peopleadmin.com/postings/213203"
+},
+{
+"title": "2027 QA/Soft Dev in Test Technical Intern (May & August hires)",
+"company": "The Church of Jesus Christ of Latter-day Saints",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=c88bbb20512cdfb1",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/requisitions/preview/379286"
 },
 {
 "title": "Supply Chain Network Operation, Sourcing & Procurement Consultant",
