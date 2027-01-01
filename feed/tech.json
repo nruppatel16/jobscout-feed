@@ -1,71 +1,17 @@
 {
-"updated": "2027-01-01T09:53:40+00:00",
+"updated": "2027-01-01T10:03:41+00:00",
 "jobs": [
 {
-"title": "Merchandising Intern & Co-op – Advanced Analytics",
-"company": "Dollar Tree",
+"title": "WordPress Developer",
+"company": "K9 Technologies",
 "location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=912c0d75c9fb669b",
+"link": "https://www.indeed.com/viewjob?jk=d3c8e45671631e63",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "https://careers.dollartree.com/us/en/job/DTYDTJUSR379878EXTERNALENUS/Merchandising-Intern-Co-op-Advanced-Analytics?utm_source=indeed&utm_medium=phenom-feeds"
-},
-{
-"title": "Field Technician Level 1",
-"company": "CORE Linepipe Inc.",
-"location": "Crossfield, AB, CA (remote)",
-"posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=d6cec944cc2b61ac",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a1968bd4-9b20-4d56-83f0-5bc7132f1457&ccId=19000101_000001&jobId=524248&source=IN&lang=en_CA"
-},
-{
-"title": "Technology Teacher",
-"company": "THE LEO BAECK DAY SCHOOL",
-"location": "Toronto, ON, CA",
-"posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=6e420d181fe4437d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://www.leobaeck.ca/careers/"
-},
-{
-"title": "SCADA / IoT Technical Support Specialist",
-"company": "SCADACore",
-"location": "Calgary, AB, CA",
-"posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
-},
-{
-"title": "IT Systems Administrator",
-"company": "EAG Laboratories",
-"location": "Remote · United States",
-"posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=5ec93c2fee938291",
-"source": "Indeed",
-"country": "US",
-"years": 5,
-"apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
-},
-{
-"title": "AI Engineer – Technology & Operational Transformation",
-"company": "",
-"location": "Remote · United States",
-"posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
-"source": "Indeed",
-"country": "US",
-"years": null,
-"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+"apply": "http://www.indeed.com/job/wordpress-developer-d3c8e45671631e63",
+"part_time": true
 },
 {
 "title": "JUNIOR IT TECHNICIAN – MSP TECH",
@@ -79,16 +25,70 @@
 "apply": "http://ca.indeed.com/job/junior-it-technician-msp-tech-782d6bd5f50d4916"
 },
 {
-"title": "WordPress Developer",
-"company": "K9 Technologies",
+"title": "AI Engineer – Technology & Operational Transformation",
+"company": "",
 "location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=d3c8e45671631e63",
+"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
 "source": "Indeed",
 "country": "US",
 "years": null,
-"apply": "http://www.indeed.com/job/wordpress-developer-d3c8e45671631e63",
-"part_time": true
+"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+},
+{
+"title": "IT Systems Administrator",
+"company": "EAG Laboratories",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=5ec93c2fee938291",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
+},
+{
+"title": "SCADA / IoT Technical Support Specialist",
+"company": "SCADACore",
+"location": "Calgary, AB, CA",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
+},
+{
+"title": "Technology Teacher",
+"company": "THE LEO BAECK DAY SCHOOL",
+"location": "Toronto, ON, CA",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=6e420d181fe4437d",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://www.leobaeck.ca/careers/"
+},
+{
+"title": "Field Technician Level 1",
+"company": "CORE Linepipe Inc.",
+"location": "Crossfield, AB, CA (remote)",
+"posted": "2027-01-01",
+"link": "https://ca.indeed.com/viewjob?jk=d6cec944cc2b61ac",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a1968bd4-9b20-4d56-83f0-5bc7132f1457&ccId=19000101_000001&jobId=524248&source=IN&lang=en_CA"
+},
+{
+"title": "Merchandising Intern & Co-op – Advanced Analytics",
+"company": "Dollar Tree",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=912c0d75c9fb669b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://careers.dollartree.com/us/en/job/DTYDTJUSR379878EXTERNALENUS/Merchandising-Intern-Co-op-Advanced-Analytics?utm_source=indeed&utm_medium=phenom-feeds"
 },
 {
 "title": "Supply Chain Network Operation, Sourcing & Procurement Consultant",
@@ -2276,6 +2276,26 @@
 "years": null
 },
 {
+"title": "Business Systems Analyst",
+"company": "UST",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4482244788",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Analyst",
+"company": "Societe Generale",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4491782249",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "System Planner",
 "company": "Rogers",
 "location": "Ottawa, ON, CA",
@@ -2914,7 +2934,7 @@
 },
 {
 "title": "Ground Pressure Washing and Window Cleaning Technician",
-"company": "",
+"company": "Coastline Facility Services",
 "location": "Burnaby, BC, CA",
 "posted": "2026-12-30",
 "link": "https://ca.indeed.com/viewjob?jk=f10cf66af412b243",
@@ -3184,7 +3204,7 @@
 },
 {
 "title": "Customer Success Specialist",
-"company": "",
+"company": "APACHE DECOR Creative Solutions",
 "location": "CA",
 "posted": "2026-12-30",
 "link": "https://ca.indeed.com/viewjob?jk=aac46cfd349f0d32",
@@ -3195,7 +3215,7 @@
 },
 {
 "title": "Software Developer",
-"company": "",
+"company": "APACHE DECOR Creative Solutions",
 "location": "CA",
 "posted": "2026-12-30",
 "link": "https://ca.indeed.com/viewjob?jk=baede8222af883c0",
@@ -3217,7 +3237,7 @@
 },
 {
 "title": "Embedded Systems Developer",
-"company": "",
+"company": "RemoteCon",
 "location": "Halifax, NS, CA (remote)",
 "posted": "2026-12-30",
 "link": "https://ca.indeed.com/viewjob?jk=d8e94a2c53e367d7",
@@ -3239,7 +3259,7 @@
 },
 {
 "title": "Edge AI Developer",
-"company": "",
+"company": "RemoteCon",
 "location": "Halifax, NS, CA (remote)",
 "posted": "2026-12-30",
 "link": "https://ca.indeed.com/viewjob?jk=c0ea1126ede8c238",
@@ -3250,7 +3270,7 @@
 },
 {
 "title": "Power Electronics Developer",
-"company": "",
+"company": "RemoteCon",
 "location": "Halifax, NS, CA (remote)",
 "posted": "2026-12-30",
 "link": "https://ca.indeed.com/viewjob?jk=025f799718efe951",
@@ -3261,7 +3281,7 @@
 },
 {
 "title": "Production Assembly Technician",
-"company": "",
+"company": "RemoteCon",
 "location": "Halifax, NS, CA (remote)",
 "posted": "2026-12-30",
 "link": "https://ca.indeed.com/viewjob?jk=0b2dcfab50818732",
