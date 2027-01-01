@@ -1,16 +1,16 @@
 {
-"updated": "2027-01-01T04:21:49+00:00",
+"updated": "2027-01-01T04:31:50+00:00",
 "jobs": [
 {
-"title": "AI Engineer – Technology & Operational Transformation",
-"company": "",
-"location": "Remote · United States",
+"title": "SCADA / IoT Technical Support Specialist",
+"company": "SCADACore",
+"location": "Calgary, AB, CA",
 "posted": "2027-01-01",
-"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
+"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
 "source": "Indeed",
-"country": "US",
+"country": "CA",
 "years": null,
-"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
+"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
 },
 {
 "title": "IT Systems Administrator",
@@ -24,15 +24,15 @@
 "apply": "https://jobs.smartrecruiters.com/Eurofins/744000169556218-it-systems-administrator"
 },
 {
-"title": "SCADA / IoT Technical Support Specialist",
-"company": "SCADACore",
-"location": "Calgary, AB, CA",
+"title": "AI Engineer – Technology & Operational Transformation",
+"company": "",
+"location": "Remote · United States",
 "posted": "2027-01-01",
-"link": "https://ca.indeed.com/viewjob?jk=0e2c1eb254314d2d",
+"link": "https://www.indeed.com/viewjob?jk=bc129ed2a9c334ac",
 "source": "Indeed",
-"country": "CA",
+"country": "US",
 "years": null,
-"apply": "http://ca.indeed.com/job/scada-iot-technical-support-specialist-0e2c1eb254314d2d"
+"apply": "http://www.indeed.com/job/ai-engineer-technology-operational-transformation-bc129ed2a9c334ac"
 },
 {
 "title": "HR Systems and Process Specialist (9-month contract)",
@@ -1829,6 +1829,59 @@
 "country": "US",
 "years": null,
 "apply": "https://son.wd108.myworkdayjobs.com/en-US/NebraskaStateCareers/job/Lincoln-NE/IT-Business-Systems-Analyst---CHARTS_JR2026-00031427"
+},
+{
+"title": "Junior Programmer",
+"company": "CU*Answers",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=ffb9249af31959e5",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4756156/CUAnswers/Junior-Programmer?source=Indeed_Feed"
+},
+{
+"title": "401(k) New Business System Setup Specialist - Entry Level",
+"company": "Employee Fiduciary",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=de32f04871080d5b",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4331179/Employee-Fiduciary-LLC/401k-New-Business-System-Setup-Specialist-Entry-Level?source=Indeed_Feed"
+},
+{
+"title": "Data Analyst",
+"company": "CCO Certification",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=aa535a85aa8d5d3e",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4766103/CCO-Certification/Data-Analyst?source=Indeed_Feed"
+},
+{
+"title": "Clinical Database Programmer",
+"company": "Alimentiv",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4506593282",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Clinical Database Programmer",
+"company": "Alimentiv",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4506591430",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "System Planner",
@@ -5132,7 +5185,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642492&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fclient-services-support-representative-us-remote%2Fjob%2F2642492%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D4387a9cd-04c4-11f2-bdd0-a9f47615d8d4%26rx_job%3D2642492%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20270101T020411Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642492&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fclient-services-support-representative-us-remote%2Fjob%2F2642492%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D4387a9cd-04c4-11f2-bdd0-a9f47615d8d4%26rx_job%3D2642492%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20270101T040504Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
 },
 {
 "title": "QA Practitioner",
@@ -8033,6 +8086,56 @@
 "location": "",
 "posted": "2026-12-30",
 "link": "https://www.linkedin.com/jobs/view/4505398620",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Merchant Onboarding Specialist",
+"company": "About Staffing",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4506579147",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Associate, Client Success Team",
+"company": "RBC",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507376926",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Implementation Consultant",
+"company": "Lightspeed Commerce",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4505706365",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Systems Analyst / Technical Documentation Specialist (PMO Pod)",
+"company": "iVedha Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4507520285",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Director, Student Systems and Transformation",
+"company": "University of Niagara Falls Canada",
+"location": "Niagara Falls, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.linkedin.com/jobs/view/4495992475",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
