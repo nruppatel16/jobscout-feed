@@ -1,17 +1,6 @@
 {
-"updated": "2027-01-02T02:18:14+00:00",
+"updated": "2027-01-02T02:28:14+00:00",
 "jobs": [
-{
-"title": "Sales Support Coordinator",
-"company": "Advantage Farm Equipment",
-"location": "London, ON, CA",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
-},
 {
 "title": "Sales Representative – AI Solutions",
 "company": "",
@@ -25,6 +14,17 @@
 "french": true
 },
 {
+"title": "Sales Support Coordinator",
+"company": "Advantage Farm Equipment",
+"location": "London, ON, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
+},
+{
 "title": "Professional, Engineering - Aerospace CFD Software Developer - Advanced Aerodynamics & HPC",
 "company": "Bombardier",
 "location": "Dorval, Québec, CA, H4S 1Y9",
@@ -33,6 +33,16 @@
 "source": "Bombardier careers",
 "country": "CA",
 "years": null
+},
+{
+"title": "(CONTRACT) - Professional Engineering - Systems Installation Integrator",
+"company": "Bombardier",
+"location": "St-Laurent, Québec, CA, H4S 2A9",
+"posted": "2027-01-02T02:01:00+00:00",
+"link": "https://jobs.bombardier.com/job/St-Laurent-%28CONTRACT%29-Professional-Engineering-Systems-Installation-Integrator-Qu%C3%A9b-H4S-2A9/1435013433/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": 5
 },
 {
 "title": "Ultrasound Technologist",
