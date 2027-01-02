@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T16:05:07+00:00",
+"updated": "2027-01-02T16:15:06+00:00",
 "jobs": [
 {
 "title": "Service Technician",
@@ -114,6 +114,17 @@
 "country": "US",
 "years": 0,
 "apply": "http://www.indeed.com/job/software-engineer-4f9f9b75d4187afa"
+},
+{
+"title": "Firmware & Software Developer - Freelance",
+"company": "Harris Time",
+"location": "Oakville, ON, CA (remote)",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=240b080f7cf1004e",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/firmware-software-developer-freelance-240b080f7cf1004e"
 },
 {
 "title": "Technician, Vinyl Installation, Night Shift, Bell Media, Astral Media",
@@ -1644,6 +1655,76 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2027-01-01",
 "link": "https://www.linkedin.com/jobs/view/4499698760",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "EPM Implementation Consultant",
+"company": "Vena Solutions",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4431137349",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Payroll Implementation Consultant, ENT I NAM",
+"company": "Deel",
+"location": "",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4498786915",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Operations Analyst II",
+"company": "AlphaSense",
+"location": "",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4457007662",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "T&T - Cyber - Enterprise Security - New Grad Fall 2027",
+"company": "Deloitte",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4501057159",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Early Career - Cybersecurity Application Security Engineer",
+"company": "Rivian",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4457439146",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Security Engineer",
+"company": "Trojan Technologies",
+"location": "London, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4503002501",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cloud Security Test Automation Engineer",
+"company": "Capco",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4501078496",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -6989,6 +7070,41 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Analyst, Quality Assurance Coordinator",
+"company": "Bombardier",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=afad9ea66883c52e",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://jobs.bombardier.com/job/Dorval-Analyst%2C-Quality-Assurance-Coordinator-Qu%C3%A9b-H4S-1Y9/1390539933/?feedId=383233&utm_source=Indeed",
+"french": true
+},
+{
+"title": "Analyste, Coordonnateur assurance qualité",
+"company": "Bombardier",
+"location": "Dorval, QC, CA",
+"posted": "2026-12-31",
+"link": "https://ca.indeed.com/viewjob?jk=78ad93558ca90078",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://jobs.bombardier.com/job/Dorval-Analyste%2C-Coordonnateur-assurance-qualit%C3%A9-Qu%C3%A9b-H4S-1Y9/1390539833/?feedId=383233&utm_source=Indeed",
+"french": true
+},
+{
+"title": "Assoc Security Ops Center",
+"company": "Optimum",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=1dc4b8b1a89dcea0",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://career8.successfactors.com/career?company=cscholding&career_ns=job_listing&career_job_req_id=13033&lang=en_US&jobPipeline=Indeed"
 },
 {
 "title": "System Planner",
