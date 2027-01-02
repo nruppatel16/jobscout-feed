@@ -1,17 +1,49 @@
 {
-"updated": "2027-01-02T07:49:44+00:00",
+"updated": "2027-01-02T07:59:43+00:00",
 "jobs": [
 {
-"title": "SAP Operations Clerk Part Time Day",
-"company": "No Frills",
-"location": "Burnaby, BC, CA",
+"title": "Full- Stack Software Developer, Core Product Dashboard",
+"company": "Cisco",
+"location": "Ottawa, ON, CA",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=234021c77da89ed1",
+"link": "https://ca.indeed.com/viewjob?jk=af7105dfacf594b1",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2032449"
+},
+{
+"title": "Chocolatier / Vegan Chocolate Product Developer (Contract)",
+"company": "Dream Slice",
+"location": "Metro Vancouver Regional District, BC, CA (remote)",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=153e7289ac169f05",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000746808",
-"part_time": true
+"apply": "http://ca.indeed.com/job/chocolatier-vegan-chocolate-product-developer-contract-153e7289ac169f05"
+},
+{
+"title": "Intermediate Residential Architectural Designer / AutoCAD Technologist.",
+"company": "",
+"location": "Okotoks, AB, CA (remote)",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=5ff617bd8779e68f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/intermediate-residential-architectural-designer-autocad-technologist-5ff617bd8779e68f"
+},
+{
+"title": "Sales Support Coordinator",
+"company": "Advantage Farm Equipment",
+"location": "London, ON, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
 },
 {
 "title": "Sales Representative – AI Solutions",
@@ -26,48 +58,16 @@
 "french": true
 },
 {
-"title": "Sales Support Coordinator",
-"company": "Advantage Farm Equipment",
-"location": "London, ON, CA",
+"title": "SAP Operations Clerk Part Time Day",
+"company": "No Frills",
+"location": "Burnaby, BC, CA",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
+"link": "https://ca.indeed.com/viewjob?jk=234021c77da89ed1",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
-},
-{
-"title": "Intermediate Residential Architectural Designer / AutoCAD Technologist.",
-"company": "",
-"location": "Okotoks, AB, CA (remote)",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=5ff617bd8779e68f",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/intermediate-residential-architectural-designer-autocad-technologist-5ff617bd8779e68f"
-},
-{
-"title": "Chocolatier / Vegan Chocolate Product Developer (Contract)",
-"company": "Dream Slice",
-"location": "Metro Vancouver Regional District, BC, CA (remote)",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=153e7289ac169f05",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/chocolatier-vegan-chocolate-product-developer-contract-153e7289ac169f05"
-},
-{
-"title": "Full- Stack Software Developer, Core Product Dashboard",
-"company": "Cisco",
-"location": "Ottawa, ON, CA",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=af7105dfacf594b1",
-"source": "Indeed",
-"country": "CA",
-"years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2032449"
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000746808",
+"part_time": true
 },
 {
 "title": "Professional, Engineering - Aerospace CFD Software Developer - Advanced Aerodynamics & HPC",
@@ -12513,56 +12513,6 @@
 "posted": "2026-12-30",
 "link": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016470",
 "source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
-"title": "Tech & Transformation - EAI&D- Op, Industry & Domain Sol - New Grad 2027- Multiple Locations",
-"company": "Deloitte",
-"location": "Toronto, ON, CA, M5H 0A9",
-"posted": "2026-12-30T08:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Tech-&-Transformation-EAI&D-Op%2C-Industry-&-Domain-Sol-New-Grad-2027-Multiple-Locations-ON-M5H-0A9/1454825800/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Software Developer",
-"company": "PCL Construction",
-"location": "Edmonton, AB, CA",
-"posted": "2026-12-30T08:00:00+00:00",
-"link": "https://careers.pcl.com/job/Edmonton-Software-Developer-AB/1427127500/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "PCL Construction careers",
-"country": "CA",
-"years": 3
-},
-{
-"title": "TetT - Ingénierie IA et données - Solutions liées aux opérations, secteurs et domaines - Stagiaires",
-"company": "Deloitte",
-"location": "Toronto, ON, CA, M5H 0A9",
-"posted": "2026-12-30T08:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-TetT-Ing%C3%A9nierie-IA-et-donn%C3%A9es-Solutions-li%C3%A9es-aux-op%C3%A9rations%2C-secteurs-et-domaines-Stagiaires-ON-M5H-0A9/1455014000/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "TetT Ingénierie IA et données,Solutions liées aux opérations, secteurs et domaines Nouveaux diplômés",
-"company": "Deloitte",
-"location": "Toronto, ON, CA, M5H 0A9",
-"posted": "2026-12-30T08:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-TetT-Ing%C3%A9nierie-IA-et-donn%C3%A9es%2CSolutions-li%C3%A9es-aux-op%C3%A9rations%2C-secteurs-et-domaines-Nouveaux-dipl%C3%B4m%C3%A9s-ON-M5H-0A9/1454825900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
-"country": "CA",
-"years": null
-},
-{
-"title": "Tech & Transformation - EAI&D- Op, Industry & Domain Sol - Co-op/Intern 2027 - Multiple Locations",
-"company": "Deloitte",
-"location": "Toronto, ON, CA, M5H 0A9",
-"posted": "2026-12-30T08:00:00+00:00",
-"link": "https://careers.deloitte.ca/job/Toronto%2C-ON-Tech-&-Transformation-EAI&D-Op%2C-Industry-&-Domain-Sol-Co-opIntern-2027-Multiple-Locations-ON-M5H-0A9/1455013900/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Deloitte careers",
 "country": "CA",
 "years": null
 }
