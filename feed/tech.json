@@ -1,6 +1,17 @@
 {
-"updated": "2027-01-02T00:57:19+00:00",
+"updated": "2027-01-02T01:07:19+00:00",
 "jobs": [
+{
+"title": "Sales Support Coordinator",
+"company": "Advantage Farm Equipment",
+"location": "London, ON, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
+},
 {
 "title": "2027 QA/Soft Dev in Test Technical Intern (May & August hires)",
 "company": "The Church of Jesus Christ of Latter-day Saints",
@@ -342,6 +353,26 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2027-01-01",
 "link": "https://www.linkedin.com/jobs/view/4506002459",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scaled Implementation Consultant, Canada",
+"company": "Samsara",
+"location": "",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4507851669",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Scaled Implementation Consultant, Canada",
+"company": "Samsara",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4507844933",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -4897,6 +4928,37 @@
 "location": "Greater Toronto Area, Canada",
 "posted": "2026-12-31",
 "link": "https://www.linkedin.com/jobs/view/4506753739",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Hyperscale Data Center Estimator",
+"company": "TeamLINX",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=fcb655dfcb054aaa",
+"source": "Indeed",
+"country": "US",
+"years": 3,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2645b8ca-2593-4dd4-b66d-219366406667&ccId=698464088_7786&jobId=960785&source=IN&lang=en_US"
+},
+{
+"title": "Mulesoft Business Analyst",
+"company": "Cognizant",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4506745834",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Business Systems Analysis Specialist - AI Modernization | Product Development Life Cycle",
+"company": "TD",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4500484625",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
