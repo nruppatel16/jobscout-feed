@@ -1,17 +1,16 @@
 {
-"updated": "2027-01-02T05:28:50+00:00",
+"updated": "2027-01-02T05:38:49+00:00",
 "jobs": [
 {
-"title": "Sales Representative – AI Solutions",
+"title": "Intermediate Residential Architectural Designer / AutoCAD Technologist.",
 "company": "",
-"location": "Ottawa, ON, CA (remote)",
+"location": "Okotoks, AB, CA (remote)",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=f1f4d05ac01aef6c",
+"link": "https://ca.indeed.com/viewjob?jk=5ff617bd8779e68f",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sales-representative-ai-solutions-f1f4d05ac01aef6c",
-"french": true
+"years": 3,
+"apply": "http://ca.indeed.com/job/intermediate-residential-architectural-designer-autocad-technologist-5ff617bd8779e68f"
 },
 {
 "title": "Sales Support Coordinator",
@@ -25,15 +24,16 @@
 "apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
 },
 {
-"title": "Intermediate Residential Architectural Designer / AutoCAD Technologist.",
+"title": "Sales Representative – AI Solutions",
 "company": "",
-"location": "Okotoks, AB, CA (remote)",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=5ff617bd8779e68f",
+"link": "https://ca.indeed.com/viewjob?jk=f1f4d05ac01aef6c",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/intermediate-residential-architectural-designer-autocad-technologist-5ff617bd8779e68f"
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-representative-ai-solutions-f1f4d05ac01aef6c",
+"french": true
 },
 {
 "title": "Professional, Engineering - Aerospace CFD Software Developer - Advanced Aerodynamics & HPC",
@@ -542,6 +542,16 @@
 "location": "Engineer, British Columbia, Canada",
 "posted": "2027-01-01",
 "link": "https://www.linkedin.com/jobs/view/4505782430",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Oakville Fire Data Analyst",
+"company": "Town of Oakville",
+"location": "Oakville, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4503529515",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -5506,6 +5516,46 @@
 "country": "US",
 "years": 5,
 "apply": "https://careers.leidos.com/job/-/-/46819/105287092832?APPLICANT_SOURCE-3-10464"
+},
+{
+"title": "ServiceNow Developer - Contract",
+"company": "Compugen Inc",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4499380792",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "SDM, AWS Builder Acceleration Service Care Center",
+"company": "Amazon Web Services (AWS)",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4489945570",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Specialist, Digital Risk & Compliance (Contract)",
+"company": "Teck Resources Limited",
+"location": "Greater Vancouver, British Columbia, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4505755860",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Engineering Operations Technician (EOT), Data Center Engineering Operations",
+"company": "Amazon Web Services (AWS)",
+"location": "Airdrie, Alberta, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4473038629",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "System Planner",
