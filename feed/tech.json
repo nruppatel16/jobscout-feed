@@ -1,52 +1,60 @@
 {
-"updated": "2027-01-02T15:34:35+00:00",
+"updated": "2027-01-02T15:44:35+00:00",
 "jobs": [
 {
-"title": "Service Technician",
-"company": "London Drugs",
-"location": "Surrey, BC, CA",
+"title": "Software Engineer",
+"company": "",
+"location": "Remote · United States",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=1a0765e78de1d975",
+"link": "https://www.indeed.com/viewjob?jk=4f9f9b75d4187afa",
 "source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://london-drugs-limited-jobs.careerplug.com/j/0390mwm",
-"part_time": true
+"country": "US",
+"years": 0,
+"apply": "http://www.indeed.com/job/software-engineer-4f9f9b75d4187afa"
 },
 {
-"title": "AI Trainer-Finance and Accounting",
-"company": "Canoon",
-"location": "Remote, CA",
+"title": "Full- Stack Software Developer, Core Product Dashboard",
+"company": "Cisco",
+"location": "Ottawa, ON, CA",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=b2bc923e3287d235",
+"link": "https://ca.indeed.com/viewjob?jk=af7105dfacf594b1",
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "http://ca.indeed.com/job/ai-trainer-finance-and-accounting-b2bc923e3287d235",
-"part_time": true
+"apply": "https://careers.cisco.com/global/en/job/2032449"
 },
 {
-"title": "Programmer, Level I",
-"company": "SDLC corp",
-"location": "Remote · United States",
+"title": "Chocolatier / Vegan Chocolate Product Developer (Contract)",
+"company": "Dream Slice",
+"location": "Metro Vancouver Regional District, BC, CA (remote)",
 "posted": "2027-01-02",
-"link": "https://www.indeed.com/viewjob?jk=185f84c8fed632e5",
-"source": "Indeed",
-"country": "US",
-"years": 2,
-"apply": "http://www.indeed.com/job/programmer-level-i-185f84c8fed632e5"
-},
-{
-"title": "SAP Operations Clerk Part Time Day",
-"company": "No Frills",
-"location": "Burnaby, BC, CA",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=234021c77da89ed1",
+"link": "https://ca.indeed.com/viewjob?jk=153e7289ac169f05",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000746808",
-"part_time": true
+"apply": "http://ca.indeed.com/job/chocolatier-vegan-chocolate-product-developer-contract-153e7289ac169f05"
+},
+{
+"title": "Intermediate Residential Architectural Designer / AutoCAD Technologist.",
+"company": "",
+"location": "Okotoks, AB, CA (remote)",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=5ff617bd8779e68f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/intermediate-residential-architectural-designer-autocad-technologist-5ff617bd8779e68f"
+},
+{
+"title": "Sales Support Coordinator",
+"company": "Advantage Farm Equipment",
+"location": "London, ON, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
 },
 {
 "title": "Sales Representative – AI Solutions",
@@ -61,59 +69,51 @@
 "french": true
 },
 {
-"title": "Sales Support Coordinator",
-"company": "Advantage Farm Equipment",
-"location": "London, ON, CA",
+"title": "SAP Operations Clerk Part Time Day",
+"company": "No Frills",
+"location": "Burnaby, BC, CA",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
+"link": "https://ca.indeed.com/viewjob?jk=234021c77da89ed1",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000746808",
+"part_time": true
 },
 {
-"title": "Intermediate Residential Architectural Designer / AutoCAD Technologist.",
-"company": "",
-"location": "Okotoks, AB, CA (remote)",
+"title": "Programmer, Level I",
+"company": "SDLC corp",
+"location": "Remote · United States",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=5ff617bd8779e68f",
+"link": "https://www.indeed.com/viewjob?jk=185f84c8fed632e5",
 "source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/intermediate-residential-architectural-designer-autocad-technologist-5ff617bd8779e68f"
+"country": "US",
+"years": 2,
+"apply": "http://www.indeed.com/job/programmer-level-i-185f84c8fed632e5"
 },
 {
-"title": "Chocolatier / Vegan Chocolate Product Developer (Contract)",
-"company": "Dream Slice",
-"location": "Metro Vancouver Regional District, BC, CA (remote)",
+"title": "AI Trainer-Finance and Accounting",
+"company": "Canoon",
+"location": "Remote, CA",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=153e7289ac169f05",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/chocolatier-vegan-chocolate-product-developer-contract-153e7289ac169f05"
-},
-{
-"title": "Full- Stack Software Developer, Core Product Dashboard",
-"company": "Cisco",
-"location": "Ottawa, ON, CA",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=af7105dfacf594b1",
+"link": "https://ca.indeed.com/viewjob?jk=b2bc923e3287d235",
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2032449"
+"apply": "http://ca.indeed.com/job/ai-trainer-finance-and-accounting-b2bc923e3287d235",
+"part_time": true
 },
 {
-"title": "Software Engineer",
-"company": "",
-"location": "Remote · United States",
+"title": "Service Technician",
+"company": "London Drugs",
+"location": "Surrey, BC, CA",
 "posted": "2027-01-02",
-"link": "https://www.indeed.com/viewjob?jk=4f9f9b75d4187afa",
+"link": "https://ca.indeed.com/viewjob?jk=1a0765e78de1d975",
 "source": "Indeed",
-"country": "US",
-"years": 0,
-"apply": "http://www.indeed.com/job/software-engineer-4f9f9b75d4187afa"
+"country": "CA",
+"years": null,
+"apply": "https://london-drugs-limited-jobs.careerplug.com/j/0390mwm",
+"part_time": true
 },
 {
 "title": "Technician, Vinyl Installation, Night Shift, Bell Media, Astral Media",
@@ -1484,6 +1484,166 @@
 "location": "Siksika 146, Alberta, Canada",
 "posted": "2027-01-01",
 "link": "https://www.linkedin.com/jobs/view/4505798452",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur d'applications / Software developer",
+"company": "Airbus Aircraft",
+"location": "Mirabel, Quebec, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4491616384",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Android Developer",
+"company": "Raas Infotek",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4507395388",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Remote Software Developer ($200/hr)",
+"company": "Turing",
+"location": "Vancouver, British Columbia, Canada (remote)",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4506781361",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Full Stack Software Engineer - Team Pickle - Summer 2027",
+"company": "Capital One",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4507893021",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+"company": "Capital One",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4507879467",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Student Intern, Engineering Project Management (Technology Accelerators)",
+"company": "Celestica",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4499763814",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Hardware Intern - AI HW & SoC (Canada)",
+"company": "Tenstorrent",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4476187403",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Advisor, Data Scientist",
+"company": "Canada Mortgage and Housing Corporation (CMHC) Société canadienne d'hypothèques et de logement(SCHL)",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4501083065",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Applied Scientist, Private Brands Discovery",
+"company": "Amazon",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4501350588",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "AI Engineer",
+"company": "Trojan Technologies",
+"location": "London, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4489172666",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Spécialiste des données",
+"company": "BRP",
+"location": "Sherbrooke, Quebec, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4484713173",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Research Data Quality Analyst GEMINI Data Ops",
+"company": "St. Michael's Hospital",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4501838647",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Digital Operations Analyst",
+"company": "BGIS",
+"location": "Calgary, Alberta, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4475458638",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Engineering Intern",
+"company": "Talent Place Consultancy",
+"location": "",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4505781840",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "System Verification Engineer",
+"company": "Telesat",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4501057756",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Quality Assurance",
+"company": "KEV Group",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4499698760",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -6816,6 +6976,16 @@
 "location": "Halifax, Nova Scotia, Canada",
 "posted": "2026-12-31",
 "link": "https://www.linkedin.com/jobs/view/4498718767",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer",
+"company": "Soho Square Solutions",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4503812905",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
