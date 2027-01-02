@@ -1,6 +1,18 @@
 {
-"updated": "2027-01-02T01:58:14+00:00",
+"updated": "2027-01-02T02:08:14+00:00",
 "jobs": [
+{
+"title": "Sales Representative – AI Solutions",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=f1f4d05ac01aef6c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-representative-ai-solutions-f1f4d05ac01aef6c",
+"french": true
+},
 {
 "title": "Sales Support Coordinator",
 "company": "Advantage Farm Equipment",
@@ -11,6 +23,46 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
+},
+{
+"title": "Professional, Engineering - Aerospace CFD Software Developer - Advanced Aerodynamics & HPC",
+"company": "Bombardier",
+"location": "Dorval, Québec, CA, H4S 1Y9",
+"posted": "2027-01-02T02:01:00+00:00",
+"link": "https://jobs.bombardier.com/job/Dorval-Professional%2C-Engineering-Aerospace-CFD-Software-Developer-Advanced-Aerodynamics-&-HPC-Qu%C3%A9b-H4S-1Y9/1424833233/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Bombardier careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ultrasound Technologist",
+"company": "TELUS",
+"location": "Vancouver, BC, CA, V5Z 1H4",
+"posted": "2027-01-02T02:00:00+00:00",
+"link": "https://careers.telus.com/job/Vancouver-Ultrasound-Technologist-BC-V5Z-1H4/606849417/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "TELUS careers",
+"country": "CA",
+"years": 2
+},
+{
+"title": "GBM - Trade Floor Technology Consultant Internship/Co-op - Summer 2027 (12-16 Months)",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA",
+"posted": "2027-01-02T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-GBM-Trade-Floor-Technology-Consultant-InternshipCo-op-Summer-2027-%2812-16-Months%29-ON/605898017/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": null
+},
+{
+"title": "Data Engineer",
+"company": "Scotiabank",
+"location": "Toronto, ON, CA, M5H 4B6",
+"posted": "2027-01-02T02:00:00+00:00",
+"link": "https://jobs.scotiabank.com/job/Toronto-Data-Engineer-ON-M5H-4B6/608698217/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+"source": "Scotiabank careers",
+"country": "CA",
+"years": 4
 },
 {
 "title": "2027 QA/Soft Dev in Test Technical Intern (May & August hires)",
@@ -4985,6 +5037,96 @@
 "years": null
 },
 {
+"title": "HR Technology & Access Management Specialist [454]",
+"company": "Remotivate",
+"location": "",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4506719464",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Engineer, Global Identity and Access Management",
+"company": "Colliers",
+"location": "Alberta, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4476357121",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Digital Risk & Governance (Contract)",
+"company": "Teck Resources Limited",
+"location": "Greater Vancouver, British Columbia, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4505756800",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II - Enterprise IAM",
+"company": "Affirm",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4483688948",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II - Enterprise IAM",
+"company": "Affirm",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4483692530",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Analyst, Cyber Risk & Governance (Contract)",
+"company": "Teck Resources Limited",
+"location": "Greater Vancouver, British Columbia, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4505764424",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "GRC Analyst",
+"company": "Kaltura",
+"location": "Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4507820617",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "IT Security Engineer",
+"company": "Alpaca",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4507817207",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Développeur Fullstack confirmé Node.js / React - Digital Factory",
+"company": "LeGratin",
+"location": "Laval, Quebec, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4491596631",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
 "title": "System Planner",
 "company": "Rogers",
 "location": "Ottawa, ON, CA",
@@ -8244,7 +8386,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 2,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620329&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18608908-cybersecurity-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Df55856b4-0490-11f2-9087-436f59df8d68%26rx_job%3D2620329%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20270102T000409Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620329"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3284&rx_jobId=2620329&rx_url=https%3A%2F%2Fjobs.saic.com%2Fjobs%2F18608908-cybersecurity-specialist%3Fbid%3D336%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D116479%26rx_id%3Df55856b4-0490-11f2-9087-436f59df8d68%26rx_job%3D2620329%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20270102T020403Z%26rx_vp%3Dcpc%26tm_company%3D2520%26tm_event%3Dview%26tm_job%3D2620329"
 },
 {
 "title": "Frontend TypeScript Engineer (AI Training)",
@@ -8286,7 +8428,7 @@
 "source": "Indeed",
 "country": "US",
 "years": 1,
-"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642492&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fclient-services-support-representative-us-remote%2Fjob%2F2642492%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D4387a9cd-04c4-11f2-bdd0-a9f47615d8d4%26rx_job%3D2642492%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20270102T000546Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
+"apply": "https://jsv3.recruitics.com/redirect?rx_cid=3600&rx_jobId=2642492&rx_url=https%3A%2F%2Fcareers.labcorp.com%2Fclient-services-support-representative-us-remote%2Fjob%2F2642492%3Frx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D442132%26rx_id%3D4387a9cd-04c4-11f2-bdd0-a9f47615d8d4%26rx_job%3D2642492%26rx_medium%3Dcpc%26rx_product%3Dprogrammatic-ppc%252Ccore%26rx_r%3Dnone%26rx_source%3Dindeed%26rx_ts%3D20270102T020414Z%26rx_vp%3Dcpc%26source%3Dindeed%26utm_medium%3Dorganic%26utm_source%3Dindeed"
 },
 {
 "title": "QA Practitioner",
@@ -11776,16 +11918,6 @@
 "source": "Deloitte careers",
 "country": "CA",
 "years": null
-},
-{
-"title": "Thermal Engineer - Thermal Interface Materials",
-"company": "Celestica",
-"location": "Newmarket, ON, CA",
-"posted": "2026-12-30T02:01:00+00:00",
-"link": "https://careers.celestica.com/job/Newmarket-Thermal-Engineer-Thermal-Interface-Materials-ON/1462352533/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
-"source": "Celestica careers",
-"country": "CA",
-"years": 3
 }
 ]
 }
