@@ -1,17 +1,49 @@
 {
-"updated": "2027-01-02T07:29:34+00:00",
+"updated": "2027-01-02T07:39:34+00:00",
 "jobs": [
 {
-"title": "SAP Operations Clerk Part Time Day",
-"company": "No Frills",
-"location": "Burnaby, BC, CA",
+"title": "Full- Stack Software Developer, Core Product Dashboard",
+"company": "Cisco",
+"location": "Ottawa, ON, CA",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=234021c77da89ed1",
+"link": "https://ca.indeed.com/viewjob?jk=af7105dfacf594b1",
+"source": "Indeed",
+"country": "CA",
+"years": 5,
+"apply": "https://careers.cisco.com/global/en/job/2032449"
+},
+{
+"title": "Chocolatier / Vegan Chocolate Product Developer (Contract)",
+"company": "Dream Slice",
+"location": "Metro Vancouver Regional District, BC, CA (remote)",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=153e7289ac169f05",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000746808",
-"part_time": true
+"apply": "http://ca.indeed.com/job/chocolatier-vegan-chocolate-product-developer-contract-153e7289ac169f05"
+},
+{
+"title": "Intermediate Residential Architectural Designer / AutoCAD Technologist.",
+"company": "",
+"location": "Okotoks, AB, CA (remote)",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=5ff617bd8779e68f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/intermediate-residential-architectural-designer-autocad-technologist-5ff617bd8779e68f"
+},
+{
+"title": "Sales Support Coordinator",
+"company": "Advantage Farm Equipment",
+"location": "London, ON, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
 },
 {
 "title": "Sales Representative – AI Solutions",
@@ -26,37 +58,16 @@
 "french": true
 },
 {
-"title": "Sales Support Coordinator",
-"company": "Advantage Farm Equipment",
-"location": "London, ON, CA",
+"title": "SAP Operations Clerk Part Time Day",
+"company": "No Frills",
+"location": "Burnaby, BC, CA",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
+"link": "https://ca.indeed.com/viewjob?jk=234021c77da89ed1",
 "source": "Indeed",
 "country": "CA",
 "years": null,
-"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
-},
-{
-"title": "Intermediate Residential Architectural Designer / AutoCAD Technologist.",
-"company": "",
-"location": "Okotoks, AB, CA (remote)",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=5ff617bd8779e68f",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/intermediate-residential-architectural-designer-autocad-technologist-5ff617bd8779e68f"
-},
-{
-"title": "Chocolatier / Vegan Chocolate Product Developer (Contract)",
-"company": "Dream Slice",
-"location": "Metro Vancouver Regional District, BC, CA (remote)",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=153e7289ac169f05",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/chocolatier-vegan-chocolate-product-developer-contract-153e7289ac169f05"
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000746808",
+"part_time": true
 },
 {
 "title": "Professional, Engineering - Aerospace CFD Software Developer - Advanced Aerodynamics & HPC",
@@ -5717,6 +5728,36 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2026-12-31",
 "link": "https://www.linkedin.com/jobs/view/4505757238",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "DevOps Engineer",
+"company": "LanceSoft, Inc.",
+"location": "Montreal, Quebec, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4406590723",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Programmeur backend sénior (gestion de code source et CI/CD)",
+"company": "Epic Games",
+"location": "",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4492006016",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Development Engineer II, Scaling Efficiency, CloudTune",
+"company": "Amazon",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4497656040",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
