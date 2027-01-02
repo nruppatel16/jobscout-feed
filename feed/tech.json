@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T20:34:34+00:00",
+"updated": "2027-01-02T20:44:34+00:00",
 "jobs": [
 {
 "title": "Service Technician",
@@ -215,6 +215,39 @@
 "country": "CA",
 "years": null,
 "apply": "http://ca.indeed.com/job/technicienne-en-approvisionnement-et-donn%C3%A9es-de-base-b506c04be89ce3af"
+},
+{
+"title": "Marine Engineer",
+"company": "",
+"location": "St. John's, NL, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=28cadbb182ee9a77",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/marine-engineer-28cadbb182ee9a77"
+},
+{
+"title": "Quality Assurance Engineer",
+"company": "",
+"location": "Ottawa, ON, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=4a3e50973129395a",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/quality-assurance-engineer-4a3e50973129395a"
+},
+{
+"title": "Mid-Level Software Engineer",
+"company": "CLERA",
+"location": "Remote · United States",
+"posted": "2027-01-02",
+"link": "https://www.indeed.com/viewjob?jk=bc29a3ca34165a61",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://jobs.ashbyhq.com/Clera/fc0a74f8-9b77-468f-b8be-0670016c3a61?utm_source=6qJKzkB7bV"
 },
 {
 "title": "Technician, Vinyl Installation, Night Shift, Bell Media, Astral Media",
@@ -2536,6 +2569,66 @@
 "location": "Calgary, Alberta, Canada",
 "posted": "2027-01-01",
 "link": "https://www.linkedin.com/jobs/view/4499762675",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Low-Level Software Engineer, LLK",
+"company": "Tenstorrent",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4475445879",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Integrations Developer",
+"company": "StackAdapt",
+"location": "",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4451550205",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ModiFace AI Developer, Beauty Conversations",
+"company": "L'Oréal",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4501251663",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Industrial Field Service Technician",
+"company": "Universal Matter Inc.",
+"location": "Burlington, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4507895980",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "CRM & Loyalty Coordinator- Little Burgundy",
+"company": "Genesco",
+"location": "Montreal, Quebec, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4498799304",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Workday Integration Developer",
+"company": "Asana",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4474473602",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
