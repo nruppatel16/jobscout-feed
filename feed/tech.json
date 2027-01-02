@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T19:34:34+00:00",
+"updated": "2027-01-02T19:44:33+00:00",
 "jobs": [
 {
 "title": "Service Technician",
@@ -171,6 +171,28 @@
 "country": "CA",
 "years": 5,
 "apply": "https://apply.workable.com/j/1ADDD1709A"
+},
+{
+"title": "E-Commerce Media Buyer (Meta, TikTok, Snap & Google Ads)",
+"company": "Vibn",
+"location": "Woodbridge, ON, CA (remote)",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=efe1be2ba9d65619",
+"source": "Indeed",
+"country": "CA",
+"years": 2,
+"apply": "http://ca.indeed.com/job/e-commerce-media-buyer-meta-tiktok-snap-google-ads-efe1be2ba9d65619"
+},
+{
+"title": "Website & E-commerce Development",
+"company": "TechStrata LLC",
+"location": "Remote · United States",
+"posted": "2027-01-02",
+"link": "https://www.indeed.com/viewjob?jk=2d742191a242d3aa",
+"source": "Indeed",
+"country": "US",
+"years": null,
+"apply": "http://www.indeed.com/job/website-e-commerce-development-2d742191a242d3aa"
 },
 {
 "title": "Technician, Vinyl Installation, Night Shift, Bell Media, Astral Media",
@@ -2391,6 +2413,36 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2027-01-01",
 "link": "https://www.linkedin.com/jobs/view/4501045668",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Salesforce Developer",
+"company": "CGI",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4492058344",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Ingénieur(e) IA en déploiement avancé, Travel Intelligence// Forward Deployed AI Engineer, Travel Intelligence",
+"company": "Hopper",
+"location": "Québec, Quebec, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4492513510",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ModiFace AI Researcher",
+"company": "L'Oréal",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4464152059",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -7812,6 +7864,17 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Network Cabling Estimator",
+"company": "TeamLINX",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=6f3102e54de4ddc4",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2645b8ca-2593-4dd4-b66d-219366406667&ccId=698464088_7786&jobId=960789&source=IN&lang=en_US"
 },
 {
 "title": "System Planner",
