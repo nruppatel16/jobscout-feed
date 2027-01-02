@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T20:04:33+00:00",
+"updated": "2027-01-02T20:14:33+00:00",
 "jobs": [
 {
 "title": "Service Technician",
@@ -193,6 +193,28 @@
 "country": "US",
 "years": null,
 "apply": "http://www.indeed.com/job/website-e-commerce-development-2d742191a242d3aa"
+},
+{
+"title": "Technical Support Analyst",
+"company": "Sands & Associates",
+"location": "New Westminster, BC, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=432755e57433a43f",
+"source": "Indeed",
+"country": "CA",
+"years": 1,
+"apply": "http://ca.indeed.com/job/technical-support-analyst-432755e57433a43f"
+},
+{
+"title": "Technicien(ne) en approvisionnement et données de base",
+"company": "RBF International Ltee",
+"location": "Saint-Jérôme, QC, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=b506c04be89ce3af",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/technicienne-en-approvisionnement-et-donn%C3%A9es-de-base-b506c04be89ce3af"
 },
 {
 "title": "Technician, Vinyl Installation, Night Shift, Bell Media, Astral Media",
@@ -2443,6 +2465,77 @@
 "location": "Toronto, Ontario, Canada",
 "posted": "2027-01-01",
 "link": "https://www.linkedin.com/jobs/view/4464152059",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Product Solutions Analyst | Housing",
+"company": "EliseAI",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4507949297",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "FiberTite Roofing Technical Representative",
+"company": "Seaman Corporation",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=fce83dbad5064520",
+"source": "Indeed",
+"country": "US",
+"years": 2,
+"apply": "https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4297"
+},
+{
+"title": "Full Stack Engineer",
+"company": "Spencer Scott - Technology Recruitment",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4505797711",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "T&T - ETP (Transformation financière, SCNO ServiceNow, Stratégie technologique) - Stage coopératif/s",
+"company": "Deloitte",
+"location": "Calgary, Alberta, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4499778060",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Java Developer - Search Platform",
+"company": "SAP",
+"location": "Montreal, Quebec, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4498784740",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "T&T ETP (SCNO, SAP, ServiceNow,ERP, Oracle, Stratégie TetT) - Nouveaux diplômés 2027 -",
+"company": "Deloitte",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4499769308",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "T&T ETP (SCNO, SAP, ServiceNow,ERP, Oracle, Stratégie TetT) - Nouveaux diplômés 2027 -",
+"company": "Deloitte",
+"location": "Calgary, Alberta, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4499762675",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
