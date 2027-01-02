@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T17:34:34+00:00",
+"updated": "2027-01-02T17:44:33+00:00",
 "jobs": [
 {
 "title": "Service Technician",
@@ -136,6 +136,18 @@
 "country": "US",
 "years": null,
 "apply": "http://www.indeed.com/job/ai-safety-officer-caee154788867fc8",
+"part_time": true
+},
+{
+"title": "Front End Clerk Part Time Evening",
+"company": "Your Independent Grocer",
+"location": "Kitchener, ON, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=8a4a6eedd36bd652",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/front-end-clerk-part-time-evening/job/R2000746839",
 "part_time": true
 },
 {
@@ -1927,6 +1939,56 @@
 "location": "Vancouver, British Columbia, Canada",
 "posted": "2027-01-01",
 "link": "https://www.linkedin.com/jobs/view/4446391696",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineering Co-op",
+"company": "Acceldata",
+"location": "Kitchener, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4412449379",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Cybersecurity Vulnerability Engineer",
+"company": "Thales",
+"location": "Ottawa, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4448634677",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Full-Stack Developer - Core",
+"company": "MaintainX",
+"location": "Montreal, Quebec, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4475464307",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Field Embedded Solutions Analyst - Construction",
+"company": "Kiewit",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4475469568",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027",
+"company": "Capital One",
+"location": "Toronto, Ontario, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4507887296",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
