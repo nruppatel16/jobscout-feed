@@ -1,6 +1,17 @@
 {
-"updated": "2027-01-02T03:28:24+00:00",
+"updated": "2027-01-02T03:38:23+00:00",
 "jobs": [
+{
+"title": "Sales Support Coordinator",
+"company": "Advantage Farm Equipment",
+"location": "London, ON, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
+},
 {
 "title": "Sales Representative – AI Solutions",
 "company": "",
@@ -12,17 +23,6 @@
 "years": null,
 "apply": "http://ca.indeed.com/job/sales-representative-ai-solutions-f1f4d05ac01aef6c",
 "french": true
-},
-{
-"title": "Sales Support Coordinator",
-"company": "Advantage Farm Equipment",
-"location": "London, ON, CA",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
 },
 {
 "title": "Professional, Engineering - Aerospace CFD Software Developer - Advanced Aerodynamics & HPC",
@@ -492,6 +492,16 @@
 "country": "US",
 "years": 4,
 "apply": "https://cityjobs.nyc.gov/job/it-support-specialist-in-nyc-all-boros-jid-50871"
+},
+{
+"title": "Scaled Implementation Consultant, Canada",
+"company": "Samsara",
+"location": "Calgary, Alberta, Canada",
+"posted": "2027-01-01",
+"link": "https://www.linkedin.com/jobs/view/4507846863",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
 },
 {
 "title": "Supply Chain Network Operation, Sourcing & Procurement Consultant",
@@ -4738,16 +4748,6 @@
 "years": null
 },
 {
-"title": "Electronic commerce (e-commerce) Web site developer",
-"company": "ScaleJet",
-"location": "Toronto, Ontario, Canada",
-"posted": "2026-12-31",
-"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016792",
-"source": "Job Bank",
-"country": "CA",
-"years": null
-},
-{
 "title": "Service Technician (Shop)",
 "company": "Brandt",
 "location": "Cambridge, ON, CA",
@@ -5228,6 +5228,46 @@
 "location": "Mississauga, Ontario, Canada",
 "posted": "2026-12-31",
 "link": "https://www.linkedin.com/jobs/view/4492272557",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "TetT Ingénierie IA et données,Solutions liées aux opérations, secteurs et domaines Nouveaux diplômés",
+"company": "Deloitte",
+"location": "Vancouver, British Columbia, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4498728297",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Engineer II - Enterprise IAM",
+"company": "Affirm",
+"location": "Winnipeg, Manitoba, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4483808059",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Service Now Developer",
+"company": "Atlantis IT Group",
+"location": "Calgary, Alberta, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4505761147",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "ServiceNow ITOM Specialist",
+"company": "LTM",
+"location": "Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4507811060",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
@@ -11975,6 +12015,16 @@
 "country": "US",
 "years": 2,
 "apply": "https://www.perduecareers.com/job/-/-/45893/105252171296"
+},
+{
+"title": "Field service technician - household and business equipment",
+"company": "Sky Systems, Inc.",
+"location": "Toronto, Ontario, Canada",
+"posted": "2026-12-30",
+"link": "https://www.jobbank.gc.ca/jobsearch/jobposting/51016470",
+"source": "Job Bank",
+"country": "CA",
+"years": null
 },
 {
 "title": "Tech & Transformation - EAI&D- Op, Industry & Domain Sol - New Grad 2027- Multiple Locations",
