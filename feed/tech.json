@@ -1,16 +1,17 @@
 {
-"updated": "2027-01-02T04:58:35+00:00",
+"updated": "2027-01-02T05:08:34+00:00",
 "jobs": [
 {
-"title": "Intermediate Residential Architectural Designer / AutoCAD Technologist.",
+"title": "Sales Representative – AI Solutions",
 "company": "",
-"location": "Okotoks, AB, CA (remote)",
+"location": "Ottawa, ON, CA (remote)",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=5ff617bd8779e68f",
+"link": "https://ca.indeed.com/viewjob?jk=f1f4d05ac01aef6c",
 "source": "Indeed",
 "country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/intermediate-residential-architectural-designer-autocad-technologist-5ff617bd8779e68f"
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-representative-ai-solutions-f1f4d05ac01aef6c",
+"french": true
 },
 {
 "title": "Sales Support Coordinator",
@@ -24,16 +25,15 @@
 "apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
 },
 {
-"title": "Sales Representative – AI Solutions",
+"title": "Intermediate Residential Architectural Designer / AutoCAD Technologist.",
 "company": "",
-"location": "Ottawa, ON, CA (remote)",
+"location": "Okotoks, AB, CA (remote)",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=f1f4d05ac01aef6c",
+"link": "https://ca.indeed.com/viewjob?jk=5ff617bd8779e68f",
 "source": "Indeed",
 "country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sales-representative-ai-solutions-f1f4d05ac01aef6c",
-"french": true
+"years": 3,
+"apply": "http://ca.indeed.com/job/intermediate-residential-architectural-designer-autocad-technologist-5ff617bd8779e68f"
 },
 {
 "title": "Professional, Engineering - Aerospace CFD Software Developer - Advanced Aerodynamics & HPC",
@@ -5485,6 +5485,27 @@
 "source": "LinkedIn",
 "country": "CA",
 "years": null
+},
+{
+"title": "Oracle Admin",
+"company": "TechDoQuest",
+"location": "Brampton, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4504226635",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Security Control Assessor",
+"company": "Leidos",
+"location": "Remote · United States",
+"posted": "2026-12-31",
+"link": "https://www.indeed.com/viewjob?jk=d7786e3c713f27c5",
+"source": "Indeed",
+"country": "US",
+"years": 5,
+"apply": "https://careers.leidos.com/job/-/-/46819/105287092832?APPLICANT_SOURCE-3-10464"
 },
 {
 "title": "System Planner",
