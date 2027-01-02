@@ -1,83 +1,16 @@
 {
-"updated": "2027-01-02T13:22:58+00:00",
+"updated": "2027-01-02T13:32:58+00:00",
 "jobs": [
 {
-"title": "Software Engineer",
-"company": "",
-"location": "Remote · United States",
+"title": "AI Trainer-Finance and Accounting",
+"company": "Canoon",
+"location": "Remote, CA",
 "posted": "2027-01-02",
-"link": "https://www.indeed.com/viewjob?jk=4f9f9b75d4187afa",
-"source": "Indeed",
-"country": "US",
-"years": 0,
-"apply": "http://www.indeed.com/job/software-engineer-4f9f9b75d4187afa"
-},
-{
-"title": "Full- Stack Software Developer, Core Product Dashboard",
-"company": "Cisco",
-"location": "Ottawa, ON, CA",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=af7105dfacf594b1",
+"link": "https://ca.indeed.com/viewjob?jk=b2bc923e3287d235",
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "https://careers.cisco.com/global/en/job/2032449"
-},
-{
-"title": "Chocolatier / Vegan Chocolate Product Developer (Contract)",
-"company": "Dream Slice",
-"location": "Metro Vancouver Regional District, BC, CA (remote)",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=153e7289ac169f05",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/chocolatier-vegan-chocolate-product-developer-contract-153e7289ac169f05"
-},
-{
-"title": "Intermediate Residential Architectural Designer / AutoCAD Technologist.",
-"company": "",
-"location": "Okotoks, AB, CA (remote)",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=5ff617bd8779e68f",
-"source": "Indeed",
-"country": "CA",
-"years": 3,
-"apply": "http://ca.indeed.com/job/intermediate-residential-architectural-designer-autocad-technologist-5ff617bd8779e68f"
-},
-{
-"title": "Sales Support Coordinator",
-"company": "Advantage Farm Equipment",
-"location": "London, ON, CA",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
-},
-{
-"title": "Sales Representative – AI Solutions",
-"company": "",
-"location": "Ottawa, ON, CA (remote)",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=f1f4d05ac01aef6c",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sales-representative-ai-solutions-f1f4d05ac01aef6c",
-"french": true
-},
-{
-"title": "SAP Operations Clerk Part Time Day",
-"company": "No Frills",
-"location": "Burnaby, BC, CA",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=234021c77da89ed1",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000746808",
+"apply": "http://ca.indeed.com/job/ai-trainer-finance-and-accounting-b2bc923e3287d235",
 "part_time": true
 },
 {
@@ -92,16 +25,83 @@
 "apply": "http://www.indeed.com/job/programmer-level-i-185f84c8fed632e5"
 },
 {
-"title": "AI Trainer-Finance and Accounting",
-"company": "Canoon",
-"location": "Remote, CA",
+"title": "SAP Operations Clerk Part Time Day",
+"company": "No Frills",
+"location": "Burnaby, BC, CA",
 "posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=b2bc923e3287d235",
+"link": "https://ca.indeed.com/viewjob?jk=234021c77da89ed1",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "https://careers.loblaw.ca/sap-operations-clerk-part-time-day/job/R2000746808",
+"part_time": true
+},
+{
+"title": "Sales Representative – AI Solutions",
+"company": "",
+"location": "Ottawa, ON, CA (remote)",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=f1f4d05ac01aef6c",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-representative-ai-solutions-f1f4d05ac01aef6c",
+"french": true
+},
+{
+"title": "Sales Support Coordinator",
+"company": "Advantage Farm Equipment",
+"location": "London, ON, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
+},
+{
+"title": "Intermediate Residential Architectural Designer / AutoCAD Technologist.",
+"company": "",
+"location": "Okotoks, AB, CA (remote)",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=5ff617bd8779e68f",
+"source": "Indeed",
+"country": "CA",
+"years": 3,
+"apply": "http://ca.indeed.com/job/intermediate-residential-architectural-designer-autocad-technologist-5ff617bd8779e68f"
+},
+{
+"title": "Chocolatier / Vegan Chocolate Product Developer (Contract)",
+"company": "Dream Slice",
+"location": "Metro Vancouver Regional District, BC, CA (remote)",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=153e7289ac169f05",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/chocolatier-vegan-chocolate-product-developer-contract-153e7289ac169f05"
+},
+{
+"title": "Full- Stack Software Developer, Core Product Dashboard",
+"company": "Cisco",
+"location": "Ottawa, ON, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=af7105dfacf594b1",
 "source": "Indeed",
 "country": "CA",
 "years": 5,
-"apply": "http://ca.indeed.com/job/ai-trainer-finance-and-accounting-b2bc923e3287d235",
-"part_time": true
+"apply": "https://careers.cisco.com/global/en/job/2032449"
+},
+{
+"title": "Software Engineer",
+"company": "",
+"location": "Remote · United States",
+"posted": "2027-01-02",
+"link": "https://www.indeed.com/viewjob?jk=4f9f9b75d4187afa",
+"source": "Indeed",
+"country": "US",
+"years": 0,
+"apply": "http://www.indeed.com/job/software-engineer-4f9f9b75d4187afa"
 },
 {
 "title": "Technician, Vinyl Installation, Night Shift, Bell Media, Astral Media",
