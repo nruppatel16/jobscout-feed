@@ -1,17 +1,6 @@
 {
-"updated": "2027-01-02T02:58:14+00:00",
+"updated": "2027-01-02T03:08:14+00:00",
 "jobs": [
-{
-"title": "Sales Support Coordinator",
-"company": "Advantage Farm Equipment",
-"location": "London, ON, CA",
-"posted": "2027-01-02",
-"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
-"source": "Indeed",
-"country": "CA",
-"years": null,
-"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
-},
 {
 "title": "Sales Representative – AI Solutions",
 "company": "",
@@ -23,6 +12,17 @@
 "years": null,
 "apply": "http://ca.indeed.com/job/sales-representative-ai-solutions-f1f4d05ac01aef6c",
 "french": true
+},
+{
+"title": "Sales Support Coordinator",
+"company": "Advantage Farm Equipment",
+"location": "London, ON, CA",
+"posted": "2027-01-02",
+"link": "https://ca.indeed.com/viewjob?jk=508537aa6d634c7b",
+"source": "Indeed",
+"country": "CA",
+"years": null,
+"apply": "http://ca.indeed.com/job/sales-support-coordinator-508537aa6d634c7b"
 },
 {
 "title": "Professional, Engineering - Aerospace CFD Software Developer - Advanced Aerodynamics & HPC",
@@ -481,6 +481,17 @@
 "country": "CA",
 "years": null,
 "apply": "https://jobs.dayforcehcm.com/en-US/jpautogroup/CANDIDATEPORTAL/jobs/40328"
+},
+{
+"title": "IT Support Specialist",
+"company": "",
+"location": "Remote · United States",
+"posted": "2027-01-01",
+"link": "https://www.indeed.com/viewjob?jk=a9bf089d8071e28d",
+"source": "Indeed",
+"country": "US",
+"years": 4,
+"apply": "https://cityjobs.nyc.gov/job/it-support-specialist-in-nyc-all-boros-jid-50871"
 },
 {
 "title": "Supply Chain Network Operation, Sourcing & Procurement Consultant",
@@ -5207,6 +5218,16 @@
 "location": "Waterloo, Ontario, Canada",
 "posted": "2026-12-31",
 "link": "https://www.linkedin.com/jobs/view/4498727472",
+"source": "LinkedIn",
+"country": "CA",
+"years": null
+},
+{
+"title": "Software Developer (DevOps)",
+"company": "SOTI",
+"location": "Mississauga, Ontario, Canada",
+"posted": "2026-12-31",
+"link": "https://www.linkedin.com/jobs/view/4492272557",
 "source": "LinkedIn",
 "country": "CA",
 "years": null
